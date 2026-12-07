@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>요약 모음</title>
+<style>
+body{font-family:-apple-system,"Apple SD Gothic Neo",sans-serif;background:#f7f5f1;color:#1e1a14;max-width:860px;margin:0 auto;padding:24px 16px}
+h1{font-size:22px;margin:0 0 4px} p.s{color:#6b6358;margin:0 0 16px;font-size:14px}
+input{width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid #e0dbd2;border-radius:8px;font-size:15px;margin-bottom:10px}
+button{border:1px solid #e0dbd2;background:#fff;border-radius:14px;padding:4px 12px;margin:0 6px 12px 0;cursor:pointer}
+ul{list-style:none;padding:0;margin:0}
+li{background:#fff;border:1px solid #e0dbd2;border-radius:8px;padding:10px 12px;margin-bottom:8px;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline}
+.d{color:#6b6358;font-size:13px;font-variant-numeric:tabular-nums} .k{background:#9a6f2e;color:#fff;border-radius:4px;padding:1px 6px;font-size:12px}
+a{color:#1e1a14;text-decoration:none;font-weight:600;flex:1 1 60%} a:hover{color:#2e7a8f} .c{color:#6b6358;font-size:13px}
+</style></head><body>
+<h1>요약 모음</h1><p class="s">영상·블로그 요약 1건 · 최신순</p>
+<input id="q" placeholder="제목·채널 검색" oninput="f()">
+<div><button onclick="f('')">전체</button><button onclick="f('영상 요약')">영상 요약</button></div>
+<ul id="l"><li data-k="영상 요약"><span class="d">26-12-07</span><span class="k">영상 요약</span><a href="r/M_dCNAX0LzQ.html">티엘비•심텍, 메모리 다음 기판 가격 인상 사이클이 온다! [메모리 기판 산업보고서]</a><span class="c">그로쓰리서치</span></li></ul>
+<script>let K='';function f(k){if(k!==undefined)K=k;const q=document.getElementById('q').value.toLowerCase();
+document.querySelectorAll('#l li').forEach(li=>{li.style.display=(!K||li.dataset.k===K)&&li.textContent.toLowerCase().includes(q)?'':'none'})}</script>
+</body></html>

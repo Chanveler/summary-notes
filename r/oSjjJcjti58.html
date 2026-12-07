@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; script-src &#x27;none&#x27;; style-src &#x27;unsafe-inline&#x27; https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src &#x27;none&#x27;; img-src &#x27;none&#x27;; media-src &#x27;none&#x27;; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>급락 이후 관망 장세, 5,500선 회복 조건과 보유 종목 재편 전략</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&amp;family=Noto+Sans+KR:wght@300;400;500&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<style>
+/* Trusted report design. Model content never supplies CSS or class names. */
+:root {
+  --bg:#f7f5f1; --surface:#ffffff; --surface2:#f0ede8;
+  --border:#e0dbd2; --accent:#9a6f2e; --accent2:#2e7a8f;
+  --green:#067a52; --red:#b91c1c; --amber:#b45309; --purple:#6d28d9;
+  --text-primary:#1e1a14; --text-secondary:#6b6258;
+  --text-muted:#aaa09a; --faint:#c4bdb4;
+  --serif:'Noto Serif KR',serif; --sans:'Noto Sans KR',sans-serif; --mono:'JetBrains Mono',monospace;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{background:var(--bg);color:var(--text-primary);font-family:var(--sans);font-weight:300;font-size:18px;line-height:1.9;overflow-x:hidden}
+/* Legacy report emphasis uses Noto Sans KR Medium (500), not Bold (700). */
+strong,b{font-weight:500}
+.brandbar{border-bottom:1px solid var(--border);background:var(--bg)}
+.brandbar-inner{max-width:920px;margin:0 auto;padding:.85rem 2rem;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand-name{font-size:16px;font-weight:500;color:var(--text-primary);letter-spacing:.01em}
+.brand-link{font-family:var(--mono);font-size:14px;color:var(--accent2);text-decoration:none;border-bottom:1px solid transparent}
+.brand-link:hover{border-bottom-color:var(--accent2)}
+.hero{max-width:920px;margin:0 auto;padding:4rem 2rem 2.8rem;border-bottom:1px solid var(--border);background:linear-gradient(180deg,#ede9e2 0%,var(--bg) 100%)}
+.hero-eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.14em;color:var(--accent);text-transform:uppercase;margin-bottom:1rem}
+.hero-title{font-family:var(--serif);font-size:clamp(calc(1.6rem + 1px),calc(4.5vw + 1px),calc(2.6rem + 1px));font-weight:700;line-height:1.3;margin-bottom:1rem;word-break:keep-all;overflow-wrap:break-word;text-wrap:balance}
+.hero-title strong{color:var(--accent);font-weight:700}
+.hero-sub{font-size:17px;color:var(--text-secondary);max-width:560px;line-height:1.85;word-break:keep-all;overflow-wrap:break-word}
+.hero-link{display:inline-block;margin-top:.8rem;font-size:14px;font-family:var(--mono);color:var(--accent2);text-decoration:none;border-bottom:1px solid var(--accent2);padding-bottom:1px;opacity:.8}
+.hero-link:hover{opacity:1}
+main{max-width:920px;margin:0 auto;padding:0 2rem 6rem}
+/* Always visible: documents remain usable offline and with scripting disabled. */
+.section{padding:3.2rem 0 0;opacity:1}
+.sec-header{display:flex;align-items:center;gap:10px;margin-bottom:1.5rem;padding-bottom:.8rem;border-bottom:1px solid var(--border)}
+.sec-num{font-family:var(--mono);font-size:14px;color:var(--faint)}
+.sec-badge{display:inline-block;font-size:14px;font-weight:500;padding:3px 9px;border-radius:4px;font-family:var(--mono)}
+.sec-title{font-family:var(--serif);font-size:21px;font-weight:700;color:var(--text-primary);word-break:keep-all;overflow-wrap:break-word}
+.sec-ts{margin-left:auto;flex:0 0 auto;font-family:var(--mono);font-size:14px;color:var(--accent2);text-decoration:none;border:1px solid var(--border);border-radius:5px;padding:2px 8px;white-space:nowrap}
+.sec-ts:hover{border-color:var(--accent2)}
+.badge-accent{background:rgba(154,111,46,.12);color:var(--accent)}
+.badge-teal{background:rgba(46,122,143,.12);color:var(--accent2)}
+.badge-green{background:rgba(6,122,82,.12);color:var(--green)}
+.badge-red{background:rgba(185,28,28,.12);color:var(--red)}
+.badge-amber{background:rgba(180,83,9,.12);color:var(--amber)}
+.badge-purple{background:rgba(109,40,217,.12);color:var(--purple)}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:1.3rem 1.4rem;margin-bottom:10px}
+.card.hl{border-left:3px solid var(--accent2);border-radius:0 10px 10px 0;background:rgba(46,122,143,.03)}
+.card.good{border-left:3px solid var(--green);border-radius:0 10px 10px 0;background:rgba(6,122,82,.03)}
+.card.bad{border-left:3px solid var(--red);border-radius:0 10px 10px 0;background:rgba(185,28,28,.03)}
+.card.note{border-left:3px solid var(--amber);border-radius:0 10px 10px 0;background:rgba(180,83,9,.03)}
+.card.bq{border-top:3px solid var(--accent);border-radius:0 0 10px 10px;background:rgba(154,111,46,.03)}
+.card-title{font-size:17px;font-weight:500;color:var(--text-primary);margin-bottom:.5rem;display:flex;align-items:flex-start;gap:7px;flex-wrap:wrap;overflow-wrap:break-word}
+.card-body{font-size:16.5px;color:var(--text-secondary);line-height:1.82;word-break:keep-all;overflow-wrap:break-word}
+.card-body strong{color:var(--text-primary);font-weight:500}
+.blockquote{font-family:var(--serif);font-size:20px;font-weight:700;color:var(--text-primary);line-height:1.5;margin-bottom:.5rem;word-break:keep-all;overflow-wrap:break-word}
+.ex{margin-top:.9rem;background:var(--surface2);border-radius:7px;padding:.9rem 1rem}
+.ex p{font-size:16px;color:var(--text-secondary);line-height:1.75;word-break:keep-all;overflow-wrap:break-word}
+.badge{display:inline-block;font-size:14px;font-weight:500;padding:2px 8px;border-radius:4px;margin-right:5px;font-family:var(--mono)}
+/* Original optional charts, with exact bar geometry and always-visible values. */
+.viz{margin:1rem 0 .4rem;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:1.2rem 1.3rem}
+.viz-title{font-family:var(--mono);font-size:13.5px;letter-spacing:.08em;color:var(--text-muted);text-transform:uppercase;margin-bottom:1rem}
+.bar-row{display:flex;align-items:center;gap:10px;margin-bottom:.65rem}
+.bar-row:last-child{margin-bottom:0}
+.bar-label{flex:0 0 120px;font-size:15.5px;color:var(--text-secondary);text-align:right;word-break:keep-all;overflow-wrap:break-word;line-height:1.35}
+.bar-track{flex:1;min-width:0;background:var(--surface2);border-radius:5px;height:24px;overflow:hidden}
+.bar-fill{height:100%;border-radius:5px;background:linear-gradient(90deg,var(--accent2),var(--accent))}
+.bar-value{flex:0 0 160px;font-family:var(--mono);font-size:14.5px;font-weight:600;color:var(--text-primary);text-align:right;word-break:keep-all;overflow-wrap:break-word}
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.stat-box{background:var(--surface2);border-radius:8px;padding:1rem .8rem;text-align:center}
+.stat-num{font-family:var(--serif);font-size:calc(1.75rem + 1px);font-weight:700;color:var(--accent);line-height:1.1;overflow-wrap:anywhere}
+.stat-cap{font-size:14.5px;color:var(--text-secondary);margin-top:5px;line-height:1.5;word-break:keep-all;overflow-wrap:break-word}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.flow-step{flex:1 1 0;min-width:74px;background:var(--surface2);border:1px solid var(--border);border-radius:8px;padding:.7rem .5rem;text-align:center;font-size:15px;color:var(--text-primary);word-break:keep-all;overflow-wrap:break-word;line-height:1.4}
+.flow-step .s{display:block;font-family:var(--mono);font-size:12.5px;color:var(--text-muted);margin-bottom:2px}
+.flow-arrow{color:var(--accent);font-size:17px;flex:0 0 auto}
+.briefing{padding-top:2.6rem}
+.briefing-inner{background:rgba(154,111,46,.045);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:0 10px 10px 0;padding:1.4rem 1.5rem}
+.briefing-label{font-family:var(--mono);font-size:14px;font-weight:500;letter-spacing:.12em;color:var(--accent);text-transform:uppercase;margin-bottom:1rem}
+.briefing-list{list-style:none}
+.briefing-list li{position:relative;padding-left:1.4rem;margin-bottom:.75rem;font-size:17px;line-height:1.78;color:var(--text-secondary);word-break:keep-all;overflow-wrap:break-word}
+.briefing-list li:last-child{margin-bottom:0}
+.briefing-list li::before{content:"▶";position:absolute;left:0;top:.12rem;color:var(--accent);font-size:12px}
+.briefing-list li strong{color:var(--text-primary);font-weight:500}
+.analysis-notice{font-size:16px;color:var(--text-secondary);margin-bottom:1rem;word-break:keep-all;overflow-wrap:break-word}
+footer{border-top:1px solid var(--border);padding:2rem;text-align:center;font-size:13px;color:var(--text-secondary);font-family:var(--mono)}
+footer a{color:var(--accent2)}
+@media(max-width:600px){
+  .hero,main{padding-left:1rem;padding-right:1rem}
+  .brandbar-inner{padding-left:1rem;padding-right:1rem}
+  .brand-link{font-size:12.5px}
+  .hero-title{font-size:calc(1.5rem + 1px)}
+  .sec-title{font-size:19px}
+  .sec-header{flex-wrap:wrap}
+  .card{padding:1rem 1.1rem}
+  .bar-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:6px 10px;margin-bottom:1rem}
+  .bar-label{grid-column:1;grid-row:1;font-size:14.5px;text-align:left}
+  .bar-value{grid-column:2;grid-row:1}
+  .bar-track{grid-column:1/-1;grid-row:2;width:100%}
+  .flow{flex-direction:column;align-items:stretch}
+  .flow-step{flex-basis:auto;min-width:0;width:100%}
+  .flow-arrow{align-self:center;transform:rotate(90deg);line-height:1}
+}
+@media print{
+  html,body{overflow:visible}
+  .hero{padding-top:2rem}
+  main{padding-bottom:2rem}
+  .card,.briefing-inner,.viz{break-inside:avoid}
+  .sec-header{break-after:avoid}
+}
+
+</style>
+</head>
+<body>
+<div class="brandbar"><div class="brandbar-inner">
+<span class="brand-name">D의 테크 투자</span>
+<a class="brand-link" href="https://t.me/DrDtech" target="_blank" rel="noopener noreferrer">https://t.me/DrDtech</a>
+</div></div>
+<header class="hero">
+<div class="hero-eyebrow">영상 내용 정리</div>
+<h1 class="hero-title">급락 이후 관망 장세, 5,500선 회복 조건과 보유 종목 재편 전략</h1>
+<p class="hero-sub"><strong>AI 전체 수요 붕괴와 성장 속도 조절을 구분</strong>하고, FOMC·동시 만기·엔비디아 보고서 확인 전 대응을 유보하되 <strong>기술 혁신·정책 사이클 중심의 보유 전략</strong>을 제시한 시장 진단</p>
+<a class="hero-link" href="https://www.youtube.com/watch?v=oSjjJcjti58" target="_blank" rel="noopener noreferrer">▶ 원본 영상 보기</a>
+</header>
+<main>
+<section class="briefing" id="briefing"><div class="briefing-inner">
+<h2 class="briefing-label">핵심 브리핑</h2>
+<ul class="briefing-list">
+<li>금요일 급락은 <strong>AI 성장 둔화 우려</strong>에 반등 저점 대비 약 <strong>20% 상승 후 매도 수요</strong>가 겹친 결과라는 해석. 월요일에는 이동평균선 부근 반등과 개별 종목 상승이 나타나 시장 전체가 무너지는 흐름은 아니었다는 판단.</li>
+<li><strong>FOMC·선물옵션 동시 만기·엔비디아 보고서</strong>를 확인하기 전 성급한 매매를 피하자는 제안. 특히 엔비디아 매출 경로·항목의 설명 가능성에 대한 우려는 <strong>확인된 회계 문제를 뜻하지 않는 화자의 걱정</strong>이라는 조건.</li>
+<li>기술적 반등은 <strong>직전 저점을 깨지 않는 조정</strong>이 핵심 조건이며, 5,000 부근에서 반등해 <strong>5,500을 돌파할 경우 6,000~6,500</strong>을 다음 목표로 보는 시나리오. 상단 매물대 돌파에는 강력한 호재가 필요하다는 판단.</li>
+<li>FOMC에서는 예상된 <strong>25bp 금리 인상 자체보다 추가 인상의 속도·횟수와 발언</strong>이 중요하다는 견해. 인플레이션 목표 <strong>2%</strong>를 향한 여건 개선과 데이터 확인을 강조한다면 실제 인상에도 시장이 상승할 수 있다는 조건부 전망.</li>
+<li>지수와 실적이 뒷받침되는 <strong>AI 핵심 종목</strong>, 거버넌스 개혁 등 <strong>정책 사이클 관련 종목</strong>은 소폭 반등만으로 매도할 필요가 없다는 의견. 두 사이클과 무관하게 동반 반등한 주변 종목은 추가 반등 시 현금화 대상으로 구분.</li>
+<li>원·달러 환율 <strong>1,310원대·2년 2개월 만의 최저 수준</strong>은 원화 강세를 뜻하지만, 지속적인 강세는 외국인 수급과 수출기업의 원화 환산 이익에 부담이라는 진단. 이후 <strong>환율 변동 범위가 안정될 경우</strong> 수급과 이익 추정의 불확실성 완화 가능성 제시.</li>
+</ul></div></section>
+<section class="section" id="s1">
+<div class="sec-header">
+<span class="sec-num">01</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">거래 위축 속 지지력 확인, 급락 뒤 성급한 매매 경계</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=oSjjJcjti58&amp;t=0" target="_blank" rel="noopener noreferrer">▶ 0:00</a>
+</div>
+<article class="card">
+<h3 class="card-title">악재가 쌓인 주말 이후의 첫 거래일</h3>
+<div class="card-body">금요일 급락 이후 월요일 시장은 프리장부터 비교적 견조하게 출발했지만, 오전 낙폭 확대를 거쳐 하락 마감했습니다. 박병창은 주말 동안 쌓인 악재와 불확실성을 고려하면 <strong>이 정도의 버팀도 긍정적으로 평가</strong>하며, 악재 속에서 지지력을 확보해야 이후 상승으로 이어질 수 있다고 봤습니다.</div>
+</article>
+<article class="card note">
+<h3 class="card-title"><span class="badge badge-amber">조건·주의</span>이벤트 확인을 기다리는 거래대금</h3>
+<div class="card-body">당일 거래대금은 <strong>코스닥 6.8조원, 코스피 15조원</strong>으로, 화자는 시장이 소강 상태라고 평가했습니다. 불안 요인은 완전히 새로운 내용보다 이미 우려하던 사안들이며, 목요일에 집중된 이벤트를 먼저 확인하려는 심리가 거래를 위축시켰다는 설명입니다.</div>
+</article>
+<article class="card">
+<h3 class="card-title">장중 반등과 외국인 매도 축소</h3>
+<div class="card-body">장 초반 <strong>플러스 1.9%에서 마이너스 1.9%</strong>까지 밀린 뒤 이동평균선 부근에서 반등했으며, 그 무렵 연기금 매수도 나타났지만 연기금은 최종적으로 매도 마감했습니다. 외국인 순매도는 오후 <strong>9,000억원 이상에서 마감 7,700억원</strong>으로 줄어, 화자는 공격적인 투매보다는 관망에 가까운 흐름으로 해석했습니다.</div>
+</article>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>현금과 보유 주식 모두 서두르지 않는 구간</h3>
+<div class="card-body">지난주 이미 현금화했다면 <strong>급히 다시 살 필요가 없다</strong>는 입장입니다. 보유 종목도 직전 저점에서는 상당히 올라온 상태이므로, 거래대금이 멈춘 시장처럼 투자 행동도 잠시 멈추고 확인할 시점이라고 판단했습니다.</div>
+</article>
+<figure class="viz">
+<figcaption class="viz-title">당일 시장별 거래대금</figcaption>
+<div class="bar-row">
+<div class="bar-label">코스닥</div>
+<div class="bar-track" aria-hidden="true"><div class="bar-fill" style="width:45.333333%"></div></div>
+<div class="bar-value">6.8조원</div>
+</div>
+<div class="bar-row">
+<div class="bar-label">코스피</div>
+<div class="bar-track" aria-hidden="true"><div class="bar-fill" style="width:100%"></div></div>
+<div class="bar-value">15조원</div>
+</div>
+</figure>
+</section>
+<section class="section" id="s2">
+<div class="sec-header">
+<span class="sec-num">02</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">오픈AI 성장 둔화와 AI 전체 수요 감소를 구분</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=oSjjJcjti58&amp;t=215" target="_blank" rel="noopener noreferrer">▶ 3:35</a>
+</div>
+<article class="card bad">
+<h3 class="card-title"><span class="badge badge-red">리스크·반론</span>급락의 출발점이 된 투자 축소 우려</h3>
+<div class="card-body">진행자는 오픈AI 이슈 당시 국내 지수가 <strong>5~6% 하락하고 고점·저점 차이는 약 8%</strong>에 달했다며, AI 전체가 무너지는 사안인지 문제를 제기했습니다. 박병창은 투자 축소가 반도체 수요 감소로 이어질 것이라는 논리로 주가가 하락했지만, 당시 쟁점은 오픈AI의 매출 감소가 아니라 <strong>성장 둔화</strong>였다고 구분했습니다.</div>
+</article>
+<article class="card">
+<h3 class="card-title">진영 간 이동과 전체 시장 축소는 다른 문제</h3>
+<div class="card-body">화자는 <strong>앤트로픽·구글 진영은 견조했다</strong>며, 한쪽의 둔화를 다른 쪽의 매출 증가가 보완해 전체 합계는 유지되는 것으로 해석했습니다. AI의 성장 속도 조절과 이익 감소 가능성은 인정하되, 이를 <strong>AI 전체 매출의 일괄 감소</strong>로 받아들인 금요일 반응은 과했다고 판단했습니다.</div>
+</article>
+<article class="card">
+<h3 class="card-title">반등 후 쌓인 매도 수요가 하락을 증폭</h3>
+<div class="card-body">국내 시장의 하락폭이 대만·일본·중국 등 다른 시장보다 <strong>두 배 이상</strong> 컸던 배경으로, 금요일 고점이 이번 반등 저점보다 <strong>약 20% 높은 수준</strong>이었다는 점을 들었습니다. 매도 시점을 기다리던 투자자들이 악재를 계기로 함께 물량을 내놓았고, 같은 악재가 남아 있는 월요일에는 투매가 반복되지 않았다는 해석입니다.</div>
+</article>
+<article class="card note">
+<h3 class="card-title"><span class="badge badge-amber">조건·주의</span>적은 거래대금은 양방향 변동성을 확대</h3>
+<div class="card-body">거래대금 감소는 매도세가 나올 때 쉽게 떨어지고, 강한 매수가 들어올 때는 <strong>쉽게 반등할 수도 있는 상태</strong>를 뜻한다고 설명했습니다. 삼성전자·SK하이닉스 등 시가총액 상위 종목이 쉬는 가운데 코스피 상승 종목 수가 많았다는 점은 <strong>지수와 개별 종목의 흐름이 분리</strong>됐음을 보여주는 사례입니다.</div>
+</article>
+<article class="card good">
+<h3 class="card-title"><span class="badge badge-green">긍정 논거</span>월요일에는 시장 전체의 동반 붕괴를 피함</h3>
+<div class="card-body">금요일과 달리 월요일에는 모든 종목이 함께 하락하지 않았고, 호재가 있는 섹터와 테마는 상승했습니다. <strong>이동평균선을 깨지 않고 아래꼬리</strong>를 만든 점과 개별 종목의 선별 상승을 근거로, 화자는 적어도 이날은 시장 전체가 무너지는 장이 아니었다고 평가했습니다.</div>
+</article>
+</section>
+<section class="section" id="s3">
+<div class="sec-header">
+<span class="sec-num">03</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">5,500선 회복과 직전 저점 유지가 반등 확장의 조건</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=oSjjJcjti58&amp;t=526" target="_blank" rel="noopener noreferrer">▶ 8:46</a>
+</div>
+<article class="card">
+<h3 class="card-title">반등 목표는 직전 급락 구간과 매물대로 설정</h3>
+<div class="card-body">진행자가 단기 고점 <strong>5,682</strong>와 5,500 부근의 목표 설정을 질문하자, 화자는 상승·하락이 통상 여러 차례의 파동으로 나타난다고 설명했습니다. 이번에도 세 차례 하락 후 급락과 반등이 이어졌으며, 목표는 <strong>직전 급락이 시작된 지점과 거래가 누적된 매물대</strong>를 살펴 정해야 한다고 봤습니다.</div>
+</article>
+<article class="card note">
+<h3 class="card-title"><span class="badge badge-amber">조건·주의</span>상단 박스권 돌파에는 더 강한 재료 필요</h3>
+<div class="card-body">차트 설명에서는 <strong>6,500~7,000 부근의 박스권</strong>을 제시하며, 이를 돌파하려면 매우 강력한 호재가 필요하다고 판단했습니다. 반면 <strong>6,500~6,600 부근까지의 시도</strong>는 낙폭 과대와 수급 보강만으로도 가능하다고 봤으며, 원문에는 이 대목의 단위와 일부 숫자 표현이 혼재돼 있습니다.</div>
+</article>
+<article class="card">
+<h3 class="card-title">지지·저항은 이전 거래의 매물에서 발생</h3>
+<div class="card-body">지지선과 저항선은 가격 하락을 받치거나 상승을 막는 구간으로, 화자는 그 배경을 기술적 도형 자체보다 <strong>이전 거래에서 쌓인 매물</strong>로 설명했습니다. 5,500 이탈 후 5,000으로 내려갔다가 반등하는 등 하락이 계단식으로 진행됐으므로, 상승도 <strong>상승 후 조정을 반복하는 단계적 경로</strong>를 예상했습니다.</div>
+</article>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>첫 반등에서는 주변 종목의 현금화 기회</h3>
+<div class="card-body">화자는 지난주 <strong>5,500 부근을 1차 목표</strong>로 봤으며, 핵심 종목의 일괄 매도보다 실적이나 흐름이 좋지 않은데 시장을 따라 오른 종목의 정리를 강조했습니다. 저점 대비 <strong>약 20% 반등</strong>한 주변 종목은 보유 물량을 줄이고 현금을 확보하기 좋은 기회였다는 평가입니다.</div>
+</article>
+<article class="card note">
+<h3 class="card-title"><span class="badge badge-amber">조건·주의</span>역헤드앤숄더는 아직 완성되지 않은 조건부 도형</h3>
+<div class="card-body">헤드앤숄더는 세 개의 봉우리로 나타나는 하락 전환형 도형이며, 역헤드앤숄더는 이를 뒤집은 바닥 전환형 도형입니다. 화자는 이전 반등들은 저점을 다시 깨며 실패했지만, 이번에는 <strong>4,500 부근까지 재하락하지 않고 5,000 부근에서 반등</strong>한 뒤 <strong>5,500을 돌파하면</strong> 역헤드앤숄더가 만들어질 수 있다고 설명했습니다.</div>
+</article>
+<article class="card good">
+<h3 class="card-title"><span class="badge badge-green">긍정 논거</span>조정이 얕게 끝나면 다음 목표는 6,000~6,500</h3>
+<div class="card-body">직전 저점을 깨지 않은 상태에서 이번 주 주요 이벤트를 넘기고 <strong>5,500을 돌파할 경우</strong>, 다음 목표는 <strong>6,000~6,500</strong>이며 연말·연초에 그 구간을 바라볼 수 있다는 시나리오입니다. 당일 아래꼬리와 직전 저점에서 멀어진 위치는 재반등의 기회를 만들었지만, 큰 낙폭으로 조정하면 이후 회복이 어려워진다는 조건도 제시했습니다.</div>
+</article>
+<figure class="viz">
+<figcaption class="viz-title">화자가 제시한 조건부 반등 경로</figcaption>
+<div class="flow">
+<div class="flow-step"><span class="s">5,000 부근 반등</span>저점 유지</div>
+<div class="flow-arrow" aria-hidden="true">→</div>
+<div class="flow-step"><span class="s">5,500 돌파 시</span>전환 확인</div>
+<div class="flow-arrow" aria-hidden="true">→</div>
+<div class="flow-step"><span class="s">6,000~6,500</span>다음 목표</div>
+</div>
+</figure>
+</section>
+<section class="section" id="s4">
+<div class="sec-header">
+<span class="sec-num">04</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">FOMC는 인상 자체보다 경로와 발언, 예측보다 시나리오 대응</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=oSjjJcjti58&amp;t=863" target="_blank" rel="noopener noreferrer">▶ 14:23</a>
+</div>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>예상된 금리 결정과 추가 긴축 경로를 구분</h3>
+<div class="card-body">화자는 연방공개시장위원회인 <strong>FOMC의 25bp 금리 인상</strong>은 이미 반영됐다고 봤으며, bp는 0.01%포인트를 뜻하는 금리 단위입니다. 핵심은 추가 인상의 횟수와 속도로, <strong>내년 1월·3월에 연이어 인상한다는 식의 빠른 긴축 신호</strong>가 나오면 시장이 하락할 수 있다고 설명했습니다.</div>
+</article>
+<article class="card note">
+<h3 class="card-title"><span class="badge badge-amber">조건·주의</span>피벗 기대는 실제 인상 여부보다 표현에 집중</h3>
+<div class="card-body">피벗은 정책 방향의 전환을 뜻하며, 이 대담에서는 긴축을 어느 정도 멈추는 쪽으로 기울어지는 신호를 가리킵니다. 추가로 한두 차례 인상이 필요하더라도 <strong>인플레이션 목표 2%를 향한 여건 개선</strong>과 <strong>데이터를 보며 결정하는 태도</strong>를 강조하면, 실제 금리를 올려도 시장이 상승할 수 있다고 봤습니다.</div>
+</article>
+<article class="card bad">
+<h3 class="card-title"><span class="badge badge-red">리스크·반론</span>정책 정점과 전쟁 종료 시점은 알 수 없는 영역</h3>
+<div class="card-body">화자는 연준 위원들이 긴축의 정점을 언제로 보는지와 이를 어떤 말로 드러낼지가 중요하지만, <strong>사전에 알 수는 없다</strong>고 강조했습니다. 케빈 워시 의장의 발언 방식이나 이란 전쟁의 종료 시점도 예측하기 어렵다며, 방향을 단정하는 방송보다 <strong>자신이 통제할 수 있는 포트폴리오와 대응</strong>에 집중해야 한다고 말했습니다.</div>
+</article>
+<article class="card">
+<h3 class="card-title">상반된 결과에 대한 매매 계획을 미리 준비</h3>
+<div class="card-body">금리 인상 폭 전망이 고용보고서 발표 후 바뀌는 사례처럼, 새로운 자료에 따라 예상은 계속 달라진다고 설명했습니다. 따라서 <strong>매파적 발언</strong>, 즉 긴축을 중시하는 신호가 나오면 유지·매도할 종목을 정하고, <strong>비둘기파적 발언</strong>, 즉 완화적인 신호가 나오면 1월까지 보유하는 식으로 결과별 행동을 준비하는 것이 중요하다는 입장입니다.</div>
+</article>
+</section>
+<section class="section" id="s5">
+<div class="sec-header">
+<span class="sec-num">05</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">동시 만기 전후 외국인 합성 포지션의 변화 확인</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=oSjjJcjti58&amp;t=1112" target="_blank" rel="noopener noreferrer">▶ 18:32</a>
+</div>
+<article class="card">
+<h3 class="card-title">분기 만기가 추세 전환의 계기가 될 수 있는 이유</h3>
+<div class="card-body">선물·옵션 동시 만기는 두 파생상품의 계약 만료가 겹치는 시점으로, 화자는 경험상 많이 오른 시장의 고점이나 많이 하락한 시장의 저점과 겹친 경우가 있었다고 설명했습니다. 외국인은 장기 보유 주식과 별개로 <strong>현물·선물·옵션을 결합한 합성 포지션</strong>에서 수익을 추구하며, 그 재편 기회가 <strong>3개월마다, 연 4회</strong> 돌아온다는 논리입니다.</div>
+</article>
+<article class="card">
+<h3 class="card-title"><span class="badge badge-amber">비유·예시</span>반복되는 매도 호가를 공매도 압력의 사례로 설명</h3>
+<div class="ex"><p>공매도는 주식을 빌려 판 뒤 다시 사서 갚는 거래이며, 업틱룰은 공매도 주문가격을 제한하는 규칙입니다. 화자는 평소 <strong>2,000~3,000주</strong>가 쌓이던 매도 1호가에 <strong>2만주</strong>가 나타나고 소진 뒤 다시 1만주가 걸리는 상황을 공매도 압력의 전형적 사례로 들며, 이를 매수로 이기려는 접근을 경계했습니다.</p></div>
+</article>
+<article class="card note">
+<h3 class="card-title"><span class="badge badge-amber">조건·주의</span>하방 포지션을 걷어낼지는 아직 미확인</h3>
+<div class="card-body">화자는 7~9월과 9~12월의 하락을 외국인의 <strong>하방 합성 포지션</strong>과 연결해 해석했지만, 이번 만기에 실제로 방향을 바꿀지는 알 수 없다고 밝혔습니다. 최근 <strong>선물을 사고 현물을 파는 거래</strong>가 나타나고 있어, 만기 과정에서 매도 포지션을 줄이는지 관찰해야 한다고 설명했습니다.</div>
+</article>
+<article class="card bad">
+<h3 class="card-title"><span class="badge badge-red">리스크·반론</span>콜 매도 청산에도 급락 대비는 남아 있다는 해석</h3>
+<div class="card-body">콜은 매수 권리, 풋은 매도 권리를 담은 옵션이며, 화자는 금요일 <strong>콜 매도 포지션이 크게 청산</strong>됐지만 <strong>풋 매수는 여전히 많았다</strong>고 관찰했습니다. 이를 하방 포지션 일부를 정리하면서도 급락 대비는 유지하는 모습으로 해석했으며, 현물·선물·옵션의 조합 전체를 봐야 한다고 설명했습니다.</div>
+</article>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>청산·이월 여부는 만기 당일과 다음 날 확인</h3>
+<div class="card-body">합성 포지션의 의도와 결과를 정확히 맞히기는 매우 어렵고, 화자는 관련 전략 보고서도 예측에 한계가 있었다고 강조했습니다. 최근 거래는 <strong>청산 또는 롤오버</strong>, 즉 다음 만기로 계약을 넘기는 과정처럼 보인다는 추정이며, 실제 포지션 해소 여부는 <strong>만기 당일과 다음 날</strong>의 흐름으로 확인해야 한다는 결론입니다.</div>
+</article>
+</section>
+<section class="section" id="s6">
+<div class="sec-header">
+<span class="sec-num">06</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">엔비디아 보고서 지연과 매출 경로 설명에 대한 조건부 우려</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=oSjjJcjti58&amp;t=1391" target="_blank" rel="noopener noreferrer">▶ 23:11</a>
+</div>
+<article class="card bad">
+<h3 class="card-title"><span class="badge badge-red">리스크·반론</span>제출 지연을 가장 걱정스러운 불확실성으로 지목</h3>
+<div class="card-body">대담에서는 엔비디아 재무제표·보고서의 제출 시한을 <strong>9일</strong>로 언급하며, 당시에는 아직 제출되지 않은 것으로 대화했습니다. 화자는 통상 보고서를 미루지 않는다는 경험을 근거로 지연을 우려했지만, <strong>실적 숫자가 맞지 않아 지연된다고 생각하는 것은 아니며 자신의 걱정으로 끝나길 바란다</strong>고 선을 그었습니다.</div>
+</article>
+<article class="card">
+<h3 class="card-title">중국으로 향한 칩의 유통 경로가 쟁점이라는 설명</h3>
+<div class="card-body">화자는 조사 사안 중 하나가 <strong>중국에 어떤 통로로 제품이 전달됐는지</strong>이며, 관련 매출과 경로가 재무제표상 설명돼야 한다고 말했습니다. 국내 제약·바이오 및 파생상품 관련 기업의 사례를 들어, 총매출이 늘었더라도 <strong>수익의 항목과 발생 경로를 정확히 설명하지 못하면</strong> 회계상 큰 문제가 될 수 있다고 주장했습니다.</div>
+</article>
+<article class="card note">
+<h3 class="card-title"><span class="badge badge-amber">조건·주의</span>회계 문제의 발생을 확인한 발언은 아님</h3>
+<div class="card-body">화자는 <strong>매출 경로나 항목을 제대로 설명하지 못하는 경우라면</strong> 엔비디아에 치명적일 수 있다고 조건부로 말했습니다. 일반 기업의 사례를 횡령 문제에까지 비유했지만, <strong>엔비디아에서 그러한 문제가 확인됐다고 제시한 것은 아니며</strong> 우려가 기우로 끝나기를 반복해서 강조했습니다.</div>
+</article>
+<article class="card">
+<h3 class="card-title">고객사 이후의 유통과 직접 판매 기록을 구분</h3>
+<div class="card-body">진행자는 외국 기업과의 관계가 빠진 서류를 보완하느라 시간이 걸린다는 설명과, 고객사를 거친 하위 유통 단계는 알기 어렵다는 엔비디아의 주장으로 이해하고 있다고 말했습니다. 화자는 <strong>어디까지 직접 공급했는지만 정확해도 일단 설명이 가능할 것</strong>이라면서, 그 기록에 일부라도 빈틈이 있을 가능성을 가장 우려했습니다.</div>
+</article>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>추정하기 어려운 사안은 확인 전 행동 유보</h3>
+<div class="card-body">화자는 제출 시한까지 지연된다면 내부 고민이 크다는 신호일 수 있고, 시장도 이를 의식할 것으로 추정했습니다. 금리는 어느 정도 시나리오를 세울 수 있지만 <strong>이 보고서 문제는 추정이 어렵기 때문에 확인 전에는 행동을 유보</strong>하자는 입장이며, 과거에도 비슷한 불확실성으로 주가가 오래 오르지 못한 기업들이 있었다고 설명했습니다.</div>
+</article>
+<article class="card good">
+<h3 class="card-title"><span class="badge badge-green">긍정 논거</span>제출 후 반등 기대 역시 화자의 전망</h3>
+<div class="card-body">화자는 문제가 무난히 해소된 보고서가 빨리 제출되면 <strong>엔비디아와 다음 국내 장이 반등할 것</strong>으로 기대했습니다. 진행자는 엔비디아가 <strong>8% 하락했다</strong>는 점을 덧붙였으며, 제출 이후 상승은 당시 확인된 결과가 아니라 대담에서 제시한 전망입니다.</div>
+</article>
+</section>
+<section class="section" id="s7">
+<div class="sec-header">
+<span class="sec-num">07</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">지수·AI 핵심주 보유와 주변주 현금화, 정책 개혁 기대</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=oSjjJcjti58&amp;t=1734" target="_blank" rel="noopener noreferrer">▶ 28:54</a>
+</div>
+<article class="card">
+<h3 class="card-title">반등 때 무엇을 정리할지는 보유 자산에 따라 구분</h3>
+<div class="card-body">진행자는 6월 고점 이후 하락을 견디다가 지난주 짧은 반등에서 <strong>5,500~5,600 부근의 매도 기회를 놓쳤다고 느끼는 투자자</strong>의 대응을 질문했습니다. 평균 매입가격과 종목·업종이 모두 다르므로, 화자는 지수 보유와 핵심 종목, 주변 종목을 나눠 판단했습니다.</div>
+</article>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>지수 보유는 굳이 매도할 필요가 없다는 견해</h3>
+<div class="card-body">화자는 <strong>6개월 하락과 지수 반토막</strong>을 언급하며, 국내 경제 체력이 더 큰 하락을 당연시할 만큼 약한 것은 아니라고 평가했습니다. AI 조정을 거품 붕괴보다 <strong>거품의 바람을 빼는 과정</strong>으로 보고, 실제 붕괴로 이어지지 않는다고 판단한다면 지수는 굳이 팔 필요가 없다는 의견입니다.</div>
+</article>
+<article class="card good">
+<h3 class="card-title"><span class="badge badge-green">긍정 논거</span>실적이 뒷받침되는 AI 핵심 종목은 보유</h3>
+<div class="card-body">실적이 양호한데 AI 조정과 함께 하락한 <strong>삼성전자·SK하이닉스 등 핵심 종목</strong>은 조금 반등했다는 이유만으로 팔 필요가 없다고 봤습니다. 기판주·로봇주 등도 거론했지만, 업종 이름을 일괄 적용하기보다 <strong>AI 혁신의 핵심에 있었는지</strong>를 기준으로 보유하자는 취지입니다.</div>
+</article>
+<article class="card note">
+<h3 class="card-title"><span class="badge badge-amber">조건·주의</span>20~30% 반등한 비핵심 종목은 현금화 후보</h3>
+<div class="card-body">계속 하락하던 일부 종목이 지난주 <strong>20~30%씩 반등</strong>한 것은 비핵심 보유 종목을 정리할 기회였다고 평가했습니다. 시장을 이끄는 <strong>기술 혁신 사이클과 정책 사이클</strong> 어디에도 속하지 않는 종목이라면, 다시 반등할 때 현금화하는 것이 맞다는 입장입니다.</div>
+</article>
+<article class="card">
+<h3 class="card-title">거버넌스 개혁이 지주사로 확산될 가능성</h3>
+<div class="card-body">거버넌스는 기업의 의사결정·감시 구조를 뜻하며, 화자는 6월 개혁 논의 때 금융주가 강했던 것과 달리 이날은 <strong>일반 제조업 지주사</strong>가 많이 올랐다고 설명했습니다. 금융시장 대전환 위원회 등 민간 주도의 움직임이 일본과 비슷한 방향으로 진행되고 있어, <strong>정책 추진 강도가 높아질 가능성</strong>을 기대했습니다.</div>
+</article>
+<article class="card note">
+<h3 class="card-title"><span class="badge badge-amber">조건·주의</span>기업인 반발을 변화 가능성의 신호로 해석</h3>
+<div class="card-body">화자는 주변 기업인들이 거버넌스 개혁에 강하게 반발하고, 일부는 <strong>자사주 소각 요구를 재산권 침해로 받아들인다</strong>고 전했습니다. 이런 반응을 <strong>실질적인 변화가 추진될 수 있다는 신호</strong>로 해석했으며, 자사주 소각의 위헌 여부가 확인됐다는 설명은 아닙니다.</div>
+</article>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>반등을 활용해 보유 종목의 성격을 바꾸는 전략</h3>
+<div class="card-body">기술 혁신이나 정책 변화의 수혜가 기대되는 종목은 <strong>소폭 반등만으로 매도하지 않는 전략</strong>을 제시했습니다. 반대로 두 흐름과 무관한 종목을 정리해, 일시적으로 손실이 나더라도 <strong>장기적으로 수익을 기대할 수 있다고 판단한 쪽으로 이동</strong>한 뒤 기다리자는 의견입니다.</div>
+</article>
+</section>
+<section class="section" id="s8">
+<div class="sec-header">
+<span class="sec-num">08</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">원화 강세의 단기 부담과 환율 안정 이후의 수급 개선 가능성</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=oSjjJcjti58&amp;t=2138" target="_blank" rel="noopener noreferrer">▶ 35:38</a>
+</div>
+<article class="card">
+<h3 class="card-title">환율 하락이 외국인 매수에 곧바로 유리한 것은 아님</h3>
+<div class="card-body">진행자는 원·달러 환율이 <strong>1,310원대로 하락해 2년 2개월 만의 최저 수준</strong>이며, 원화가 다른 통화보다 상대적으로 강하다고 설명했습니다. 화자는 투자자 관점에서는 경제·무역수지의 일반론보다 <strong>외국인 매매 흐름</strong>을 봐야 하며, 일방적인 원화 강세는 외국인의 신규 진입 시점을 애매하게 만들 수 있다고 판단했습니다.</div>
+</article>
+<article class="card bad">
+<h3 class="card-title"><span class="badge badge-red">리스크·반론</span>지속적인 강세는 수급과 수출기업 이익에 부담</h3>
+<div class="card-body">화자는 외국인이 환율의 상승·하락 전환을 활용해 움직이기 때문에 <strong>원화 강세가 계속되는 흐름은 수급에 다소 불리</strong>하다고 봤습니다. 또 외화 매출을 원화로 바꿔 계산하는 <strong>수출기업의 원화 환산 이익이 감소</strong>할 수 있어, 3분기에도 관련 우려가 컸다고 설명했습니다.</div>
+</article>
+<article class="card good">
+<h3 class="card-title"><span class="badge badge-green">긍정 논거</span>환율의 방향보다 범위가 안정되는 시점에 주목</h3>
+<div class="card-body">엔화 약세와 달리 원화 강세가 오래 이어지면서, 과거처럼 환율이 쉽게 급등하지 않을 수 있다는 견해를 제시했습니다. 이후 <strong>추가 하락과 상승이 모두 제한된다는 인식</strong>이 형성되면 외국인 수급과 기업 이익 추정이 안정돼, <strong>시장에 우호적으로 작용할 가능성</strong>이 있다고 봤습니다.</div>
+</article>
+<article class="card note">
+<h3 class="card-title"><span class="badge badge-amber">조건·주의</span>극심한 변동성의 해라는 평가와 기록상 주의점</h3>
+<div class="card-body">대담은 주식·환율·유가·가상자산의 큰 변동을 짚으며, 올해 <strong>200여 거래일 중 104일 사이드카 발동</strong>이라는 수치를 제시했습니다. 사이드카는 급격한 가격 변동 때 프로그램 매매를 일시 제한하는 장치이며, 영상 말미에는 <strong>2026년 12월 7일</strong>로 날짜를 밝혔지만 도입부의 날짜 표현과는 일치하지 않습니다.</div>
+</article>
+</section>
+<section class="section" id="ai-analysis">
+<div class="sec-header">
+<span class="sec-badge badge-purple">AI 해석</span>
+<h2 class="sec-title">AI의 추가 해석</h2>
+</div>
+<p class="analysis-notice">아래 내용은 영상 발화의 요약이 아니라 AI가 덧붙인 해석입니다. 사실 확인이 필요하며 투자 권유가 아닙니다.</p>
+<article class="card note"><div class="card-body"><strong>AI의 추가 해석:</strong> 영상의 보유 전략은 AI 조정이 수요 붕괴가 아니라 성장 속도 조절이라는 전제에 의존합니다. 따라서 단순한 가격 반등뿐 아니라 <strong>핵심 기업의 실적과 투자 수요가 유지되는지</strong>를 함께 점검해야 한다는 해석이 가능하며, 기술적 목표 도달만으로 이 전제가 검증되지는 않습니다.</div></article>
+<article class="card note"><div class="card-body"><strong>AI의 추가 해석:</strong> 엔비디아 관련 우려는 보고서 지연, 유통 경로 설명, 회계 문제 가능성이 연결된 화자의 조건부 추론입니다. <strong>제출 사실과 실제 공시 내용</strong>을 구분해 확인해야 하며, 지연만으로 회계 문제를 확정하거나 제출만으로 불확실성이 모두 해소됐다고 판단하기는 어렵습니다.</div></article>
+</section>
+</main>
+<footer>출처: <a href="https://www.youtube.com/watch?v=oSjjJcjti58" target="_blank" rel="noopener noreferrer">원본 유튜브 영상</a> · 영상 발화 내용과 AI 추가 해석은 구분하여 확인하세요.</footer>
+</body>
+</html>
