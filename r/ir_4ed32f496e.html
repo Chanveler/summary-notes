@@ -1,11 +1,41 @@
-<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>[TSMC(반도체)] 261205 컨퍼런스 · 웨이퍼 부족의 원인으로 장비 공급을 지목한 웨이 회장</title><style>body{font-family:-apple-system,"Apple SD Gothic Neo",sans-serif;background:#f7f5f1;color:#1e1a14;
-max-width:900px;margin:0 auto;padding:24px 16px;line-height:1.65}
-h1{font-size:24px}h2{font-size:19px;border-bottom:2px solid #e0dbd2;padding-bottom:4px;margin-top:32px}
-h3{font-size:16px}table{border-collapse:collapse;width:100%;margin:10px 0;font-size:14px;display:block;overflow-x:auto}
-th,td{border:1px solid #e0dbd2;padding:6px 8px;vertical-align:top}th{background:#f0ede8}
-blockquote{border-left:4px solid #9a6f2e;margin:12px 0;padding:6px 12px;background:#fff}
-code{background:#f0ede8;padding:1px 4px;border-radius:3px}a{color:#2e7a8f}</style></head><body><h1>TSMC(2330.TW / TSM) 컨퍼런스 정리 — 2026-12-05</h1>
-<h2>핵심 요약</h2>
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>[TSMC(반도체)] 261205 컨퍼런스 · 웨이퍼 부족의 원인으로 장비 공급을 지목한 웨이 회장</title><style>
+:root{--ink:#222;--mut:#555;--line:#e3e6ea;--blue:#2f6fbf;--pink:#c2185b;--mint:#e9f7f2;--mintb:#3aa57a;
+--info:#eaf2fd;--infob:#3b7dd8;--warn:#fff4e5;--warnb:#e08a00;--mark:#fff3a3}
+*{box-sizing:border-box}
+body{font-family:-apple-system,"Pretendard","Apple SD Gothic Neo",sans-serif;background:#fff;color:var(--ink);
+max-width:860px;margin:0 auto;padding:36px 20px 80px;line-height:1.75;font-size:16px}
+h1{font-size:28px;line-height:1.35;margin:0 0 20px;letter-spacing:-.3px}
+h2{font-size:22px;color:var(--ink);margin:44px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:18px;color:var(--blue);margin:28px 0 10px}
+p{margin:8px 0}ul,ol{padding-left:22px;margin:8px 0}li{margin:5px 0}li>ul{margin:3px 0}
+strong{font-weight:700}
+li>strong:first-child,p>strong:first-child{color:var(--pink)}
+.src{color:var(--pink);font-weight:600;font-size:.92em}
+mark{background:var(--mark);padding:0 2px;border-radius:2px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#f4f6f8;font-weight:700}tr:nth-child(even) td{background:#fafbfc}
+blockquote{border-left:4px solid var(--infob);background:var(--info);margin:12px 0;padding:8px 14px;border-radius:0 6px 6px 0}
+code{background:#f2f3f5;padding:1px 5px;border-radius:4px;font-size:.9em}
+a{color:var(--blue)}
+.box{border-radius:10px;padding:6px 20px 12px;margin:22px 0;border:1px solid}
+.box>h2{border:0;margin:12px 0 6px;font-size:19px;padding:0}
+.box.mint{background:var(--mint);border-color:#bfe6d6}.box.mint>h2{color:var(--mintb)}
+.box.info{background:var(--info);border-color:#c9dcf7}.box.info>h2{color:var(--infob)}
+.box.warn{background:var(--warn);border-color:#f3d8a8}.box.warn>h2{color:var(--warnb)}
+.box table td{background:#fff}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:22px 0;background:#fbfcfd}
+.kpi .kt{font-weight:700;font-size:17px}.kpi .ks{color:var(--mut);font-size:13.5px;margin-bottom:12px}
+.kpi .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi .c{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .l{font-size:13px;color:var(--mut)}.kpi .v{font-size:26px;font-weight:800;color:var(--blue);line-height:1.3}
+.kpi .d{font-size:12.5px;color:var(--mut)}
+.chart{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:20px 0;background:#fff}
+.chart .ct{font-weight:700}.chart .cs{color:var(--mut);font-size:13px}
+.chart svg{width:100%;height:auto;display:block;margin-top:6px}
+pre.mermaid{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+</style></head><body><h1>TSMC(2330.TW / TSM) 컨퍼런스 정리 — 2026-12-05</h1>
+<section class="box mint"><h2>핵심 요약</h2>
 <p><strong>무슨 자리였나</strong> · 애리조나 피닉스 5단계 공장 착공식 연설 앞부분 1분
 - 원문 노트는 «컨퍼런스»로 분류됐지만, 실제로는 2026-12-04(미국 현지) TSMC 애리조나 5단계 착공식에서 C.C. 웨이(Wei) 회장이 한 연설 첫머리다(외부 보도). 한국 시각으로 12-05
 - 원문은 1분짜리 영상 받아쓰기와 게시자의 한국어 번역 두 단락이 전부(1,129자). 숫자는 하나도 없다</p>
@@ -24,7 +54,7 @@ code{background:#f0ede8;padding:1px 4px;border-radius:3px}a{color:#2e7a8f}</styl
 - 뒤이어 무대에 오른 AMD 리사 수 CEO: «웨이퍼를 더 달라고 하지 않고는 이 무대를 떠날 수 없다»</p>
 <p><strong>한국 쪽 의미(Hermes 해석)</strong> · 장비 병목 발언은 장비·소재 수요가 «TSMC 설비투자 계획»보다 «장비사 납품 능력»에 묶여 있다는 뜻
 - 국내 장비·부품사로 보면 수요 자체보다 «납품 능력 확충 = 수주 증가» 구간. 다만 원문은 이 점을 말하지 않았다</p>
-<h2>시장의 시각 vs 회사 설명</h2>
+</section><section class="box mint"><h2>시장의 시각 vs 회사 설명</h2>
 <table>
 <thead>
 <tr>
@@ -56,7 +86,7 @@ code{background:#f0ede8;padding:1px 4px;border-radius:3px}a{color:#2e7a8f}</styl
 </tr>
 </tbody>
 </table>
-<h2>자료 안내</h2>
+</section><section class="box info"><h2>자료 안내</h2>
 <ul>
 <li><strong>원자료</strong>: 텔레그램 자료방 메시지 23464, 영상 <code>TSMC WEI.mp4</code>(약 1분 21초) 받아쓰기 + 게시자의 한국어 번역. 녹음은 연설 앞부분만이고 뒷부분(투자 규모·일정)은 원문에 없다</li>
 <li><strong>형식</strong>: 웨이 회장 단독 연설. 질의응답 없음</li>
@@ -80,19 +110,19 @@ code{background:#f0ede8;padding:1px 4px;border-radius:3px}a{color:#2e7a8f}</styl
 <li>착공식·발언: <a href="https://www.tomshardware.com/tech-industry/semiconductors/remember-his-face-tsmc-leader-puts-ceos-of-asml-lam-research-and-applied-materials-on-the-spot-for-global-compute-shortage-points-out-that-fab-chipmaking-tool-shortages-are-root-cause-of-maxed-out-wafer-supply">Tom's Hardware</a>, <a href="https://finance.yahoo.com/technology/articles/did-not-us-enough-tools-154245239.html">Yahoo Finance</a>, <a href="https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html">CNBC 2026-12-04</a>, <a href="https://app.dealroom.co/news/note/tsmc-adds-another-100b-to-its-arizona-chip-campus-lifting-planned-us-investment-to-365b">Dealroom 뉴스 요약(Reuters·CNBC·Nikkei 인용)</a></li>
 </ul>
 <hr />
-<h2>1. 회사 개요 — 왜 «웨이퍼가 없다»가 뉴스인가</h2>
+</section><h2>1. 회사 개요 — 왜 «웨이퍼가 없다»가 뉴스인가</h2>
 <ul>
 <li><strong>TSMC</strong> = 세계 최대 파운드리(남의 설계를 받아 칩을 대신 만들어 주는 회사). 엔비디아·AMD·애플·브로드컴 등 AI·스마트폰 칩 대부분을 만든다</li>
 <li><strong>웨이퍼 → 칩의 흐름</strong></li>
 </ul>
-<p><pre class="mermaid">flowchart LR
+<pre class="mermaid">flowchart LR
     A[장비사&lt;br/&gt;ASML 노광기·AMAT 증착·램 식각] --&gt;|장비 납품| B[TSMC 팹&lt;br/&gt;웨이퍼 생산능력]
     B --&gt;|웨이퍼 배정| C[고객사&lt;br/&gt;엔비디아·AMD·애플]
     C --&gt;|AI 가속기·서버| D[클라우드·AI 수요]
     D -.-&gt;|주문 폭증| C
     C -.-&gt;|«웨이퍼 더 달라»| B
     B -.-&gt;|«장비 더 달라»| A
-</pre></p>
+</pre>
 <ul>
 <li>고객은 TSMC에 «웨이퍼를 더 달라»고 압박해 왔다. 웨이 회장의 말은 그 압박을 한 단계 위(장비사)로 돌린 것이다</li>
 <li>장비사 세 곳의 역할</li>
@@ -102,12 +132,12 @@ code{background:#f0ede8;padding:1px 4px;border-radius:3px}a{color:#2e7a8f}</styl
 </ul>
 <h2>2. 실적 — 공식 숫자로 본 «부족»의 크기</h2>
 <p><strong>2.1 분기 매출(달러, TSMC IR)</strong></p>
-<p><pre class="mermaid">xychart-beta
+<pre class="mermaid">xychart-beta
     title &quot;TSMC 분기 매출 (억 달러) — 4Q26은 가이던스 중간값&quot;
     x-axis [&quot;3Q25&quot;, &quot;2Q26&quot;, &quot;3Q26&quot;, &quot;4Q26G&quot;]
     y-axis &quot;억 달러&quot; 0 --&gt; 600
     bar [331, 402, 467, 533]
-</pre></p>
+</pre>
 <table>
 <thead>
 <tr>
@@ -148,12 +178,12 @@ code{background:#f0ede8;padding:1px 4px;border-radius:3px}a{color:#2e7a8f}</styl
 <li>매출총이익률이 2Q 67.7% → 3Q 66.4%로 내려간 이유는 2나노 초기 양산의 희석(외부 보도). 회사 가이던스상 4Q도 65~67%</li>
 </ul>
 <p><strong>2.2 월 매출(대만 달러, TSMC IR)</strong></p>
-<p><pre class="mermaid">xychart-beta
+<pre class="mermaid">xychart-beta
     title &quot;TSMC 2026 월 매출 (NT$ 10억)&quot;
     x-axis [&quot;1월&quot;, &quot;2월&quot;, &quot;3월&quot;, &quot;4월&quot;, &quot;5월&quot;, &quot;6월&quot;, &quot;7월&quot;, &quot;8월&quot;, &quot;9월&quot;, &quot;10월&quot;]
     y-axis &quot;NT$ 10억&quot; 0 --&gt; 650
     bar [401, 318, 415, 411, 417, 443, 468, 515, 512, 587]
-</pre></p>
+</pre>
 <ul>
 <li>10월 NT$5,869억은 3분기 월평균(NT$4,981억, 계산)보다 약 18% 많다(계산). 4분기 가이던스가 높게 나온 것과 맞는 흐름</li>
 <li>1~10월 누계 NT$4조 4,856억(+43.3%). 회사의 2026 연간 성장 가이던스(7월 «40% 소폭 상회»)와 같은 방향</li>
@@ -166,13 +196,13 @@ code{background:#f0ede8;padding:1px 4px;border-radius:3px}a{color:#2e7a8f}</styl
 </ul>
 <h2>3. 발언의 뜻 — 병목은 어디에 있나</h2>
 <p><strong>3.1 회사가 말한 인과</strong></p>
-<p><pre class="mermaid">flowchart LR
+<pre class="mermaid">flowchart LR
     A[AI 칩 수요 급증] --&gt; B[TSMC 증설 결정&lt;br/&gt;설비투자 600~640억 달러]
     B --&gt; C{장비 납품}
     C --&gt;|제때 못 옴| D[웨이퍼 생산능력 부족]
     D --&gt; E[고객 배정 부족&lt;br/&gt;«나눠 줄 웨이퍼가 없다»]
     C --&gt;|장비 가격 상승| F[설비투자 금액 증가]
-</pre></p>
+</pre>
 <ul>
 <li>웨이 회장의 논리: 수요 → 증설 결정까지는 TSMC가 했고, 그다음 «장비 납품» 단계에서 막힌다</li>
 <li>7월 컨콜에서는 «패키징(CoWoS, 여러 칩을 하나로 묶는 첨단 패키징) 생산능력이 빠듯해 고객 성장을 제한한다»고 말했다. 이번엔 전공정 웨이퍼까지 부족하다고 말한 셈 — 병목이 패키징에서 웨이퍼 쪽으로도 번졌다는 신호로 읽을 수 있다(Hermes 해석)</li>
@@ -200,7 +230,7 @@ code{background:#f0ede8;padding:1px 4px;border-radius:3px}a{color:#2e7a8f}</styl
 </tr>
 </tbody>
 </table>
-<h2>검증실</h2>
+<section class="box warn"><h2>검증실</h2>
 <p><strong>틀릴 수 있는 곳</strong></p>
 <ul>
 <li><strong>첫째, «장비 탓»은 회사의 프레이밍이다.</strong> 장비 납기가 실제로 얼마나 늘었는지 원문에도 보도에도 숫자가 없다. ASML은 10월에 «다 팔렸다(sold-out)»는 전망과 함께 EUV 조립 시간을 줄이는 중이라고 했고(Reuters), AMAT도 수주잔고를 소화 중이라는 보도가 있지만, 그것이 TSMC 생산능력 부족의 «주원인»인지는 확인할 방법이 없다. TSMC가 증설 시점을 스스로 조심스럽게 잡아 왔다는 시각도 여전히 가능하다</li>
@@ -250,7 +280,7 @@ code{background:#f0ede8;padding:1px 4px;border-radius:3px}a{color:#2e7a8f}</styl
 </tr>
 </tbody>
 </table>
-<h2>핵심 결론</h2>
+</section><section class="box mint"><h2>핵심 결론</h2>
 <ul>
 <li>원문은 착공식 연설 첫 1분, 핵심은 «웨이퍼가 모자라고, 그 원인은 장비 납품»이라는 회장의 공개 발언 하나</li>
 <li>공식 숫자는 «부족 속 급성장»을 보여 준다 — 3Q 매출 가이던스 상회, 10월 월 최대, 4Q 가이던스 +12~16%(계산)</li>
@@ -263,7 +293,7 @@ code{background:#f0ede8;padding:1px 4px;border-radius:3px}a{color:#2e7a8f}</styl
 </blockquote>
 <p><em>본 노트는 1분 영상 받아쓰기와 TSMC 공식 자료·외부 보도를 바탕으로 한 개인 기록이며 투자 권유가 아님.</em></p>
 <hr />
-<h2>부록. 용어 설명집</h2>
+</section><h2>부록. 용어 설명집</h2>
 <table>
 <thead>
 <tr>
@@ -324,4 +354,4 @@ code{background:#f0ede8;padding:1px 4px;border-radius:3px}a{color:#2e7a8f}</styl
 <td>대만 달러</td>
 </tr>
 </tbody>
-</table><script type="module">import m from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";m.initialize({startOnLoad:true,theme:"neutral"});</script></body></html>
+</table><script type="module">import m from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";m.initialize({startOnLoad:true,theme:"base",themeVariables:{primaryColor:"#eaf2fd",primaryBorderColor:"#2f6fbf",lineColor:"#555",fontFamily:"-apple-system,Apple SD Gothic Neo,sans-serif"}});</script></body></html>
