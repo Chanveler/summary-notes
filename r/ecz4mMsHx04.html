@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; script-src &#x27;none&#x27;; style-src &#x27;unsafe-inline&#x27; https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src &#x27;none&#x27;; img-src &#x27;none&#x27;; media-src &#x27;none&#x27;; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>[월가아재] 정부는 왜 일찍 움직였나? 달라진 코스피 시간표 | 월가아재의 과학적 투자</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&amp;family=Noto+Sans+KR:wght@300;400;500&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<style>
+/* Trusted report design. Model content never supplies CSS or class names. */
+:root {
+  --bg:#f7f5f1; --surface:#ffffff; --surface2:#f0ede8;
+  --border:#e0dbd2; --accent:#9a6f2e; --accent2:#2e7a8f;
+  --green:#067a52; --red:#b91c1c; --amber:#b45309; --purple:#6d28d9;
+  --text-primary:#1e1a14; --text-secondary:#6b6258;
+  --text-muted:#aaa09a; --faint:#c4bdb4;
+  --serif:'Noto Serif KR',serif; --sans:'Noto Sans KR',sans-serif; --mono:'JetBrains Mono',monospace;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{background:var(--bg);color:var(--text-primary);font-family:var(--sans);font-weight:300;font-size:18px;line-height:1.9;overflow-x:hidden}
+/* Legacy report emphasis uses Noto Sans KR Medium (500), not Bold (700). */
+strong,b{font-weight:500}
+.brandbar{border-bottom:1px solid var(--border);background:var(--bg)}
+.brandbar-inner{max-width:920px;margin:0 auto;padding:.85rem 2rem;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand-name{font-size:16px;font-weight:500;color:var(--text-primary);letter-spacing:.01em}
+.brand-link{font-family:var(--mono);font-size:14px;color:var(--accent2);text-decoration:none;border-bottom:1px solid transparent}
+.brand-link:hover{border-bottom-color:var(--accent2)}
+.hero{max-width:920px;margin:0 auto;padding:4rem 2rem 2.8rem;border-bottom:1px solid var(--border);background:linear-gradient(180deg,#ede9e2 0%,var(--bg) 100%)}
+.hero-eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.14em;color:var(--accent);text-transform:uppercase;margin-bottom:1rem}
+.hero-title{font-family:var(--serif);font-size:clamp(calc(1.6rem + 1px),calc(4.5vw + 1px),calc(2.6rem + 1px));font-weight:700;line-height:1.3;margin-bottom:1rem;word-break:keep-all;overflow-wrap:break-word;text-wrap:balance}
+.hero-title strong{color:var(--accent);font-weight:700}
+.hero-sub{font-size:17px;color:var(--text-secondary);max-width:560px;line-height:1.85;word-break:keep-all;overflow-wrap:break-word}
+.hero-link{display:inline-block;margin-top:.8rem;font-size:14px;font-family:var(--mono);color:var(--accent2);text-decoration:none;border-bottom:1px solid var(--accent2);padding-bottom:1px;opacity:.8}
+.hero-link:hover{opacity:1}
+main{max-width:920px;margin:0 auto;padding:0 2rem 6rem}
+/* Always visible: documents remain usable offline and with scripting disabled. */
+.section{padding:3.2rem 0 0;opacity:1}
+.sec-header{display:flex;align-items:center;gap:10px;margin-bottom:1.5rem;padding-bottom:.8rem;border-bottom:1px solid var(--border)}
+.sec-num{font-family:var(--mono);font-size:14px;color:var(--faint)}
+.sec-badge{display:inline-block;font-size:14px;font-weight:500;padding:3px 9px;border-radius:4px;font-family:var(--mono)}
+.sec-title{font-family:var(--serif);font-size:21px;font-weight:700;color:var(--text-primary);word-break:keep-all;overflow-wrap:break-word}
+.sec-ts{margin-left:auto;flex:0 0 auto;font-family:var(--mono);font-size:14px;color:var(--accent2);text-decoration:none;border:1px solid var(--border);border-radius:5px;padding:2px 8px;white-space:nowrap}
+.sec-ts:hover{border-color:var(--accent2)}
+.badge-accent{background:rgba(154,111,46,.12);color:var(--accent)}
+.badge-teal{background:rgba(46,122,143,.12);color:var(--accent2)}
+.badge-green{background:rgba(6,122,82,.12);color:var(--green)}
+.badge-red{background:rgba(185,28,28,.12);color:var(--red)}
+.badge-amber{background:rgba(180,83,9,.12);color:var(--amber)}
+.badge-purple{background:rgba(109,40,217,.12);color:var(--purple)}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:1.3rem 1.4rem;margin-bottom:10px}
+.card.hl{border-left:3px solid var(--accent2);border-radius:0 10px 10px 0;background:rgba(46,122,143,.03)}
+.card.good{border-left:3px solid var(--green);border-radius:0 10px 10px 0;background:rgba(6,122,82,.03)}
+.card.bad{border-left:3px solid var(--red);border-radius:0 10px 10px 0;background:rgba(185,28,28,.03)}
+.card.note{border-left:3px solid var(--amber);border-radius:0 10px 10px 0;background:rgba(180,83,9,.03)}
+.card.bq{border-top:3px solid var(--accent);border-radius:0 0 10px 10px;background:rgba(154,111,46,.03)}
+.card-title{font-size:17px;font-weight:500;color:var(--text-primary);margin-bottom:.5rem;display:flex;align-items:flex-start;gap:7px;flex-wrap:wrap;overflow-wrap:break-word}
+.card-body{font-size:16.5px;color:var(--text-secondary);line-height:1.82;word-break:keep-all;overflow-wrap:break-word}
+.card-body strong{color:var(--text-primary);font-weight:500}
+.blockquote{font-family:var(--serif);font-size:20px;font-weight:700;color:var(--text-primary);line-height:1.5;margin-bottom:.5rem;word-break:keep-all;overflow-wrap:break-word}
+.ex{margin-top:.9rem;background:var(--surface2);border-radius:7px;padding:.9rem 1rem}
+.ex p{font-size:16px;color:var(--text-secondary);line-height:1.75;word-break:keep-all;overflow-wrap:break-word}
+.badge{display:inline-block;font-size:14px;font-weight:500;padding:2px 8px;border-radius:4px;margin-right:5px;font-family:var(--mono)}
+/* Original optional charts, with exact bar geometry and always-visible values. */
+.viz{margin:1rem 0 .4rem;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:1.2rem 1.3rem}
+.viz-title{font-family:var(--mono);font-size:13.5px;letter-spacing:.08em;color:var(--text-muted);text-transform:uppercase;margin-bottom:1rem}
+.bar-row{display:flex;align-items:center;gap:10px;margin-bottom:.65rem}
+.bar-row:last-child{margin-bottom:0}
+.bar-label{flex:0 0 120px;font-size:15.5px;color:var(--text-secondary);text-align:right;word-break:keep-all;overflow-wrap:break-word;line-height:1.35}
+.bar-track{flex:1;min-width:0;background:var(--surface2);border-radius:5px;height:24px;overflow:hidden}
+.bar-fill{height:100%;border-radius:5px;background:linear-gradient(90deg,var(--accent2),var(--accent))}
+.bar-value{flex:0 0 160px;font-family:var(--mono);font-size:14.5px;font-weight:600;color:var(--text-primary);text-align:right;word-break:keep-all;overflow-wrap:break-word}
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.stat-box{background:var(--surface2);border-radius:8px;padding:1rem .8rem;text-align:center}
+.stat-num{font-family:var(--serif);font-size:calc(1.75rem + 1px);font-weight:700;color:var(--accent);line-height:1.1;overflow-wrap:anywhere}
+.stat-cap{font-size:14.5px;color:var(--text-secondary);margin-top:5px;line-height:1.5;word-break:keep-all;overflow-wrap:break-word}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.flow-step{flex:1 1 0;min-width:74px;background:var(--surface2);border:1px solid var(--border);border-radius:8px;padding:.7rem .5rem;text-align:center;font-size:15px;color:var(--text-primary);word-break:keep-all;overflow-wrap:break-word;line-height:1.4}
+.flow-step .s{display:block;font-family:var(--mono);font-size:12.5px;color:var(--text-muted);margin-bottom:2px}
+.flow-arrow{color:var(--accent);font-size:17px;flex:0 0 auto}
+.briefing{padding-top:2.6rem}
+.briefing-inner{background:rgba(154,111,46,.045);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:0 10px 10px 0;padding:1.4rem 1.5rem}
+.briefing-label{font-family:var(--mono);font-size:14px;font-weight:500;letter-spacing:.12em;color:var(--accent);text-transform:uppercase;margin-bottom:1rem}
+.briefing-list{list-style:none}
+.briefing-list li{position:relative;padding-left:1.4rem;margin-bottom:.75rem;font-size:17px;line-height:1.78;color:var(--text-secondary);word-break:keep-all;overflow-wrap:break-word}
+.briefing-list li:last-child{margin-bottom:0}
+.briefing-list li::before{content:"▶";position:absolute;left:0;top:.12rem;color:var(--accent);font-size:12px}
+.briefing-list li strong{color:var(--text-primary);font-weight:500}
+.analysis-notice{font-size:16px;color:var(--text-secondary);margin-bottom:1rem;word-break:keep-all;overflow-wrap:break-word}
+footer{border-top:1px solid var(--border);padding:2rem;text-align:center;font-size:13px;color:var(--text-secondary);font-family:var(--mono)}
+footer a{color:var(--accent2)}
+@media(max-width:600px){
+  .hero,main{padding-left:1rem;padding-right:1rem}
+  .brandbar-inner{padding-left:1rem;padding-right:1rem}
+  .brand-link{font-size:12.5px}
+  .hero-title{font-size:calc(1.5rem + 1px)}
+  .sec-title{font-size:19px}
+  .sec-header{flex-wrap:wrap}
+  .card{padding:1rem 1.1rem}
+  .bar-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:6px 10px;margin-bottom:1rem}
+  .bar-label{grid-column:1;grid-row:1;font-size:14.5px;text-align:left}
+  .bar-value{grid-column:2;grid-row:1}
+  .bar-track{grid-column:1/-1;grid-row:2;width:100%}
+  .flow{flex-direction:column;align-items:stretch}
+  .flow-step{flex-basis:auto;min-width:0;width:100%}
+  .flow-arrow{align-self:center;transform:rotate(90deg);line-height:1}
+}
+@media print{
+  html,body{overflow:visible}
+  .hero{padding-top:2rem}
+  main{padding-bottom:2rem}
+  .card,.briefing-inner,.viz{break-inside:avoid}
+  .sec-header{break-after:avoid}
+}
+
+</style>
+</head>
+<body>
+<div class="brandbar"><div class="brandbar-inner">
+<span class="brand-name">월가아재</span>
+<a class="brand-link" href="https://www.youtube.com/@wallstreetajae" target="_blank" rel="noopener noreferrer">월가아재의 과학적 투자</a>
+</div></div>
+<header class="hero">
+<div class="hero-eyebrow">영상 내용 정리</div>
+<h1 class="hero-title">정부가 일찍 꺼낸 카드와 달라진 코스피 시간표</h1>
+<p class="hero-sub"><strong>증안펀드는 급락을 늦추는 돈</strong>이고 <strong>대전환위 효과는 빠르면 2027년 하반기</strong>에 확인되며, 상승 시점은 결국 <strong>연준과 AI 투자</strong>가 정한다는 분석</p>
+<a class="hero-link" href="https://www.youtube.com/watch?v=ecz4mMsHx04" target="_blank" rel="noopener noreferrer">원본 영상 보기</a>
+</header>
+<main>
+<section class="briefing" id="briefing"><div class="briefing-inner">
+<h2 class="briefing-label">핵심 브리핑</h2>
+<ul class="briefing-list">
+<li><strong>증안펀드는 주가를 올리는 돈이 아니라 급락 속도를 늦추는 돈</strong>이라는 진단. 약정액 10조 7,600억 원을 전부 넣어도 코스피 시가총액의 0.24%이고, 6월 고점 이후 외국인 순매도 100조 원의 1/10 수준.</li>
+<li><strong>과거 증안펀드·기금이 실제로 주식을 산 세 번(1990·2003·2008년) 모두 매입 뒤 지수가 더 하락</strong>했다는 근거 제시. 주가 방향은 한미 통화스와프·금리·반도체가 바꿨다는 판단.</li>
+<li><strong>자본시장 대전환위원회의 효과는 빠르면 2027년 하반기 기업 공시로 확인 가능</strong>하다는 전망. 위원회는 조사·제안까지만 하고 정책은 금융위, 법은 국회가 만듦.</li>
+<li><strong>정부가 총선 16개월 전에 카드를 꺼내 강세 시기가 살짝 앞당겨질 여지</strong>가 생겼다는 판단. 2028년 4월 총선까지 강세가 이어진다는 기존 시각은 유지.</li>
+<li><strong>다만 상승 시점은 정부보다 미국(연준 금리와 AI 투자)이 정할 가능성이 높음</strong>. 연준이 상반기 안에 인상을 멈추고 AI 투자가 줄지 않으면 강세장이 2027년 상반기 중 시작될 수 있다는 조건부 전망.</li>
+<li><strong>정책 효과는 코스피보다 코스닥에서 더 클 것</strong>이라는 견해. 시가총액이 코스피의 1/10이고 거래대금·빚투가 이미 크게 줄어, 연기금 같은 장기 자금이 들어오면 크게 반응할 수 있음.</li>
+</ul></div></section>
+<section class="section" id="s1">
+<div class="sec-header">
+<span class="sec-num">01</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">정부가 예상보다 일찍 움직인 이유</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=ecz4mMsHx04&amp;t=0" target="_blank" rel="noopener noreferrer">0:00</a>
+</div>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>고점 대비 46% 하락이 정부를 움직였음</h3>
+<div class="card-body">코스피는 6월 <strong>9,114</strong>에서 11월 25일 <strong>4,697</strong>까지 고점 대비 절반 가까이 떨어졌다가 저점에서 11% 넘게 반등했습니다. 정부는 시장 개입으로 비칠까 증안펀드를 자제하다가, 종가 5,000 아래로 내려가고 낙폭이 <strong>46%</strong>를 넘자 11월 22일 증안펀드 가동 준비를 발표했습니다.</div>
+</article>
+<article class="card ">
+<h3 class="card-title">선거가 멀어도 급락은 두지 않는다는 확인</h3>
+<div class="card-body">화자는 2027년 전망에서 선거가 멀 때는 증시 부양 유인이 작다고 보고 <strong>상저하고</strong>를 제시했습니다. 이번에 정부가 총선 16개월 전에 움직이면서, 이 정도 급락은 어느 정부든 그대로 두지 않는다는 점이 확인됐다고 봤습니다. 코로나 이후 주식 투자자가 크게 늘어 주가 급락이 가계 자산과 지지율에 부담이 되기 때문입니다.</div>
+</article>
+</section>
+<section class="section" id="s2">
+<div class="sec-header">
+<span class="sec-num">02</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">증안펀드가 할 수 있는 일과 못 하는 일</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=ecz4mMsHx04&amp;t=120" target="_blank" rel="noopener noreferrer">2:00</a>
+</div>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>규모로는 방향을 바꾸기 어려움</h3>
+<div class="card-body">증안펀드는 금융사들이 약정한 돈으로, 약정액 <strong>10조 7,600억 원</strong> 중 44%를 5대 금융지주가 맡습니다. 지난주 약정액의 10%인 1조 760억 원이 들어왔지만 아직 산 주식은 없습니다. 전부 넣어도 시가총액(약 4,400조 원)의 <strong>0.24%</strong>, 20조 원으로 늘려도 0.4%대입니다.</div>
+</article>
+<article class="card bad">
+<h3 class="card-title"><span class="badge badge-red">리스크·반론</span>과거 세 번 모두 매입 뒤 더 하락</h3>
+<div class="card-body">1990·2003·2008년 세 번 실제로 샀지만 모두 그 뒤 지수가 더 떨어졌습니다(2003년 한 달 반 동안 14%, 2008년 두 주 동안 20% 가까이). 1990년에는 지금으로 치면 약 200조 원을 넣고도 2년 넘게 하락했습니다. 11월 대만도 국가 금융안정기금을 가동한 뒤 두 주 동안 9% 더 떨어졌습니다.</div>
+</article>
+<article class="card ">
+<h3 class="card-title">주가가 돌아선 계기는 달러와 금리</h3>
+<div class="card-body">2008년에는 한미 통화스와프와 한국은행의 빠른 금리 인하 뒤, 2020년에는 통화스와프가 발표된 3월 19일이 저점이었습니다. 이번 반등도 증안펀드가 아니라 주로 외국인 매수였고, 증안펀드를 쓰지 않은 한국이 실제로 쓴 대만(7.9%)보다 더 올랐습니다.</div>
+</article>
+<article class="card note">
+<h3 class="card-title"><span class="badge badge-amber">조건·주의</span>변동성을 줄인다는 연구에는 의문</h3>
+<div class="card-body">한국금융연구원은 증안펀드 뒤 변동성이 낮아졌다고 분석했지만, 화자는 급락 말기에는 원래 변동성이 줄어드는 경향이 있어 증안펀드 효과로 보기 어렵다는 의구심을 밝혔습니다.</div>
+</article>
+</section>
+<section class="section" id="s3">
+<div class="sec-header">
+<span class="sec-num">03</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">자본시장 대전환위원회의 시간표</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=ecz4mMsHx04&amp;t=480" target="_blank" rel="noopener noreferrer">8:00</a>
+</div>
+<article class="card ">
+<h3 class="card-title">민간 위원 9명, 대통령 직보 기구</h3>
+<div class="card-body">위원장은 자사주 매입·소각을 해 온 메리츠금융지주 김용범 부회장이고, 행동주의 펀드 대표와 주주 소송 변호사, 지배구조 교수들이 중심입니다. 목표는 시장 공정성, 주주 중심 경영, 자사주 매입 여력 같은 주식 수요 확충입니다.</div>
+</article>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>효과 확인은 빠르면 2027년 하반기</h3>
+<div class="card-body">위원회는 조사·제안·점검까지만 할 수 있습니다. 자사주 매입·소각과 중간배당은 이사회에서 정할 수 있으므로, 정책이 2027년 상반기 안에 나오면 하반기부터 기업 공시로, 2028년 3월 주주총회에서는 배당으로 확인할 수 있다고 봤습니다.</div>
+</article>
+</section>
+<section class="section" id="s4">
+<div class="sec-header">
+<span class="sec-num">04</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">받치는 돈들: 국민연금·금융지주·정부 돈·자사주</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=ecz4mMsHx04&amp;t=600" target="_blank" rel="noopener noreferrer">10:00</a>
+</div>
+<article class="card ">
+<h3 class="card-title">국민연금은 다시 살 수 있는 상태</h3>
+<div class="card-body">6월 고점 이후 외국인이 100조 원 넘게 팔 때 연기금 순매수는 2,000억 원 남짓이었습니다. 국내 주식 비중이 이미 목표보다 높았기 때문입니다. 11월 급락으로 비중이 목표 근처까지 내려와, 증권사들은 허용 범위 끝까지 <strong>50~100조 원</strong>을 살 수 있다고 계산합니다. 반대로 주가가 오르면 팔아야 하는 돈입니다.</div>
+</article>
+<article class="card bad">
+<h3 class="card-title"><span class="badge badge-red">리스크·반론</span>증안펀드 증액과 금융지주 주주환원은 상충</h3>
+<div class="card-body">금융지주가 약정을 1조 원 늘릴 때마다 자본비율이 0.02~0.04%포인트 내려가고, 배당·자사주 여력도 줄어듭니다. 정부 돈을 넣으면 규모는 커지지만 손실은 재정이 떠안고, 방향을 바꾸기 어려운 것은 같습니다.</div>
+</article>
+<article class="card good">
+<h3 class="card-title"><span class="badge badge-green">긍정 논거</span>자사주는 주가를 올리는 수요</h3>
+<div class="card-body">정부가 자사주 하루 주문 한도를 풀자 SK하이닉스가 하루 한도를 70만 주로 두 배 늘렸습니다. 하루 8,000억 원이 넘는 규모로, 지금까지 증안펀드에 들어온 돈과 비슷합니다. 급락 때만 사는 돈이 아니어서 상승 수요가 될 수 있다고 봤습니다.</div>
+</article>
+</section>
+<section class="section" id="s5">
+<div class="sec-header">
+<span class="sec-num">05</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">강세 시기가 앞당겨질 수 있는 이유와 한계</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=ecz4mMsHx04&amp;t=900" target="_blank" rel="noopener noreferrer">15:00</a>
+</div>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>제도는 일찍 쌓이고, 정부는 이미 나섰음</h3>
+<div class="card-body">원래는 2027년 2~3분기에 저점과 매수 기회, 하반기에 추세 전환을 봤습니다. 정부 카드가 일찍 나와 제도 효과를 더 일찍 확인할 수 있고, 다음 급락 때는 증안펀드 증액이나 코스닥 개편 같은 카드가 더 빨리 나올 가능성이 높다는 점에서 시간표가 살짝 앞당겨질 수 있다고 봤습니다. 공매도 금지는 MSCI 선진국 지수 편입 때문에 가능성이 낮다고 봤습니다.</div>
+</article>
+<article class="card good">
+<h3 class="card-title"><span class="badge badge-green">긍정 논거</span>총선 앞 재정 여력이 역대 최대</h3>
+<div class="card-body">반도체 이익이 늘어 정부는 2027년 국세 수입을 584조 원으로 보고, 국회는 역대 최대인 825조 원 예산을 확정했습니다. 다주택자 양도세 완화가 2027~2028년 두 해뿐이라 부동산 매도 자금이 주식으로 오기를 정부가 바란다는 점도 짚었습니다.</div>
+</article>
+<article class="card bad">
+<h3 class="card-title"><span class="badge badge-red">리스크·반론</span>재정이 커질수록 한국은행 금리 인상이 길어질 수 있음</h3>
+<div class="card-body">한국은행은 반도체 호황 물가를 이유로 올해 세 번째 금리를 올렸고, 정부 지출이 커지면 물가가 더 오를 수 있다고 봤습니다. 금리가 오르면 주가에는 불리합니다.</div>
+</article>
+<article class="card note">
+<h3 class="card-title"><span class="badge badge-amber">조건·주의</span>결국 미국이 정함</h3>
+<div class="card-body">코스피는 미국 반도체 주가와 같이 움직였고, 그 뒤에는 빅테크 AI 투자와 연준 금리가 있습니다. 오픈AI 매출 정체 보도에 미국 반도체 지수가 6%, 코스피가 5% 떨어진 것이 그 예입니다. 연준이 금리를 올리는 동안에는 정부 카드만으로 추세 상승을 만들기 어렵고, 지금을 바닥으로 보기는 애매하다고 했습니다.</div>
+</article>
+</section>
+<section class="section" id="s6">
+<div class="sec-header">
+<span class="sec-num">06</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">코스닥에서 정책 효과가 더 클 이유</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=ecz4mMsHx04&amp;t=1500" target="_blank" rel="noopener noreferrer">25:00</a>
+</div>
+<article class="card ">
+<h3 class="card-title">장기 자금이 들어올 길을 만드는 중</h3>
+<div class="card-body">코스닥은 4월 1,226에서 11월 635까지 떨어졌다가 707까지 반등했습니다. 개인 거래가 60%가 넘고 장기 자금이 없어 급락 때 받아 줄 돈이 없습니다. 정부는 공무원·사학연금 등의 평가 기준에 코스닥150 5%를 넣었고, 우량 기업 중심의 시장 개편을 2027년 중 시행을 목표로 준비 중입니다.</div>
+</article>
+<article class="card good">
+<h3 class="card-title"><span class="badge badge-green">긍정 논거</span>같은 돈이 들어와도 반응이 큼</h3>
+<div class="card-body">시가총액이 코스피의 1/10이고, 정책 뉴스가 나온 날 코스닥 상승폭이 코스피보다 컸습니다(11월 27일 코스피 4.3%·코스닥 8.1%). 11월 하루 거래대금이 5조 원 안팎으로 올해 평균의 절반이고 빚투도 크게 줄어 이미 많이 판 시장이라고 봤습니다.</div>
+</article>
+<article class="card note">
+<h3 class="card-title"><span class="badge badge-amber">조건·주의</span>지수와 개별 종목은 나눠 봐야</h3>
+<div class="card-body">시가총액이 작은 기업의 퇴출 기준 강화가 미뤄졌을 뿐 없어지지 않아 2028년 1월 정점을 찍습니다. 코스닥 안에서는 기업별 차이가 커질 수 있습니다. 성장주가 많아 금리가 오르는 동안에는 부담이 큽니다.</div>
+</article>
+</section>
+<section class="section" id="s7">
+<div class="sec-header">
+<span class="sec-num">07</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">확인할 신호와 틀렸다고 볼 조건</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=ecz4mMsHx04&amp;t=1740" target="_blank" rel="noopener noreferrer">29:00</a>
+</div>
+<article class="card ">
+<h3 class="card-title">볼 것</h3>
+<div class="card-body">대전환위의 제안이 2027년 상반기 안에 정책·법안으로 나오는지, 연준이 금리 인상을 멈추는 신호를 내는지, 코스닥 시장 개편이 예정대로 시행되고 연기금이 코스닥 순매수로 돌아서는지, 2027년 5월 국민연금 목표 비중이 어떻게 정해지는지입니다.</div>
+</article>
+<article class="card bad">
+<h3 class="card-title"><span class="badge badge-red">리스크·반론</span>전망이 틀렸다고 볼 조건</h3>
+<div class="card-body">2027년 4분기에도 연준이 금리를 올리거나 빅테크가 AI 투자를 줄이면, 또는 한국은행이 하반기에도 금리를 올리면 총선까지의 강세 판단을 다시 봐야 합니다. 연준이 멈추고 AI 투자가 유지되는데도 하반기 전에 코스피가 추세를 못 만들면 시간표가 앞당겨진다는 판단이 틀린 것입니다.</div>
+</article>
+</section>
+</main>
+</body></html>
