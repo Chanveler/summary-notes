@@ -1,0 +1,864 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>[ISC(반도체)] 261209 콥데이(IBK투자증권) · 소켓 수주잔고 1,600억, 병목은 수요가 아닌 고객 생산 속도</title><style>
+:root{--ink:#222;--mut:#555;--line:#e3e6ea;--blue:#2f6fbf;--pink:#c2185b;--mint:#e9f7f2;--mintb:#3aa57a;
+--info:#eaf2fd;--infob:#3b7dd8;--warn:#fff4e5;--warnb:#e08a00;--mark:#fff3a3}
+*{box-sizing:border-box}
+body{font-family:-apple-system,"Pretendard","Apple SD Gothic Neo",sans-serif;background:#fff;color:var(--ink);
+max-width:860px;margin:0 auto;padding:36px 20px 80px;line-height:1.75;font-size:16px}
+h1{font-size:28px;line-height:1.35;margin:0 0 20px;letter-spacing:-.3px}
+h2{font-size:22px;color:var(--ink);margin:44px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:18px;color:var(--blue);margin:28px 0 10px}
+p{margin:8px 0}ul,ol{padding-left:22px;margin:8px 0}li{margin:5px 0}li>ul{margin:3px 0}
+strong{font-weight:700}
+li>strong:first-child,p>strong:first-child{color:var(--pink)}
+.src{color:var(--pink);font-weight:600;font-size:.92em}
+mark{background:var(--mark);padding:0 2px;border-radius:2px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#f4f6f8;font-weight:700}tr:nth-child(even) td{background:#fafbfc}
+blockquote{border-left:4px solid var(--infob);background:var(--info);margin:12px 0;padding:8px 14px;border-radius:0 6px 6px 0}
+code{background:#f2f3f5;padding:1px 5px;border-radius:4px;font-size:.9em}
+a{color:var(--blue)}
+.box{border-radius:10px;padding:6px 20px 12px;margin:22px 0;border:1px solid}
+.box>h2{border:0;margin:12px 0 6px;font-size:19px;padding:0}
+.box.mint{background:var(--mint);border-color:#bfe6d6}.box.mint>h2{color:var(--mintb)}
+.box.info{background:var(--info);border-color:#c9dcf7}.box.info>h2{color:var(--infob)}
+.box.warn{background:var(--warn);border-color:#f3d8a8}.box.warn>h2{color:var(--warnb)}
+.box table td{background:#fff}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:22px 0;background:#fbfcfd}
+.kpi .kt{font-weight:700;font-size:17px}.kpi .ks{color:var(--mut);font-size:13.5px;margin-bottom:12px}
+.kpi .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi .c{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .l{font-size:13px;color:var(--mut)}.kpi .v{font-size:26px;font-weight:800;color:var(--blue);line-height:1.3}
+.kpi .d{font-size:12.5px;color:var(--mut)}
+.chart{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:20px 0;background:#fff}
+.chart .ct{font-weight:700}.chart .cs{color:var(--mut);font-size:13px}
+.chart svg{width:100%;height:auto;display:block;margin-top:6px}
+pre.mermaid{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+</style></head><body><h1>ISC(095340) 콥데이 정리 — 2026-12-09</h1>
+<section class="box mint"><h2>핵심 요약</h2>
+<ul>
+<li><strong>한 줄:</strong><mark> 수요는 «10년 만에 가장 좋다»는데 <mark>매출 속도를 정하는 건 고객의 칩 생산 속도</mark>다. 소켓 수주잔고 1,600억(올해 매출의 절반 이상)을 들고 2027년 매출 +30~40%, 4,000억 이상을 말함</mark></li>
+<li><strong>3Q26 <span class="src">(DART)</span>:</strong> 매출 717.7억(+11.2%), 영업이익 218.4억(+25.4%), 영업이익률 30.4%. 순이익은 148.8억(-8.3%) — 금융손익이 +27.9억 → -13.1억으로 바뀌고 법인세율이 18% → 27%로 오른 영향<span class="src">(내 계산)</span></li>
+<li><strong>3분기가 기대보다 낮았던 이유 <span class="src">(회사)</span>:</strong> 대규모 수주를 생산·검사·출하 공정이 못 따라가 약 110억이 4분기로 밀림, 환율 하락으로 영업이익 약 50억 감소. 9월 말 공정 보완 뒤 «지금은 제때 출하 중»</li>
+<li><strong>4Q26·연간 <span class="src">(회사)</span>:</strong> 4분기 가이던스 매출 870~970억, 영업이익 283~383억 유지. 10~11월 실적이 좋아 연간 매출 3,000억 이상, 영업이익 1,000억 «조금 넘는» 수준 예상. 4분기 AI 매출 700억 이상</li>
+<li><strong>수주잔고·LTA <span class="src">(회사)</span>:</strong> 소켓 수주잔고 약 1,600억(콥데이 전날 기준), 장기공급계약(LTA) 총 9건. 2027년 매출의 약 50%가 LTA에서 나올 것(음성 일부 불명확). 약정 물량 미달 시 고객이 현금 페널티, ISC 납기 지연 시 ISC가 보상금</li>
+<li><strong>병목 <span class="src">(회사)</span>:</strong> 기판·장비 부족, 특히 테스트 장비에 들어가는 FPGA 칩을 못 구해 고객 장비 입고가 늦어짐 → 고객이 칩을 늦게 만듦 → 소켓을 늦게 가져감. 회사가 가장 우려하는 것은 «수주와 매출 인식의 시간 차»</li>
+<li><strong>메모리 축소 <span class="src">(회사)</span>:</strong> 비메모리 비중 85% → 목표 90% 이상. 레거시 메모리는 단가를 두 번(각 약 20%) 올려 영업이익률이 5% 미만 → 15%로 올랐지만, CPU·GPU 소켓(50~60%)보다 훨씬 낮아 고가 제품만 남기고 정리</li>
+<li><strong>주의: 환율과 회계 변경 <span class="src">(회사)</span>:</strong> 2027년부터 회계 기준(IFRS 18로 추정) 변경으로 환율 효과가 영업이익에 그대로 들어감. 환율 5% 변동 시 영업이익 약 ±50~60억(음성 불명확). 2027년 가이던스는 매출은 올리고 영업이익은 «톤다운» 예정, 영업이익률 30% 수준 유지</li>
+<li><strong>대표 교체 (회사·보도):</strong> 김정렬 대표 정년 퇴임, 이상락 전 SK하이닉스 부사장(글로벌세일즈마케팅 담당) 선임(SKC 12/3 인사). 엔비디아·인텔·AMD·애플·브로드컴·구글·TSMC 최고위 네트워크로 «대만 경쟁사를 꺾고 1등»이 목표라고 소개</li>
+<li><strong>배당 <span class="src">(회사·DART)</span>:</strong> 주당 배당 2025년 850원<span class="src">(DART)</span> → 2026년 1,000원 예정<span class="src">(회사)</span>, 배당성향 30% 이상 방침. 자사주는 증설 투자를 마친 뒤 검토</li>
+<li><strong>주가 (네이버 증권):</strong> 콥데이 당일 종가 114,600원, 시가총액 약 2.43조<span class="src">(내 계산)</span>. 52주 최고 298,000원 대비 -62%<span class="src">(내 계산)</span>. PER(최근 4분기) 31.8배, 추정 PER 29.3배</li>
+</ul>
+<div class="kpi"><div class="kt">ISC 콥데이 핵심 숫자</div><div class="ks">2026-12-09 콥데이(IBK투자증권) · DART 3분기보고서, 회사 발언</div><div class="g"><div class="c"><div class="l">3Q26 영업이익률</div><div class="v">30.4%</div><div class="d">매출 717.7억 · 영업이익 218.4억 (DART)</div></div><div class="c"><div class="l">소켓 수주잔고</div><div class="v">약 1,600억</div><div class="d">올해 매출 예상치의 절반 이상 (회사)</div></div><div class="c"><div class="l">4Q26 가이던스</div><div class="v">870~970억</div><div class="d">영업이익 283~383억, 분기 최대 (회사)</div></div><div class="c"><div class="l">2027 매출 성장</div><div class="v">+30~40%</div><div class="d">공식 30%+, 40%까지 가능 · 4,000억 이상 (회사)</div></div></div></div>
+</section><section class="box mint"><h2>시장의 시각 vs 회사 설명</h2>
+<table>
+<thead>
+<tr>
+<th>시장이 보는 것</th>
+<th>회사 설명</th>
+<th>남는 확인 사항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3분기 실적이 컨센서스를 밑돌았다</td>
+<td>생산 병목으로 110억이 4분기로 이월, 환율로 영업이익 약 50억 감소. 10~11월 매출·이익 모두 좋음</td>
+<td>4분기 실적이 가이던스 870~970억 안에 드는지</td>
+</tr>
+<tr>
+<td>AI 반도체 업황이 꺾일 수 있다(주가 -62%)</td>
+<td>«현장과 투자자 시각 차이가 크다». 고객사 수요는 2028~2030년까지 이어진다고 봄, 고객이 증설을 재촉</td>
+<td>수주잔고 1,600억이 실제 매출로 바뀌는 속도</td>
+</tr>
+<tr>
+<td>수주가 많아도 매출이 안 나온다</td>
+<td>병목은 ISC가 아니라 고객 쪽(기판·FPGA 칩 부족 → 장비 입고 지연). 고객들은 내년 3분기 무렵 풀린다고 봄</td>
+<td>고객 장비 입고 정상화 시점</td>
+</tr>
+<tr>
+<td>업황이 꺾이면 LTA는 종이 조각</td>
+<td>계약상 현금 페널티가 있지만 업황 전체가 나빠지면 «물고 늘어지는 건 아니다». 어려울 때 단가를 안 올려 준 덕에 지금 점유율 90~100%</td>
+<td>LTA 9건의 물량·기간(공시 없음)</td>
+</tr>
+<tr>
+<td>환율 하락이 이익을 깎는다</td>
+<td>2027년부터 회계 변경으로 환율 효과가 영업이익에 바로 반영. 가이던스에서 영업이익은 보수적으로</td>
+<td>2027년 가이던스(1~2월 발표 예정)의 환율 가정</td>
+</tr>
+<tr>
+<td>대만 경쟁사가 핵심 고객을 지킨다</td>
+<td>대만 경쟁사는 핀 내재화가 안 됐고 납기 16주(ISC 6~8주). 고속 신호 칩은 포고 → 러버로 전환 중</td>
+<td>신임 대표 영입 뒤 실제 전환 고객 공시·보도</td>
+</tr>
+<tr>
+<td>점유율 100% 고객은 언젠가 쪼갠다</td>
+<td>맞다. 경쟁사 파업 사례 뒤 고객들이 단일 공급 위험을 봤다. 다만 4~5년은 대안 없다고 봄</td>
+<td>90~100% 점유 고객 6~7곳의 2차 공급사 확보 여부</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box info"><h2>자료 안내</h2>
+<ul>
+<li>원자료: 오디오 <code>ISC_콥데이(IBK)261209.m4a</code>(약 41분) → 2026-12-09 ISC 콥데이. 탐방 컨콜 공유방(노돌)에 2026-12-10 게시(게시자 스터노미)</li>
+<li>주최: 파일명·원문 머리말 «IBK» → IBK투자증권. DART에는 이날 기업설명회 공시가 없음(11/24 코스닥협회·한국IR협의회 탐방 IR만 공시) — 증권사 콥데이는 공시 대상이 아닌 경우가 많음</li>
+<li>형식: IR 담당자 발표(약 26분: 3분기 실적 → 사업별 → 증설 → 업황 → 2027 방향 → 주주환원 → 대표 교체) → 질의응답(약 14분). 발표자는 «IR 담당 이상호(음성 불명확)», 질문자는 참석 기관투자자</li>
+<li>표시 규칙: <span class="src">(회사)</span> = 콥데이 발언, <span class="src">(DART)</span> = 공시 확인, <span class="src">(내 계산)</span> = 공시 숫자로 계산, <span class="src">(내 판단)</span> = 해석</li>
+<li>재무 숫자: DART 연결, 2026년 3분기보고서(2026-11-16 제출, 접수번호 20261116000017), 반기·1분기보고서와 2025년 각 보고서의 누적값을 빼서 분기값 계산. 매출 구성(AI·메모리)은 회사 3Q26 실적 자료(버틀러 요약, 2026-10-27·10-29·11-24 노트)</li>
+<li>녹취 품질: 중간. 숫자 오인식이 있음 — «영업이익 118억»은 DART 218억, «예전 266억에서 626억»은 AI 매출 626억(비교 숫자 불명확). 30:53 ~ 31:35 «지금·잠시» 반복은 무음 구간 기계 환각, 이 구간 질문(LTA 조건)은 답변 뒷부분만 남음. 09:20 전후 같은 문장 반복도 기계 반복</li>
+<li>음성 인식 정정: «IFC» = <strong>ISC</strong> / «상품기» = <strong>3분기</strong> / «영업이기» = <strong>영업이익</strong> / «가이든스» = <strong>가이던스</strong> / «비밀고리·비메무리·비매물» = <strong>비메모리</strong> / «매물·메모링» = <strong>메모리</strong> / «앞뒤» = <strong>납기</strong> / «유니바이스 AI» = <strong>온디바이스 AI</strong> / «폴컴» = <strong>퀄컴</strong> / «피지컬 AI … 자료주행과 해머 동기» = <strong>자율주행·휴머노이드</strong> / «외관식 메모리» = <strong>레거시 메모리</strong> / «단가 예산» = <strong>단가 인상</strong> / «시집레터님» = <strong>신임 대표님</strong> / «데이트센터» = <strong>데이터센터</strong> / «와이더 맥스» = <strong>와이드맥스(WideMax, 모듈형 대형 소켓, 철자 추정)</strong> / «코어스» = <strong>CoWoS</strong> / «KCMC» = <strong>TSMC<span class="src">(추정)</span></strong> / «보리스컴» = <strong>브로드컴<span class="src">(추정)</span></strong> / «동기고객사» = <strong>북미 고객사<span class="src">(추정)</span></strong> / «FOOG» = <strong>포고(Pogo)</strong> / «러버» = <strong>실리콘 러버 소켓</strong> / «hbm4 인구차선 다이레비 테스트» = <strong>HBM4E 다이 레벨 테스트<span class="src">(추정)</span></strong> / «소켓2» = <strong>SOCAMM2</strong> / «OB가진·APG» = <strong>영업이익률(OPM)</strong> / «베트남 유동자» = <strong>베트남 1공장(Fab1)</strong> / «가정률» = <strong>가동률</strong> / «승도» = <strong>송도</strong> / «마스크 이용» = <strong>마더팹<span class="src">(추정)</span></strong> / «유건비» = <strong>인건비</strong> / «출기지·수피지·슈티지·쇼피지» = <strong>쇼티지(공급 부족)</strong> / «백목·뱅목» = <strong>백로그(수주잔고)</strong> / «엘티닝·웹티엑» = <strong>LTA(장기공급계약)</strong> / «주저하는» = <strong>주주환원</strong> / «김정일 대표님» = <strong>김정렬 대표</strong>(보도로 확인) / «에비디아·에미디아» = <strong>엔비디아</strong> / «버드컴» = <strong>브로드컴</strong> / «바틀레기» = <strong>병목(보틀넥)</strong> / «IFRS가 바뀝니다» = <strong>IFRS 18 도입<span class="src">(추정)</span></strong></li>
+<li>추정 정정(확인 필요): «LTVM이나 토펜» = 남길 고가 메모리 제품(HBM·SOCAMM 계열로 추정, 이름 불명확) / «국내 A19 사양·222겹 사이즈» = 4분기 들어간 대형 기판 소켓 규격(불명확) / «인텔이랑 MDR상으로 개발» = 인텔과 공동 개발(불명확) / «한 320원» = 가이던스 환율 가정(1,3xx원으로 추정, 불명확) / «절대 최근에 모레까지» = «LTA에서»<span class="src">(추정)</span> / «4원의 1은 제로였지만 지금은 20%» = 비메모리 시장 점유율이 이전보다 올라 약 20%(이전 값 불명확) / «스토커베이터» = 2월 초 예정 IR 행사(실적 발표·가이던스로 추정)</li>
+<li>외부 대조: <a href="https://zdnet.co.kr/view/?no=20261203135926">지디넷 2026-12-03 ISC 신임 대표 이상락</a> / <a href="https://www.hankyung.com/article/202611123387i">한국경제 2026-11-12 송도 350억 신공장</a> / <a href="https://www.hankyung.com/article/202610277103i">한국경제 2026-10-27 3분기 실적·납품 이월</a> / <a href="https://www.hankyung.com/article/2026120618391">한국경제 2026-12-06 1억불 수출의 탑</a> / 네이버 증권(2026-12-11 조회: 종가·EPS·BPS·추정 EPS)</li>
+</ul>
+<hr />
+</section><h2>1. 회사 개요</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>내용</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>하는 일</td>
+<td>반도체 칩을 검사 장비에 꽂아 전기 신호로 불량을 가려낼 때 쓰는 «테스트 소켓»(소모품). 실리콘 러버 소켓 세계 최초 상용화</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>주력</td>
+<td>엘라스토머(실리콘 러버) 소켓이 매출의 약 80%, 이 분야 세계 점유율 약 90%</td>
+<td>DART 3Q26</td>
+</tr>
+<tr>
+<td>기타 제품</td>
+<td>포고핀 소켓(스마트폰 AP·SoC), 번인 소켓, 장비·소재(아이세미·테크드림 2025년 인수: 모듈 테스터·번인 테스터·HBM 세정 케미컬)</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>최대주주</td>
+<td>SKC(2023년 인수). 대표 김정렬 → 이상락(SK하이닉스 부사장 출신, 2026-12 선임)</td>
+<td>보도</td>
+</tr>
+<tr>
+<td>생산</td>
+<td>성남·안산, 베트남 하노이(Fab1 증설 완료, Fab2 2027년 상반기), 송도 Fab(착공 11/12, 약 350억, 2028년 가동)</td>
+<td>DART·보도·회사</td>
+</tr>
+<tr>
+<td>수출 비중</td>
+<td>3Q26 누적 매출(내부거래 제거 전)의 84%</td>
+<td>DART<span class="src">(내 계산)</span></td>
+</tr>
+</tbody>
+</table>
+<p><strong>매출 구성 (3Q26, 회사 실적 자료)</strong></p>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th style="text-align: right;">매출</th>
+<th style="text-align: right;">비중</th>
+<th style="text-align: right;">전년 대비</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AI 관련</td>
+<td style="text-align: right;">626억</td>
+<td style="text-align: right;">87%</td>
+<td style="text-align: right;">+46%</td>
+</tr>
+<tr>
+<td>└ AI 데이터센터</td>
+<td style="text-align: right;">530억</td>
+<td style="text-align: right;">74%</td>
+<td style="text-align: right;">+39%</td>
+</tr>
+<tr>
+<td>Non-AI</td>
+<td style="text-align: right;">92억</td>
+<td style="text-align: right;">13%</td>
+<td style="text-align: right;">-57%</td>
+</tr>
+<tr>
+<td>비메모리</td>
+<td style="text-align: right;">611억</td>
+<td style="text-align: right;">85%</td>
+<td style="text-align: right;">+19%</td>
+</tr>
+<tr>
+<td>메모리</td>
+<td style="text-align: right;">107억</td>
+<td style="text-align: right;">15%</td>
+<td style="text-align: right;">-20%</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>AI 구분<span class="src">(회사)</span>: AI 데이터센터(GPU·CPU·ASIC) / 온디바이스 AI(퀄컴·삼성 갤럭시 관련 — 북미 스마트폰 고객사는 아직 AI로 분류 안 함) / 피지컬 AI(자율주행·휴머노이드)</li>
+</ul>
+<pre class="mermaid">flowchart LR
+  F[칩 설계사&lt;br/&gt;엔비디아·인텔·AMD·브로드컴·구글&lt;br/&gt;퀄컴·북미 스마트폰] --&gt; O[패키지·테스트 공정&lt;br/&gt;OSAT·파운드리]
+  I[ISC 테스트 소켓&lt;br/&gt;러버 소켓 세계 1위] --&gt; O
+  E[테스트 장비&lt;br/&gt;FPGA 칩 부족] --&gt; O
+  O --&gt; R1[AI 데이터센터 74%&lt;br/&gt;GPU·CPU·ASIC]
+  O --&gt; R2[모바일·온디바이스 AI&lt;br/&gt;포고 → 러버 전환]
+  O --&gt; R3[메모리 15%&lt;br/&gt;HBM4E·SOCAMM2 중심으로 축소]
+  O --&gt; R4[피지컬 AI&lt;br/&gt;2027년 3분기 양산]
+</pre>
+<ul>
+<li>흐름의 뜻<span class="src">(내 판단)</span>: 소켓은 고객 공정의 «소모품»이라 고객이 칩을 만들고 장비를 돌려야 소모된다. 그래서 ISC 매출은 수주보다 «고객 공정 가동 속도»를 따라간다</li>
+</ul>
+<h2>2. 실적 흐름과 가이던스</h2>
+<div class="chart"><div class="ct">분기 매출과 영업이익률</div><div class="cs">DART 연결(분기값은 누적 차감, 내 계산). 4Q26E는 회사 가이던스 중간값(매출 920억, 영업이익 333억)으로 계산</div><svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><line x1="60" x2="700" y1="290.0" y2="290.0" stroke="#e3e6ea"/><text x="52" y="294.0" font-size="12" text-anchor="end" fill="#555">0</text><line x1="60" x2="700" y1="222.5" y2="222.5" stroke="#e3e6ea"/><text x="52" y="226.5" font-size="12" text-anchor="end" fill="#555">500</text><line x1="60" x2="700" y1="155.0" y2="155.0" stroke="#e3e6ea"/><text x="52" y="159.0" font-size="12" text-anchor="end" fill="#555">1,000</text><line x1="60" x2="700" y1="87.5" y2="87.5" stroke="#e3e6ea"/><text x="52" y="91.5" font-size="12" text-anchor="end" fill="#555">1,500</text><line x1="60" x2="700" y1="20.0" y2="20.0" stroke="#e3e6ea"/><text x="52" y="24.0" font-size="12" text-anchor="end" fill="#555">2,000</text><text x="708" y="294.0" font-size="12" fill="#c2185b">0%</text><text x="708" y="226.5" font-size="12" fill="#c2185b">12.5%</text><text x="708" y="159.0" font-size="12" fill="#c2185b">25%</text><text x="708" y="91.5" font-size="12" fill="#c2185b">37.5%</text><text x="708" y="24.0" font-size="12" fill="#c2185b">50%</text><rect x="77.6" y="247.2" width="44.8" height="42.8" rx="3" fill="#2f6fbf"/><text x="100.0" y="241.2" font-size="12" text-anchor="middle" fill="#222">317</text><text x="100.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">1Q25</text><rect x="157.6" y="220.2" width="44.8" height="69.8" rx="3" fill="#2f6fbf"/><text x="180.0" y="214.2" font-size="12" text-anchor="middle" fill="#222">517</text><text x="180.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q25</text><rect x="237.6" y="202.9" width="44.8" height="87.1" rx="3" fill="#2f6fbf"/><text x="260.0" y="196.9" font-size="12" text-anchor="middle" fill="#222">645</text><text x="260.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q25</text><rect x="317.6" y="192.4" width="44.8" height="97.6" rx="3" fill="#2f6fbf"/><text x="340.0" y="186.4" font-size="12" text-anchor="middle" fill="#222">723</text><text x="340.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">4Q25</text><rect x="397.6" y="197.8" width="44.8" height="92.2" rx="3" fill="#2f6fbf"/><text x="420.0" y="191.8" font-size="12" text-anchor="middle" fill="#222">683</text><text x="420.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">1Q26</text><rect x="477.6" y="191.6" width="44.8" height="98.4" rx="3" fill="#2f6fbf"/><text x="500.0" y="185.6" font-size="12" text-anchor="middle" fill="#222">729</text><text x="500.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q26</text><rect x="557.6" y="193.1" width="44.8" height="96.9" rx="3" fill="#2f6fbf"/><text x="580.0" y="187.1" font-size="12" text-anchor="middle" fill="#222">718</text><text x="580.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q26</text><rect x="637.6" y="165.8" width="44.8" height="124.2" rx="3" fill="#a9c6ec"/><text x="660.0" y="159.8" font-size="12" text-anchor="middle" fill="#222">920</text><text x="660.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">4Q26E</text><polyline fill="none" stroke="#c2185b" stroke-width="2.5" points="100.0,170.7 180.0,146.9 260.0,144.2 340.0,126.4 420.0,103.2 500.0,132.3 580.0,125.8 660.0,94.5"/><circle cx="100.0" cy="170.7" r="4" fill="#c2185b"/><text x="100.0" y="161.7" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">22.1%</text><circle cx="180.0" cy="146.9" r="4" fill="#c2185b"/><text x="180.0" y="137.9" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">26.5%</text><circle cx="260.0" cy="144.2" r="4" fill="#c2185b"/><text x="260.0" y="135.2" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">27%</text><circle cx="340.0" cy="126.4" r="4" fill="#c2185b"/><text x="340.0" y="117.4" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">30.3%</text><circle cx="420.0" cy="103.2" r="4" fill="#c2185b"/><text x="420.0" y="94.2" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">34.6%</text><circle cx="500.0" cy="132.3" r="4" fill="#c2185b"/><text x="500.0" y="123.3" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">29.2%</text><circle cx="580.0" cy="125.8" r="4" fill="#c2185b"/><text x="580.0" y="116.8" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">30.4%</text><circle cx="660.0" cy="94.5" r="4" fill="#c2185b"/><text x="660.0" y="85.5" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">36.2%</text><rect x="60" y="318" width="12" height="12" fill="#2f6fbf"/><text x="78" y="328" font-size="12.5">매출(억원)</text><line x1="250" x2="270" y1="324" y2="324" stroke="#c2185b" stroke-width="2.5"/><text x="276" y="328" font-size="12.5">영업이익률(%)</text></svg></div>
+<h3>2-1. 분기 실적 (연결, DART)</h3>
+<table>
+<thead>
+<tr>
+<th>분기</th>
+<th style="text-align: right;">매출</th>
+<th style="text-align: right;">QoQ</th>
+<th style="text-align: right;">YoY</th>
+<th style="text-align: right;">매출총이익률</th>
+<th style="text-align: right;">영업이익</th>
+<th style="text-align: right;">영업이익률</th>
+<th style="text-align: right;">순이익</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1Q25</td>
+<td style="text-align: right;">316.8억</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">-9.7%</td>
+<td style="text-align: right;">44.9%</td>
+<td style="text-align: right;">69.9억</td>
+<td style="text-align: right;">22.1%</td>
+<td style="text-align: right;">68.3억</td>
+</tr>
+<tr>
+<td>2Q25</td>
+<td style="text-align: right;">516.6억</td>
+<td style="text-align: right;">+63.0%</td>
+<td style="text-align: right;">+3.8%</td>
+<td style="text-align: right;">43.6%</td>
+<td style="text-align: right;">137.1억</td>
+<td style="text-align: right;">26.5%</td>
+<td style="text-align: right;">115.5억</td>
+</tr>
+<tr>
+<td>3Q25</td>
+<td style="text-align: right;">645.2억</td>
+<td style="text-align: right;">+24.9%</td>
+<td style="text-align: right;">+28.0%</td>
+<td style="text-align: right;">42.8%</td>
+<td style="text-align: right;">174.2억</td>
+<td style="text-align: right;">27.0%</td>
+<td style="text-align: right;">162.2억</td>
+</tr>
+<tr>
+<td>4Q25</td>
+<td style="text-align: right;">723.3억</td>
+<td style="text-align: right;">+12.1%</td>
+<td style="text-align: right;">+84.2%</td>
+<td style="text-align: right;">46.1%</td>
+<td style="text-align: right;">219.3억</td>
+<td style="text-align: right;">30.3%</td>
+<td style="text-align: right;">217.4억</td>
+</tr>
+<tr>
+<td>1Q26</td>
+<td style="text-align: right;">682.7억</td>
+<td style="text-align: right;">-5.6%</td>
+<td style="text-align: right;">+115.5%</td>
+<td style="text-align: right;">51.8%</td>
+<td style="text-align: right;">236.2억</td>
+<td style="text-align: right;">34.6%</td>
+<td style="text-align: right;">206.0억</td>
+</tr>
+<tr>
+<td>2Q26</td>
+<td style="text-align: right;">729.3억</td>
+<td style="text-align: right;">+6.8%</td>
+<td style="text-align: right;">+41.2%</td>
+<td style="text-align: right;">47.0%</td>
+<td style="text-align: right;">213.2억</td>
+<td style="text-align: right;">29.2%</td>
+<td style="text-align: right;">193.9억</td>
+</tr>
+<tr>
+<td>3Q26</td>
+<td style="text-align: right;">717.7억</td>
+<td style="text-align: right;">-1.6%</td>
+<td style="text-align: right;">+11.2%</td>
+<td style="text-align: right;">50.5%</td>
+<td style="text-align: right;">218.4억</td>
+<td style="text-align: right;">30.4%</td>
+<td style="text-align: right;">148.8억</td>
+</tr>
+<tr>
+<td>4Q26E <span class="src">(회사)</span></td>
+<td style="text-align: right;">870~970억</td>
+<td style="text-align: right;">+21~35%</td>
+<td style="text-align: right;">+20~34%</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">283~383억</td>
+<td style="text-align: right;">33~39%</td>
+<td style="text-align: right;">—</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>연간: 2025년 매출 2,201.9억, 영업이익 600.5억(27.3%) <span class="src">(DART)</span>. 2026년 3분기 누적 2,129.8억, 667.8억(31.4%) <span class="src">(DART)</span></li>
+<li>2026년 가이던스 매출 3,000~3,100억(+36~41%), 영업이익 950~1,050억 (회사, 내 계산). 4분기 가이던스 하단 870억만 맞춰도 연 3,000억<span class="src">(내 계산)</span></li>
+</ul>
+<h3>2-2. 3분기가 낮았던 이유 <span class="src">(회사)</span></h3>
+<ul>
+<li><strong>생산 병목:</strong> 메모리·비메모리에서 대규모 수주 → 생산을 늘리는 데 시간이 걸림. 특히 «검사·포장·출하» 쪽 병목이 심해 만들어 둔 제품을 제때 못 내보냄. 9월 말 공정 문제를 고치고 출하 쪽 인력·설비를 보강해 «지금은 제때 출하 중»</li>
+<li><strong>이월 매출:</strong> 약 110억이 4분기로(버틀러 요약 자료, 녹음에서는 «이연 매출»만 언급)</li>
+<li><strong>환율:</strong> «환율 10원에 연간 영업이익 약 50억»이라는 취지로 말했고, 3분기에 환율이 많이 내려 영업이익이 영향을 받았다고 설명(음성 불명확 — 회사 자료는 «환율 하락으로 영업이익 50억 감소»)</li>
+<li><strong>4분기 메모리 반등:</strong> 메모리 고객이 납기를 4분기로 미뤄 3분기 메모리가 줄어 보였을 뿐, 4분기에는 메모리 매출이 «튀는» 모습</li>
+</ul>
+<h3>2-3. 순이익이 줄어든 이유 (DART, 내 계산)</h3>
+<table>
+<thead>
+<tr>
+<th>3개월</th>
+<th style="text-align: right;">3Q25</th>
+<th style="text-align: right;">3Q26</th>
+<th style="text-align: right;">차이</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>영업이익</td>
+<td style="text-align: right;">174.2억</td>
+<td style="text-align: right;">218.4억</td>
+<td style="text-align: right;">+44.2억</td>
+</tr>
+<tr>
+<td>금융수익 − 금융비용</td>
+<td style="text-align: right;">+27.9억</td>
+<td style="text-align: right;">-13.1억</td>
+<td style="text-align: right;">-41.0억</td>
+</tr>
+<tr>
+<td>기타영업외</td>
+<td style="text-align: right;">-4.4억</td>
+<td style="text-align: right;">-1.1억</td>
+<td style="text-align: right;">+3.3억</td>
+</tr>
+<tr>
+<td>법인세비용차감전순이익</td>
+<td style="text-align: right;">197.8억</td>
+<td style="text-align: right;">204.3억</td>
+<td style="text-align: right;">+6.5억</td>
+</tr>
+<tr>
+<td>법인세(실효세율)</td>
+<td style="text-align: right;">35.6억(18.0%)</td>
+<td style="text-align: right;">55.5억(27.2%)</td>
+<td style="text-align: right;">+19.9억</td>
+</tr>
+<tr>
+<td>순이익</td>
+<td style="text-align: right;">162.2억</td>
+<td style="text-align: right;">148.8억</td>
+<td style="text-align: right;">-13.4억</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>금융비용이 5.7억 → 60.5억으로 늘었다. 같은 분기 해외사업환산손실 -62.7억(기타포괄손익)과 함께 보면 원화 강세에 따른 외화 환산손이 커진 것으로 추정(확인 필요, 녹음에 설명 없음)</li>
+</ul>
+<h2>3. 수요·병목·수주잔고</h2>
+<h3>3-1. 수요 <span class="src">(회사)</span></h3>
+<ul>
+<li>«ISC에서 10년 넘게 일했는데 지금처럼 수요가 좋은 때는 없었다». 4분기는 3분기보다 수요가 «더 좋아지고 더 많아짐»</li>
+<li>메모리 회사들이 고객과 LTA를 맺고 단가를 올렸다는 기사처럼 공급망 전체가 수요를 못 따라가는 상태</li>
+<li>국내 고객사 기준 수요는 길게 보는 곳은 2030년, 보수적인 곳도 2028년까지 지속된다고 봄</li>
+<li>투자자는 업황을 걱정하지만 «현장과 투자자의 시각 차이가 상당히 크다»</li>
+</ul>
+<h3>3-2. 병목의 사슬 <span class="src">(회사)</span></h3>
+<pre class="mermaid">flowchart LR
+  A[칩 수요 급증] --&gt; B[기판·장비 부족&lt;br/&gt;장비용 FPGA 칩 품귀]
+  B --&gt; C[고객 테스트 장비 입고 지연]
+  C --&gt; D[고객 칩 생산·검사 지연]
+  D --&gt; E[ISC 소켓 인수 지연]
+  E --&gt; F[수주 → 매출 인식 시차 확대]
+</pre>
+<ul>
+<li>FPGA는 «고사양 칩도 아닌데» 구하기 어렵다. 장비·소재 회사들도 같은 병목을 체감</li>
+<li>고객들은 이 병목이 내년 3분기 무렵 풀린다고 봄(«QTG가 한 달 내면 3분기 정도» — 음성 불명확)</li>
+<li>회사의 우려는 수요가 아니라 «수주가 바로바로 매출로 바뀌어야 하는데 고객이 그만큼 빨리 소화할 수 있느냐»</li>
+</ul>
+<h3>3-3. 수주잔고와 LTA <span class="src">(회사)</span></h3>
+<div class="chart"><div class="ct">소켓 수주잔고와 매출 규모 비교</div><svg viewBox="0 0 760 160" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">2026 매출 가이던스 중간값</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">3,050억</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">소켓 수주잔고(12/8)</text><rect x="170" y="48" width="230.8" height="22" rx="3" fill="#2f6fbf"/><text x="408.8" y="64" font-size="13" fill="#222">1,600억</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">4Q26 매출 가이던스 중간값</text><rect x="170" y="84" width="132.7" height="22" rx="3" fill="#2f6fbf"/><text x="310.7" y="100" font-size="13" fill="#222">920억</text><text x="160" y="136" font-size="13.5" text-anchor="end" fill="#222">3Q26 매출(DART)</text><rect x="170" y="120" width="103.6" height="22" rx="3" fill="#2f6fbf"/><text x="281.6" y="136" font-size="13" fill="#222">718억</text></svg></div>
+<ul>
+<li>소켓 수주잔고 약 1,600억(콥데이 전날 기준). «앞으로 쳐내야 할 소켓이 1,650억(음성 불명확)», 계속 늘어날 것 → 올해 매출의 절반 이상</li>
+<li>LTA: 소켓은 소모품이라 원래 LTA 대상이 아니었지만 고객이 «안정적으로 물량을 확보하고 싶다»며 먼저 제안. 진행 중인 건까지 마무리되면 총 9건</li>
+<li>조건: 고객이 약정 물량을 못 채우면 연말 기준 차액을 현금 페널티로 냄. ISC가 납기를 못 맞추면 보상금을 냄(배수 음성 불명확). 고객별 전용 양산 라인 2~6개</li>
+<li>2027년 매출의 약 50%가 LTA에서 나올 것으로 봄(추정 정정)</li>
+<li>업황이 꺾이면? «계약을 어기면 법적 책임은 맞지만 업황 전체가 꺾였을 때 물고 늘어지는 건 아니다». 고객이 가장 어려웠을 때 단가를 안 올려 준 것이 지금 일부 고객 점유율 90~100%로 돌아왔다고 설명</li>
+</ul>
+<h2>4. 사업별</h2>
+<h3>4-1. AI 데이터센터 <span class="src">(회사)</span></h3>
+<ul>
+<li>3분기 AI 매출 626억, 4분기 700억 이상 예상. GPU·CPU·ASIC 수요 «굉장히 견조»</li>
+<li>가장 중요한 제품은 <strong>와이드맥스</strong>(모듈형 대형 소켓). 칩·기판이 커지고(EMIB, CoWoS — R&amp;D용 400×400mm 기판 등장) 한 기판 안 칩마다 핀 길이·간격·테스트 사양이 달라 일체형 소켓으로는 어렵다 → 칩별로 설계한 모듈을 이어 붙여 큰 소켓을 만듦</li>
+<li>4분기 대형 기판 소켓이 들어가기 시작(규격 음성 불명확), TPU 관련 신제품, 인텔과 공동 개발 제품 양산 예정 → «내년 데이터센터에서 가장 많은 기회»</li>
+<li>2027년 데이터센터 핵심은 ASIC, EMIB·CPO(광 연결) 신제품 고객 확보</li>
+</ul>
+<h3>4-2. 모바일 <span class="src">(회사)</span></h3>
+<ul>
+<li>북미 고객사 양산 물량을 많이 수주, 내년 물량까지 확보. 플래그십 모델용 신제품, 표준형은 기존 포고 제품으로 대응</li>
+<li>고객사가 포고 → 러버 전환을 개발 중. 성공하면 2027년 모바일 매출이 더 좋아짐</li>
+<li>경쟁사 공급 차질(«파업») 이슈로 수주가 늘었고 대부분 10월 매출로 인식 → 4분기 모바일 매출 증가</li>
+<li>2027년 과제: 북미 고객사 점유율을 얼마나 지키고 가격을 받느냐</li>
+</ul>
+<h3>4-3. 메모리 <span class="src">(회사)</span></h3>
+<div class="chart"><div class="ct">제품별 영업이익률 (회사 발언)</div><svg viewBox="0 0 760 160" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">CPU·GPU 소켓</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">55%</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">메모리 전체(상한)</text><rect x="170" y="48" width="240.0" height="22" rx="3" fill="#2f6fbf"/><text x="418.0" y="64" font-size="13" fill="#222">30%</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">레거시 메모리(단가 2회 인상 뒤)</text><rect x="170" y="84" width="120.0" height="22" rx="3" fill="#2f6fbf"/><text x="298.0" y="100" font-size="13" fill="#222">15%</text><text x="160" y="136" font-size="13.5" text-anchor="end" fill="#222">레거시 메모리(연초)</text><rect x="170" y="120" width="40.0" height="22" rx="3" fill="#2f6fbf"/><text x="218.0" y="136" font-size="13" fill="#222">5%</text></svg></div>
+<ul>
+<li>값은 회사 발언의 대략치: CPU·GPU «50~60% 가까이»(55로 표시), 메모리 «아무리 잘 나와도 30% 안 됨», 레거시 «연초 5%가 좀 안 됨 → 15%»</li>
+<li>레거시 메모리는 단가를 올해 두 번(약 20%씩) 올렸지만, 고객 수율이 95~97%로 좋아 전수검사를 안 하고 라인별 샘플 검사만 함 → 물량이 줄어 매출 기여는 작음</li>
+<li>방향: 비메모리 85% → 90% 이상. 메모리는 고가 제품만 남기고 마진 나쁜 제품은 정리. «선택하라면 레거시 메모리는 안 하는 게 낫다»</li>
+<li>HBM4E는 다이 레벨 테스트가 본격화돼 테스트 물량이 늘어날 것. 장비형 테스트와 소켓을 «둘 다 쓸 것»이지만, 검사가 많아지는 만큼 단가는 후하게 주지 않을 것</li>
+<li>SOCAMM2 양산 테스트는 «메모리치고는 나쁘지 않은» 수익성</li>
+</ul>
+<h3>4-4. 장비·소재 <span class="src">(회사)</span></h3>
+<ul>
+<li>주요 고객사 증설 일정 변동이 커 경영계획보다 적음. 매출의 약 10%, 내년도 약 10%</li>
+<li>다른 메모리 고객사·파운드리 고객사와 품질 평가 진행 중 — 통과하면 장비 매출도 늘 수 있음</li>
+<li>DART 대조: 3분기 누적 «상품(테스트 부품·장비·소재)» 339.6억 = 내부거래 제거 전 매출의 12.8%<span class="src">(내 계산)</span></li>
+</ul>
+<h3>4-5. 피지컬 AI·PC·웨어러블 <span class="src">(회사)</span></h3>
+<ul>
+<li>피지컬 AI(자율주행·휴머노이드): 2~3분기에 신규 고객 확보, 2027년 3분기 본격 양산 → 그때부터 분기 단위로 매출 반영</li>
+<li>PC·노트북: 범용 메모리 가격 급등으로 출하가 줄고 검사도 덜 함 → 수요 감소, 4분기도 비슷</li>
+<li>웨어러블: 원래 대응 비중이 작고 더 줄어들 것</li>
+</ul>
+<h2>5. 증설과 자동화</h2>
+<table>
+<thead>
+<tr>
+<th>공장</th>
+<th>상태</th>
+<th>시점</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>베트남 Fab1</td>
+<td>증설 완료. 3~10월 가동률 100%(24시간 가동) → 지금 80~85%</td>
+<td>4Q26 양산</td>
+<td>회사</td>
+</tr>
+<tr>
+<td>베트남 Fab2</td>
+<td>장비 입고 1월 말 마무리, 약 5개월 안정화 뒤 가동. 생산능력 약 250만 개(단위 음성 불명확)</td>
+<td>2027년 상반기(회사 자료 2Q27)</td>
+<td>회사·버틀러</td>
+</tr>
+<tr>
+<td>송도 Fab</td>
+<td>연구소까지 옮겨 «마더팹»으로 운영(양산 기술·선행 개발). 약 350억 투자</td>
+<td>2027년 말 완공, 2028년 가동</td>
+<td>회사·보도</td>
+</tr>
+<tr>
+<td>전체</td>
+<td>생산능력 2026년 200만 개 → 2029년 500만 개</td>
+<td>2029</td>
+<td>회사 자료(버틀러)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>안정화에 5개월이나 두는 이유: 다른 공정은 자동화돼도 소켓 «조립»은 사람이 해야 하고, 구조가 복잡해져 숙련도가 훨씬 많이 필요함</li>
+<li>자동화율 45% → 85% 목표. 완료 시점 2027년 4분기, 수익성 효과는 2028년 1분기부터(음성 일부 불명확)</li>
+<li>인건비가 제조원가의 20% → 자동화 목표 달성 시 약 10%로</li>
+</ul>
+<h2>6. 경쟁 구도</h2>
+<h3>6-1. 대만 경쟁사 <span class="src">(회사)</span></h3>
+<ul>
+<li>대만·유럽 소켓 회사는 핀·하우징 내재화가 안 돼 대부분 조립 회사. ISC 소켓을 사서 라벨만 붙이는 곳도 있다고 주장</li>
+<li>납기: ISC 6~8주 vs 대만 경쟁사 최장 16주 — «엔비디아가 칩을 만들고 소켓 때문에 4달을 기다리면 운영이 안 된다»</li>
+<li>예전엔 구글이 칩을 만들면 브로드컴 등에 공급망 관리를 다 넘겼지만, 지금은 최종 고객이 직접 공급망을 관리하며 «기술 내재화» 여부를 봄</li>
+<li>신규 GPU는 주파수·신호 속도가 크게 올라 고속 테스트에서 포고핀이 감당을 못 해 재작업 → 러버로 전환 중</li>
+<li>대만 경쟁사는 설계·핀 조달이 안 되고, ISC는 러버 OEM 요청을 받아도 «올해는 아예 안 한다»(자기 쓸 핀도 모자람)</li>
+</ul>
+<h3>6-2. 점유율 <span class="src">(회사)</span></h3>
+<ul>
+<li>비메모리 전체 시장 점유율 약 20%까지 올라옴(이전 값 음성 불명확). 전환할 수 있는 시장은 더 큼</li>
+<li>경쟁사 파업 사례: ISC와 일본 회사들이 점유율을 가져감. 파업 전부터 문제가 있었고 파업이 시기를 앞당겼다고 봄. 고객이 «소켓 때문에 신제품 출시가 늦어졌다»고 말할 정도여서 모든 고객이 단일 공급 위험을 목격</li>
+<li>ISC 점유율 80~100% 고객이 6~7곳 — 대안이 생기면 쪼개려 할 것. 50% 이상 고객은 기술 우위로 지키고, 50% 미만 고객은 공격적 가격으로 늘림. «4~5년은 대안이 없다»</li>
+</ul>
+<h3>6-3. 신임 대표 (회사·보도)</h3>
+<ul>
+<li>김정렬 대표: 올해 최고 실적을 냈지만 본인이 은퇴 의사를 강하게 밝힘</li>
+<li>이상락 대표: 1992년 SK하이닉스 입사, 2018년 미주 법인장, 최근까지 글로벌세일즈마케팅 담당(보도). HBM 글로벌 고객 대응을 맡았던 인물<span class="src">(회사)</span></li>
+<li>회사 기대: 엔비디아·인텔·AMD·애플·브로드컴·구글·TSMC 최고 결정권자 네트워크 → 소켓을 ISC로 바꾸겠다고 공식 통보하는 고객이 나올 것. 대만 경쟁사를 꺾고 «무조건 1등», «축구로 치면 닥치고 공격»</li>
+</ul>
+<h2>7. 2027년 방향과 가이던스 <span class="src">(회사)</span></h2>
+<ul>
+<li>매출: 공식 «전년 대비 30% 이상», 실제로는 «올해와 비슷하게 40% 가능», 매출 앞자리 4,000억 이상도 가능</li>
+<li>영업이익: 회계 기준 변경으로 환율 효과가 영업이익에 그대로 반영 → 시뮬레이션상 환율 5% 하락 시 영업이익 약 50~60억 감소, 상승 시 60억 이상 증가(음성 불명확). 2027년 가이던스(실적 발표 때)는 매출을 지금보다 올리고 영업이익은 살짝 톤다운</li>
+<li>영업이익률: 올해 약 33% 예상, 내년에도 30% 수준 유지</li>
+<li>우선순위: ① AI 데이터센터(ASIC)·모바일 점유율 ② 피지컬 AI·EMIB·CPO 신규 고객 ③ 증설 마무리와 필드 엔지니어 숙련도 ④ 제조 AI 도입으로 자동화·수익성</li>
+</ul>
+<h3>7-1. 2027년 매출 범위 (참고, 회사 수치 아님 — 내 계산)</h3>
+<table>
+<thead>
+<tr>
+<th>2026 기준</th>
+<th style="text-align: right;">+30%</th>
+<th style="text-align: right;">+40%</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3,000억</td>
+<td style="text-align: right;">3,900억</td>
+<td style="text-align: right;">4,200억</td>
+</tr>
+<tr>
+<td>3,100억</td>
+<td style="text-align: right;">4,030억</td>
+<td style="text-align: right;">4,340억</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>«4,000억 이상»은 2026년 3,100억 + 30% 또는 3,000억 + 33% 이상일 때 성립<span class="src">(내 계산)</span></li>
+</ul>
+<h2>8. 주주환원 <span class="src">(회사·DART)</span></h2>
+<ul>
+<li>자사주: 검토했지만 «진행 중인 투자를 마무리한 뒤 적극적 주주환원»이 이사회 방향</li>
+<li>배당: 2025년 주당 850원(DART, 배당성향 31.0%) → 2026년 1,000원 예정<span class="src">(회사)</span>. 배당성향 30% 이상 방침</li>
+<li>배당 정책 발표는 내년 1월~주총 전후 예정</li>
+<li>대조<span class="src">(내 계산)</span>: 유통주식 2,114만 주 × 1,000원 = 약 211억. 2026년 순이익을 약 800억(3분기 누적 548.7억 + 4분기 약 250억 가정)으로 보면 배당성향 약 26% — «30% 이상» 방침과 맞으려면 순이익이 약 700억 이하이거나 주당 배당이 1,000원보다 높아야 함(확인 필요)</li>
+</ul>
+<h2>9. 주요 질의응답</h2>
+<table>
+<thead>
+<tr>
+<th>질문</th>
+<th>회사 답</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>대만 경쟁사 고객을 어떻게 가져오나</td>
+<td>핀·하우징 내재화, 납기 6~8주(경쟁사 16주), 고속 신호 칩의 러버 전환. 실제 전환 협의 중인 고객이 있음</td>
+</tr>
+<tr>
+<td>대만 경쟁사가 핀을 조달해 따라오면</td>
+<td>설계·핀 조달 둘 다 안 됨. ISC는 러버 OEM 요청도 거절(자기 물량도 모자람)</td>
+</tr>
+<tr>
+<td>LTA 조건과 규모</td>
+<td>총 9건(진행 중 포함). 고객 미달 시 현금 페널티, ISC 납기 지연 시 보상금. 고객별 전용 라인 2~6개. 2027년 매출 약 50%가 LTA</td>
+</tr>
+<tr>
+<td>업황이 꺾이면 LTA를 강제하나</td>
+<td>계약 위반은 법적 책임이지만 업황 전체 하락 때는 고객과 합의. 어려울 때 단가 동결이 지금 점유율로 돌아옴</td>
+</tr>
+<tr>
+<td>수요가 강한데 왜 매출이 늦나</td>
+<td>고객이 칩을 늦게 만듦. 기판·장비 부족, 장비용 FPGA 칩 품귀로 장비 입고 지연</td>
+</tr>
+<tr>
+<td>포고 → 러버 전환이 어렵지 않나</td>
+<td>공정·사용법이 달라 고객 검증 시간이 더 걸리지만 진행 중. 지금 같은 공급 부족 때는 가격 경쟁보다 «원하는 물량을 원하는 시기에» 주느냐가 기준</td>
+</tr>
+<tr>
+<td>점유율 100%를 언제까지 지키나</td>
+<td>장담 못 함. 경쟁사 파업 사례 뒤 고객이 공급처 분산을 원할 것. 4~5년은 대안 없다고 봄</td>
+</tr>
+<tr>
+<td>IR 일정</td>
+<td>2월 초 IR 예정(성격 음성 불명확), 해외 IR 강화, 홈페이지 IR 페이지 개편</td>
+</tr>
+</tbody>
+</table>
+<h2>10. 밸류에이션</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th style="text-align: right;">값</th>
+<th>기준</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>종가</td>
+<td style="text-align: right;">114,600원</td>
+<td>2026-12-09(콥데이 당일), 네이버 증권</td>
+</tr>
+<tr>
+<td>시가총액</td>
+<td style="text-align: right;">약 2조 4,290억</td>
+<td>발행주식 21,197,058주 × 종가<span class="src">(내 계산)</span></td>
+</tr>
+<tr>
+<td>52주 고점 대비</td>
+<td style="text-align: right;">-61.5%</td>
+<td>52주 최고 298,000원</td>
+</tr>
+<tr>
+<td>PER(최근 4분기)</td>
+<td style="text-align: right;">31.8배</td>
+<td>EPS 3,599원(네이버 증권)</td>
+</tr>
+<tr>
+<td>추정 PER</td>
+<td style="text-align: right;">29.4배</td>
+<td>추정 EPS 3,904원(네이버 증권 컨센서스, 2026-12-11 조회)</td>
+</tr>
+<tr>
+<td>PBR</td>
+<td style="text-align: right;">4.1배</td>
+<td>BPS 27,950원</td>
+</tr>
+<tr>
+<td>배당수익률</td>
+<td style="text-align: right;">0.87%</td>
+<td>2026년 예정 1,000원 기준<span class="src">(내 계산)</span></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>회사가 주가에 대해 한 말: 직접 언급은 없음. «투자자들은 업황을 많이 걱정하지만 현장과 시각 차이가 크다»</li>
+<li>참고(내 계산, 회사 수치 아님): 2027년 매출 4,000억 × 영업이익률 30% = 영업이익 약 1,200억. 시가총액은 그 약 20배</li>
+<li>외국인 소진율 25.79%(네이버 증권). GIC 대량보유 보고(2026-12-07, DART)</li>
+</ul>
+<h2>11. 리스크</h2>
+<ol>
+<li><strong>매출 인식 지연:</strong> 수주잔고가 늘어도 고객 장비·기판 병목이 길어지면 분기 매출이 또 밀림. 회사 스스로 가장 큰 우려로 꼽음</li>
+<li><strong>환율과 회계 변경:</strong> 2027년부터 환율이 영업이익에 직접 반영. 원화 강세 시 이익 변동성이 커지고 가이던스도 보수적으로 나옴</li>
+<li><strong>고객 집중과 분산 요구:</strong> 점유율 80~100% 고객 6~7곳이 2차 공급사를 찾을 동기가 생김(경쟁사 파업 사례). 신규 진입자가 나오면 가격 압박</li>
+<li><strong>증설 실행:</strong> Fab2 안정화 5개월, 조립 인력 숙련도가 병목. 늦어지면 LTA 납기 보상금 부담</li>
+<li><strong>메모리·장비 부진:</strong> 레거시 메모리는 물량이 줄고 장비 매출은 고객 증설 일정에 흔들림</li>
+</ol>
+<section class="box warn"><h2>검증실</h2>
+<h3>이 해석이 틀릴 수 있는 곳</h3>
+<ul>
+<li><strong>«수요는 강하다»는 회사 쪽 시각뿐이다</strong> — 수주잔고 1,600억과 LTA 9건은 공시가 없어 대조할 수 없다. 소모품 LTA는 업종에서 드문 계약이고, 회사도 «업황이 꺾이면 강제하지 않는다»고 해 실질 구속력은 약하다. 수요 판단은 결국 고객 설비투자에 걸려 있다</li>
+<li><strong>병목이 «고객 쪽»이라는 설명은 3분기 해명과 엇갈린다</strong> — 3분기에는 «ISC 생산·출하 병목»으로 110억이 밀렸다고 했고, 이번엔 «고객의 칩 생산 속도»가 문제라고 했다. 둘 다 사실일 수 있지만, 4분기 실적이 가이던스 하단을 밑돌면 어느 쪽 병목인지 다시 따져야 한다</li>
+<li><strong>2027년 이익 성장은 매출만큼 크지 않을 수 있다</strong> — 회사가 영업이익 가이던스를 «톤다운»하겠다고 미리 말했고, 2026년 4분기 가이던스 영업이익률(33~39%)은 높은 편이다. 자동화 효과는 2028년부터다. 주가 판단에는 매출 성장률보다 영업이익 가이던스가 중요하다</li>
+</ul>
+<h3>숫자 대조</h3>
+<table>
+<thead>
+<tr>
+<th>회사 발언</th>
+<th>대조</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3분기 매출 718억</td>
+<td>DART 717.7억</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>3분기 영업이익 «118억»(녹음)</td>
+<td>DART 218.4억, 회사 자료 218억</td>
+<td>녹음 오인식</td>
+</tr>
+<tr>
+<td>3분기 영업이익률 약 30%</td>
+<td>DART 30.4%<span class="src">(내 계산)</span></td>
+<td>일치</td>
+</tr>
+<tr>
+<td>버틀러 요약 «영업이익률 YoY 19%p 상승»</td>
+<td>DART 27.0% → 30.4%, +3.4%p<span class="src">(내 계산)</span></td>
+<td>버틀러 요약 오류</td>
+</tr>
+<tr>
+<td>AI 매출 626억, 비중 87%</td>
+<td>회사 자료 626억 ÷ DART 매출 717.7억 = 87.2%</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>비메모리 비중 85%</td>
+<td>회사 자료 611억 ÷ 718억 = 85.1%</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>연간 매출 3,000억 이상</td>
+<td>3분기 누적 2,129.8억 + 4분기 하단 870억 = 2,999.8억<span class="src">(내 계산)</span></td>
+<td>가이던스 하단과 같음</td>
+</tr>
+<tr>
+<td>장비 매출 «약 10%»</td>
+<td>DART 3분기 누적 상품 매출 비중 12.8%(내부거래 제거 전, 내 계산)</td>
+<td>대체로 일치(기준 차이)</td>
+</tr>
+<tr>
+<td>엘라스토머 점유율</td>
+<td>DART «약 90% 수준으로 평가»</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>작년 배당 850원, 배당성향 30% 이상</td>
+<td>DART 850원, 배당성향 31.0%</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>2026년 배당 1,000원</td>
+<td>순이익 약 800억 가정 시 배당성향 약 26%<span class="src">(내 계산)</span></td>
+<td>방침과 차이 가능, 확인 필요</td>
+</tr>
+<tr>
+<td>송도 Fab 2028년</td>
+<td>보도: 2027년 말 완공, 2028년 본격 가동</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>신임 대표(SK하이닉스 글로벌 세일즈)</td>
+<td>지디넷 12/3: 이상락 부사장, 글로벌세일즈마케팅 담당</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>순이익 감소 원인</td>
+<td>녹음 설명 없음. DART 금융비용 60.5억(전년 5.7억), 실효세율 27.2%</td>
+<td>영업 밖 요인<span class="src">(내 계산)</span></td>
+</tr>
+</tbody>
+</table>
+</section><section class="box mint"><h2>핵심 결론</h2>
+<ul>
+<li><strong>3분기는 «생산 병목 + 환율»로 기대보다 낮았지만 영업이익률 30%는 지켰다</strong> — 4분기 가이던스(870~970억)를 그대로 두고 연 3,000억·1,000억을 재확인</li>
+<li><strong>회사가 보는 2027년은 수요 걱정이 아닌 «속도» 문제</strong> — 수주잔고 1,600억, LTA 9건. 고객 장비·기판 병목이 풀리는 2027년 3분기 무렵이 분기점</li>
+<li><strong>포트폴리오는 더 «비메모리·AI»로</strong> — 메모리를 줄이고 데이터센터(와이드맥스·ASIC)·모바일 러버 전환·피지컬 AI로</li>
+<li><strong>신임 대표는 영업 공세형</strong> — SK하이닉스 글로벌 세일즈 출신으로 대만 경쟁사 고객 전환을 노림</li>
+<li><strong>이익은 매출만큼 못 따라올 수 있다</strong> — 회계 변경으로 환율이 영업이익에 직접 들어가고 회사도 영업이익 가이던스를 낮게 잡겠다고 예고</li>
+<li><strong>한 줄:</strong><mark> 수주와 수요는 충분하다는 회사의 말을 4분기 실적(가이던스 하단 870억 달성 여부)과 2월 발표될 2027년 가이던스가 확인해 줄 차례</mark></li>
+</ul>
+<p><em>본 노트는 콥데이 녹음과 공시·외부 자료를 바탕으로 한 개인 기록이며 투자 권유가 아님. 음성 인식 오류로 회사 발언 일부는 해석이 들어감.</em></p>
+</section><h2>부록 A. 용어 설명집</h2>
+<table>
+<thead>
+<tr>
+<th>약어·용어</th>
+<th>원어</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>테스트 소켓</td>
+<td>Test Socket</td>
+<td>완성된 칩을 검사 장비에 연결해 불량을 가리는 소모성 부품</td>
+</tr>
+<tr>
+<td>러버 소켓</td>
+<td>Elastomer(Silicone Rubber) Socket</td>
+<td>실리콘 고무 안에 도전 입자를 넣은 소켓. 신호 경로가 짧아 고속 칩에 유리</td>
+</tr>
+<tr>
+<td>포고 소켓</td>
+<td>Pogo-pin Socket</td>
+<td>스프링 핀으로 연결하는 소켓</td>
+</tr>
+<tr>
+<td>번인 테스트</td>
+<td>Burn-in Test</td>
+<td>고온·고전압으로 초기 불량을 걸러내는 신뢰성 검사</td>
+</tr>
+<tr>
+<td>SLT</td>
+<td>System Level Test</td>
+<td>실제 사용 환경과 비슷하게 칩을 돌려 보는 검사</td>
+</tr>
+<tr>
+<td>ASIC</td>
+<td>Application-Specific IC</td>
+<td>특정 용도 맞춤형 칩(구글 TPU 등)</td>
+</tr>
+<tr>
+<td>TPU</td>
+<td>Tensor Processing Unit</td>
+<td>구글의 AI 전용 칩</td>
+</tr>
+<tr>
+<td>EMIB</td>
+<td>Embedded Multi-die Interconnect Bridge</td>
+<td>인텔의 칩 연결(패키징) 기술</td>
+</tr>
+<tr>
+<td>CoWoS</td>
+<td>Chip on Wafer on Substrate</td>
+<td>TSMC의 AI 칩 패키징 기술</td>
+</tr>
+<tr>
+<td>CPO</td>
+<td>Co-Packaged Optics</td>
+<td>광 통신 부품을 칩과 함께 패키징</td>
+</tr>
+<tr>
+<td>HBM4E</td>
+<td>High Bandwidth Memory 4E</td>
+<td>차세대 고대역폭 메모리</td>
+</tr>
+<tr>
+<td>SOCAMM2</td>
+<td>Small Outline Compression Attached Memory Module 2</td>
+<td>AI 서버용 저전력 메모리 모듈</td>
+</tr>
+<tr>
+<td>다이 레벨 테스트</td>
+<td>Die-level Test(KGD)</td>
+<td>패키징 전 낱개 칩 단계에서 하는 검사</td>
+</tr>
+<tr>
+<td>FPGA</td>
+<td>Field Programmable Gate Array</td>
+<td>용도에 맞게 회로를 바꿀 수 있는 칩, 테스트 장비에 쓰임</td>
+</tr>
+<tr>
+<td>LTA</td>
+<td>Long-Term Agreement</td>
+<td>장기공급계약</td>
+</tr>
+<tr>
+<td>백로그</td>
+<td>Backlog</td>
+<td>수주잔고(받았지만 아직 매출로 잡지 않은 주문)</td>
+</tr>
+<tr>
+<td>OSAT</td>
+<td>Outsourced Semiconductor Assembly and Test</td>
+<td>반도체 후공정 외주 회사</td>
+</tr>
+<tr>
+<td>IFRS 18</td>
+<td>International Financial Reporting Standard 18</td>
+<td>2027년 시행 손익계산서 표시 기준. 영업 관련 외환차이를 영업손익에 포함</td>
+</tr>
+<tr>
+<td>OPM</td>
+<td>Operating Profit Margin</td>
+<td>영업이익률</td>
+</tr>
+<tr>
+<td>PER·PBR</td>
+<td>Price to Earnings·Book-value Ratio</td>
+<td>주가수익비율·주가순자산비율</td>
+</tr>
+</tbody>
+</table>
+<h2>부록 B. 출처</h2>
+<ul>
+<li>원문: 2026-12-09 ISC 콥데이 (오디오 41분, 탐방 컨콜 공유방(노돌))</li>
+<li>DART: 2026년 3분기보고서(20261116000017), 반기보고서·정정(20261207000429), 1분기보고서, 2025년 사업·분기보고서, 잠정실적·전망 공정공시(2026-10-27), 기업설명회 개최(2026-11-06), 주식등의대량보유상황보고서 GIC(2026-12-07)</li>
+<li>회사 자료(버틀러 요약): 2026-10-27 ISC 26Q3 실적발표(버틀러), 2026-10-29 ISC 기업설명회(버틀러), 2026-11-24 ISC 기업설명회(버틀러)</li>
+<li>보도: 지디넷코리아 2026-12-03(신임 대표), 한국경제 2026-10-27(3분기 실적), 2026-11-12(송도 Fab), 2026-12-06(1억불 수출의 탑)</li>
+<li>시세: 네이버 증권(2026-12-11 조회)</li>
+</ul><script type="module">import m from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";m.initialize({startOnLoad:true,theme:"base",themeVariables:{primaryColor:"#eaf2fd",primaryBorderColor:"#2f6fbf",lineColor:"#555",fontFamily:"-apple-system,Apple SD Gothic Neo,sans-serif"}});</script></body></html>
