@@ -1,0 +1,819 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>[솔루엠(전기전자)] 261201 탐방 · AI 데이터센터 BBU 컨버터 양산 2027년 7~8월로 밀림</title><style>
+:root{--ink:#222;--mut:#555;--line:#e3e6ea;--blue:#2f6fbf;--pink:#c2185b;--mint:#e9f7f2;--mintb:#3aa57a;
+--info:#eaf2fd;--infob:#3b7dd8;--warn:#fff4e5;--warnb:#e08a00;--mark:#fff3a3}
+*{box-sizing:border-box}
+body{font-family:-apple-system,"Pretendard","Apple SD Gothic Neo",sans-serif;background:#fff;color:var(--ink);
+max-width:860px;margin:0 auto;padding:36px 20px 80px;line-height:1.75;font-size:16px}
+h1{font-size:28px;line-height:1.35;margin:0 0 20px;letter-spacing:-.3px}
+h2{font-size:22px;color:var(--ink);margin:44px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:18px;color:var(--blue);margin:28px 0 10px}
+p{margin:8px 0}ul,ol{padding-left:22px;margin:8px 0}li{margin:5px 0}li>ul{margin:3px 0}
+strong{font-weight:700}
+li>strong:first-child,p>strong:first-child{color:var(--pink)}
+.src{color:var(--pink);font-weight:600;font-size:.92em}
+mark{background:var(--mark);padding:0 2px;border-radius:2px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#f4f6f8;font-weight:700}tr:nth-child(even) td{background:#fafbfc}
+blockquote{border-left:4px solid var(--infob);background:var(--info);margin:12px 0;padding:8px 14px;border-radius:0 6px 6px 0}
+code{background:#f2f3f5;padding:1px 5px;border-radius:4px;font-size:.9em}
+a{color:var(--blue)}
+.box{border-radius:10px;padding:6px 20px 12px;margin:22px 0;border:1px solid}
+.box>h2{border:0;margin:12px 0 6px;font-size:19px;padding:0}
+.box.mint{background:var(--mint);border-color:#bfe6d6}.box.mint>h2{color:var(--mintb)}
+.box.info{background:var(--info);border-color:#c9dcf7}.box.info>h2{color:var(--infob)}
+.box.warn{background:var(--warn);border-color:#f3d8a8}.box.warn>h2{color:var(--warnb)}
+.box table td{background:#fff}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:22px 0;background:#fbfcfd}
+.kpi .kt{font-weight:700;font-size:17px}.kpi .ks{color:var(--mut);font-size:13.5px;margin-bottom:12px}
+.kpi .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi .c{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .l{font-size:13px;color:var(--mut)}.kpi .v{font-size:26px;font-weight:800;color:var(--blue);line-height:1.3}
+.kpi .d{font-size:12.5px;color:var(--mut)}
+.chart{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:20px 0;background:#fff}
+.chart .ct{font-weight:700}.chart .cs{color:var(--mut);font-size:13px}
+.chart svg{width:100%;height:auto;display:block;margin-top:6px}
+pre.mermaid{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+</style></head><body><h1>솔루엠(248070) 탐방 정리 — 2026-12-01</h1>
+<section class="box mint"><h2>핵심 요약</h2>
+<ul>
+<li><strong>한 줄:</strong><mark> 시장이 기대하는 <mark>AI 데이터센터 배터리 백업(BBU)용 DC-DC 컨버터는 테스트가 2027년 1분기, 양산(SOP)이 2027년 7~8월로 밀렸다</mark>. 회사는 «우리 문제가 아니라 800VDC 인증 규격과 다른 부품 사양이 덜 정해져서»라고 설명</mark></li>
+<li><strong>3Q26 <span class="src">(DART)</span>:</strong> 매출 5,309.2억(+12.3%), 영업이익 174.9억(+18.5%), 영업이익률 3.3%. 순손실 115.9억 — 외환·환산 순손실 약 235억과 세무조사 법인세가 겹침<span class="src">(내 계산)</span></li>
+<li><strong>이익의 출처 <span class="src">(DART)</span>:</strong> 3분기 ICT(ESL) 부문 영업이익 173.1억(이익률 9.6%), 전자부품 부문 1.8억. 매출의 3분의 2인 전자부품(삼성전자 TV 파워·보드)은 사실상 이익이 없음<span class="src">(내 계산)</span></li>
+<li><strong>AI 데이터센터 <span class="src">(회사)</span>:</strong> 48V용 저전압 제품과 800VDC용 26kW 제품 2종. 판가 약 800달러, 최종 고객 물량의 15%, 매출총이익률 30% 조금 안 되는 수준을 «가정». 공급 경로는 솔루엠 → 대만 T사(배터리 팩·BBU 모듈) → 파워 업체 → 최종 고객</li>
+<li><strong>2027 데이터센터 매출 <span class="src">(회사)</span>:</strong> 미래에셋 리포트 약 2,000억보다 보수적으로 «70% 수준». 기존 클라우드 서버 파워(2025년 200억대 중반 → 2026년 300억 초중반)에 AI BBU 프로젝트와 미국 D사 클라우드 프로젝트가 «반반» 더해지는 구조</li>
+<li><strong>ESL <span class="src">(회사·DART)</span>:</strong> 매출 2024년 4,430억 → 2025년 5,319억<span class="src">(DART)</span> → 2026년 «6천억 중반»<span class="src">(회사)</span>. 3분기 말 수주잔고 1.24조(회사, 보통 3년에 걸쳐 매출화). 2023년 최대 실적은 한 고객 그룹이 그해 매출의 57%를 한꺼번에 들여온 «특이한 해»</li>
+<li><strong>가이던스 (DART·회사):</strong> 하반기 매출 9,809억 → 연간 1.95조(DART 공정공시). 3분기까지 54% 달성<span class="src">(내 계산)</span>. 2027년은 15~20% 성장 예상, 성장은 ESL·서버 파워·화장품(아이큐어·지디케이화장품)에서</li>
+<li><strong>주의: 재무 부담 (회사 자료·DART):</strong> 차입금 5,458억, 부채비율 170.6%(버틀러 요약 3Q26). 신용등급 BB+(나이스디앤비)·BB-(이크레더블). ESL은 해상 운송 10~12주라 매출이 늘수록 «배 위에 떠 있는 자산»(운전자본)이 늘어남</li>
+<li><strong>주가 (네이버 증권):</strong> 탐방 당일 종가 10,060원, 보통주 시가총액 약 4,810억<span class="src">(내 계산)</span>. 52주 최고 24,700원 대비 -59%. 최근 4분기 순손실로 PER 산출 불가, PBR 1.09배</li>
+</ul>
+<div class="kpi"><div class="kt">솔루엠 탐방 핵심 숫자</div><div class="ks">2026-12-01 탐방 · DART 3분기보고서, 회사 발언</div><div class="g"><div class="c"><div class="l">BBU 컨버터 양산</div><div class="v">2027년 7~8월</div><div class="d">테스트 2026년 10~11월 → 2027년 1분기로 (회사)</div></div><div class="c"><div class="l">3Q26 ICT 영업이익</div><div class="v">173.1억</div><div class="d">전사 영업이익 174.9억의 99% (DART, 내 계산)</div></div><div class="c"><div class="l">ESL 수주잔고</div><div class="v">1.24조</div><div class="d">3분기 말, 보통 3년에 걸쳐 매출화 (회사)</div></div><div class="c"><div class="l">2026 매출 가이던스</div><div class="v">1.95조</div><div class="d">상반기 실적 9,701억 + 하반기 전망 9,809억 (DART)</div></div></div></div>
+</section><section class="box mint"><h2>시장의 시각 vs 회사 설명</h2>
+<table>
+<thead>
+<tr>
+<th>시장이 보는 것</th>
+<th>회사 설명</th>
+<th>남는 확인 사항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AI 데이터센터 BBU가 2026년 말부터 매출로 들어온다</td>
+<td>테스트 2027년 1분기, SOP 2027년 7~8월로 조정. 최종 고객의 800VDC 양산 일정과 거의 같음</td>
+<td>2027년 1분기 호환성 테스트 통과 여부</td>
+</tr>
+<tr>
+<td>일정이 밀린 건 솔루엠 제품 문제</td>
+<td>아니다. ① 800VDC 인증 규격 미확립 ② 컴퓨트 트레이·PDU 등 다른 부품 사양이 덜 정해져 랙 단위 호환성 테스트를 못 함. 솔루엠은 샘플 납품 완료</td>
+<td>다른 부품 사양 확정 뒤 솔루엠 제품 수정 요구가 생기는지</td>
+</tr>
+<tr>
+<td>AI 데이터센터 매출이 크게 잡힌다(증권사 약 2,000억)</td>
+<td>회사 계획은 그 70% 수준. 아직 테스트 전이라 판가·물량·마진 모두 «가정»</td>
+<td>판가 800달러·점유 15%·매출총이익률 30% 미만 가정의 확정</td>
+</tr>
+<tr>
+<td>대만 업체가 고객을 쥐고 있어 하청에 그친다</td>
+<td>최종 고객이 직접 공급사를 고름(역제안 구조). 대만 T사는 조립 경로일 뿐</td>
+<td>최종 고객 직접 계약 여부(공시 없음)</td>
+</tr>
+<tr>
+<td>2023년 ESL 고점 이후 성장이 꺾였다</td>
+<td>2023년은 한 고객 그룹(리들·레베 계열)이 3년치를 1년에 몰아 넣은 «특이한 해». 그 외 고객은 계속 성장, 연 15% 성장</td>
+<td>2027년 ESL이 2023년 수준에 언제 닿는지(회사: «내년은 어렵다»)</td>
+</tr>
+<tr>
+<td>영업이익은 늘어도 순이익이 안 남는다</td>
+<td>녹음에서 직접 설명 없음</td>
+<td>3분기 외환 손실·세무조사 법인세의 반복 여부</td>
+</tr>
+<tr>
+<td>화장품 인수는 본업과 무관한 확장</td>
+<td>ESL 고객(유통)과 네트워크가 겹쳐 시너지. 지디케이화장품 인수 뒤 매출 +30%, 영업이익 +60%</td>
+<td>화장품 자회사의 손익 기여(3단계 자회사 구조)</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box info"><h2>자료 안내</h2>
+<ul>
+<li>원자료: 오디오 <code>솔루엠 탐방.m4a</code>(68분) → 2026-12-01 솔루엠 탐방. 탐방 컨콜 공유방(노돌)에 2026-12-01 게시(게시자 yujin)</li>
+<li>주최: 확인 못 함. 원문 머리말 <code>주최:</code> 비어 있음. 녹음은 회사 IR 담당자 1명과 투자자 여러 명의 대화형 탐방(«대전에서 봤어요», «킨텍스 산업전에서 보고 연락» 등으로 보아 증권사 행사가 아닌 개별 탐방으로 추정). DART 안내공시는 11/16(설명회)·11/26~27(IBK투자증권 후원 NDR)뿐이고 12/1 공시는 없음</li>
+<li>진행일: 원문 머리말 기준 게시일(2026-12-01). 자료 안에 진행일 표기 없음</li>
+<li>형식: 앞 3분 잡담(미국 정치·엔비디아) → 회사 소개(약 12분: 연혁·ESL·TV 보드·AI 데이터센터) → 자유 질의응답(약 35분) → 뒤 20분은 산업·시황 잡담(데이터센터 전력·냉각, 엔비디아 주가 등). 회사 답변자는 IR 담당자(이름 미확인)</li>
+<li>표시 규칙: <span class="src">(회사)</span> = 탐방 발언, <span class="src">(DART)</span> = 공시 확인, <span class="src">(내 계산)</span> = 공시 숫자로 계산, <span class="src">(내 판단)</span> = 해석. «투자자:»는 질문자 발언(회사 발언 아님)</li>
+<li>재무 숫자: DART 연결, 2026년 3분기보고서(2026-11-16 제출, 접수번호 20261116001130), 반기보고서(20260814000937)·1분기보고서와 2025년 각 보고서 누적값 차감. 부문 실적·ESL 제품 매출도 같은 보고서. 차입금·부채비율은 회사 3Q26 IR 자료(버틀러 요약)</li>
+<li>녹취 품질: 나쁨~중간. 07:03 ~ 09:07 회사 소개 중반(AI 데이터센터 구조·경쟁사 이름)이 크게 뭉개짐. 48:55 ~ 49:32 «사실» 반복은 기계 반복. 대화가 겹쳐 질문자·답변자 구분이 어려운 곳 많음</li>
+<li>음성 인식 정정: «RCT의 ESL·ESL 예식» = <strong>ESL(전자가격표시기)</strong> / «파워몰·파워모델» = <strong>파워모듈</strong> / «EVPM·EBPM·EVPL» = <strong>전기차 충전기 파워모듈(EVPM)</strong> / «3몬 보드» = <strong>3in1 보드</strong> / «VD» = <strong>삼성전자 VD(TV)사업부</strong> / «비비우·bb 5·BBU» = <strong>BBU(배터리 백업 유닛)</strong> / «DCG 컨버터·DVD-CDC 컴퓨터·dc dc 컴퓨터» = <strong>DC-DC 컨버터</strong> / «8회 vdc·800KW가 가는 이유» = <strong>800VDC</strong> / «DBU» = <strong>BBU<span class="src">(추정)</span></strong> / «SOP·파괴일정» = <strong>SOP(양산 개시)</strong> / «리그 타임·리템» = <strong>리드타임</strong> / «Q&amp;P» = <strong>판가·물량(추정, P×Q)</strong> / «집피» = <strong>GP(매출총이익률)</strong> / «미래세층권·미래세·유니스 증권» = <strong>미래에셋증권<span class="src">(추정)</span></strong> / «서브암·서버양·서버형» = <strong>서버용(파워)</strong> / «리들·레베» = <strong>리들(Lidl)·레베(REWE)</strong> / «비전 그룹·Vs 그룹» = <strong>VusionGroup(옛 SES-imagotag)</strong> / «한쇼» = <strong>한쇼(Hanshow)</strong> / «솔랜드·멀티랜드» = <strong>단독 공급(sole vendor)·복수 공급(multi vendor)</strong> / «USMC» = <strong>USMCA</strong> / «IQ·RQ» = <strong>아이큐어(DART 3분기 신규 취득)</strong> / «GDK·gd개발 상품·일기 화장품» = <strong>지디케이화장품</strong> / «오브과치·고고화치» = <strong>(제품명 불명확, 하이드로겔 마스크 관련)</strong> / «K-POP이 거의 꽉 차요» = <strong>CAPA(생산능력)가 거의 꽉 참<span class="src">(추정)</span></strong> / «베라루빈·파인만» = <strong>엔비디아 Vera Rubin·Feynman 세대</strong> / «액칭» = <strong>액침 냉각</strong> / «SST» = <strong>SST(반도체 변압기)</strong> / «아이차징» = <strong>포르투갈 충전 솔루션 업체(철자 불명확)</strong> / «기후부» = <strong>기후에너지환경부<span class="src">(추정)</span></strong></li>
+<li>추정 정정(확인 필요): 저전압 제품 출력 «23.5kW·3.5kW»(08:27, 11:58) — 시장 기존 제품이 5.5kW라는 말(55:43)과 «우리 출력은 4.5~7배»를 보면 48V용 5.5kW급일 가능성(불명확) / «2023년 최대 실적 8000 대법원 정도 ESL»(04:30) = 2023년 ESL 매출 약 8천억(불명확) / «1.24조 → 2.24조»(25:09·25:20) — 같은 수주잔고를 다시 말한 것으로 보고 1.24조를 씀 / IQ 9월 한 달 실적 «매출 30억»(41:00)과 «80억»(41:25) — 회사 3Q26 IR 자료(버틀러)는 매출 80억·영업이익 6억 / 지디케이화장품 상반기 «영업이 50% 정도»(42:54) — 상반기 매출 373억에 «영업이익률 10% 중반»이라 했으므로 영업이익 50억대로 추정 / 대만·싱가포르 경쟁사 3곳 이름(«could 이사일자 li iu», «파마 스톤», «cortex»)은 판독 불가 / «D사»(미국 글로벌 회사) — 실명 미언급</li>
+<li>외부 대조: DART 3분기보고서·공정공시(2026-08-14 하반기 전망), 회사 IR 자료(버틀러 요약 2026-11-17·11-26) / 네이버 증권(2026-12-11 조회: 종가·BPS·배당·52주 범위). 웹 검색은 검색 한도에 걸려 보도 대조는 못 함</li>
+</ul>
+<hr />
+</section><h2>1. 회사 개요</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>내용</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>출발</td>
+<td>2015년 삼성전기에서 분사. TV 세트용 부품(파워·보드)과 ESL 사업을 가지고 나옴</td>
+<td>회사·DART</td>
+</tr>
+<tr>
+<td>부문</td>
+<td>전자부품(파워모듈·3in1 보드·튜너, 서버·충전기 파워) / ICT(ESL·IoT)</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>최대 고객</td>
+<td>삼성전자와 종속기업: 2026년 1~3분기 매출 6,615억 = 전체의 44%<span class="src">(내 계산)</span></td>
+<td>DART</td>
+</tr>
+<tr>
+<td>ESL 지역</td>
+<td>유럽 약 70%, 미주 약 20%, 한국 포함 기타 약 10%. 국내 고객은 올리브영·롯데마트</td>
+<td>회사</td>
+</tr>
+<tr>
+<td>ESL 주요 고객</td>
+<td>독일 리들·레베와 그룹사, 2025년까지 ESL 매출의 약 40%</td>
+<td>회사</td>
+</tr>
+<tr>
+<td>생산</td>
+<td>베트남(ESL 주력)·멕시코(미주 대응, USMCA)·중국·인도·인도네시아(2025년 설립)</td>
+<td>DART·회사</td>
+</tr>
+<tr>
+<td>신용등급</td>
+<td>BB+(나이스디앤비 2026-04), BB-(이크레더블 2026-04)</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>화장품</td>
+<td>지디케이화장품(2025-06 인수), 아이큐어(2026년 3분기 취득, 9월부터 연결)</td>
+<td>DART·회사</td>
+</tr>
+</tbody>
+</table>
+<p><strong>매출·이익 구성 (3Q26 3개월, DART 부문 공시, 내 계산)</strong></p>
+<div class="chart"><div class="ct">3Q26 부문별 영업이익 (억원)</div><svg viewBox="0 0 760 88" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">ICT(ESL·IoT)</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">173억</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">전자부품(파워·보드)</text><rect x="170" y="48" width="4.6" height="22" rx="3" fill="#2f6fbf"/><text x="182.6" y="64" font-size="13" fill="#222">1.8억</text></svg></div>
+<table>
+<thead>
+<tr>
+<th>부문</th>
+<th style="text-align: right;">3Q26 매출</th>
+<th style="text-align: right;">YoY</th>
+<th style="text-align: right;">3Q26 영업이익</th>
+<th style="text-align: right;">영업이익률</th>
+<th style="text-align: right;">3Q25 영업이익</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>전자부품</td>
+<td style="text-align: right;">3,514.3억</td>
+<td style="text-align: right;">+13.9%</td>
+<td style="text-align: right;">1.8억</td>
+<td style="text-align: right;">0.1%</td>
+<td style="text-align: right;">49.8억</td>
+</tr>
+<tr>
+<td>ICT</td>
+<td style="text-align: right;">1,794.9억</td>
+<td style="text-align: right;">+9.4%</td>
+<td style="text-align: right;">173.1억</td>
+<td style="text-align: right;">9.6%</td>
+<td style="text-align: right;">95.9억</td>
+</tr>
+<tr>
+<td>합계</td>
+<td style="text-align: right;">5,309.2억</td>
+<td style="text-align: right;">+12.3%</td>
+<td style="text-align: right;">174.9억</td>
+<td style="text-align: right;">3.3%</td>
+<td style="text-align: right;">145.7억</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>부문 합계와 손익계산서 영업이익(3Q25 147.5억)은 조정 항목 때문에 약간 다름<span class="src">(DART)</span></li>
+</ul>
+<pre class="mermaid">flowchart LR
+  S1[원재료&lt;br/&gt;반도체·EPD·PCB] --&gt; C[솔루엠&lt;br/&gt;베트남·멕시코·중국·인도]
+  C --&gt; A[삼성전자 TV&lt;br/&gt;파워·3in1 보드&lt;br/&gt;매출 44%, 이익 거의 0]
+  C --&gt; B[유럽·미주 유통사&lt;br/&gt;ESL 태그·게이트웨이·서버&lt;br/&gt;이익의 대부분]
+  C --&gt; D[클라우드 서버 파워&lt;br/&gt;Y사·S사 등&lt;br/&gt;2026년 300억 초중반]
+  C --&gt; E[AI 데이터센터 BBU&lt;br/&gt;DC-DC 컨버터&lt;br/&gt;2027년 7~8월 양산 목표]
+  E --&gt; T[대만 T사&lt;br/&gt;배터리 팩·BBU 모듈 조립]
+  T --&gt; P[파워 업체&lt;br/&gt;랙 완제품]
+  P --&gt; F[최종 고객&lt;br/&gt;빅테크]
+</pre>
+<ul>
+<li>흐름의 뜻<span class="src">(내 판단)</span>: 솔루엠은 «매출은 삼성 TV, 이익은 ESL»인 회사다. 주가가 기대하는 AI 데이터센터는 아직 매출 0에 가까운 «옵션»이고, 그 옵션이 2027년 하반기로 밀렸다</li>
+</ul>
+<h2>2. 실적 흐름과 가이던스</h2>
+<div class="chart"><div class="ct">분기 매출과 영업이익률</div><div class="cs">DART 연결(분기값은 누적 차감, 내 계산). 4Q26 매출 가이던스는 4,500억(하반기 전망 9,809억 − 3Q26 실적, 내 계산), 영업이익 가이던스는 없음</div><svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><line x1="60" x2="700" y1="290.0" y2="290.0" stroke="#e3e6ea"/><text x="52" y="294.0" font-size="12" text-anchor="end" fill="#555">0</text><line x1="60" x2="700" y1="222.5" y2="222.5" stroke="#e3e6ea"/><text x="52" y="226.5" font-size="12" text-anchor="end" fill="#555">2,500</text><line x1="60" x2="700" y1="155.0" y2="155.0" stroke="#e3e6ea"/><text x="52" y="159.0" font-size="12" text-anchor="end" fill="#555">5,000</text><line x1="60" x2="700" y1="87.5" y2="87.5" stroke="#e3e6ea"/><text x="52" y="91.5" font-size="12" text-anchor="end" fill="#555">7,500</text><line x1="60" x2="700" y1="20.0" y2="20.0" stroke="#e3e6ea"/><text x="52" y="24.0" font-size="12" text-anchor="end" fill="#555">10,000</text><text x="708" y="294.0" font-size="12" fill="#c2185b">0%</text><text x="708" y="226.5" font-size="12" fill="#c2185b">2.5%</text><text x="708" y="159.0" font-size="12" fill="#c2185b">5%</text><text x="708" y="91.5" font-size="12" fill="#c2185b">7.5%</text><text x="708" y="24.0" font-size="12" fill="#c2185b">10%</text><rect x="80.1" y="182.7" width="51.2" height="107.3" rx="3" fill="#2f6fbf"/><text x="105.7" y="176.7" font-size="12" text-anchor="middle" fill="#222">3,974</text><text x="105.7" y="308" font-size="12.5" text-anchor="middle" fill="#222">1Q25</text><rect x="171.5" y="181.3" width="51.2" height="108.7" rx="3" fill="#2f6fbf"/><text x="197.1" y="175.3" font-size="12" text-anchor="middle" fill="#222">4,026</text><text x="197.1" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q25</text><rect x="263.0" y="162.4" width="51.2" height="127.6" rx="3" fill="#2f6fbf"/><text x="288.6" y="156.4" font-size="12" text-anchor="middle" fill="#222">4,726</text><text x="288.6" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q25</text><rect x="354.4" y="174.5" width="51.2" height="115.5" rx="3" fill="#2f6fbf"/><text x="380.0" y="168.5" font-size="12" text-anchor="middle" fill="#222">4,277</text><text x="380.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">4Q25</text><rect x="445.8" y="160.9" width="51.2" height="129.1" rx="3" fill="#2f6fbf"/><text x="471.4" y="154.9" font-size="12" text-anchor="middle" fill="#222">4,782</text><text x="471.4" y="308" font-size="12.5" text-anchor="middle" fill="#222">1Q26</text><rect x="537.3" y="157.2" width="51.2" height="132.8" rx="3" fill="#2f6fbf"/><text x="562.9" y="151.2" font-size="12" text-anchor="middle" fill="#222">4,919</text><text x="562.9" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q26</text><rect x="628.7" y="146.7" width="51.2" height="143.3" rx="3" fill="#2f6fbf"/><text x="654.3" y="140.7" font-size="12" text-anchor="middle" fill="#222">5,309</text><text x="654.3" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q26</text><polyline fill="none" stroke="#c2185b" stroke-width="2.5" points="105.7,211.7 197.1,209.0 288.6,206.3 380.0,238.7 471.4,168.5 562.9,171.2 654.3,200.9"/><circle cx="105.7" cy="211.7" r="4" fill="#c2185b"/><text x="105.7" y="202.7" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">2.9%</text><circle cx="197.1" cy="209.0" r="4" fill="#c2185b"/><text x="197.1" y="200.0" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">3%</text><circle cx="288.6" cy="206.3" r="4" fill="#c2185b"/><text x="288.6" y="197.3" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">3.1%</text><circle cx="380.0" cy="238.7" r="4" fill="#c2185b"/><text x="380.0" y="229.7" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">1.9%</text><circle cx="471.4" cy="168.5" r="4" fill="#c2185b"/><text x="471.4" y="159.5" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">4.5%</text><circle cx="562.9" cy="171.2" r="4" fill="#c2185b"/><text x="562.9" y="162.2" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">4.4%</text><circle cx="654.3" cy="200.9" r="4" fill="#c2185b"/><text x="654.3" y="191.9" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">3.3%</text><rect x="60" y="318" width="12" height="12" fill="#2f6fbf"/><text x="78" y="328" font-size="12.5">매출(억원)</text><line x1="250" x2="270" y1="324" y2="324" stroke="#c2185b" stroke-width="2.5"/><text x="276" y="328" font-size="12.5">영업이익률(%)</text></svg></div>
+<h3>2-1. 분기 실적 (연결, DART)</h3>
+<table>
+<thead>
+<tr>
+<th>분기</th>
+<th style="text-align: right;">매출</th>
+<th style="text-align: right;">QoQ</th>
+<th style="text-align: right;">YoY</th>
+<th style="text-align: right;">매출총이익률</th>
+<th style="text-align: right;">영업이익</th>
+<th style="text-align: right;">영업이익률</th>
+<th style="text-align: right;">영업외손익</th>
+<th style="text-align: right;">순이익</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1Q25</td>
+<td style="text-align: right;">3,973.9억</td>
+<td style="text-align: right;">+15.7%</td>
+<td style="text-align: right;">+3.3%</td>
+<td style="text-align: right;">16.8%</td>
+<td style="text-align: right;">114.7억</td>
+<td style="text-align: right;">2.9%</td>
+<td style="text-align: right;">-52.3억</td>
+<td style="text-align: right;">24.7억</td>
+</tr>
+<tr>
+<td>2Q25</td>
+<td style="text-align: right;">4,025.8억</td>
+<td style="text-align: right;">+1.3%</td>
+<td style="text-align: right;">+2.2%</td>
+<td style="text-align: right;">16.5%</td>
+<td style="text-align: right;">122.2억</td>
+<td style="text-align: right;">3.0%</td>
+<td style="text-align: right;">+31.6억</td>
+<td style="text-align: right;">101.6억</td>
+</tr>
+<tr>
+<td>3Q25</td>
+<td style="text-align: right;">4,726.0억</td>
+<td style="text-align: right;">+17.4%</td>
+<td style="text-align: right;">+0.1%</td>
+<td style="text-align: right;">15.7%</td>
+<td style="text-align: right;">147.5억</td>
+<td style="text-align: right;">3.1%</td>
+<td style="text-align: right;">-3.9억</td>
+<td style="text-align: right;">64.4억</td>
+</tr>
+<tr>
+<td>4Q25</td>
+<td style="text-align: right;">4,276.7억</td>
+<td style="text-align: right;">-9.5%</td>
+<td style="text-align: right;">+24.5%</td>
+<td style="text-align: right;">16.3%</td>
+<td style="text-align: right;">80.6억</td>
+<td style="text-align: right;">1.9%</td>
+<td style="text-align: right;">-123.4억</td>
+<td style="text-align: right;">-48.9억</td>
+</tr>
+<tr>
+<td>1Q26</td>
+<td style="text-align: right;">4,782.2억</td>
+<td style="text-align: right;">+11.8%</td>
+<td style="text-align: right;">+20.3%</td>
+<td style="text-align: right;">17.5%</td>
+<td style="text-align: right;">216.6억</td>
+<td style="text-align: right;">4.5%</td>
+<td style="text-align: right;">+21.1억</td>
+<td style="text-align: right;">47.4억</td>
+</tr>
+<tr>
+<td>2Q26</td>
+<td style="text-align: right;">4,918.5억</td>
+<td style="text-align: right;">+2.8%</td>
+<td style="text-align: right;">+22.2%</td>
+<td style="text-align: right;">18.2%</td>
+<td style="text-align: right;">218.3억</td>
+<td style="text-align: right;">4.4%</td>
+<td style="text-align: right;">-74.0억</td>
+<td style="text-align: right;">53.9억</td>
+</tr>
+<tr>
+<td>3Q26</td>
+<td style="text-align: right;">5,309.2억</td>
+<td style="text-align: right;">+7.9%</td>
+<td style="text-align: right;">+12.3%</td>
+<td style="text-align: right;">15.0%</td>
+<td style="text-align: right;">174.9억</td>
+<td style="text-align: right;">3.3%</td>
+<td style="text-align: right;">-300.1억</td>
+<td style="text-align: right;">-115.9억</td>
+</tr>
+<tr>
+<td>4Q26E <span class="src">(회사)</span></td>
+<td style="text-align: right;">약 4,500억</td>
+<td style="text-align: right;">-15.2%</td>
+<td style="text-align: right;">+5.2%</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>연간: 2025년 매출 17,002.5억, 영업이익 465.0억(2.7%), 순이익 141.9억<span class="src">(DART)</span>. 2026년 1~3분기 누적 매출 15,009.9억, 영업이익 609.7억(4.1%), 순이익 -14.5억<span class="src">(DART)</span></li>
+<li>가이던스: 상반기 전망 9,040억 → 실적 9,701억(+7.3% 초과), 하반기 전망 9,809억(DART 공정공시 2026-08-14). 연간 1조 9,510억 = 회사가 말한 «1.95조»</li>
+<li>2027년<span class="src">(회사)</span>: «올해보다 15~20% 성장». 1.95조 기준이면 2.24~2.34조<span class="src">(내 계산)</span>. 성장 축은 ESL(영업이익률이 높음)·서버 파워·화장품</li>
+</ul>
+<h3>2-2. 3분기 순손실의 이유 (DART, 내 계산)</h3>
+<div class="chart"><div class="ct">3Q26 영업외손익 구성 (억원)</div><svg viewBox="0 0 760 124" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">외환·환산 순손실</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#c2185b"/><text x="618.0" y="28" font-size="13" fill="#222">-235억</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">이자비용</text><rect x="170" y="48" width="116.2" height="22" rx="3" fill="#c2185b"/><text x="294.2" y="64" font-size="13" fill="#222">-62.1억</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">그 밖의 금융·기타</text><rect x="170" y="84" width="5.2" height="22" rx="3" fill="#c2185b"/><text x="183.2" y="100" font-size="13" fill="#222">-2.8억</text></svg></div>
+<ul>
+<li>3분기(3개월) 기타비용 400.6억 중 외환차손 192.0억 + 외화환산손실 197.4억. 기타수익의 외환차익 165.8억, 외화환산이익 -11.6억을 빼면 순손실 약 235억</li>
+<li>법인세: 1~3분기 평균 유효세율 105.65%, 세무조사 결과로 낸 법인세를 빼면 54.62%<span class="src">(DART)</span>. 3분기 누적 세전이익 256.6억인데 순이익은 -14.5억</li>
+<li>3분기 매출총이익률이 18.2% → 15.0%로 내려간 원인은 녹음에서 설명되지 않음(전자부품 영업이익 1.8억과 같은 방향)</li>
+<li>녹음에서 순손실·환율에 대한 질문·답변은 없음</li>
+</ul>
+<h2>3. AI 데이터센터 — BBU용 DC-DC 컨버터</h2>
+<h3>3-1. 무엇을 만드나 <span class="src">(회사)</span></h3>
+<ul>
+<li>AI 데이터센터 랙은 보통 ① 메인 전원(PSU, 교류 → 직류) ② 컴퓨트 트레이(연산) ③ 보조 전원(BBU, 배터리 백업)으로 구성. BBU의 핵심 부품이 배터리 팩과 DC-DC 컨버터이고, 솔루엠은 DC-DC 컨버터를 개발</li>
+<li>제품 2종: 48V 랙용 저전압 제품(출력 음성 불명확), 800VDC 랙용 26kW 제품</li>
+<li>진입 경쟁 업체는 솔루엠 포함 5곳(대만·싱가포르 3곳 등, 이름 판독 불가)</li>
+<li>왜 800VDC인가(회사·투자자): 랙 전력이 올라가며 전압을 낮출 때 손실·발열이 커져 고전압 직류로 간다. 더 먼 미래는 SST(반도체 변압기)</li>
+<li>랙당 컨버터 약 20대 → 26kW × 20 = 약 0.5MW급(회사 «단순 계산»). 지금 AI 랙은 보통 120kW급</li>
+</ul>
+<h3>3-2. 일정 조정 <span class="src">(회사)</span></h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>이전</th>
+<th>지금</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>랙 테스트</td>
+<td>2026년 10~11월</td>
+<td>2027년 1분기</td>
+</tr>
+<tr>
+<td>양산(SOP)</td>
+<td>(2027년 1분기로 들림, 투자자 발언)</td>
+<td>2027년 7~8월</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>이유 ① 800VDC 인증 규격이 아직 확립 중 → 인증이 없으면 판매 불가</li>
+<li>이유 ② 테스트는 완제품 랙에서 하는 «호환성 테스트». PSU·BBU 사양은 거의 정해졌고 솔루엠은 샘플 납품까지 했지만, 컴퓨트 트레이·PDU(전력 분배 장치) 사양이 아직 조정 중</li>
+<li>«서류 정리만 남았나»는 질문에 «아니다, 진짜 호환성 테스트를 봐야 한다». 다른 부품이 바뀌면 솔루엠 제품도 바뀌어야 하느냐에는 «그 부분까지는 말하기 어렵다», 다만 샘플이 들어간 상태에서 바꾸면 시간이 걸려 고객도 원치 않을 것</li>
+<li>프로젝트 일정은 최종 고객의 800VDC 양산 일정과 «거의 비슷»</li>
+<li>최근 시장 조정 뒤에도 «일정이 더 흔들린다는 얘기는 못 들었다». 인력이 빠듯해 이 프로젝트 2개에만 집중, 담당자는 대만 출장이 잦음</li>
+</ul>
+<h3>3-3. 판가·물량·마진 가정 (회사, 확정 아님)</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>회사 가정</th>
+<th>비고</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>판가</td>
+<td>약 800달러</td>
+<td>어느 제품 기준인지 음성 불명확</td>
+</tr>
+<tr>
+<td>물량</td>
+<td>최종 고객 제시 물량의 15%</td>
+<td>5곳이 똑같이 나누면 20%, 보수적으로 15%</td>
+</tr>
+<tr>
+<td>매출총이익률</td>
+<td>30% «조금 안 되는» 수준</td>
+<td>판관비가 판가·물량 확정 뒤 산출되므로 영업이익률은 아직 모름</td>
+</tr>
+<tr>
+<td>2027년 반영</td>
+<td>양산이 7~8월이라 «풀 이어가 아니라 반이 안 됨»</td>
+<td>초기 양산품 신뢰성 테스트도 필요</td>
+</tr>
+<tr>
+<td>시장 단가 비교</td>
+<td>지금 AI 데이터센터 5.5kW급 DC-DC 컨버터 300~400달러</td>
+<td>출력이 4.5~7배면 단가도 오르지만 «완전 비례는 아님»</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>최종 고객이 원하는 물량은 «연간» 단위로 제시돼 있음</li>
+<li>최종 고객이 공급사를 직접 골라 «역제안»이 왔다<span class="src">(회사)</span>. 대만 T사가 영업해 끼워 넣은 구조가 아님. 회사 해석: 빅테크는 문제가 생기면 되돌릴 수 없어 «퀄리티 파트»를 끝까지 직접 관리하려 함</li>
+<li>판가 협상(«쇼티지면 단가를 더 쳐주나»): 확정돼야 윤곽이 보임</li>
+</ul>
+<h3>3-4. 2027년 데이터센터 매출 틀 (참고, 회사 수치 아님 — 내 계산)</h3>
+<div class="chart"><div class="ct">2027년 데이터센터 매출 틀 (회사 발언으로 내 계산, 억원)</div><svg viewBox="0 0 760 196" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">증권사 추정(미래에셋, 회사 인용)</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">2,000억</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">회사 계획(그 70%)</text><rect x="170" y="48" width="308.0" height="22" rx="3" fill="#2f6fbf"/><text x="486.0" y="64" font-size="13" fill="#222">1,400억</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">└ 기존 클라우드 서버 파워</text><rect x="170" y="84" width="77.0" height="22" rx="3" fill="#2f6fbf"/><text x="255.0" y="100" font-size="13" fill="#222">350억</text><text x="160" y="136" font-size="13.5" text-anchor="end" fill="#222">└ AI BBU 프로젝트</text><rect x="170" y="120" width="115.5" height="22" rx="3" fill="#2f6fbf"/><text x="293.5" y="136" font-size="13" fill="#222">525억</text><text x="160" y="172" font-size="13.5" text-anchor="end" fill="#222">└ 미국 D사 클라우드 프로젝트</text><rect x="170" y="156" width="115.5" height="22" rx="3" fill="#2f6fbf"/><text x="293.5" y="172" font-size="13" fill="#222">525억</text></svg></div>
+<ul>
+<li>회사 발언: ① 증권사 리포트 약 2,000억의 «70% 수준» ② 기존 서버용 매출은 «조금 성장» ③ 나머지를 두 프로젝트가 «거의 반반»</li>
+<li>계산: 2,000억 × 70% = 1,400억. 기존 서버 파워를 약 350억(2026년 300억 초중반에서 소폭 성장 가정)으로 두면 나머지 약 1,050억을 두 프로젝트가 약 525억씩<span class="src">(내 계산)</span>. AI BBU 525억을 판가 800달러·환율 1,450원으로 나누면 약 4.5만 대(내 계산, 참고)</li>
+<li>이 틀은 «테스트 통과 + 7~8월 양산 + 15% 물량»이 모두 맞을 때의 값이다</li>
+<li>서버 파워 기존 고객: Y사·S사 등<span class="src">(회사)</span>. 미국 글로벌 D사 프로젝트는 AI가 아닌 클라우드 데이터센터용</li>
+<li>서버 파워 수익성: 매출총이익률은 ESL과 «거의 비슷», 판관비가 적어(고객이 이미 정해진 상태) 영업이익률은 ESL보다 좋을 것으로 «현재 계획상» 예상</li>
+</ul>
+<h2>4. ESL — 전자가격표시기</h2>
+<div class="chart"><div class="ct">ESL 연간 매출 (억원)</div><div class="cs">DART 매출현황 ESL 제품 매출. 2026E는 회사 «6천억 중반»을 6,500억으로 둔 값(내 가정). 4Q26에 약 1,620억이 필요(내 계산)</div><svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><line x1="60" x2="740" y1="290.0" y2="290.0" stroke="#e3e6ea"/><text x="52" y="294.0" font-size="12" text-anchor="end" fill="#555">0</text><line x1="60" x2="740" y1="222.5" y2="222.5" stroke="#e3e6ea"/><text x="52" y="226.5" font-size="12" text-anchor="end" fill="#555">2,500</text><line x1="60" x2="740" y1="155.0" y2="155.0" stroke="#e3e6ea"/><text x="52" y="159.0" font-size="12" text-anchor="end" fill="#555">5,000</text><line x1="60" x2="740" y1="87.5" y2="87.5" stroke="#e3e6ea"/><text x="52" y="91.5" font-size="12" text-anchor="end" fill="#555">7,500</text><line x1="60" x2="740" y1="20.0" y2="20.0" stroke="#e3e6ea"/><text x="52" y="24.0" font-size="12" text-anchor="end" fill="#555">10,000</text><rect x="97.4" y="170.4" width="95.2" height="119.6" rx="3" fill="#2f6fbf"/><text x="145.0" y="164.4" font-size="12" text-anchor="middle" fill="#222">4,430</text><text x="145.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">2024</text><rect x="267.4" y="146.4" width="95.2" height="143.6" rx="3" fill="#2f6fbf"/><text x="315.0" y="140.4" font-size="12" text-anchor="middle" fill="#222">5,319</text><text x="315.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">2025</text><rect x="437.4" y="158.3" width="95.2" height="131.7" rx="3" fill="#2f6fbf"/><text x="485.0" y="152.3" font-size="12" text-anchor="middle" fill="#222">4,877</text><text x="485.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">2026 3Q누적</text><rect x="607.4" y="114.5" width="95.2" height="175.5" rx="3" fill="#a9c6ec"/><text x="655.0" y="108.5" font-size="12" text-anchor="middle" fill="#222">6,500</text><text x="655.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">2026E</text><rect x="60" y="318" width="12" height="12" fill="#2f6fbf"/><text x="78" y="328" font-size="12.5">ESL 매출(억원)</text></svg></div>
+<h3>4-1. 성장 경로 <span class="src">(회사·DART)</span></h3>
+<ul>
+<li>매출 구성: ESL 태그 + 게이트웨이(통신기) + 관리 서버</li>
+<li>2023년 최대 실적(약 8천억, 음성 불명확)은 한 고객 그룹이 그해 ESL 매출의 57%를 차지할 만큼, 보통 3년에 나눠 들이는 물량을 1~3분기에 몰아 넣은 결과. 2020·2021년 60~70%, 2022·2023년 100%대 성장에 «바로 1조 간다»는 기대가 붙었다가 꺾인 것</li>
+<li>주요 고객 외 고객은 계속 성장. 2024년 4,300~4,400억 → 2025년 5,300억 → 2026년 6천억 중반, 연 15% 성장<span class="src">(회사)</span>. DART: 4,430억 → 5,319억(+20.1%) → 1~3분기 4,877억</li>
+<li>2023년 수준 회복 시점: «내년은 어렵고 그 다음»</li>
+<li>수주잔고: 3분기 말 1.24조, 평균 3년에 걸쳐 매출화<span class="src">(회사)</span>. DART 사업보고서는 «장기공급계약 수주거래 없음»으로 적어 공시 기준 수주잔고와는 다름</li>
+<li>3분기 ESL 매출 1,508억(DART, 내 계산). 북미 ESL +61%(회사 IR 자료, 버틀러)</li>
+</ul>
+<h3>4-2. 경쟁과 고객 <span class="src">(회사)</span></h3>
+<ul>
+<li>세계 1위는 VusionGroup. 한쇼는 사고 이후 «꼬꾸라진 것으로 안다»(투자자 발언)</li>
+<li>고객 물량을 업체끼리 나눠 갖는 구조인지: 단독 공급(sole)이면 다 가져오고, 복수 공급(multi)이면 나눔. 한쇼 고객은 주로 단독이라 나눌 생각이 적은 편</li>
+<li>신규 고객 vs 기존 교체: 둘 다 필요. 대형 리테일이 결국 필요하고, ESL 교체 주기 평균 약 5년, 경쟁사에서 넘어오는 «윈백»도 섞임</li>
+<li>중국 저가 업체 위협: ESL을 도입할 만한 대형 유통사는 가격만 보지 않음(오류가 나면 피해가 더 큼)</li>
+<li>소프트웨어 매출: 플랫폼 소프트웨어까지 붙여 파는 ESL도 있지만 비중이 매우 작음. 대형 리테일은 자체 서버를 쓰고 보안·품질을 중시해 소프트웨어 매출을 늘리기 쉽지 않음</li>
+<li>국내 레퍼런스: 무신사 성수 매장, 이마트24(인도네시아 매장까지 같이 진출)</li>
+<li>월마트 매출: 없음(진행 중인 프로젝트에서 나오는 소규모 정도)</li>
+</ul>
+<h3>4-3. 관세·운송 <span class="src">(회사)</span></h3>
+<ul>
+<li>ESL 주력 생산은 베트남. 멕시코 라인 증설로 미주 물량을 대응하면 USMCA 적용</li>
+<li>인도네시아 생산법인은 2025년 설립, LG전자 쪽 매출 대응용 증설(음성 일부 불명확)</li>
+<li>베트남 → 유럽·미주 해상 운송 10~12주. 매출이 늘수록 «배 위에 떠 있는 자산»(재고·운전자본)이 늘어 방안을 찾는 중</li>
+</ul>
+<h2>5. 기타 사업 <span class="src">(회사)</span></h2>
+<h3>5-1. 화장품</h3>
+<table>
+<thead>
+<tr>
+<th>회사</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>지디케이화장품</td>
+<td>2025-06 인수. 인수 뒤 매출 약 +30%, 영업이익 약 +60%(전년 동기, 상반기 기준). 2026년 상반기 매출 373억, 영업이익률 10% 중반</td>
+</tr>
+<tr>
+<td>아이큐어</td>
+<td>9월부터 연결. 9월 한 달 매출 80억·영업이익 6억(회사 IR 자료, 녹음은 «30억»으로도 들림). 작년엔 하이드로겔 마스크 수율 문제로 적자, 수율 개선 뒤 흑자 확대</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>인수 이유: ESL 고객이 유통·리테일이라 네트워크가 겹침. 지디케이화장품 생산능력이 «꽉 차» 내년엔 넘치는데, 공장 신설(그린필드)은 오래 걸려 최대주주 변경이 필요하던 아이큐어를 인수</li>
+<li>고객이 겹치지 않음: 지디케이는 기초 화장품 ODM(브랜드 고객), 아이큐어는 하이드로겔 마스크까지 → 라인업 확장</li>
+<li>화장품을 ESL 유통망으로 파는 «실리콘투식» 확장 계획은 «확인해 봐야 한다», 지금은 인수 후 통합(PMI)이 우선. 화장품 회사는 «자회사의 자회사의 자회사» 구조</li>
+</ul>
+<h3>5-2. 전기차 충전기 파워모듈(EVPM)</h3>
+<ul>
+<li>2025년 매출 10억 미만. 30kW·50kW 파워모듈은 유럽·미국 인증 완료</li>
+<li>국내가 어려웠던 이유: 환경부가 «국산» 조건을 걸었지만 최종 조립사가 국산이면 인정돼 실질적 국산 부품 우대가 아님</li>
+<li>2026년: 포르투갈 충전 솔루션 업체에 50kW급 공급 확정(2분기 실적 자료). 2027년: 국내 4개 권역 충전기 공급 사업자 중 3개 권역에 제품 공급 확정</li>
+<li>회사 표현: 전사 매출(하반기 가이던스 1.95조) 대비 «폰트 사이즈 작은 알파»</li>
+</ul>
+<h3>5-3. 전장(현대모비스향)</h3>
+<ul>
+<li>현대차 차종 약 1종(음성 불명확)에 들어감. 차급은 공개 어려움</li>
+</ul>
+<h2>6. 주요 질의응답</h2>
+<table>
+<thead>
+<tr>
+<th>질문</th>
+<th>회사 답</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>데이터센터 물량이 갑자기 줄어드는 신호가 있나</td>
+<td>데이터센터 전체 물량은 알 수 없음. 우리 프로젝트에 대해선 그런 얘기를 못 들음</td>
+</tr>
+<tr>
+<td>BBU 일정이 왜 밀렸나</td>
+<td>800VDC 인증 규격 미확립 + 다른 부품 사양 미확정으로 랙 호환성 테스트 지연. 우리 샘플은 납품 완료</td>
+</tr>
+<tr>
+<td>일정 지연이 가이던스에 영향 주나</td>
+<td>이미 다 반영돼 있음</td>
+</tr>
+<tr>
+<td>AI 데이터센터 매출 규모</td>
+<td>증권사 추정(약 2,000억)의 70% 수준, 기존 서버 + 두 프로젝트 반반</td>
+</tr>
+<tr>
+<td>마진</td>
+<td>판가 약 800달러, 물량 15% 가정 시 매출총이익률 30% 조금 미만. 영업이익률은 아직 산출 불가</td>
+</tr>
+<tr>
+<td>내년 하반기 본격 양산 뒤 연평균 성장률</td>
+<td>최종 고객이 제시한 연간 물량을 볼 뿐 자체 판단 아님. 내후년은 가정이 많아 말하기 어려움</td>
+</tr>
+<tr>
+<td>대만 업체가 영업해야 물량이 나오는 구조인가</td>
+<td>아니다. 최종 고객이 직접 골라 제안이 옴</td>
+</tr>
+<tr>
+<td>양산 리드타임</td>
+<td>샘플은 베트남 EVPM 라인을 개조해 대응. 설비 투자와 전용 라인이 정해져야 말할 수 있음</td>
+</tr>
+<tr>
+<td>2023년 같은 ESL 실적은 언제 다시</td>
+<td>2023년은 한 고객의 특수. 연 15% 성장이면 내년은 어렵고 그 다음</td>
+</tr>
+<tr>
+<td>VusionGroup과 물량을 나누는 구조인가</td>
+<td>단독·복수 공급에 따라 다름. 무조건 나누는 구조 아님</td>
+</tr>
+<tr>
+<td>소프트웨어까지 팔면 더 낫지 않나</td>
+<td>맞지만 대형 리테일은 자체 서버를 써 늘리기 어려움</td>
+</tr>
+<tr>
+<td>신규 고객 vs 기존 고객 확대</td>
+<td>둘 다. 대형 리테일이 필요하고, 교체 주기 약 5년·윈백도 있음</td>
+</tr>
+<tr>
+<td>내년 영업이익</td>
+<td>매출 15~20% 성장, ESL·서버 파워·화장품(아이큐어 연간 반영)에서 이익 성장</td>
+</tr>
+<tr>
+<td>왜 화장품 회사를 사나</td>
+<td>유통 고객 네트워크 시너지, 지디케이 실적 호조, 생산능력 부족을 아이큐어로 해결</td>
+</tr>
+<tr>
+<td>월마트 매출</td>
+<td>아직 없음</td>
+</tr>
+<tr>
+<td>전자부품 고객</td>
+<td>TV 세트는 삼성전자. 서버 파워는 Y사·S사 등</td>
+</tr>
+</tbody>
+</table>
+<h2>7. 밸류에이션</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th style="text-align: right;">값</th>
+<th>기준</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>종가</td>
+<td style="text-align: right;">10,060원</td>
+<td>2026-12-01(탐방 게시일), 네이버 증권</td>
+</tr>
+<tr>
+<td>시가총액</td>
+<td style="text-align: right;">약 4,810억</td>
+<td>보통주 47,816,236주 × 종가<span class="src">(내 계산)</span>. 상환전환우선주 700만 주 별도</td>
+</tr>
+<tr>
+<td>52주 고점 대비</td>
+<td style="text-align: right;">-59.3%</td>
+<td>52주 최고 24,700원</td>
+</tr>
+<tr>
+<td>PER(최근 4분기)</td>
+<td style="text-align: right;">산출 불가</td>
+<td>최근 4분기 연결 순이익 -63.5억(DART, 내 계산), 네이버 EPS -222원</td>
+</tr>
+<tr>
+<td>PBR</td>
+<td style="text-align: right;">1.09배</td>
+<td>BPS 9,227원(네이버 증권)</td>
+</tr>
+<tr>
+<td>배당수익률</td>
+<td style="text-align: right;">0.75%</td>
+<td>2025년 보통주 주당 75원 기준<span class="src">(내 계산)</span></td>
+</tr>
+<tr>
+<td>2026년 매출 가이던스 기준 PSR</td>
+<td style="text-align: right;">약 0.25배</td>
+<td>4,810억 ÷ 1조 9,510억<span class="src">(내 계산)</span></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>컨센서스(추정 PER)는 네이버 증권에 없음(N/A, 2026-12-11 조회)</li>
+<li>회사가 주가에 대해 한 말: 직접 언급 없음. 투자자 쪽에서 «시장이 28~29년 이후를 의심해 두들겨 팬다»는 말이 나왔고 회사는 «현업에서 들으면 충분한데»라는 취지로 동조(발언자 구분 불명확)</li>
+<li>지분 동향<span class="src">(DART)</span>: 2026년 7~11월 최대주주 측 전성호 대량보유 변동 보고 다수, 얼라인파트너스자산운용 대량보유 보고(2026-10-26·11-03) — 탐방에서는 언급 없음</li>
+</ul>
+<h2>8. 리스크</h2>
+<ol>
+<li><strong>AI 데이터센터 일정·조건:</strong> 양산이 이미 한 번 밀렸고, 판가·물량·마진이 모두 가정. 테스트(2027년 1분기)에서 사양 변경이 나오면 추가 지연. 경쟁 5곳 중 점유 15%도 보장 아님</li>
+<li><strong>환율·세금으로 순이익 변동:</strong> 3분기 외환·환산 순손실 약 235억, 세무조사 법인세. 영업이익이 늘어도 순이익이 남지 않는 구조가 반복될 수 있음</li>
+<li><strong>재무 부담:</strong> 차입금 5,458억·순차입금비율 77.8%(3Q26 회사 자료), 신용등급 BB대. 이자비용이 분기 60억대. ESL 성장은 해상 운송 재고로 운전자본을 더 먹음</li>
+<li><strong>전자부품 무이익:</strong> 매출 3분의 2(삼성 TV 중심)의 영업이익률이 0%대. 삼성 VD 부진·3in1 보드 채택 감소가 계속 부담</li>
+<li><strong>고객 집중:</strong> ESL은 리들·레베 그룹 약 40%, 전자부품은 삼성전자. 한 고객의 도입 시점이 연간 실적을 크게 흔든 전례(2023년)</li>
+</ol>
+<section class="box warn"><h2>검증실</h2>
+<h3>이 해석이 틀릴 수 있는 곳</h3>
+<ul>
+<li><strong>«일정 지연은 솔루엠 탓이 아니다»는 회사 설명뿐이다</strong> — 최종 고객·대만 T사·경쟁 4곳의 일정을 대조할 공시나 보도가 없다(이번에 웹 검색으로 대조하지 못함). 랙 단위 호환성 테스트에서 탈락하거나 점유가 15%보다 낮으면 2027년 데이터센터 매출 틀(약 1,400억)은 크게 줄어든다</li>
+<li><strong>«ESL이 이익의 거의 전부»는 3분기만의 극단일 수 있다</strong> — 1~3분기 누적으로 보면 전자부품 영업이익 24.8억, ICT 584.9억<span class="src">(DART)</span>으로 방향은 같지만, 전자부품 이익은 분기마다 크게 흔들린다(3Q25 49.8억 → 3Q26 1.8억). 서버 파워·AI 파워가 전자부품 부문에 들어가므로, 이 부문의 이익률 개선이 AI 사업의 실제 성과를 보여 줄 첫 숫자다</li>
+<li><strong>ESL 수주잔고 1.24조는 공시로 확인되지 않는다</strong> — DART 3분기보고서는 «장기공급계약 수주거래 없음»으로 적었다. 회사 수주잔고는 고객 발주 계획까지 포함한 내부 집계로 보이며<span class="src">(내 판단)</span>, 2023년처럼 고객 일정에 따라 매출 인식 시점이 크게 달라질 수 있다</li>
+</ul>
+<h3>숫자 대조</h3>
+<table>
+<thead>
+<tr>
+<th>회사 발언</th>
+<th>대조</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>하반기 매출 가이던스, 연간 1.95조</td>
+<td>DART 공정공시: 상반기 실적 9,701억 + 하반기 전망 9,809억 = 1조 9,510억</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>3분기까지 하반기 가이던스 54% 달성(회사 IR 자료)</td>
+<td>3Q26 5,309.2억 ÷ 9,809억 = 54.1%<span class="src">(내 계산)</span></td>
+<td>일치</td>
+</tr>
+<tr>
+<td>작년 매출 1.7조</td>
+<td>DART 2025년 17,002.5억</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>ESL 2024년 4,300~4,400억</td>
+<td>DART 2024년 ESL 제품 매출 4,430.5억</td>
+<td>대체로 일치</td>
+</tr>
+<tr>
+<td>ESL 2025년 5,300억</td>
+<td>DART 5,319.1억</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>ESL 2026년 6천억 중반</td>
+<td>DART 1~3분기 4,877.3억 → 4분기 약 1,620억 필요(내 계산, 3분기 1,508억)</td>
+<td>4분기 계절성에 달림</td>
+</tr>
+<tr>
+<td>ESL 연 15% 성장</td>
+<td>DART 2024 → 2025 +20.1%, 2025 → 2026E(6,500억 가정) +22%<span class="src">(내 계산)</span></td>
+<td>회사 표현이 보수적</td>
+</tr>
+<tr>
+<td>ESL 지역 유럽 70%·미주 20%</td>
+<td>DART 지역 공시는 고객 소재지 기준(독일 1,256억, 미국 824억, 기타 5,799억)으로 ESL만 따로 없음</td>
+<td>대조 불가</td>
+</tr>
+<tr>
+<td>아이큐어 9월 매출 80억·영업이익 6억</td>
+<td>녹음은 «30억»과 «80억»이 섞여 들림. 회사 IR 자료(버틀러) 80억·6억</td>
+<td>IR 자료 기준 채택</td>
+</tr>
+<tr>
+<td>ICT 3분기 매출 1,795억(+9%), 전자부품 3,514억(+14%) (회사 IR 자료)</td>
+<td>DART 부문 공시 차감 1,794.9억(+9.4%), 3,514.3억(+13.9%)</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>3분기 순손실 116억</td>
+<td>DART -115.9억. 외환·환산 순손실 약 235억, 유효세율 105.65%(세무조사 제외 54.62%)</td>
+<td>일치, 원인은 영업 밖</td>
+</tr>
+<tr>
+<td>EVPM 작년 매출 10억 미만</td>
+<td>DART 품목 공시에 별도 항목 없음</td>
+<td>대조 불가</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box mint"><h2>핵심 결론</h2>
+<ul>
+<li><strong>AI 데이터센터는 «2027년 하반기 옵션»으로 한 칸 밀렸다</strong> — 테스트 2027년 1분기, 양산 7~8월. 회사는 규격·다른 부품 탓이라 하지만 확인할 길은 2027년 1분기 테스트 결과뿐</li>
+<li><strong>회사가 스스로 낮춘 기대치</strong> — 2027년 데이터센터 매출은 증권사 추정의 70% 수준, 판가·물량·마진은 모두 가정</li>
+<li><strong>지금 이익은 ESL이 만든다</strong> — 3분기 영업이익 174.9억 중 173.1억이 ICT. ESL은 2023년 특수 이후 연 15~20%로 다시 크는 중, 수주잔고 1.24조<span class="src">(회사)</span></li>
+<li><strong>순이익은 환율·세금에 흔들린다</strong> — 3분기 영업이익 +18.5%에도 순손실 116억. 차입금 5천억대·BB대 신용등급이 부담</li>
+<li><strong>한 줄:</strong><mark> 시장이 사는 건 AI 파워, 회사가 버는 건 ESL. 2027년 1분기 랙 테스트 통과가 두 이야기를 잇는 첫 관문</mark></li>
+</ul>
+<p><em>본 노트는 탐방 녹음과 공시·외부 자료를 바탕으로 한 개인 기록이며 투자 권유가 아님. 음성 인식 오류로 회사 발언 일부는 해석이 들어감.</em></p>
+</section><h2>부록 A. 용어 설명집</h2>
+<table>
+<thead>
+<tr>
+<th>약어·용어</th>
+<th>원어</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ESL</td>
+<td>Electronic Shelf Label</td>
+<td>매장 진열대의 전자 가격표. 태그·게이트웨이·서버로 구성</td>
+</tr>
+<tr>
+<td>BBU</td>
+<td>Battery Backup Unit</td>
+<td>정전·순간 전력 변동 때 랙에 전기를 대 주는 배터리 백업 장치</td>
+</tr>
+<tr>
+<td>DC-DC 컨버터</td>
+<td>DC-DC Converter</td>
+<td>직류 전압을 다른 직류 전압으로 바꾸는 전력 변환 장치</td>
+</tr>
+<tr>
+<td>PSU</td>
+<td>Power Supply Unit</td>
+<td>교류를 서버용 직류로 바꾸는 메인 전원 장치</td>
+</tr>
+<tr>
+<td>PDU</td>
+<td>Power Distribution Unit</td>
+<td>랙 안에서 전력을 나눠 주는 장치</td>
+</tr>
+<tr>
+<td>800VDC</td>
+<td>800V Direct Current</td>
+<td>데이터센터 랙에 800V 고전압 직류로 전력을 공급하는 차세대 방식</td>
+</tr>
+<tr>
+<td>SST</td>
+<td>Solid State Transformer</td>
+<td>반도체 소자로 만든 변압기</td>
+</tr>
+<tr>
+<td>SOP</td>
+<td>Start of Production</td>
+<td>양산 개시</td>
+</tr>
+<tr>
+<td>컴퓨트 트레이</td>
+<td>Compute Tray</td>
+<td>GPU·CPU가 들어가는 랙 안 연산 모듈</td>
+</tr>
+<tr>
+<td>3in1 보드</td>
+<td>—</td>
+<td>TV의 전원(SMPS)·영상·튜너 보드를 하나로 합친 보드</td>
+</tr>
+<tr>
+<td>SMPS</td>
+<td>Switched-Mode Power Supply</td>
+<td>스위칭 방식 전원 장치</td>
+</tr>
+<tr>
+<td>EVPM</td>
+<td>EV Power Module</td>
+<td>전기차 충전기용 파워모듈</td>
+</tr>
+<tr>
+<td>USMCA</td>
+<td>US-Mexico-Canada Agreement</td>
+<td>미국·멕시코·캐나다 무역협정, 원산지 충족 시 관세 혜택</td>
+</tr>
+<tr>
+<td>ODM</td>
+<td>Original Design Manufacturing</td>
+<td>제조사가 개발·생산까지 맡아 브랜드에 공급하는 방식</td>
+</tr>
+<tr>
+<td>PMI</td>
+<td>Post-Merger Integration</td>
+<td>인수 뒤 통합 작업</td>
+</tr>
+<tr>
+<td>GP·OPM</td>
+<td>Gross Profit·Operating Profit Margin</td>
+<td>매출총이익(률)·영업이익률</td>
+</tr>
+<tr>
+<td>PER·PBR·PSR</td>
+<td>Price to Earnings·Book-value·Sales Ratio</td>
+<td>주가수익비율·주가순자산비율·주가매출비율</td>
+</tr>
+</tbody>
+</table>
+<h2>부록 B. 출처</h2>
+<ul>
+<li>원문: 2026-12-01 솔루엠 탐방 (오디오 68분, 탐방 컨콜 공유방(노돌))</li>
+<li>DART: 2026년 3분기보고서(20261116001130), 반기보고서(20260814000937), 1분기보고서, 2025년 사업·분기보고서, 연결재무제표기준영업실적등에대한전망(공정공시, 20260814801089), 기업설명회(IR) 개최 안내공시(20261116801355, 20261125800295), 주식등의대량보유상황보고서(전성호·얼라인파트너스자산운용)</li>
+<li>회사 자료(버틀러 요약): 2026-11-26 솔루엠 기업설명회(버틀러), 2026-11-17 솔루엠 기업설명회(버틀러), 2026-08-18 솔루엠 기업설명회(버틀러)</li>
+<li>시세: 네이버 증권(2026-12-11 조회)</li>
+</ul><script type="module">import m from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";m.initialize({startOnLoad:true,theme:"base",themeVariables:{primaryColor:"#eaf2fd",primaryBorderColor:"#2f6fbf",lineColor:"#555",fontFamily:"-apple-system,Apple SD Gothic Neo,sans-serif"}});</script></body></html>
