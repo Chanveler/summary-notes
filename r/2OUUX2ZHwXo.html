@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; script-src &#x27;none&#x27;; style-src &#x27;unsafe-inline&#x27; https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src &#x27;none&#x27;; img-src &#x27;none&#x27;; media-src &#x27;none&#x27;; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>원화 강세를 걱정하지 않는 이유와 달러 자산 투자자에게 주는 의미</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&amp;family=Noto+Sans+KR:wght@300;400;500&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<style>
+/* Trusted report design. Model content never supplies CSS or class names. */
+:root {
+  --bg:#f7f5f1; --surface:#ffffff; --surface2:#f0ede8;
+  --border:#e0dbd2; --accent:#9a6f2e; --accent2:#2e7a8f;
+  --green:#067a52; --red:#b91c1c; --amber:#b45309; --purple:#6d28d9;
+  --text-primary:#1e1a14; --text-secondary:#6b6258;
+  --text-muted:#aaa09a; --faint:#c4bdb4;
+  --serif:'Noto Serif KR',serif; --sans:'Noto Sans KR',sans-serif; --mono:'JetBrains Mono',monospace;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{background:var(--bg);color:var(--text-primary);font-family:var(--sans);font-weight:300;font-size:18px;line-height:1.9;overflow-x:hidden}
+/* Legacy report emphasis uses Noto Sans KR Medium (500), not Bold (700). */
+strong,b{font-weight:500}
+.brandbar{border-bottom:1px solid var(--border);background:var(--bg)}
+.brandbar-inner{max-width:920px;margin:0 auto;padding:.85rem 2rem;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand-name{font-size:16px;font-weight:500;color:var(--text-primary);letter-spacing:.01em}
+.brand-link{font-family:var(--mono);font-size:14px;color:var(--accent2);text-decoration:none;border-bottom:1px solid transparent}
+.brand-link:hover{border-bottom-color:var(--accent2)}
+.hero{max-width:920px;margin:0 auto;padding:4rem 2rem 2.8rem;border-bottom:1px solid var(--border);background:linear-gradient(180deg,#ede9e2 0%,var(--bg) 100%)}
+.hero-eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.14em;color:var(--accent);text-transform:uppercase;margin-bottom:1rem}
+.hero-title{font-family:var(--serif);font-size:clamp(calc(1.6rem + 1px),calc(4.5vw + 1px),calc(2.6rem + 1px));font-weight:700;line-height:1.3;margin-bottom:1rem;word-break:keep-all;overflow-wrap:break-word;text-wrap:balance}
+.hero-title strong{color:var(--accent);font-weight:700}
+.hero-sub{font-size:17px;color:var(--text-secondary);max-width:560px;line-height:1.85;word-break:keep-all;overflow-wrap:break-word}
+.hero-link{display:inline-block;margin-top:.8rem;font-size:14px;font-family:var(--mono);color:var(--accent2);text-decoration:none;border-bottom:1px solid var(--accent2);padding-bottom:1px;opacity:.8}
+.hero-link:hover{opacity:1}
+main{max-width:920px;margin:0 auto;padding:0 2rem 6rem}
+/* Always visible: documents remain usable offline and with scripting disabled. */
+.section{padding:3.2rem 0 0;opacity:1}
+.sec-header{display:flex;align-items:center;gap:10px;margin-bottom:1.5rem;padding-bottom:.8rem;border-bottom:1px solid var(--border)}
+.sec-num{font-family:var(--mono);font-size:14px;color:var(--faint)}
+.sec-badge{display:inline-block;font-size:14px;font-weight:500;padding:3px 9px;border-radius:4px;font-family:var(--mono)}
+.sec-title{font-family:var(--serif);font-size:21px;font-weight:700;color:var(--text-primary);word-break:keep-all;overflow-wrap:break-word}
+.sec-ts{margin-left:auto;flex:0 0 auto;font-family:var(--mono);font-size:14px;color:var(--accent2);text-decoration:none;border:1px solid var(--border);border-radius:5px;padding:2px 8px;white-space:nowrap}
+.sec-ts:hover{border-color:var(--accent2)}
+.badge-accent{background:rgba(154,111,46,.12);color:var(--accent)}
+.badge-teal{background:rgba(46,122,143,.12);color:var(--accent2)}
+.badge-green{background:rgba(6,122,82,.12);color:var(--green)}
+.badge-red{background:rgba(185,28,28,.12);color:var(--red)}
+.badge-amber{background:rgba(180,83,9,.12);color:var(--amber)}
+.badge-purple{background:rgba(109,40,217,.12);color:var(--purple)}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:1.3rem 1.4rem;margin-bottom:10px}
+.card.hl{border-left:3px solid var(--accent2);border-radius:0 10px 10px 0;background:rgba(46,122,143,.03)}
+.card.good{border-left:3px solid var(--green);border-radius:0 10px 10px 0;background:rgba(6,122,82,.03)}
+.card.bad{border-left:3px solid var(--red);border-radius:0 10px 10px 0;background:rgba(185,28,28,.03)}
+.card.note{border-left:3px solid var(--amber);border-radius:0 10px 10px 0;background:rgba(180,83,9,.03)}
+.card.bq{border-top:3px solid var(--accent);border-radius:0 0 10px 10px;background:rgba(154,111,46,.03)}
+.card-title{font-size:17px;font-weight:500;color:var(--text-primary);margin-bottom:.5rem;display:flex;align-items:flex-start;gap:7px;flex-wrap:wrap;overflow-wrap:break-word}
+.card-body{font-size:16.5px;color:var(--text-secondary);line-height:1.82;word-break:keep-all;overflow-wrap:break-word}
+.card-body strong{color:var(--text-primary);font-weight:500}
+.blockquote{font-family:var(--serif);font-size:20px;font-weight:700;color:var(--text-primary);line-height:1.5;margin-bottom:.5rem;word-break:keep-all;overflow-wrap:break-word}
+.ex{margin-top:.9rem;background:var(--surface2);border-radius:7px;padding:.9rem 1rem}
+.ex p{font-size:16px;color:var(--text-secondary);line-height:1.75;word-break:keep-all;overflow-wrap:break-word}
+.badge{display:inline-block;font-size:14px;font-weight:500;padding:2px 8px;border-radius:4px;margin-right:5px;font-family:var(--mono)}
+/* Original optional charts, with exact bar geometry and always-visible values. */
+.viz{margin:1rem 0 .4rem;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:1.2rem 1.3rem}
+.viz-title{font-family:var(--mono);font-size:13.5px;letter-spacing:.08em;color:var(--text-muted);text-transform:uppercase;margin-bottom:1rem}
+.bar-row{display:flex;align-items:center;gap:10px;margin-bottom:.65rem}
+.bar-row:last-child{margin-bottom:0}
+.bar-label{flex:0 0 120px;font-size:15.5px;color:var(--text-secondary);text-align:right;word-break:keep-all;overflow-wrap:break-word;line-height:1.35}
+.bar-track{flex:1;min-width:0;background:var(--surface2);border-radius:5px;height:24px;overflow:hidden}
+.bar-fill{height:100%;border-radius:5px;background:linear-gradient(90deg,var(--accent2),var(--accent))}
+.bar-value{flex:0 0 160px;font-family:var(--mono);font-size:14.5px;font-weight:600;color:var(--text-primary);text-align:right;word-break:keep-all;overflow-wrap:break-word}
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.stat-box{background:var(--surface2);border-radius:8px;padding:1rem .8rem;text-align:center}
+.stat-num{font-family:var(--serif);font-size:calc(1.75rem + 1px);font-weight:700;color:var(--accent);line-height:1.1;overflow-wrap:anywhere}
+.stat-cap{font-size:14.5px;color:var(--text-secondary);margin-top:5px;line-height:1.5;word-break:keep-all;overflow-wrap:break-word}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.flow-step{flex:1 1 0;min-width:74px;background:var(--surface2);border:1px solid var(--border);border-radius:8px;padding:.7rem .5rem;text-align:center;font-size:15px;color:var(--text-primary);word-break:keep-all;overflow-wrap:break-word;line-height:1.4}
+.flow-step .s{display:block;font-family:var(--mono);font-size:12.5px;color:var(--text-muted);margin-bottom:2px}
+.flow-arrow{color:var(--accent);font-size:17px;flex:0 0 auto}
+.briefing{padding-top:2.6rem}
+.briefing-inner{background:rgba(154,111,46,.045);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:0 10px 10px 0;padding:1.4rem 1.5rem}
+.briefing-label{font-family:var(--mono);font-size:14px;font-weight:500;letter-spacing:.12em;color:var(--accent);text-transform:uppercase;margin-bottom:1rem}
+.briefing-list{list-style:none}
+.briefing-list li{position:relative;padding-left:1.4rem;margin-bottom:.75rem;font-size:17px;line-height:1.78;color:var(--text-secondary);word-break:keep-all;overflow-wrap:break-word}
+.briefing-list li:last-child{margin-bottom:0}
+.briefing-list li::before{content:"▶";position:absolute;left:0;top:.12rem;color:var(--accent);font-size:12px}
+.briefing-list li strong{color:var(--text-primary);font-weight:500}
+.analysis-notice{font-size:16px;color:var(--text-secondary);margin-bottom:1rem;word-break:keep-all;overflow-wrap:break-word}
+footer{border-top:1px solid var(--border);padding:2rem;text-align:center;font-size:13px;color:var(--text-secondary);font-family:var(--mono)}
+footer a{color:var(--accent2)}
+@media(max-width:600px){
+  .hero,main{padding-left:1rem;padding-right:1rem}
+  .brandbar-inner{padding-left:1rem;padding-right:1rem}
+  .brand-link{font-size:12.5px}
+  .hero-title{font-size:calc(1.5rem + 1px)}
+  .sec-title{font-size:19px}
+  .sec-header{flex-wrap:wrap}
+  .card{padding:1rem 1.1rem}
+  .bar-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:6px 10px;margin-bottom:1rem}
+  .bar-label{grid-column:1;grid-row:1;font-size:14.5px;text-align:left}
+  .bar-value{grid-column:2;grid-row:1}
+  .bar-track{grid-column:1/-1;grid-row:2;width:100%}
+  .flow{flex-direction:column;align-items:stretch}
+  .flow-step{flex-basis:auto;min-width:0;width:100%}
+  .flow-arrow{align-self:center;transform:rotate(90deg);line-height:1}
+}
+@media print{
+  html,body{overflow:visible}
+  .hero{padding-top:2rem}
+  main{padding-bottom:2rem}
+  .card,.briefing-inner,.viz{break-inside:avoid}
+  .sec-header{break-after:avoid}
+}
+
+</style>
+</head>
+<body>
+<div class="brandbar"><div class="brandbar-inner">
+<span class="brand-name">월가아재의 과학적 투자</span>
+<a class="brand-link" href="https://www.youtube.com/@wsaj" target="_blank" rel="noopener noreferrer">youtube.com/@wsaj</a>
+</div></div>
+<header class="hero">
+<div class="hero-eyebrow">영상 내용 정리 · 2026-12-10</div>
+<h1 class="hero-title">원화 강세를 걱정하지 않는 이유와 달러 자산 투자자에게 주는 의미</h1>
+<p class="hero-sub">신현송 한국은행 총재의 「환율은 가격이 아니고 금융이다」 관점으로 <strong>원화 강세가 수출·국내 금융 여건·달러 자산에 주는 영향</strong>을 짚은 해설</p>
+<a class="hero-link" href="https://www.youtube.com/watch?v=2OUUX2ZHwXo" target="_blank" rel="noopener noreferrer">▶ 원본 영상 보기</a>
+</header>
+<main>
+<section class="briefing" id="briefing"><div class="briefing-inner">
+<h2 class="briefing-label">핵심 브리핑</h2>
+<ul class="briefing-list">
+<li>달러-원 환율이 7월 초 1,555원에서 1,310원대로 내려와 원화가 다섯 달 만에 약 18% 강해짐. 신현송 총재는 초여름 고환율을 비정상으로, 이후 하락을 정상화 과정으로 보고 원화가 더 강해질 수도 있다고 발언한 것으로 정리.</li>
+<li>총재가 든 원화 강세의 이점은 수입 물가 하락, 가계 구매력 개선, 통화정책 여유의 세 가지. 한국은행 추정으로 환율이 10% 내리면 가구당 생활비가 연 16만 5천 원 줄고, 식료품·에너지 비중이 큰 저소득 가구일수록 도움이 크다는 설명.</li>
+<li>수출 대금의 84%를 달러로 받고 가격도 달러로 미리 정해, 원화가 1% 강해져도 바이어가 내는 달러 가격은 0.22%만 오른다는 한은 추정 제시. 7~11월 원화가 17% 강해지는 동안 11월 수출은 1,216억 달러로 월간 사상 최대였고, 수출 물량 증가율도 7월 20%에서 10월 약 44%로 확대.</li>
+<li>대신 원화로 환산한 이익은 깎여, 원화가 10% 강해지면 영업이익률이 전자·반도체 2.2%포인트, 자동차·운송장비 2.8%포인트 낮아진다는 한은 추정 제시. 메모리는 본업 이익이 환율 손실보다 훨씬 크지만, 그동안 원화 약세로 판매 부진을 메워 온 자동차는 부담이 커졌다는 판단.</li>
+<li>신 총재는 환율이 수출에 닿는 경로를 무역·결제 통화·금융의 셋으로 나누며, 수출을 좌우하는 것은 달러-원보다 달러 인덱스 전반이라는 관점 제시. 달러가 모든 통화에 1% 강해지면 1년 안에 미국 외 국가 간 교역이 0.6~0.8% 준다는 고피나트 연구와, 달러 대출 은행과 거래한 멕시코 수출 기업의 수출이 강달러 때 더 크게 줄었다는 BIS 연구를 근거로 제시.</li>
+<li>올해 하반기는 달러 인덱스가 11월 중순 1년 반 만의 고점까지 오른 가운데 원화만 강해진 경우로 판단. 금융 경로의 수출 도움은 없었고 반도체 중심 글로벌 수요가 수출을 받쳤으며, 원화 강세는 외국인 국채 매수를 통해 기준금리 3회 인상(2.5→3.25%)으로 빡빡해진 국내 금융 여건을 일부 상쇄했을 가능성이 있다고 설명.</li>
+<li>7월 2일 고점에서 1,000만 원으로 S&amp;P를 샀다면 지금 830만 원이 채 안 되고, 그중 약 151만 원이 환율 손실이라는 계산 제시. 한은이 원화 강세를 되돌릴 이유가 크지 않아 단기간에 상반기 수준의 원화 약세로 돌아가긴 어렵다고 보면서도, 반도체 경기가 꺾이면 다시 약해질 수 있다며 환헤지나 달러 자산 축소를 권하는 것은 아니라고 선을 그음.</li>
+</ul></div></section>
+<section class="section" id="s1">
+<div class="sec-header">
+<span class="sec-num">01</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">신현송 총재가 실제로 한 말</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=2OUUX2ZHwXo&amp;t=78" target="_blank" rel="noopener noreferrer">▶ 1:18</a>
+</div>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>쏠림은 막되, 강세에는 이점이 있다</h3>
+<div class="card-body">4월 취임한 신현송 총재는 5월 첫 금통위에서 <strong>환율이 한쪽으로 쏠리는 것을 용인하지 않겠다</strong>고 했습니다. 원화가 강해지기 시작한 뒤에는 이점을 말했는데, 8월 금리를 올리며 수입 물가를 생각하면 원화가 더 강해지는 것이 바람직하다고 했고, 10월에는 원화 강세가 <strong>수입 물가를 낮추고 가계 구매력을 높인다</strong>고 했습니다.</div>
+</article>
+<article class="card">
+<h3 class="card-title"><span class="badge badge-amber">비유·예시</span>환율 10% 하락의 생활비 효과</h3>
+<div class="ex"><p>원유·곡물처럼 달러로 값이 매겨진 물건을 더 적은 원화로 들여올 수 있어 같은 소득으로 살 수 있는 것이 늘어납니다. 한국은행 추정으로 환율이 10% 내리면 <strong>가구당 생활비가 연 16만 5천 원</strong> 줄고, 식료품·에너지 비중이 큰 저소득 가구일수록 도움이 큽니다.</p></div>
+</article>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>1,555원은 비정상, 하락은 되돌림</h3>
+<div class="card-body">다섯 달 만에 1,555원에서 1,310원대로 내려온 것도 쏠림이 아니냐는 질문에, 총재는 10월 기자간담회에서 <strong>초여름의 높은 환율이 비정상이었고 그 뒤 하락은 이를 되돌리는 과정</strong>이라고 했습니다. 다음 날 국정감사에서는 원화가 <strong>더 강해질 수도 있다</strong>고 했습니다. 화자는 이를 「환율은 금융 시스템의 압력계」라는 6월 영상의 틀로 읽어, 초여름의 압력이 비정상으로 차 있었다가 정상화되는 중이라고 해석했습니다.</div>
+</article>
+<article class="card note">
+<h3 class="card-title"><span class="badge badge-amber">조건·주의</span>목표는 물가이지 환율 수준이 아님</h3>
+<div class="card-body">여름에 금리를 연달아 올린 덕에 환율이 안정되면서, 미국이 금리를 올릴 때마다 따라 올려야 하는 부담이 줄고 <strong>한국 사정에 맞게 통화정책을 운용할 여유</strong>가 생겼다고 했습니다. 다만 한국은행의 목표는 물가이고 원화 강세는 그 수단으로 본 것이며, <strong>환율을 어느 수준에 맞추겠다는 뜻은 아니라고</strong> 화자는 정리했습니다.</div>
+</article>
+</section>
+<section class="section" id="s2">
+<div class="sec-header">
+<span class="sec-num">02</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">원화가 강하면 수출이 안 된다는 통념</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=2OUUX2ZHwXo&amp;t=243" target="_blank" rel="noopener noreferrer">▶ 4:03</a>
+</div>
+<article class="card bad">
+<h3 class="card-title"><span class="badge badge-red">리스크·반론</span>통념의 논리</h3>
+<div class="card-body">원화가 강해지면 같은 원화 가격의 물건이 달러로는 비싸져 해외 바이어가 덜 사고 수출이 줄어든다는 것이 일반적인 논리입니다.</div>
+</article>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>수출 대금의 84%가 달러, 가격 전가는 5분의 1</h3>
+<div class="card-body">한국은행 11월 보고서에 따르면 한국은 <strong>수출 대금의 84%를 달러로 받고 가격도 처음부터 달러로 정합니다</strong>. 부품을 개당 10달러에 팔기로 했다면 원화가 강해져도 바이어는 여전히 10달러를 냅니다. 원화가 1% 강해져도 달러 가격은 <strong>0.22%</strong> 오르는 데 그쳐, 강세 폭의 약 5분의 1만 반영된다는 추정입니다.</div>
+</article>
+<article class="card bad">
+<h3 class="card-title"><span class="badge badge-red">리스크·반론</span>물량은 덜 줄지만 원화 이익은 깎임</h3>
+<div class="card-body">바이어가 내는 달러가 그대로라는 것은 수출 기업이 받는 달러도 그대로라는 뜻입니다. 원화가 강해진 만큼 그 달러를 원화로 바꾼 돈은 줄고, 달러 가격을 올려 메우기도 어려워 <strong>원화 기준 손실</strong>을 보게 됩니다.</div>
+</article>
+<article class="card good">
+<h3 class="card-title"><span class="badge badge-green">긍정 논거</span>중간재 수입 원가가 일부 상쇄</h3>
+<div class="card-body">한국은 소재·부품·원료를 수입해 반도체·석유제품 같은 중간재로 다시 수출합니다. <strong>수출의 약 3분의 2, 수입의 약 절반이 중간재</strong>라 원화가 강해지면 원자재 수입 원가도 원화로 싸져 손실이 일부 상쇄됩니다.</div>
+</article>
+</section>
+<section class="section" id="s3">
+<div class="sec-header">
+<span class="sec-num">03</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">지난 다섯 달의 수출 물량과 기업 이익</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=2OUUX2ZHwXo&amp;t=380" target="_blank" rel="noopener noreferrer">▶ 6:20</a>
+</div>
+<div class="viz"><div class="viz-title">7월 초~11월, 원화 약 17% 강세 기간의 수출</div><div class="stat-grid"><div class="stat-box"><div class="stat-num">1,216억$</div><div class="stat-cap">11월 수출, <strong>월간 사상 최대</strong>(1년 전의 두 배)</div></div><div class="stat-box"><div class="stat-num">+35%</div><div class="stat-cap">반도체 제외 수출 증가율</div></div><div class="stat-box"><div class="stat-num">20%→44%</div><div class="stat-cap">수출 물량지수 전년 대비 증가율(7월→10월)</div></div></div></div>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>강세 속에서도 물량은 줄지 않았다</h3>
+<div class="card-body">금액은 반도체 가격 상승만으로도 늘 수 있어 물량을 따로 봐야 하는데, 한국은행 수출 물량지수 증가율도 오히려 커졌습니다. 한국은행도 2000년 이후 원화가 크게 강해진 세 번의 시기에 수출 물량이 크게 줄지 않았고, 그 이유로 <strong>그때마다 세계 경기가 좋았다</strong>는 점을 들었습니다.</div>
+</article>
+<article class="card note">
+<h3 class="card-title"><span class="badge badge-amber">조건·주의</span>결론을 내리기엔 짧은 기간</h3>
+<div class="card-body">AI 투자로 반도체 등 글로벌 수요가 워낙 강했던 영향이 커서 <strong>「원화가 강해도 수출은 상관없다」고 단순화하면 안 된다</strong>고 했습니다. 수출 가격을 미리 달러로 정해 두므로 환율 변화는 신규 계약 때 반영되고, 영향은 시간을 두고 나타납니다. 글로벌 수요가 꺾이면 물량은 환율과 상관없이 줄어듭니다.</div>
+</article>
+<article class="card bad">
+<h3 class="card-title"><span class="badge badge-red">리스크·반론</span>원화 10% 강세의 영업이익률 영향</h3>
+<div class="card-body">수입 원자재 값은 같이 내려가지만 인건비·설비처럼 원화로 나가는 비용은 그대로라 모두 벌충되지는 않습니다. 한국은행 추정으로 원화가 10% 강해지면 영업이익률이 <strong>전자·반도체 2.2%포인트, 자동차·운송장비 2.8%포인트</strong> 낮아집니다.</div>
+</article>
+<article class="card">
+<h3 class="card-title"><span class="badge badge-amber">비유·예시</span>삼성전자와 자동차의 차이</h3>
+<div class="ex"><p>삼성전자는 3분기 영업이익이 약 107조 원으로 사상 최대였지만 환율만 보면 전 분기보다 <strong>약 10조 원 깎이는 효과</strong>가 있었다고 밝혔습니다. 씨티는 실적 발표 전 원화 강세를 반영해 3분기 영업이익 전망을 삼성전자 10%, 하이닉스 3% 낮췄습니다. 메모리는 가격과 출하가 함께 늘어 본업 이익이 훨씬 크지만, <strong>판매 부진이나 비용 증가를 원화 약세로 메워 온 자동차는 그 완충이 사라졌습니다</strong>.</p></div>
+</article>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>총재가 수입 물가 쪽에 무게를 둘 수 있는 바탕</h3>
+<div class="card-body">지난 다섯 달 이익은 깎였지만 수출 호조에 비하면 경미했고, 화자는 신 총재가 수출보다 <strong>수입 물가 같은 강세의 이점에 무게를 두는 것도 수출이 강건하다는 판단이 바탕</strong>에 있다고 봤습니다.</div>
+</article>
+</section>
+<section class="section" id="s4">
+<div class="sec-header">
+<span class="sec-num">04</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">두 번의 언번들링: 가격 경로가 약해진 이유</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=2OUUX2ZHwXo&amp;t=577" target="_blank" rel="noopener noreferrer">▶ 9:37</a>
+</div>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>볼드윈의 『그레이트 컨버전스』</h3>
+<div class="card-body">공급망 연구로 알려진 무역경제학자 리처드 볼드윈은 2016년 책에서 지난 150년의 세계 무역을 <strong>두 번의 분리(언번들링)</strong>로 설명합니다. 한 곳에 묶여 있던 것이 쪼개져 바깥으로 풀려 나갔다는 뜻입니다.</div>
+</article>
+<div class="viz"><div class="viz-title">생산과 소비의 분리에서 생산 자체의 분리로</div><div class="flow"><div class="flow-step"><span class="s">01</span><strong>19세기 후반</strong> 증기선·철도로 운송비 급락</div><span class="flow-arrow">→</span><div class="flow-step"><span class="s">02</span><strong>생산과 소비 분리</strong>, 완제품이 지구 반대편까지</div><span class="flow-arrow">→</span><div class="flow-step"><span class="s">03</span><strong>1980년대 중반</strong> 통신·정보기술 발달</div><span class="flow-arrow">→</span><div class="flow-step"><span class="s">04</span><strong>생산 자체가 분리</strong>, 글로벌 공급망</div></div></div>
+<article class="card">
+<h3 class="card-title">첫 번째 분리에서는 교과서가 맞았다</h3>
+<div class="card-body">한 나라에서 처음부터 끝까지 만든 완제품을 내보내는 무역에서는 원료·인력·공장이 대부분 나라 안에 있어 비용은 자국 통화로 나가고 판매 대금만 외화로 받습니다. 자국 통화가 강해지면 기업은 <strong>가격을 올려 덜 팔리거나, 가격을 두고 판매량이 줄거나</strong> 둘 중 하나를 감수해야 했습니다.</div>
+</article>
+<article class="card">
+<h3 class="card-title"><span class="badge badge-amber">비유·예시</span>두 번째 분리: 공장이 쪼개짐</h3>
+<div class="ex"><p>설계는 미국, 소재는 일본, 반도체는 한국, 조립은 중국·베트남처럼 각 공정을 가장 싸고 잘하는 나라로 나눠 보냅니다. <strong>한국 수출의 약 3분의 2가 중간재인 것도 이 결과</strong>입니다.</p></div>
+</article>
+<article class="card good">
+<h3 class="card-title"><span class="badge badge-green">긍정 논거</span>가격 경로는 약해지고 상쇄분은 커짐</h3>
+<div class="card-body">수출품 안에 수입 소재·부품이 많이 들어가 있으면 원화 강세로 수입 원가가 내려가는 상쇄분도 커집니다. IMF 연구에 따르면 <strong>공급망에 깊이 참여한 나라일수록 환율이 제조업 수출에 주는 영향이 평균 약 20% 줄어듭니다</strong>.</div>
+</article>
+<article class="card bad">
+<h3 class="card-title"><span class="badge badge-red">리스크·반론</span>대신 금융 경로가 중요해짐: 저글러 비유</h3>
+<div class="card-body">생산 단계 사이사이에서 원료 대금을 미리 빌리고, 선적 후 대금을 받기까지 몇 달 동안 빌린 돈으로 다음 원료를 사고 월급을 줘야 합니다. 신 총재는 이를 <strong>공 여러 개를 띄운 저글러</strong>에 비유했습니다. 공은 빌린 돈으로 들고 있는 재고와 받지 못한 대금이고, 돈 빌리기 쉬울 때는 중력이 약해진 듯 공을 더 띄우지만 어려워지면 떨어뜨리게 됩니다. 이 돈의 상당 부분이 <strong>달러</strong>라 달러 값이 움직이면 돈줄 전체가 흔들립니다. 화자는 이를 <strong>「환율은 가격이 아니고 금융이다」</strong>로 정리했습니다.</div>
+</article>
+</section>
+<section class="section" id="s5">
+<div class="sec-header">
+<span class="sec-num">05</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">환율이 수출에 닿는 세 가지 경로</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=2OUUX2ZHwXo&amp;t=885" target="_blank" rel="noopener noreferrer">▶ 14:45</a>
+</div>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>BIS 시절 신 총재의 분류</h3>
+<div class="card-body">국제결제은행(BIS)에 있던 시절 강연에서 신 총재는 환율이 수출에 영향을 주는 경로를 셋으로 나눴습니다. 세 경로는 <strong>각각 다른 환율에 반응하고 방향도 엇갈릴 수 있습니다</strong>.</div>
+</article>
+<article class="card">
+<h3 class="card-title">① 무역 경로 = 가격 경쟁력</h3>
+<div class="card-body">교역 상대국 환율을 무역 비중으로 평균한 값을 봅니다. 자국 통화가 약해지면 수출에 유리하다는 교과서적 관계입니다.</div>
+</article>
+<article class="card">
+<h3 class="card-title">② 결제 통화 경로 = 달러가 좌우하는 상품 가격</h3>
+<div class="card-body">수출입 가격이 달러로 매겨지므로 <strong>수입국 통화가 달러에 대해 강해지면</strong> 그 나라 돈으로 환산한 수입품이 싸져 더 많이 삽니다.</div>
+</article>
+<article class="card">
+<h3 class="card-title">③ 금융 경로 = 달러 전반의 가치</h3>
+<div class="card-body">달러 인덱스에 가까운 값을 봅니다. <strong>달러 전반이 약해지면 금융시장에서 달러 대출이 늘며 수출이 늘어납니다</strong>. 신 총재가 오래 연구한 것이 이 경로입니다.</div>
+</article>
+<article class="card note">
+<h3 class="card-title"><span class="badge badge-amber">조건·주의</span>세 경로가 엇갈리는 예</h3>
+<div class="card-body">달러가 강해져 원화가 약해지면 가격으로는 수출에 유리할 수 있지만, 금융 경로로는 <strong>달러 대출이 세계적으로 줄며 수출이 위축</strong>될 수 있습니다.</div>
+</article>
+</section>
+<section class="section" id="s6">
+<div class="sec-header">
+<span class="sec-num">06</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">결제 통화 경로: 고피나트의 지배 통화 이론</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=2OUUX2ZHwXo&amp;t=1004" target="_blank" rel="noopener noreferrer">▶ 16:44</a>
+</div>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>교역을 움직이는 것은 수입국 통화의 대(對)달러 가치</h3>
+<div class="card-body">IMF 수석 이코노미스트를 지낸 하버드대 <strong>기타 고피나트</strong> 교수는, 세계 무역 상당 부분이 달러로 가격을 매기므로 교역량을 움직이는 것은 수출국·수입국 통화 사이 환율이 아니라 <strong>수입국 통화가 달러에 대해 강한지 약한지</strong>라고 주장합니다.</div>
+</article>
+<article class="card">
+<h3 class="card-title"><span class="badge badge-amber">비유·예시</span>베트남 회사가 한국 반도체를 개당 10달러에 살 때</h3>
+<div class="ex"><p>원화만 달러에 강해지고 동화-달러 환율이 그대로면, 원화-동화 환율은 바뀌어도 베트남 회사가 내는 동화는 거의 그대로입니다. 반대로 <strong>동화가 달러에 강해지면</strong> 같은 10달러를 사는 데 동화를 덜 써도 되니 반도체가 싸지고 더 많이 삽니다.</p></div>
+</article>
+<div class="viz"><div class="viz-title">고피나트 연구팀 추정</div><div class="stat-grid"><div class="stat-box"><div class="stat-num">1%</div><div class="stat-cap">달러가 모든 통화에 대해 강해질 때</div></div><div class="stat-box"><div class="stat-num">−0.6~0.8%</div><div class="stat-cap">1년 안에 <strong>미국 외 국가 간 교역량</strong> 감소</div></div></div></div>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>한국 수출에 주는 함의</h3>
+<div class="card-body">달러가 전반적으로 약해지면 미국 밖 많은 나라에서 같은 달러 가격의 수입품이 동시에 싸져 세계 교역이 활발해지고, 강해지면 위축됩니다. 해외 바이어가 얼마나 사느냐는 원화보다 <strong>수입국 통화들이 달러에 대해 어떻게 움직이느냐</strong>에 더 달려 있습니다.</div>
+</article>
+</section>
+<section class="section" id="s7">
+<div class="sec-header">
+<span class="sec-num">07</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">금융 경로: 달러 대출과 은행의 위험 한도</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=2OUUX2ZHwXo&amp;t=1172" target="_blank" rel="noopener noreferrer">▶ 19:32</a>
+</div>
+<article class="card">
+<h3 class="card-title"><span class="badge badge-amber">비유·예시</span>운전자본이란</h3>
+<div class="ex"><p>1억 원어치를 사서 1억 5천에 수출하는 데 3개월이 걸리면, 그 3개월 동안 1억을 어디선가 빌려야 합니다. 영업에 필요한 이 돈이 <strong>운전자본</strong>입니다. BIS 위원회 조사로는 <strong>세계 무역의 약 35%가 은행 대출로 자금을 대고, 그 은행 무역금융의 약 80%가 달러</strong>입니다. 여러 나라를 거치는 중간재일수록 대금 회수까지 오래 걸려 빌려야 할 돈도 커지므로, 중간재 수출이 많은 한국에서 이 경로가 더 중요할 수 있습니다.</p></div>
+</article>
+<div class="viz"><div class="viz-title">달러 약세가 수출을 늘리는 사슬</div><div class="flow"><div class="flow-step"><span class="s">01</span>달러 약세</div><span class="flow-arrow">→</span><div class="flow-step"><span class="s">02</span>통화 불일치 기업의 <strong>달러 빚 부담 감소</strong></div><span class="flow-arrow">→</span><div class="flow-step"><span class="s">03</span>상환 위험 하락</div><span class="flow-arrow">→</span><div class="flow-step"><span class="s">04</span>은행 <strong>VaR 한도에 여유</strong></div><span class="flow-arrow">→</span><div class="flow-step"><span class="s">05</span>달러 대출 증가</div><span class="flow-arrow">→</span><div class="flow-step"><span class="s">06</span>원자재 구매·수출 확대</div></div></div>
+<article class="card bad">
+<h3 class="card-title"><span class="badge badge-red">리스크·반론</span>반대로 달러가 강해지면</h3>
+<div class="card-body">달러를 빌린 해외 기업은 더 많이 벌어야 갚을 수 있어 신용도가 떨어지고, 달러를 빌리기 어려워지며 수출이 위축됩니다.</div>
+</article>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>원화만 강해져서는 대출이 크게 늘지 않는다</h3>
+<div class="card-body">글로벌 은행은 한국·멕시코·인도네시아 기업 대출을 묶어 <strong>포트폴리오 전체 위험</strong>으로 관리합니다. 원화만 강해지면 한국 기업 부담만 줄고 나머지는 그대로라 전체 위험은 크게 달라지지 않습니다. 달러 대출이 늘려면 <strong>달러가 여러 통화에 대해 한꺼번에 약해져야</strong>(달러 인덱스 약세) 합니다.</div>
+</article>
+<article class="card good">
+<h3 class="card-title"><span class="badge badge-green">긍정 논거</span>멕시코 세관 자료로 본 BIS 공저 연구</h3>
+<div class="card-body">멕시코 수출 기업의 세관 자료를 거래 은행과 대조하니, 달러가 전반적으로 강해질 때 <strong>달러 대출을 하던 은행과 거래한 기업의 수출이 더 크게 줄었습니다</strong>. 페소 약세로 가격상 유리했을 대미 수출까지 줄었고, 페소-달러 환율만 떼어 보면 뚜렷한 영향이 없었습니다. 차이를 만든 것은 가격이 아니라 <strong>자금줄</strong>이었다는 해석입니다.</div>
+</article>
+<article class="card good">
+<h3 class="card-title"><span class="badge badge-green">긍정 논거</span>한국 자료: KDI의 2022년 분석</h3>
+<div class="card-body">달러가 크게 오른 2022년, 달러 전반 강세의 영향을 합치면 한국 무역수지 적자가 두 분기 동안 <strong>약 60억 달러 늘었고</strong>, 그중 달러-원 상승분만 떼어 보면 오히려 <strong>적자를 약 20억 달러 줄이는 요인</strong>이었다고 추정했습니다. 적자를 키운 것은 다른 나라 통화들의 대달러 약세였다는 뜻입니다.</div>
+</article>
+</section>
+<section class="section" id="s8">
+<div class="sec-header">
+<span class="sec-num">08</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">올해 원화 강세는 어느 쪽이었나</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=2OUUX2ZHwXo&amp;t=1502" target="_blank" rel="noopener noreferrer">▶ 25:02</a>
+</div>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>달러 약세형 강세와 원화 단독 강세는 다르다</h3>
+<div class="card-body">달러가 전반적으로 약해져 원화가 강해지면 수입국들이 더 사고 은행 달러 대출도 늘어 수출에 도움이 됩니다. 달러는 그대로인데 원화만 강해지면 그런 도움 없이 <strong>원화로 바꾼 이익만 깎이는 부담</strong>만 남습니다.</div>
+</article>
+<article class="card bad">
+<h3 class="card-title"><span class="badge badge-red">리스크·반론</span>지난 다섯 달은 원화만 강해진 경우</h3>
+<div class="card-body">7~8월에는 달러도 약해졌지만 원화 강세 폭이 더 커서 7월 한 달 원화는 세계에서 가장 많이 오른 통화였습니다. 9월부터는 미국 금리 인상으로 달러가 다시 강해져 <strong>11월 중순 달러 인덱스가 1년 반 만의 최고치</strong>였는데도 원화는 더 강해졌습니다. 한국은행 11월 결정문도 달러가 강한데도 환율이 대체로 안정됐다고 평가했습니다. 그래서 <strong>금융 경로가 수출을 도왔다고 볼 근거는 찾기 어렵고</strong>, 9월 이후에는 결제 통화·금융 경로 모두 부담이었을 텐데도 수출이 잘 된 것은 반도체 등 글로벌 수요가 그만큼 강했기 때문이라고 봤습니다.</div>
+</article>
+<article class="card good">
+<h3 class="card-title"><span class="badge badge-green">긍정 논거</span>국내 금융 여건에는 도움이 됐을 수 있음</h3>
+<div class="card-body">신 총재가 BIS에서 공저한 14개 신흥국 연구에서는 <strong>자국 통화가 달러에 강해지면 국채 가산금리(위험 프리미엄)가 줄었습니다</strong>. 원화 국채는 외국인 투자자가 원화 위험을 직접 지므로 그 달러 가치는 다른 통화와 상관없이 달러-원으로 정해집니다. 원화 강세 → 보유 국채 달러 가치 상승 → 장부 여유 → 국채 추가 매수 → 국채 금리 하락 → 회사채·가계대출 금리 하락 → 국내 신용·생산 증가의 사슬입니다.</div>
+</article>
+<article class="card note">
+<h3 class="card-title"><span class="badge badge-amber">조건·주의</span>금리 인상을 원화 강세가 상쇄했다는 것은 가능성</h3>
+<div class="card-body">이 기간 한국은행은 기준금리를 <strong>2.5%에서 3.25%로 세 번</strong> 올렸고, 빡빡해진 국내 금융 여건을 원화 강세가 일부 상쇄했다고 볼 수 있습니다. 다만 <strong>실제로 그랬는지 연구한 자료는 아직 없어 하나의 가능성</strong>이라고 화자가 직접 선을 그었습니다.</div>
+</article>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>총재가 강세를 두려워하지 않은 이유 정리</h3>
+<div class="card-body">올해 금융 경로가 수출을 도운 경우는 아니었지만, 수출 가격이 달러로 정해지고 공급망으로 가격 경로가 약해져 <strong>원화가 강해져도 수출 물량이 크게 줄지 않는 구조</strong>였고, 원화 강세가 <strong>국내 금융 여건을 풀어준다</strong>는 점 때문에 자신 있게 강세를 받아들였다고 봤습니다.</div>
+</article>
+</section>
+<section class="section" id="s9">
+<div class="sec-header">
+<span class="sec-num">09</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">미국 주식·ETF 보유자에게 주는 의미</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=2OUUX2ZHwXo&amp;t=1747" target="_blank" rel="noopener noreferrer">▶ 29:07</a>
+</div>
+<article class="card note">
+<h3 class="card-title"><span class="badge badge-amber">조건·주의</span>7월 초의 판단은 무리가 아니었다</h3>
+<div class="card-body">7월 초 환율이 1,550원을 넘고 원화가 더 약해진다는 전망이 줄을 이었습니다. 미국은 금리를 올리고 외국인은 한국 주식을 팔고 엔화도 약해 달러 자산을 사두는 게 낫다고 본 사람이 많았고, 화자 역시 6월 영상에서 <strong>비슷한 근거로 원화 약세를 설명했다</strong>고 인정했습니다.</div>
+</article>
+<div class="viz"><div class="viz-title">7월 2일 고점에 1,000만 원으로 S&amp;P 지수를 샀다면</div><div class="stat-grid"><div class="stat-box"><div class="stat-num">약 −2.5%</div><div class="stat-cap">그동안 S&amp;P 지수 변화</div></div><div class="stat-box"><div class="stat-num">830만 원 미만</div><div class="stat-cap">현재 원화 평가액</div></div><div class="stat-box"><div class="stat-num">약 151만 원</div><div class="stat-cap">줄어든 약 170만 원 중 <strong>환율 때문</strong>인 몫</div></div><div class="stat-box"><div class="stat-num">약 18%</div><div class="stat-cap">1,314원이 1,555원으로 돌아가는 데 필요한 상승률</div></div></div></div>
+<article class="card">
+<h3 class="card-title"><span class="badge badge-amber">비유·예시</span>손실 회복에 필요한 주가 상승</h3>
+<div class="ex"><p>약 15%의 환차손을 메우려면 주가가 약 18% 올라야 하고, 주가 하락분까지 합치면 <strong>약 20%</strong> 올라야 메워진다고 계산했습니다.</p></div>
+</article>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>한국은행이 강세를 되돌릴 이유는 크지 않음</h3>
+<div class="card-body">원화 강세가 물가를 잡는 데 도움이 되는 동안에는 한국은행이 이를 되돌리려 나설 이유가 크지 않다고 봤습니다. 그래서 <strong>단기적으로 상반기 수준의 원화 약세로 돌아가기는 어렵지 않을까</strong> 한다고 했습니다.</div>
+</article>
+<article class="card bad">
+<h3 class="card-title"><span class="badge badge-red">리스크·반론</span>그렇다고 원화가 계속 강해진다는 뜻은 아님</h3>
+<div class="card-body">3부에서 다루겠지만 <strong>반도체 경기가 꺾이면 원화가 다시 약해질 수 있고</strong>, 그래서 환헤지를 하거나 달러 자산을 줄이라는 말은 아니라고 했습니다. 해외 주식에 투자할 때 미국 주가와 달러 흐름에 더해 <strong>한국 사정과 한국은행의 움직임</strong>을 함께 봐야 한다는 것이 결론입니다.</div>
+</article>
+<article class="card note">
+<h3 class="card-title"><span class="badge badge-amber">조건·주의</span>다음 편 예고: 왜 원화만 강했고 코스피는 거꾸로 갔나</h3>
+<div class="card-body">상반기에는 코스피가 크게 오르는 동안 원화가 약했고, 하반기에는 원화가 강해지는 동안 코스피가 약 40% 빠져 「원화 강세 → 외국인 유입 → 주가 상승」이라는 통념과 반대였습니다. 원화만 강해진 이유와 주가 흐름은 <strong>2부에서 다룬다</strong>고 했습니다.</div>
+</article>
+</section>
+</main>
+<footer>출처: <a href="https://www.youtube.com/watch?v=2OUUX2ZHwXo" target="_blank" rel="noopener noreferrer">월가아재의 과학적 투자 · 원본 유튜브 영상</a> · 자동 자막 기준 정리이며 수치는 영상 발언 그대로입니다.</footer>
+</body>
+</html>
