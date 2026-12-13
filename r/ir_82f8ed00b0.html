@@ -1,0 +1,1102 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>[이글루(IT)] 261126 탐방 · 보안 인력 부족이 끌어올리는 관제 단가와 4분기에 몰리는 솔루션 이익</title><style>
+:root{--ink:#222;--mut:#555;--line:#e3e6ea;--blue:#2f6fbf;--pink:#c2185b;--mint:#e9f7f2;--mintb:#3aa57a;
+--info:#eaf2fd;--infob:#3b7dd8;--warn:#fff4e5;--warnb:#e08a00;--mark:#fff3a3}
+*{box-sizing:border-box}
+body{font-family:-apple-system,"Pretendard","Apple SD Gothic Neo",sans-serif;background:#fff;color:var(--ink);
+max-width:860px;margin:0 auto;padding:36px 20px 80px;line-height:1.75;font-size:16px}
+h1{font-size:28px;line-height:1.35;margin:0 0 20px;letter-spacing:-.3px}
+h2{font-size:22px;color:var(--ink);margin:44px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:18px;color:var(--blue);margin:28px 0 10px}
+p{margin:8px 0}ul,ol{padding-left:22px;margin:8px 0}li{margin:5px 0}li>ul{margin:3px 0}
+strong{font-weight:700}
+li>strong:first-child,p>strong:first-child{color:var(--pink)}
+.src{color:var(--pink);font-weight:600;font-size:.92em}
+mark{background:var(--mark);padding:0 2px;border-radius:2px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#f4f6f8;font-weight:700}tr:nth-child(even) td{background:#fafbfc}
+blockquote{border-left:4px solid var(--infob);background:var(--info);margin:12px 0;padding:8px 14px;border-radius:0 6px 6px 0}
+code{background:#f2f3f5;padding:1px 5px;border-radius:4px;font-size:.9em}
+a{color:var(--blue)}
+.box{border-radius:10px;padding:6px 20px 12px;margin:22px 0;border:1px solid}
+.box>h2{border:0;margin:12px 0 6px;font-size:19px;padding:0}
+.box.mint{background:var(--mint);border-color:#bfe6d6}.box.mint>h2{color:var(--mintb)}
+.box.info{background:var(--info);border-color:#c9dcf7}.box.info>h2{color:var(--infob)}
+.box.warn{background:var(--warn);border-color:#f3d8a8}.box.warn>h2{color:var(--warnb)}
+.box table td{background:#fff}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:22px 0;background:#fbfcfd}
+.kpi .kt{font-weight:700;font-size:17px}.kpi .ks{color:var(--mut);font-size:13.5px;margin-bottom:12px}
+.kpi .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi .c{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .l{font-size:13px;color:var(--mut)}.kpi .v{font-size:26px;font-weight:800;color:var(--blue);line-height:1.3}
+.kpi .d{font-size:12.5px;color:var(--mut)}
+.chart{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:20px 0;background:#fff}
+.chart .ct{font-weight:700}.chart .cs{color:var(--mut);font-size:13px}
+.chart svg{width:100%;height:auto;display:block;margin-top:6px}
+pre.mermaid{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+</style></head><body><h1>이글루(067920) 탐방 정리 — 2026-11-26</h1>
+<section class="box mint"><h2>핵심 요약</h2>
+<ul>
+<li><strong>한 줄:</strong><mark> <mark>이글루는 «사람이 하는 보안관제(현금 창출)»에 «4분기에 몰려 팔리는 보안관리 소프트웨어(이익 레버리지)»를 얹은 회사</mark>. 회사는 관제 인력 공급이 막혀 단가가 오르고, 신제품 SPiDER ExD가 3년차에 들어 올해 솔루션이 손익분기를 넘는다고 설명</mark></li>
+<li><strong>별도 실적 <span class="src">(DART)</span>:</strong> 1~3분기 별도 매출 832.3억(+10.7%) — 회사가 말한 «3분기까지 11% 성장»과 일치. 다만 같은 기간 별도 영업이익은 -4.0억으로 전년(+11.4억)보다 나빠졌고, 3분기만 보면 매출 +4.8%, 영업이익 -2.9억</li>
+<li><strong>4분기 몰림 <span class="src">(회사·DART)</span>:</strong> 솔루션 매출의 «70% 넘게» 4분기(검수확인서·예산 집행). DART로 보면 2024년 솔루션 매출의 84.7%가 4분기. 별도 영업이익도 2024년 60.5억 중 64.3억, 2025년 104.3억 중 92.9억이 4분기<span class="src">(내 계산)</span></li>
+<li><strong>관제 사업 구조 <span class="src">(회사)</span>:</strong> 고객사에 직원을 보내는 파견 관제(대형)와 본사 원격 관제(중소형). 1년 단위 입찰, 1인당 단가 예시 «1억 받고 8천만 원 연봉이면 20% 마진». 인력 순증은 연 약 3%인데 수요가 더 많아 «공급자 우위», 단가 낮은 신규 입찰은 아예 안 함</li>
+<li><strong>솔루션 <span class="src">(회사)</span>:</strong> 2024년 출시한 SPiDER ExD가 판매 2~4년차 정점 주기에 진입. 솔루션 매출은 2024→2025 +30%, 2025→2026 +30%(4분기 분위기 포함). 2025년까지 솔루션 사업은 손익분기 미달, 2026년엔 «확실히» 넘을 것</li>
+<li><strong>정책 (회사·외부):</strong> 2025-10-22 범부처 정보보호 종합대책 — 정보보호 공시를 전체 상장사로 확대(2027년부터), 개인정보 반복·대규모 유출 시 매출 10% 이내 징벌적 과징금. 회사는 민간 수요가 늘고 있다고 말함</li>
+<li><strong>AI 전략 <span class="src">(회사)</span>:</strong> 자율형 보안운영센터(Autonomous SOC)를 2026년 하반기(«내년»이라는 표현과 혼재) 출시, 2~3년 안에 완성. AI가 판단하고 사람은 감독 — 사원·대리급 수요는 줄고 과장·부장급 수요와 단가는 오른다는 설명</li>
+<li><strong>주의: 연결 숫자는 파이오링크 효과 <span class="src">(DART)</span>:</strong> 2025년 11월 파이오링크(지분 31.04%)를 연결 편입해 1~3분기 연결 매출이 1,319.8억(+73.6%)으로 뛰었지만 연결 영업이익은 -14.9억. 2025년 연결 순이익은 편입 회계(관계기업투자 처분손실 162.5억 등)로 지배주주 기준 -0.4억</li>
+<li><strong>주가 (네이버 증권):</strong> 탐방일 종가 6,910원(시가총액 약 760억, 내 계산) → 12/7·12/8 보안주 동반 상한가 뒤 12/11 종가 13,100원(시가총액 1,440억, +90%). 주당배당금 210원</li>
+</ul>
+<div class="kpi"><div class="kt">이글루 탐방 핵심 숫자</div><div class="ks">2026-11-26 탐방 · DART 2026년 3분기보고서, 회사 발언</div><div class="g"><div class="c"><div class="l">1~3Q26 별도 매출</div><div class="v">832.3억</div><div class="d">전년 동기 +10.7%, 회사 «11% 성장»과 일치 (DART)</div></div><div class="c"><div class="l">2025 별도 영업이익 중 4Q</div><div class="v">92.9억 / 104.3억</div><div class="d">연간 이익의 89%가 4분기에 몰림 (DART, 내 계산)</div></div><div class="c"><div class="l">솔루션 매출 성장</div><div class="v">연 +30%</div><div class="d">2025년·2026년 모두, ExD 3년차 정점 진입 (회사)</div></div><div class="c"><div class="l">주당배당금</div><div class="v">210원</div><div class="d">2024년 180원에서 인상, 줄인 적 없음 (DART·회사)</div></div></div></div>
+</section><section class="box mint"><h2>시장의 시각 vs 회사 설명</h2>
+<table>
+<thead>
+<tr>
+<th>시장이 보는 것</th>
+<th>회사 설명</th>
+<th>남는 확인 사항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>사람 쓰는 인력 회사라 이익률이 낮다</td>
+<td>인력 기반 서비스는 변동비가 커서 이익률 한계가 맞다. 그래서 솔루션 판매로 수익 구조를 바꾸는 중, 2025년 별도 영업이익 +73%</td>
+<td>솔루션 매출을 서비스와 따로 공시하지 않아 «레버리지» 정도 확인이 어렵다</td>
+</tr>
+<tr>
+<td>AI가 보안관제 인력을 대체한다</td>
+<td>데이터·공격 지점이 너무 빨리 늘어 사람은 오히려 더 필요. 단순 모니터링 인력은 줄고 고급 인력 수요·단가가 오른다</td>
+<td>Autonomous SOC 출시 뒤 1인당 매출·인력 구성 변화</td>
+</tr>
+<tr>
+<td>관제 수요가 늘어도 인력이 연 3%밖에 안 느는데 어떻게 성장하나</td>
+<td>공급이 막히면 단가가 오른다. 1~2년 계약이라 갱신 때마다 천천히 반영</td>
+<td>서비스 매출 성장률(회사: 약 9%)이 단가 인상으로 올라가는지</td>
+</tr>
+<tr>
+<td>1~3분기 적자, 4분기에만 버는 회사</td>
+<td>솔루션 검수확인서와 예산이 4분기에 몰리는 구조. 1~3분기는 BEP 수준, 연간 이익 대부분이 4분기</td>
+<td>4Q26 별도 영업이익 — 1~3분기 누적 -4.0억을 메우고 회사가 말한 «이익률 10% 가까이»를 낼지</td>
+</tr>
+<tr>
+<td>공공 비중이 높아 성장이 막혀 있다</td>
+<td>고객의 약 65%가 공공. 종합대책(공시 확대·징벌적 과징금)으로 민간 수요가 들어오기 시작</td>
+<td>민간 신규 수주·외산 제품 윈백 사례</td>
+</tr>
+<tr>
+<td>글로벌 보안 업체(크라우드스트라이크 등)에 밀린다</td>
+<td>솔루션은 해외가 훌륭하지만 국내 네트워크·공격 패턴과 다르고 커스터마이징 요구가 강하다. 운영·유지보수 비용도 높다</td>
+<td>민간 시장 점유율(회사: «많이 뺏겼다») 회복</td>
+</tr>
+<tr>
+<td>파이오링크 연결 편입은 숫자 부풀리기</td>
+<td>의결권(지배력) 행사 목적, 교차 판매·공동 개발 시너지</td>
+<td>연결 조정(파이오링크 이익 대비 연결 영업이익 차이)의 내용</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box info"><h2>자료 안내</h2>
+<ul>
+<li>원자료: 오디오 <code>261126 이글루 탐방.m4a</code>(52분) → 2026-11-26 이글루 탐방. 탐방 컨콜 공유방(노돌)에 2026-12-02 게시(게시자 강예찬), 진행일은 원문 머리말 기준(자료 본문 근거)</li>
+<li>주최: 확인 못 함(원문 <code>주최:</code> 비어 있음). 회사 IR 담당자가 IR 자료를 넘기며 설명하고 투자자 몇 명이 묻는 형식, «작은 회의실을 4시까지 예약»(49:15)이라는 발언으로 보아 회사 방문 탐방으로 보고 «탐방» 유지</li>
+<li>형식: IR 자료 설명(약 30분, 5·7·10·11·14·15·18쪽 등) → 자유 질의응답(약 22분). 답변자는 회사 IR 담당자 1명(이름·직책 미확인)</li>
+<li>표시 규칙: <span class="src">(회사)</span> = 탐방 발언, <span class="src">(DART)</span> = 공시 확인, <span class="src">(내 계산)</span> = 공시 숫자로 계산, <span class="src">(내 판단)</span> = 해석. «투자자:»는 질문자 발언</li>
+<li>재무 숫자: DART 2026년 3분기보고서(2026-11-11 제출, 20261111000183), 반기보고서(20260814001978), 2025년 사업보고서(20260320000590), 2025년 3분기보고서(20251112000242), 2024년 3분기보고서(20241112000155), 단일 계정 재무 API(연결·별도 2023~2026). 분기값은 누적 차감<span class="src">(내 계산)</span>. 이 회사 손익계산서는 매출원가 대신 «영업비용» 한 줄이라 매출총이익률은 계산하지 않음</li>
+<li>녹취 품질: 중간. 35:36 ~ 35:41 «파견관제. 작은 회사가…» 같은 문장이 6번 반복(기계 반복), 35:42 무의미 문자(«żenia»), 39:35 ~ 40:07 답변 끊김, 46:27 ~ 46:44 공백. 숫자를 말하다 고쳐 말한 곳이 많음</li>
+<li>음성 인식 정정: «이글로·이글글·이글들» = <strong>이글루</strong> / «파일링크·파이어링크·파일로·파일링·화이오» = <strong>파이오링크</strong> / «IRM» = <strong>IR 자료</strong> / «노바이앤치 파이널 EXD·스파이더 EXD·EXD» = <strong>SPiDER ExD</strong>(이글루 보안관리 솔루션) / «자유력 SOC·워터너머스 SOC» = <strong>Autonomous SOC</strong>(자율형 보안운영센터) / «페이시» = <strong>시설(facility)</strong> 추정 / «고객 낚임 효과» = <strong>고객 락인(lock-in) 효과</strong> / «런텔» = <strong>렌탈</strong> / «MS를 1등» = <strong>시장점유율(M/S) 1위</strong> / «시더스·실더스» = <strong>SK쉴더스</strong> / «캐시컴» = <strong>캐시카우</strong> / «파업보고서» = <strong>사업보고서</strong> / «터널아운드» = <strong>턴어라운드</strong> / «4월달에 성수기» = <strong>4분기 성수기</strong> / «디노스» = <strong>DDoS</strong> / «낙» = <strong>NAC(네트워크 접근통제)</strong> / «DR, 문서부하는 것» = <strong>DRM(문서보안)</strong> 추정 / «이디얼» = <strong>EDR</strong> / «파인트닝» = <strong>파인튜닝</strong> / «GEMS 아니면 SKILL» = <strong>Gems·Skills(맞춤형 AI 에이전트 기능)</strong> / «조주 구성» = <strong>주주 구성</strong> / «삼성 S1» = <strong>에스원</strong> / «정보보 공시» = <strong>정보보호 공시</strong> / «쿠파랑» = <strong>쿠팡</strong> / «통신 3차» = <strong>통신 3사</strong> / «ES24·블록 24» = <strong>예스24</strong> 추정 / «고배단기업» = <strong>고배당기업</strong> / «크로우드 스트라이크» = <strong>CrowdStrike</strong> / «지니어스» = <strong>지니언스</strong> / «안내비·안 랩» = <strong>안랩</strong> / «레질리언스» = <strong>회복력(resilience)</strong> / «사원 대립급» = <strong>사원·대리급</strong> / «베트남인» = <strong>베테랑</strong> 추정</li>
+<li>추정 정정(확인 필요): «주요 원인은 포스코 3년 사죠»(01:58) — 뒤에 «파이오링크 4분기부터 연결»이 이어져 파이오링크 편입을 말한 것으로 보나 앞 구절은 판독 불가 / «24년에는 별도 기준으로 104억»(15:25) — 앞뒤와 DART로 보아 <strong>2025년</strong> 별도 영업이익 / «매출액 5천원 이상… 600개 사만 공시»(24:14) — 외부 자료상 기존 공시 의무 기준은 <strong>매출 3,000억 원 이상</strong> 등 / «맥주가 있습니다. 맥주 자체가 매년 증가»(04:49) — «매출(취급 데이터량)이 매년 증가»로 해석 / «비닐 유닛 단위 20% 가깝게»(05:45) — 서비스 단위 이익률을 말한 것으로 보이나 불명확 / «국정 나오면 시작»(12:52) — 국가정보원 인증·도입 레퍼런스로 추정 / «시장에 존버하는 거 보이고»(18:12) — «좋은 반응을 보이고»로 추정 / «분리라사의 템»(28:20) — 고배당기업 배당소득 <strong>분리과세 혜택</strong>으로 추정 / «시인이기에서 조금 손상차선»(28:47) — <strong>연결 순이익에서 손상차손</strong>으로 추정 / «교양권 행사»(48:20) — <strong>의결권(지배력) 행사</strong>로 추정 / «보안 서비스는 저희가 800억, 실더스가 800~900억, 우리가 900억에서 700억»(32:27~32:33) — 숫자가 엉켜 쓰지 않음 / «F21이라고 한 2000억»(31:41)·«마치니»(33:08)·«네일버»(35:11)·«공론가»(34:29)·«다이노급»(38:22)·«8천억 1억»(44:50) 판독 불가</li>
+<li>외부 대조: 매일경제 «공장까지 멈춰세운 해킹에 코스닥 보안株 8개 상한가»(2026-12-07), 금융위원회 «범부처 정보보호 종합대책 발표»(2025-10-22), 정책브리핑 «개인정보 반복·대규모 유출시 매출액 10% 내 징벌적 과징금», 이슈온 «정보보호 공시, 2027년부터 전체 상장사로», 더벨·바이라인네트워크 «이글루시큐리티, 파이오링크 지분 인수»(2021-10-27), 네이버 증권(2026-12-11 조회)</li>
+</ul>
+<hr />
+</section><h2>1. 회사 개요</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>내용</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>사업</td>
+<td>보안관제(보안 서비스)와 보안관리 솔루션(SIEM, 여러 보안 장비의 로그를 모아 분석)</td>
+<td>DART·회사</td>
+</tr>
+<tr>
+<td>설립·상장</td>
+<td>1999년 11월 설립, 2010년 8월 코스닥 상장. 옛 이름 이글루시큐리티</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>대표 솔루션</td>
+<td>SPiDER ExD(SIEM·XDR), SPiDER SOAR(대응 자동화). 조달청 등록 단가 ExD 4,070만 원, SOAR 5,500만 원</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>시장 지위</td>
+<td>SIEM 20년 넘게 국내 점유율 1위, 공공 보안관제 1위(회사 자체 추산)</td>
+<td>DART·회사</td>
+</tr>
+<tr>
+<td>고객</td>
+<td>약 600곳(DART: 국내 500여 개 사이트), 매년 약 5% 증가. 공공 약 65%</td>
+<td>회사·DART</td>
+</tr>
+<tr>
+<td>인력</td>
+<td>직원 1,167명(2026-06-30, 기간제 48명 포함), 1인 평균 반기 급여 2,642만 원</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>주요 주주</td>
+<td>이득춘 대표 14.27%, 에스원 11.00%, 개인투자자 한세희 5.73%(2026-03 신규 보고)</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>종속회사</td>
+<td>파이오링크(지분 31.04%, 유효 31.60%) — ADC·L2 스위치·웹방화벽 등 네트워크 장비 + 보안관제</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>수주잔고</td>
+<td>3분기 말 326.7억(국가정보자원관리원 56.1억, 국회사무처 외 232.2억 등)</td>
+<td>DART</td>
+</tr>
+</tbody>
+</table>
+<p><strong>매출 구성 (연결, 2026년 1~3분기, DART)</strong></p>
+<div class="chart"><div class="ct">2026년 1~3분기 연결 매출 구성 (억원)</div><svg viewBox="0 0 760 88" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">통합보안서비스(용역)</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">945억 (72%)</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">솔루션·네트워크/보안</text><rect x="170" y="48" width="174.4" height="22" rx="3" fill="#2f6fbf"/><text x="352.4" y="64" font-size="13" fill="#222">375억 (28%)</text></svg></div>
+<table>
+<thead>
+<tr>
+<th>매출 유형</th>
+<th style="text-align: right;">2024년</th>
+<th style="text-align: right;">2025년</th>
+<th style="text-align: right;">1~3Q25</th>
+<th style="text-align: right;">1~3Q26</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>솔루션·네트워크/보안</td>
+<td style="text-align: right;">208.9억</td>
+<td style="text-align: right;">313.6억</td>
+<td style="text-align: right;">44.9억</td>
+<td style="text-align: right;">374.6억</td>
+</tr>
+<tr>
+<td>통합보안서비스(용역)</td>
+<td style="text-align: right;">903.2억</td>
+<td style="text-align: right;">1,118.9억</td>
+<td style="text-align: right;">715.4억</td>
+<td style="text-align: right;">945.2억</td>
+</tr>
+<tr>
+<td>합계</td>
+<td style="text-align: right;">1,112.2억</td>
+<td style="text-align: right;">1,432.6억</td>
+<td style="text-align: right;">760.3억</td>
+<td style="text-align: right;">1,319.8억</td>
+</tr>
+<tr>
+<td>└ 수출</td>
+<td style="text-align: right;">11.6억</td>
+<td style="text-align: right;">50.6억</td>
+<td style="text-align: right;">14.9억</td>
+<td style="text-align: right;">107.6억</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>2025년 11월부터 파이오링크(장비가 주력)가 들어와 2025년 4분기·2026년 숫자는 이전과 직접 비교가 안 된다(DART가 «비교 가능성이 제한»된다고 명시). 별도(이글루 단독) 기준 솔루션·서비스 구분은 공시되지 않음</li>
+<li>파이오링크 단독: 2025년 매출 656.3억·영업이익 54.0억, 2026년 1~3분기 매출 474.3억·영업이익 9.9억<span class="src">(DART)</span></li>
+</ul>
+<pre class="mermaid">flowchart LR
+  A[보안 장비 업체&lt;br/&gt;방화벽·DDoS·EDR·NAC·DRM&lt;br/&gt;안랩·지니언스 등] --&gt; D[장비가 쏟아내는&lt;br/&gt;로그·경보 데이터]
+  P[파이오링크&lt;br/&gt;ADC·L2 스위치·웹방화벽&lt;br/&gt;연결 종속회사] --&gt; D
+  D --&gt; S[이글루 솔루션&lt;br/&gt;SPiDER ExD·SOAR&lt;br/&gt;데이터를 모아 공격 여부 판단]
+  S --&gt; M[이글루 보안관제 인력&lt;br/&gt;약 1,100명&lt;br/&gt;파견 관제·원격 관제]
+  M --&gt; G[공공 고객&lt;br/&gt;약 65%&lt;br/&gt;국가정보자원관리원·국회 등]
+  M --&gt; C[민간 고객&lt;br/&gt;카드사·대기업 등&lt;br/&gt;종합대책으로 수요 증가 중]
+  S -.4분기 검수·납품.-&gt; G
+</pre>
+<ul>
+<li>흐름의 뜻(회사 설명을 정리): 이글루는 공격을 «막는» 회사가 아니라, 여러 장비가 만든 데이터를 모아 «이게 진짜 공격인지, 어떻게 대응할지»를 결정하는 회사다. 장비가 많이 깔릴수록 관리할 데이터가 늘어 이글루 솔루션과 관제 수요가 함께 는다(51:09 «봐야 될 게 많아지니까»)</li>
+</ul>
+<h2>2. 실적 흐름과 가이던스</h2>
+<div class="chart"><div class="ct">별도 분기 매출과 영업이익률</div><div class="cs">DART 별도(이글루 단독), 분기값은 누적 차감(내 계산). 매년 4분기에 매출·이익이 몰린다. 회사는 4Q26 숫자 가이던스를 내지 않음</div><svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><line x1="60" x2="700" y1="290.0" y2="290.0" stroke="#e3e6ea"/><text x="52" y="294.0" font-size="12" text-anchor="end" fill="#555">0</text><line x1="60" x2="700" y1="222.5" y2="222.5" stroke="#e3e6ea"/><text x="52" y="226.5" font-size="12" text-anchor="end" fill="#555">125</text><line x1="60" x2="700" y1="155.0" y2="155.0" stroke="#e3e6ea"/><text x="52" y="159.0" font-size="12" text-anchor="end" fill="#555">250</text><line x1="60" x2="700" y1="87.5" y2="87.5" stroke="#e3e6ea"/><text x="52" y="91.5" font-size="12" text-anchor="end" fill="#555">375</text><line x1="60" x2="700" y1="20.0" y2="20.0" stroke="#e3e6ea"/><text x="52" y="24.0" font-size="12" text-anchor="end" fill="#555">500</text><text x="708" y="294.0" font-size="12" fill="#c2185b">-6.4%</text><text x="708" y="226.5" font-size="12" fill="#c2185b">7.7%</text><text x="708" y="159.0" font-size="12" fill="#c2185b">21.8%</text><text x="708" y="91.5" font-size="12" fill="#c2185b">35.9%</text><text x="708" y="24.0" font-size="12" fill="#c2185b">50%</text><rect x="72.8" y="174.7" width="32.6" height="115.3" rx="3" fill="#2f6fbf"/><text x="89.1" y="168.7" font-size="12" text-anchor="middle" fill="#222">214</text><text x="89.1" y="308" font-size="12.5" text-anchor="middle" fill="#222">1Q24</text><rect x="131.0" y="166.4" width="32.6" height="123.6" rx="3" fill="#2f6fbf"/><text x="147.3" y="160.4" font-size="12" text-anchor="middle" fill="#222">229</text><text x="147.3" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q24</text><rect x="189.2" y="164.0" width="32.6" height="126.0" rx="3" fill="#2f6fbf"/><text x="205.5" y="158.0" font-size="12" text-anchor="middle" fill="#222">233</text><text x="205.5" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q24</text><rect x="247.3" y="57.0" width="32.6" height="233.0" rx="3" fill="#2f6fbf"/><text x="263.6" y="51.0" font-size="12" text-anchor="middle" fill="#222">432</text><text x="263.6" y="308" font-size="12.5" text-anchor="middle" fill="#222">4Q24</text><rect x="305.5" y="164.7" width="32.6" height="125.3" rx="3" fill="#2f6fbf"/><text x="321.8" y="158.7" font-size="12" text-anchor="middle" fill="#222">232</text><text x="321.8" y="308" font-size="12.5" text-anchor="middle" fill="#222">1Q25</text><rect x="363.7" y="152.5" width="32.6" height="137.5" rx="3" fill="#2f6fbf"/><text x="380.0" y="146.5" font-size="12" text-anchor="middle" fill="#222">255</text><text x="380.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q25</text><rect x="421.9" y="146.7" width="32.6" height="143.3" rx="3" fill="#2f6fbf"/><text x="438.2" y="140.7" font-size="12" text-anchor="middle" fill="#222">265</text><text x="438.2" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q25</text><rect x="480.1" y="57.7" width="32.6" height="232.3" rx="3" fill="#2f6fbf"/><text x="496.4" y="51.7" font-size="12" text-anchor="middle" fill="#222">430</text><text x="496.4" y="308" font-size="12.5" text-anchor="middle" fill="#222">4Q25</text><rect x="538.3" y="150.4" width="32.6" height="139.6" rx="3" fill="#2f6fbf"/><text x="554.5" y="144.4" font-size="12" text-anchor="middle" fill="#222">258</text><text x="554.5" y="308" font-size="12.5" text-anchor="middle" fill="#222">1Q26</text><rect x="596.4" y="130.3" width="32.6" height="159.7" rx="3" fill="#2f6fbf"/><text x="612.7" y="124.3" font-size="12" text-anchor="middle" fill="#222">296</text><text x="612.7" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q26</text><rect x="654.6" y="139.8" width="32.6" height="150.2" rx="3" fill="#2f6fbf"/><text x="670.9" y="133.8" font-size="12" text-anchor="middle" fill="#222">278</text><text x="670.9" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q26</text><polyline fill="none" stroke="#c2185b" stroke-width="2.5" points="89.1,290.0 147.3,268.0 205.5,230.6 263.6,188.0 321.8,278.5 380.0,246.9 438.2,234.0 496.4,156.0 554.5,276.6 612.7,246.0 670.9,264.6"/><circle cx="89.1" cy="290.0" r="4" fill="#c2185b"/><text x="89.1" y="281.0" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">-6.4%</text><circle cx="147.3" cy="268.0" r="4" fill="#c2185b"/><text x="147.3" y="259.0" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">-1.8%</text><circle cx="205.5" cy="230.6" r="4" fill="#c2185b"/><text x="205.5" y="221.6" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">6%</text><circle cx="263.6" cy="188.0" r="4" fill="#c2185b"/><text x="263.6" y="179.0" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">14.9%</text><circle cx="321.8" cy="278.5" r="4" fill="#c2185b"/><text x="321.8" y="269.5" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">-4%</text><circle cx="380.0" cy="246.9" r="4" fill="#c2185b"/><text x="380.0" y="237.9" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">2.6%</text><circle cx="438.2" cy="234.0" r="4" fill="#c2185b"/><text x="438.2" y="225.0" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">5.3%</text><circle cx="496.4" cy="156.0" r="4" fill="#c2185b"/><text x="496.4" y="147.0" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">21.6%</text><circle cx="554.5" cy="276.6" r="4" fill="#c2185b"/><text x="554.5" y="267.6" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">-3.6%</text><circle cx="612.7" cy="246.0" r="4" fill="#c2185b"/><text x="612.7" y="237.0" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">2.8%</text><circle cx="670.9" cy="264.6" r="4" fill="#c2185b"/><text x="670.9" y="255.6" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">-1.1%</text><rect x="60" y="318" width="12" height="12" fill="#2f6fbf"/><text x="78" y="328" font-size="12.5">별도 매출(억원)</text><line x1="250" x2="270" y1="324" y2="324" stroke="#c2185b" stroke-width="2.5"/><text x="276" y="328" font-size="12.5">별도 영업이익률(%)</text></svg></div>
+<h3>2-1. 분기 실적 (별도, DART)</h3>
+<table>
+<thead>
+<tr>
+<th>분기</th>
+<th style="text-align: right;">매출</th>
+<th style="text-align: right;">QoQ</th>
+<th style="text-align: right;">YoY</th>
+<th style="text-align: right;">영업이익</th>
+<th style="text-align: right;">영업이익률</th>
+<th style="text-align: right;">영업외손익</th>
+<th style="text-align: right;">순이익</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1Q24</td>
+<td style="text-align: right;">213.6억</td>
+<td style="text-align: right;">-41.9%</td>
+<td style="text-align: right;">+5.1%</td>
+<td style="text-align: right;">-13.7억</td>
+<td style="text-align: right;">-6.4%</td>
+<td style="text-align: right;">+8.7억</td>
+<td style="text-align: right;">-4.9억</td>
+</tr>
+<tr>
+<td>2Q24</td>
+<td style="text-align: right;">228.8억</td>
+<td style="text-align: right;">+7.1%</td>
+<td style="text-align: right;">-0.1%</td>
+<td style="text-align: right;">-4.2억</td>
+<td style="text-align: right;">-1.8%</td>
+<td style="text-align: right;">-6.6억</td>
+<td style="text-align: right;">-11.0억</td>
+</tr>
+<tr>
+<td>3Q24</td>
+<td style="text-align: right;">233.4억</td>
+<td style="text-align: right;">+2.0%</td>
+<td style="text-align: right;">-5.9%</td>
+<td style="text-align: right;">14.1억</td>
+<td style="text-align: right;">6.0%</td>
+<td style="text-align: right;">+2.6억</td>
+<td style="text-align: right;">16.6억</td>
+</tr>
+<tr>
+<td>4Q24</td>
+<td style="text-align: right;">431.5억</td>
+<td style="text-align: right;">+84.9%</td>
+<td style="text-align: right;">+17.4%</td>
+<td style="text-align: right;">64.3억</td>
+<td style="text-align: right;">14.9%</td>
+<td style="text-align: right;">+2.4억</td>
+<td style="text-align: right;">60.1억</td>
+</tr>
+<tr>
+<td>1Q25</td>
+<td style="text-align: right;">232.1억</td>
+<td style="text-align: right;">-46.2%</td>
+<td style="text-align: right;">+8.7%</td>
+<td style="text-align: right;">-9.2억</td>
+<td style="text-align: right;">-4.0%</td>
+<td style="text-align: right;">+9.1억</td>
+<td style="text-align: right;">-0.1억</td>
+</tr>
+<tr>
+<td>2Q25</td>
+<td style="text-align: right;">254.7억</td>
+<td style="text-align: right;">+9.7%</td>
+<td style="text-align: right;">+11.3%</td>
+<td style="text-align: right;">6.5억</td>
+<td style="text-align: right;">2.6%</td>
+<td style="text-align: right;">+1.5억</td>
+<td style="text-align: right;">8.6억</td>
+</tr>
+<tr>
+<td>3Q25</td>
+<td style="text-align: right;">265.3억</td>
+<td style="text-align: right;">+4.2%</td>
+<td style="text-align: right;">+13.7%</td>
+<td style="text-align: right;">14.1억</td>
+<td style="text-align: right;">5.3%</td>
+<td style="text-align: right;">+0.9억</td>
+<td style="text-align: right;">14.9억</td>
+</tr>
+<tr>
+<td>4Q25</td>
+<td style="text-align: right;">430.2억</td>
+<td style="text-align: right;">+62.2%</td>
+<td style="text-align: right;">-0.3%</td>
+<td style="text-align: right;">92.9억</td>
+<td style="text-align: right;">21.6%</td>
+<td style="text-align: right;">-20.8억</td>
+<td style="text-align: right;">56.2억</td>
+</tr>
+<tr>
+<td>1Q26</td>
+<td style="text-align: right;">258.5억</td>
+<td style="text-align: right;">-39.9%</td>
+<td style="text-align: right;">+11.3%</td>
+<td style="text-align: right;">-9.2억</td>
+<td style="text-align: right;">-3.6%</td>
+<td style="text-align: right;">+10.3억</td>
+<td style="text-align: right;">1.1억</td>
+</tr>
+<tr>
+<td>2Q26</td>
+<td style="text-align: right;">295.8억</td>
+<td style="text-align: right;">+14.4%</td>
+<td style="text-align: right;">+16.2%</td>
+<td style="text-align: right;">8.2억</td>
+<td style="text-align: right;">2.8%</td>
+<td style="text-align: right;">+1.9억</td>
+<td style="text-align: right;">9.3억</td>
+</tr>
+<tr>
+<td>3Q26</td>
+<td style="text-align: right;">278.1억</td>
+<td style="text-align: right;">-6.0%</td>
+<td style="text-align: right;">+4.8%</td>
+<td style="text-align: right;">-2.9억</td>
+<td style="text-align: right;">-1.1%</td>
+<td style="text-align: right;">+0.8억</td>
+<td style="text-align: right;">-2.1억</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>연간 별도: 2023년 매출 1,047.6억·영업이익 75.4억(7.2%), 2024년 1,107.3억·60.5억(5.5%), 2025년 1,182.3억·104.3억(8.8%). 1~3Q26 매출 832.3억(+10.7%), 영업이익 -4.0억(전년 동기 +11.4억)</li>
+<li>4Q25 별도 매출은 4Q24와 같았는데(-0.3%) 영업이익은 64.3억 → 92.9억. 매출이 늘지 않고도 이익이 늘어난 건 솔루션 비중이 커진 효과로 보임(내 판단, 별도 솔루션 매출은 미공시)</li>
+<li>가이던스: 숫자 가이던스 없음. 회사는 «3분기까지의 성장세(약 11%)가 4분기까지 이어지고, 솔루션 레버리지로 전체 영업이익은 괜찮을 것», 별도 영업이익률은 «과거 6~7%, 작년 8.6%, 올해 10% 가까이»(47:45)</li>
+</ul>
+<h3>2-2. 분기 실적 (연결, DART)</h3>
+<div class="chart"><div class="ct">연결 분기 매출과 영업이익률</div><div class="cs">DART 연결. 4Q25부터 파이오링크(2025년 11월 편입) 포함이라 이전 분기와 직접 비교 불가</div><svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><line x1="60" x2="700" y1="290.0" y2="290.0" stroke="#e3e6ea"/><text x="52" y="294.0" font-size="12" text-anchor="end" fill="#555">0</text><line x1="60" x2="700" y1="222.5" y2="222.5" stroke="#e3e6ea"/><text x="52" y="226.5" font-size="12" text-anchor="end" fill="#555">250</text><line x1="60" x2="700" y1="155.0" y2="155.0" stroke="#e3e6ea"/><text x="52" y="159.0" font-size="12" text-anchor="end" fill="#555">500</text><line x1="60" x2="700" y1="87.5" y2="87.5" stroke="#e3e6ea"/><text x="52" y="91.5" font-size="12" text-anchor="end" fill="#555">750</text><line x1="60" x2="700" y1="20.0" y2="20.0" stroke="#e3e6ea"/><text x="52" y="24.0" font-size="12" text-anchor="end" fill="#555">1,000</text><text x="708" y="294.0" font-size="12" fill="#c2185b">-8.2%</text><text x="708" y="226.5" font-size="12" fill="#c2185b">6.4%</text><text x="708" y="159.0" font-size="12" fill="#c2185b">20.9%</text><text x="708" y="91.5" font-size="12" fill="#c2185b">35.5%</text><text x="708" y="24.0" font-size="12" fill="#c2185b">50%</text><rect x="80.1" y="226.6" width="51.2" height="63.4" rx="3" fill="#2f6fbf"/><text x="105.7" y="220.6" font-size="12" text-anchor="middle" fill="#222">235</text><text x="105.7" y="308" font-size="12.5" text-anchor="middle" fill="#222">1Q25</text><rect x="171.5" y="220.5" width="51.2" height="69.5" rx="3" fill="#2f6fbf"/><text x="197.1" y="214.5" font-size="12" text-anchor="middle" fill="#222">257</text><text x="197.1" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q25</text><rect x="263.0" y="217.6" width="51.2" height="72.4" rx="3" fill="#2f6fbf"/><text x="288.6" y="211.6" font-size="12" text-anchor="middle" fill="#222">268</text><text x="288.6" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q25</text><rect x="354.4" y="108.5" width="51.2" height="181.5" rx="3" fill="#2f6fbf"/><text x="380.0" y="102.5" font-size="12" text-anchor="middle" fill="#222">672</text><text x="380.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">4Q25</text><rect x="445.8" y="184.9" width="51.2" height="105.1" rx="3" fill="#2f6fbf"/><text x="471.4" y="178.9" font-size="12" text-anchor="middle" fill="#222">389</text><text x="471.4" y="308" font-size="12.5" text-anchor="middle" fill="#222">1Q26</text><rect x="537.3" y="166.1" width="51.2" height="123.9" rx="3" fill="#2f6fbf"/><text x="562.9" y="160.1" font-size="12" text-anchor="middle" fill="#222">459</text><text x="562.9" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q26</text><rect x="628.7" y="162.7" width="51.2" height="127.3" rx="3" fill="#2f6fbf"/><text x="654.3" y="156.7" font-size="12" text-anchor="middle" fill="#222">471</text><text x="654.3" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q26</text><polyline fill="none" stroke="#c2185b" stroke-width="2.5" points="105.7,269.6 197.1,240.4 288.6,227.4 380.0,149.4 471.4,290.0 562.9,251.5 654.3,235.7"/><circle cx="105.7" cy="269.6" r="4" fill="#c2185b"/><text x="105.7" y="260.6" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">-3.8%</text><circle cx="197.1" cy="240.4" r="4" fill="#c2185b"/><text x="197.1" y="231.4" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">2.5%</text><circle cx="288.6" cy="227.4" r="4" fill="#c2185b"/><text x="288.6" y="218.4" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">5.3%</text><circle cx="380.0" cy="149.4" r="4" fill="#c2185b"/><text x="380.0" y="140.4" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">22.1%</text><circle cx="471.4" cy="290.0" r="4" fill="#c2185b"/><text x="471.4" y="281.0" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">-8.2%</text><circle cx="562.9" cy="251.5" r="4" fill="#c2185b"/><text x="562.9" y="242.5" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">0.1%</text><circle cx="654.3" cy="235.7" r="4" fill="#c2185b"/><text x="654.3" y="226.7" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">3.5%</text><rect x="60" y="318" width="12" height="12" fill="#2f6fbf"/><text x="78" y="328" font-size="12.5">연결 매출(억원)</text><line x1="250" x2="270" y1="324" y2="324" stroke="#c2185b" stroke-width="2.5"/><text x="276" y="328" font-size="12.5">연결 영업이익률(%)</text></svg></div>
+<table>
+<thead>
+<tr>
+<th>분기</th>
+<th style="text-align: right;">매출</th>
+<th style="text-align: right;">YoY</th>
+<th style="text-align: right;">영업이익</th>
+<th style="text-align: right;">영업이익률</th>
+<th style="text-align: right;">영업외손익</th>
+<th style="text-align: right;">순이익</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1Q25</td>
+<td style="text-align: right;">234.9억</td>
+<td style="text-align: right;">+7.8%</td>
+<td style="text-align: right;">-9.0억</td>
+<td style="text-align: right;">-3.8%</td>
+<td style="text-align: right;">-0.1억</td>
+<td style="text-align: right;">-8.9억</td>
+</tr>
+<tr>
+<td>2Q25</td>
+<td style="text-align: right;">257.4억</td>
+<td style="text-align: right;">+11.0%</td>
+<td style="text-align: right;">6.5억</td>
+<td style="text-align: right;">2.5%</td>
+<td style="text-align: right;">+4.1억</td>
+<td style="text-align: right;">11.1억</td>
+</tr>
+<tr>
+<td>3Q25</td>
+<td style="text-align: right;">268.0억</td>
+<td style="text-align: right;">+14.2%</td>
+<td style="text-align: right;">14.3억</td>
+<td style="text-align: right;">5.3%</td>
+<td style="text-align: right;">-0.0억</td>
+<td style="text-align: right;">14.2억</td>
+</tr>
+<tr>
+<td>4Q25</td>
+<td style="text-align: right;">672.3억</td>
+<td style="text-align: right;">+54.9%</td>
+<td style="text-align: right;">148.3억</td>
+<td style="text-align: right;">22.1%</td>
+<td style="text-align: right;">-121.7억</td>
+<td style="text-align: right;">19.9억</td>
+</tr>
+<tr>
+<td>1Q26</td>
+<td style="text-align: right;">389.4억</td>
+<td style="text-align: right;">+65.8%</td>
+<td style="text-align: right;">-31.8억</td>
+<td style="text-align: right;">-8.2%</td>
+<td style="text-align: right;">+5.2억</td>
+<td style="text-align: right;">-25.6억</td>
+</tr>
+<tr>
+<td>2Q26</td>
+<td style="text-align: right;">459.0억</td>
+<td style="text-align: right;">+78.3%</td>
+<td style="text-align: right;">0.3억</td>
+<td style="text-align: right;">0.1%</td>
+<td style="text-align: right;">+3.8억</td>
+<td style="text-align: right;">16.4억</td>
+</tr>
+<tr>
+<td>3Q26</td>
+<td style="text-align: right;">471.4억</td>
+<td style="text-align: right;">+75.9%</td>
+<td style="text-align: right;">16.6억</td>
+<td style="text-align: right;">3.5%</td>
+<td style="text-align: right;">-8.8억</td>
+<td style="text-align: right;">9.3억</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>2025년 연결 매출 1,432.6억(+28.8%)·영업이익 160.1억(+163.8%). 4Q25 영업외손실 121.7억은 파이오링크를 관계기업에서 종속기업으로 바꾸며 생긴 관계기업투자주식처분손실 162.5억·손상차손 25.3억과 염가매수차익 62.9억 등(DART 사업보고서 주석). 그래서 2025년 지배주주 순이익은 -0.4억</li>
+<li>1~3Q26 연결 영업이익 -14.9억 = 별도 -4.0억 + 파이오링크 +9.9억 + 기타·연결 조정 약 -20.8억<span class="src">(내 계산)</span>. 조정 내용(취득 때 평가한 무형자산 상각·내부거래 제거 등으로 추정)은 확인하지 못함</li>
+<li>1~3Q26 지배주주 순이익 0.9억, 3Q26 1.6억<span class="src">(DART)</span></li>
+</ul>
+<h3>2-3. 4분기 몰림 — 왜 1~3분기는 적자인가 <span class="src">(회사·DART)</span></h3>
+<table>
+<thead>
+<tr>
+<th>연도</th>
+<th style="text-align: right;">솔루션 매출(연결)</th>
+<th style="text-align: right;">그중 4분기</th>
+<th style="text-align: right;">4분기 비중</th>
+<th style="text-align: right;">별도 영업이익</th>
+<th style="text-align: right;">그중 4분기</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2024</td>
+<td style="text-align: right;">208.9억</td>
+<td style="text-align: right;">177.0억</td>
+<td style="text-align: right;">84.7%</td>
+<td style="text-align: right;">60.5억</td>
+<td style="text-align: right;">64.3억</td>
+</tr>
+<tr>
+<td>2025</td>
+<td style="text-align: right;">313.6억</td>
+<td style="text-align: right;">268.7억</td>
+<td style="text-align: right;">85.7%</td>
+<td style="text-align: right;">104.3억</td>
+<td style="text-align: right;">92.9억</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>회사 설명: 솔루션은 설치 뒤 «잘 설치됐다»는 검수확인서를 받아야 매출로 잡는데 대부분 4분기에 끊어 주고, 고객 예산도 4분기에 몰린다. 반면 개발·영업·설치 인력 비용은 1~3분기에도 그대로 나가 «1~3분기는 거의 BEP»</li>
+<li>2025년 4분기 솔루션 268.7억에는 파이오링크 11~12월 장비 매출이 섞여 있어 비중이 부풀려졌다(내 계산 한계). 2024년 숫자(파이오링크 편입 전)만 봐도 회사가 말한 «70% 넘게»보다 높은 84.7%</li>
+<li>회사 발언 «24년 별도 61억 중 4분기 64억, 25년 104억 중 94억»은 DART 60.5억·64.3억, 104.3억·92.9억과 맞음</li>
+</ul>
+<h2>3. 보안관제 — 인력이 병목인 사업</h2>
+<h3>3-1. 계약 구조 <span class="src">(회사)</span></h3>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>파견 관제</td>
+<td>고객 건물 안에 SOC(보안운영센터)를 차려 이글루 직원이 365일 상주. 예: 롯데카드. 단가가 높음</td>
+</tr>
+<tr>
+<td>원격 관제</td>
+<td>본사에서 수백 곳의 중소 고객을 한꺼번에 관제. 단가가 낮음. 원격 비중은 «낮다»</td>
+</tr>
+<tr>
+<td>수주 방식</td>
+<td>고객이 장비·네트워크를 갖춘 뒤 운영 인력을 입찰. 조건(경력 등)과 «1인당 1억 2천, 9천만 원» 같은 단가 제시</td>
+</tr>
+<tr>
+<td>계약 기간</td>
+<td>1년 단위(일부 2년). 중간에 단가를 못 바꾸고 갱신 때 반영</td>
+</tr>
+<tr>
+<td>증액</td>
+<td>관리할 장비가 10개에서 11·12개로 늘거나, 하루 처리 데이터가 예상(1GB)의 2배가 되면 인원을 늘려 매출 증가</td>
+</tr>
+<tr>
+<td>마진 그림</td>
+<td>«1억 받고 8천만 원 연봉을 주면 20% 마진» — 회사가 «그렇게 이해하면 된다»고 한 예시</td>
+</tr>
+<tr>
+<td>이탈</td>
+<td>거의 없음. «정수기·렌탈처럼» 한 번 들어오면 안 빠짐</td>
+</tr>
+</tbody>
+</table>
+<h3>3-2. 공급자 우위 <span class="src">(회사)</span></h3>
+<ul>
+<li>보안 사고가 늘며 «어떻게 해야 할지 모르니 해 달라»는 고객이 많지만 공급자는 한정. 신입은 교육 기간이 필요하고, 경력자는 남의 회사에서 데려와야 함</li>
+<li>인력 순증 연 약 3%, 서비스 매출은 약 9% 성장 — «그만큼 수익성이 좋아진다». DART 용역 매출: 2023년 849.3억 → 2024년 903.2억(+6.3%), 1~3Q25 715.4억(+10.7%, 1~3Q24 646.3억 대비)<span class="src">(내 계산)</span></li>
+<li>인력이 한정돼 «돈 많이 주는 곳, 기존 고객»을 먼저 챙긴다. 수익성 좋은 신규만 받고 단가 낮은 입찰은 아예 안 함(45:42)</li>
+<li>수요가 늘면 단가가 오른다. 다만 1~2년 계약이라 «갱신할 때마다 조금씩 발현»(27:18)</li>
+</ul>
+<h3>3-3. AI가 인력 구조를 바꾸는 방식 <span class="src">(회사)</span></h3>
+<ul>
+<li>예전 사원은 경보가 울리면 과장·차장에게 알리는 일을 했지만 지금은 AI가 한다. 사원·대리급 수요는 줄고 과장·부장급(고급 분석·룰 세팅·고객 소통) 수요가 늘어 단가가 오른다. 투자자: «코딩 시장과 비슷하다» — 회사: «맞다»</li>
+<li>인력 수는 크게 변하지 않고 AI 솔루션 수요가 늘어 3년에 걸쳐 매출에서 솔루션 비중이 커지는 그림</li>
+<li>변화는 «아주 천천히» — 운전자 없는 자동차가 불안하듯 사람 없는 관제에 익숙해지는 데 시간이 걸린다. AI가 잘하는지 감독하고 보고하는 사람은 계속 필요</li>
+</ul>
+<h2>4. 솔루션 — 고정비를 넘는 순간의 레버리지</h2>
+<h3>4-1. 솔루션 사업의 경제학 <span class="src">(회사)</span></h3>
+<ul>
+<li>개발비(고정비)가 커서 «고정비를 넘느냐의 싸움». BEP를 넘은 뒤 매출은 «70% 넘게» 이익으로 떨어짐(회사 표현)</li>
+<li>솔루션 매출은 2021년까지 줄다가 2024년 SPiDER ExD 출시로 턴어라운드</li>
+<li>보안 솔루션은 출시 첫해 매출이 적고 2~4년차에 가장 많이 팔림 — 레퍼런스가 쌓여야 하고, 국가정보원 쪽 도입(추정, 음성 불명확)이 나오면 다른 기관이 따라옴. 제품 수명은 약 5년, 그 뒤 신제품</li>
+<li>솔루션 사업 손익: 2025년까지 BEP 미달(구체 숫자는 «갖고 있지 않다»), 2026년엔 «확실히» 넘을 것</li>
+<li>성장: 2024→2025 +30%, 2025→2026 +30%. 4분기 진행 중인 ExD 분위기도 «30% 정도»(39:17)</li>
+</ul>
+<h3>4-2. SPiDER ExD가 팔리는 이유 <span class="src">(회사)</span></h3>
+<ul>
+<li><strong>온프레미스 + 클라우드 동시 관리:</strong> 2023년 이후 정보 자산이 클라우드로 넘어갔지만 서버실도 남아 있어 둘 다 봐야 함. 둘을 한 번에 관리하는 솔루션이 드물었음</li>
+<li><strong>경계 보안 + 내부 보안 통합:</strong> 예전엔 방화벽·DDoS 장비·IPS·IDS·UTM으로 «성문만 지키면» 됐지만 지금은 EDR·DRM·NAC·스위치 등 안쪽 장비도 봐야 함. 둘을 유연하게 엮는 솔루션</li>
+<li><strong>AI:</strong> 오픈소스 모델을 파인튜닝하는데 경쟁력은 «어떤 데이터를 갖고 있냐». 국내 최다 보안 고객사에서 쌓인 데이터로 국내 시장에 맞는 AI를 만든다</li>
+</ul>
+<h3>4-3. Autonomous SOC <span class="src">(회사·DART)</span></h3>
+<ul>
+<li>AI 공격은 취약점을 «수주·수달»이 아니라 «분·시간» 단위로 찾아내 사람만으로는 못 막는 시대</li>
+<li>방화벽만 보는 에이전트, EDR만 보는 에이전트 식으로 역할별 AI 에이전트가 알아서 일하고 사람은 감독</li>
+<li>일정: «내년부터 상반기… 하반기에 출시», «2~3년 내 완전 구축, 내년부터 시장 론칭»(20:34, 21:20) — 출시 시점이 2026년 하반기인지 2027년인지 음성상 혼재<span class="src">(내 판단)</span></li>
+<li>회사 목표: 3년 안에 «인력 기반 회사 → AI 솔루션을 파는 회사», 매출 구성에서 솔루션 비중 확대</li>
+<li>DART: 2026년 기업가치 제고 계획 첫 목표가 «자율형 보안운영(Autonomous SOC) 표준 확립», 사업보고서는 «Agentic SOC 구현» 명시</li>
+</ul>
+<h2>5. 정책과 시장</h2>
+<h3>5-1. 정보보호 종합대책 (회사·외부)</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>회사 설명</th>
+<th>외부 대조</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>계기</td>
+<td>2025년 SKT·통신 3사·쿠팡·카드사·예스24 등 대형 사고</td>
+<td>—</td>
+</tr>
+<tr>
+<td>1차 종합대책</td>
+<td>10월 22일 발표</td>
+<td>금융위원회 등 «범부처 정보보호 종합대책» 2025-10-22 발표 확인</td>
+</tr>
+<tr>
+<td>정보보호 공시</td>
+<td>기존 약 600개 사 → 내년부터 스팩 빼고 전체 상장사</td>
+<td>2027년부터 전체 상장사, 기존 «매출 3,000억» 등 기준 폐지(이슈온)</td>
+</tr>
+<tr>
+<td>징벌적 과징금</td>
+<td>반복·중대 개인정보 유출 시 전체 매출의 10%, 9월부터 시행. 정보보호 쪽은 3%</td>
+<td>정책브리핑: 매출액 10% 이내 징벌적 과징금 도입 확인. 시행일·3%는 확인 못 함</td>
+</tr>
+<tr>
+<td>책임</td>
+<td>CSO뿐 아니라 CEO까지 책임을 묻는 흐름</td>
+<td>—</td>
+</tr>
+<tr>
+<td>효과</td>
+<td>«과징금 10%보다 투자가 낫다» → 민간 시장 확대, 민간 문의가 많이 들어옴</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>시장 구조<span class="src">(회사)</span>: 정보보안 시장의 40% 넘게 공공. 민간은 아직 보안을 «비용»으로 여김. 업계는 2020년 코로나 때 급성장(2021~2022년 웬만한 회사 90% 이상 성장) 뒤 정체했다가 2026년부터 다시 급성장 중</li>
+<li>공공 예산<span class="src">(회사)</span>: 기관별 예산이 정해지고 용도는 기관장·담당자 재량. 관제 예산은 고정, 신규 투자는 담당자가 올린 사업계획에 따라. «예산 분위기는 좋다». 지금은 새 솔루션·새 장비 투자가 많음 → 장비가 늘수록 이글루가 관리할 대상도 늘어남</li>
+</ul>
+<h3>5-2. 고객이 느끼는 위협 <span class="src">(회사)</span></h3>
+<ul>
+<li>AI가 문을 «계속 두드리는» 느낌. 다 막아도 불안. 실제 사고를 인지하는 건 «100번 털리면 한 번» 정도</li>
+<li>정부 관계자 인식도 «절대 안 털려야 한다» → «털릴 수밖에 없다, 어떻게 회복하느냐(레질리언스)»로 바뀜</li>
+<li>한국이 해킹에 약하다는 건 «완전히 틀린 말». 북한·러시아·중국의 공격을 상시로 받아 «잘하는 국가를 꼽으면 무조건 들어간다»</li>
+</ul>
+<h3>5-3. 경쟁 <span class="src">(회사)</span></h3>
+<table>
+<thead>
+<tr>
+<th>상대</th>
+<th>회사 설명</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>글로벌(크라우드스트라이크 등 나스닥 상위 보안사)</td>
+<td>솔루션은 훨씬 훌륭. 그러나 획일적이라 국내 네트워크와 다르고, 운영·유지보수 비용이 큼. 이글루는 «성능은 조금 떨어져도 가용성이 높고» 고객 맞춤</td>
+</tr>
+<tr>
+<td>SK쉴더스</td>
+<td>물리보안(약 2조)과 SI가 섞여 매출이 큼. 보안 서비스만 보면 «이글루가 조금 더 크다». 인력은 비슷</td>
+</tr>
+<tr>
+<td>장비 업체(안랩·지니언스·파이오링크)</td>
+<td>각 장비는 그들이 더 잘 만든다. 이글루는 장비가 만든 데이터로 «판단»하는 회사라 겹치지 않음</td>
+</tr>
+<tr>
+<td>점유율</td>
+<td>과거 SIEM 시장 약 70% 점유, 공공은 지금도 약 70%. 민간은 외산에 «많이 뺏겼다» → 윈백이 목표</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>성장 경로<span class="src">(회사)</span>: 대기업·큰 공공기관은 이미 관제실이 있어 «새 대형 고객»은 어렵다. 기존 고객의 관리 대상 확대(10개 → 12개)와 외산 교체가 매출 성장의 중심</li>
+</ul>
+<h2>6. 주요 질의응답</h2>
+<table>
+<thead>
+<tr>
+<th>질문</th>
+<th>회사 답</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>관제 인력은 모두 이글루 직원인가</td>
+<td>맞다. 사업보고서상 약 1,100명, 보안 인력은 전원 직원</td>
+</tr>
+<tr>
+<td>고객사 한 곳에 한 업체가 독점하나</td>
+<td>파견은 고객 건물에 SOC를 차려 전담. 작은 업체는 본사에서 원격으로 수백 곳을 함께 관제</td>
+</tr>
+<tr>
+<td>매출은 정해진 예산인가, 사후 청구인가</td>
+<td>입찰 때 인원·단가로 정하고, 관리 대상·데이터가 늘면 협의해 인원을 늘림</td>
+</tr>
+<tr>
+<td>인력이 부족하면 바로 채용하나</td>
+<td>이상적으론 그래야 하지만 공급이 한정. 그래서 신규 사업을 다 수주하지 않음</td>
+</tr>
+<tr>
+<td>인력 순증은</td>
+<td>연 약 3%. 서비스 매출은 약 9% 성장</td>
+</tr>
+<tr>
+<td>솔루션 영업이익은 작년까지 얼마였나</td>
+<td>구체 숫자는 없음. 작년까지 BEP 미달, 올해부터 확실히 넘음</td>
+</tr>
+<tr>
+<td>ExD도 3~4년 뒤엔 낡나</td>
+<td>보통 5년으로 봄. 그 뒤 신제품</td>
+</tr>
+<tr>
+<td>수요가 느는데 인력이 3%면 어떻게 되나</td>
+<td>단가가 오른다. 1~2년 계약이라 갱신 때 천천히 반영</td>
+</tr>
+<tr>
+<td>작년 배당성향이 54%였나</td>
+<td>순이익 기준이라 손상차손으로 순이익이 줄어 높아짐. 총액은 늘었음</td>
+</tr>
+<tr>
+<td>배당 외 자사주 소각은</td>
+<td>반기보고서에 임직원 보상용 외에는 소각 예정이라고 공시. 시기·규모 미정</td>
+</tr>
+<tr>
+<td>글로벌 보안관제사 대비 경쟁력은</td>
+<td>국내 네트워크·공격 패턴 특화, 커스터마이징, 낮은 운영비</td>
+</tr>
+<tr>
+<td>인력 1,100명이면 국내 몇 위인가</td>
+<td>SK쉴더스와 비슷, 보안 서비스만 보면 조금 더 크다고 봄</td>
+</tr>
+<tr>
+<td>각 장비 자동 관제는 장비 업체가 더 잘하지 않나</td>
+<td>개별 장비는 그렇다. 이글루는 모든 장비 데이터를 모아 공격 여부와 대응을 판단하는 역할</td>
+</tr>
+<tr>
+<td>작은 회사도 파견 관제를 원하나</td>
+<td>규모보다 고객 정보를 많이 다루는 회사가 필요로 함. 작은 곳은 원격</td>
+</tr>
+<tr>
+<td>AI로 인건비를 아낄 수 있나</td>
+<td>아니다, 사람이 더 필요. 저연차 수요는 줄고 고급 인력 수요·단가가 오름</td>
+</tr>
+<tr>
+<td>ExD 4분기 분위기</td>
+<td>전년 대비 30% 정도</td>
+</tr>
+<tr>
+<td>고객 이탈률</td>
+<td>거의 없음(답변 일부 끊김)</td>
+</tr>
+<tr>
+<td>Autonomous SOC면 인원이 줄어드나</td>
+<td>줄지는 회사도 의문. 초·중급은 줄고 중·고급이 느는 모습, 변화는 천천히</td>
+</tr>
+<tr>
+<td>고객사 체감</td>
+<td>AI 공격이 반복적으로 문을 두드려 공포가 큼</td>
+</tr>
+<tr>
+<td>공공 고객 비중</td>
+<td>약 65%</td>
+</tr>
+<tr>
+<td>공공 예산은 12월 안에 정해지나</td>
+<td>기관별 총액이 정해지고 용도는 재량</td>
+</tr>
+<tr>
+<td>단가 낮은 신규는 입찰 안 하나</td>
+<td>맞다. 더 좋은 단가를 받는 곳이 있어 사람을 새로 뽑아 할 필요 없음</td>
+</tr>
+<tr>
+<td>고객 수</td>
+<td>약 600곳, 매년 약 5% 증가. 다만 큰 고객이 늘어야 의미 있음</td>
+</tr>
+<tr>
+<td>큰 신규 고객이 어렵다면 성장 축은</td>
+<td>기존 고객의 관리 대상 확대와 외산 윈백. 공공은 약 70%, 민간은 많이 뺏겼다</td>
+</tr>
+<tr>
+<td>별도 영업이익률 10%면 평범한가</td>
+<td>과거 6~7%, 작년 8.6%, 올해 10% 가까이로 봄</td>
+</tr>
+<tr>
+<td>파이오링크를 왜 작년에 연결했나</td>
+<td>의결권(지배력) 행사 목적. 교차 판매·공동 솔루션 개발 시너지</td>
+</tr>
+<tr>
+<td>고객 보안 예산 배분은 누가 정하나</td>
+<td>관제는 고정, 신규 투자는 담당자 사업계획·재량. 지금은 새 솔루션·장비 투자가 많음</td>
+</tr>
+<tr>
+<td>백신 하나로 다 막을 수 없나</td>
+<td>없다. 공격마다 막는 장비가 다르다(비행기를 소총으로 못 맞히는 것과 같다)</td>
+</tr>
+<tr>
+<td>한국이 해킹에 약한가</td>
+<td>아니다. 북한·러시아·중국 공격을 상시 받으며 단련됨</td>
+</tr>
+<tr>
+<td>한국의 보안 예산 비중이 높은가</td>
+<td>그렇게 비교해 본 적 없음</td>
+</tr>
+</tbody>
+</table>
+<h2>7. 주주환원과 지배구조</h2>
+<ul>
+<li><strong>배당(DART·회사):</strong> 2024년 결산 주당 180원(총 18.8억) → 2025년 결산 210원(총 21.3억, 시가배당률 3.9%). 회사는 «뒤로 간 적이 한 번도 없다», 이익이 늘면 배당도 맞춰 늘림. 고배당기업 지정으로 배당소득 분리과세 혜택(회사, DART 기업가치 제고 계획에 «고배당기업 해당»)</li>
+<li><strong>배당성향 54% 논란:</strong> 회사 IR 자료(버틀러 요약)는 2025년 배당성향 54.4%. DART 기업가치 제고 계획은 «지배기업 소유주 순이익이 0 이하라 배당성향을 25%로 간주». 연결 지배 순이익이 파이오링크 편입 회계로 -0.4억이 된 탓 — 회사가 말한 «손상차손으로 순이익이 떨어져서»와 같은 이야기</li>
+<li><strong>자기주식<span class="src">(DART)</span>:</strong> 2026-06-30 보통주 776,239주(7.06%). 소각기한 2027년은 개정 상법 부칙상 의무 시한일 뿐 «확정된 소각 일정이 아님». 3분기 중 77,500주를 임직원 RSU로 지급</li>
+<li><strong>파이오링크 인수 경위(회사·외부):</strong> 2021-10 NHN이 가진 파이오링크 지분 28.97%를 350억에 인수. 동시에 이글루 자사주 약 7%(77만 주)를 파이오링크에, 33만 주를 NHN에 넘겨 지분을 엇갈려 보유 — 녹취 «7%는 파이오링크, 3%는 NHN»과 일치. 2025-10-01 주주간 계약 변경으로 이사회 지배 → 11월 연결 편입<span class="src">(DART)</span></li>
+<li><strong>에스원(삼성 계열):</strong> 11.00%로 2대 주주<span class="src">(DART)</span>. 회사: «삼성 S1이 2대 주주»</li>
+</ul>
+<h2>8. 밸류에이션</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th style="text-align: right;">값</th>
+<th>기준</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>종가(탐방일)</td>
+<td style="text-align: right;">6,910원</td>
+<td>2026-11-26(-2.40%), 네이버 증권</td>
+</tr>
+<tr>
+<td>시가총액(탐방일)</td>
+<td style="text-align: right;">약 760억</td>
+<td>발행주식 10,996,119주 × 종가<span class="src">(내 계산)</span></td>
+</tr>
+<tr>
+<td>종가(최근)</td>
+<td style="text-align: right;">13,100원</td>
+<td>2026-12-11, 시가총액 1,440억(네이버). 탐방일 대비 +89.6%</td>
+</tr>
+<tr>
+<td>52주 범위</td>
+<td style="text-align: right;">4,600 ~ 14,430원</td>
+<td>네이버(최고가는 12/9 장중)</td>
+</tr>
+<tr>
+<td>PER(연결, 최근 4분기)</td>
+<td style="text-align: right;">N/A</td>
+<td>지배주주 순이익 적자(EPS -139원, 네이버)</td>
+</tr>
+<tr>
+<td>별도 순이익 기준 PER(참고)</td>
+<td style="text-align: right;">탐방일 약 11.8배 / 12/11 약 22.3배</td>
+<td>별도 순이익 4Q25~3Q26 합 64.5억(DART, 내 계산)</td>
+</tr>
+<tr>
+<td>PBR</td>
+<td style="text-align: right;">1.87배(네이버, BPS 7,018원)</td>
+<td>지배주주 자본 717.2억(3Q26) 기준 탐방일 약 1.06배, 12/11 약 2.01배<span class="src">(내 계산)</span></td>
+</tr>
+<tr>
+<td>배당수익률</td>
+<td style="text-align: right;">탐방일 3.0% / 12/11 1.6%</td>
+<td>주당 210원<span class="src">(내 계산)</span></td>
+</tr>
+<tr>
+<td>컨센서스 PER</td>
+<td style="text-align: right;">N/A</td>
+<td>네이버 추정 PER 없음(2026-12-11 조회)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>탐방 뒤 주가: 12/7 «국내 기업을 겨냥한 해킹이 공장 생산까지 멈춰 세웠다»는 보도와 함께 파이오링크·지니언스·이글루 등 코스닥 보안주 8개가 동반 상한가(매일경제). 이글루는 12/7(+29.93%)·12/8(+29.96%) 이틀 연속 상한가, 12/9 장중 14,430원. 12/11 현재 투자경고 종목. 탐방 내용(실적·가이던스)이 아니라 업종 테마로 움직인 것<span class="src">(내 판단)</span></li>
+<li>회사가 주가에 대해 한 말: 과거엔 «인력 회사»라는 평가로 시장 평가가 호의적이지 않았지만 2025년부터 솔루션 회사로 벗어나는 중. «재무제표가 안정적이고 시장이 확실히 커지고 있다»</li>
+</ul>
+<h2>9. 리스크</h2>
+<ol>
+<li><strong>4분기 한 분기에 연간 이익이 걸림:</strong> 별도 1~3Q26 영업이익 -4.0억. 4분기 솔루션 검수·예산 집행이 밀리거나 줄면 연간 이익이 크게 흔들린다. 3분기 별도 매출 성장률이 +4.8%로 둔화된 점도 부담</li>
+<li><strong>인력 공급 병목의 양면:</strong> 단가 상승의 근거이지만 동시에 성장 한계. 인력 순증 연 3%로는 수요 급증을 받아낼 수 없어 신규 수주를 포기하는 구조</li>
+<li><strong>연결 회계의 소음:</strong> 파이오링크(지분 31%) 편입으로 연결 매출은 커졌지만 이익의 상당 부분이 비지배지분(자본 668.8억)에 귀속되고, 연결 조정 비용(1~3Q26 약 -20.8억, 내 계산)이 별도·파이오링크 이익을 깎음</li>
+<li><strong>AI 전환 속도:</strong> Autonomous SOC가 늦거나 글로벌 업체의 AI 관제가 먼저 들어오면 «인력 회사 → 솔루션 회사» 재평가 논리가 약해짐</li>
+<li><strong>테마 주가:</strong> 탐방 뒤 2주 만에 +90%. 실적 변화 없이 업종 이벤트로 오른 만큼 되돌림 위험</li>
+</ol>
+<section class="box warn"><h2>검증실</h2>
+<h3>이 해석이 틀릴 수 있는 곳</h3>
+<ul>
+<li><strong>«솔루션 레버리지로 올해 영업이익 괜찮다»는 아직 숫자로 안 보인다</strong> — 1~3Q26 별도 매출은 +10.7% 늘었는데 영업이익은 +11.4억 → -4.0억으로 오히려 15.4억 나빠졌다. 회사 설명대로라면 1~3분기에도 매출 증가분이 이익으로 일부 남아야 한다. 탐방에서 이 비용 증가(AI 개발·인건비·RSU 등 추정)에 대한 질문·답은 없었다</li>
+<li><strong>«올해 별도 영업이익률 10% 가까이»는 4분기에 큰 숫자가 필요하다(내 계산, 참고)</strong> — 별도 연간 매출이 회사 말대로 약 11% 늘면 약 1,312억, 10%면 영업이익 약 131억. 1~3분기 누적 -4.0억을 빼면 4분기에 약 135억(4Q25 92.9억의 약 1.5배)이 필요하다. 4분기 매출이 약 480억이라면 4분기 이익률 약 28%(4Q25 21.6%) — 솔루션 +30%만으로 닿을 수 있는지 불확실</li>
+<li><strong>«매 분기 10%씩 성장»(28:38)은 3분기에서 깨졌다</strong> — 별도 YoY는 1Q26 +11.3%, 2Q26 +16.2%, 3Q26 +4.8%. 누적으로는 +10.7%로 회사 말이 맞지만 분기 흐름은 둔화</li>
+<li><strong>공급자 우위 → 단가 상승은 회사 논리일 뿐 단가 숫자가 없다</strong> — 1인당 단가·계약 갱신율은 공시되지 않는다. 용역 매출 성장률(2024년 +6.3%, 1~3Q25 +10.7%)이 올라간 건 맞지만 2026년부터는 파이오링크 관제 매출이 섞여 별도 서비스 성장률을 따로 볼 수 없다</li>
+</ul>
+<h3>숫자 대조</h3>
+<table>
+<thead>
+<tr>
+<th>회사 발언</th>
+<th>대조</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>별도 영업이익 2024년 61억 → 2025년 104억, 73% 증가</td>
+<td>DART 60.5억 → 104.3억, +72.4%</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>2024년 4분기 별도 영업이익 64억</td>
+<td>DART 64.3억</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>2025년 4분기 별도 영업이익 94억</td>
+<td>DART 92.9억</td>
+<td>근사(1.1억 차이)</td>
+</tr>
+<tr>
+<td>3분기까지 매출 11% 성장</td>
+<td>DART 별도 1~3Q26 +10.7%(연결은 +73.6%)</td>
+<td>별도 기준 일치</td>
+</tr>
+<tr>
+<td>올해 매 분기 10%씩 성장</td>
+<td>DART 별도 YoY +11.3% / +16.2% / +4.8%</td>
+<td>3분기 불일치</td>
+</tr>
+<tr>
+<td>솔루션 매출의 70% 넘게 4분기</td>
+<td>DART 연결 솔루션 4분기 비중 2024년 84.7%, 2025년 85.7%(파이오링크 포함)</td>
+<td>방향 일치, 실제는 더 높음</td>
+</tr>
+<tr>
+<td>별도 영업이익률 과거 6~7%, 작년 8.6%</td>
+<td>DART 별도 2023년 7.2%, 2024년 5.5%, 2025년 8.8%</td>
+<td>근사</td>
+</tr>
+<tr>
+<td>서비스 매출 약 9% 성장</td>
+<td>DART 용역 매출 2024년 +6.3%, 1~3Q25 +10.7%(연결, 편입 전)</td>
+<td>범위 안</td>
+</tr>
+<tr>
+<td>사업보고서상 인력 약 1,100명</td>
+<td>DART 직원 1,167명(2026-06-30)</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>고객 약 600곳</td>
+<td>DART «국내 500여 개 사이트를 원격 및 파견으로 관리»</td>
+<td>근사</td>
+</tr>
+<tr>
+<td>에스원 2대 주주</td>
+<td>DART 에스원 11.00%(대표 14.27% 다음)</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>파이오링크 4분기부터 연결</td>
+<td>DART 2025-10-01 주주간 계약 변경, 취득일 2025년 11월</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>2021년 자사주 7%는 파이오링크, 3%는 NHN</td>
+<td>더벨: 파이오링크가 이글루 지분 7%(77만 주) 인수, 비즈워치: 자사주 33만 주 NHN에</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>배당 180원 → 210원, 줄인 적 없음</td>
+<td>DART 2024년 결산 배당총액 18.8억(약 180원), 2025년 210원</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>작년 배당성향 54%, 손상차손 탓</td>
+<td>회사 IR 자료 54.4% / DART: 지배 순이익 0 이하로 25% 간주, 관계기업투자 처분손실 162.5억·손상차손 25.3억</td>
+<td>원인 설명은 일치, 성향 계산 기준은 확인 불가</td>
+</tr>
+<tr>
+<td>자사주는 임직원 보상용 외 소각 예정</td>
+<td>DART 반기보고서: 소각기한 2027년은 법정 시한일 뿐 확정 일정 아님</td>
+<td>회사 발언보다 공시 문구가 약함</td>
+</tr>
+<tr>
+<td>정보보호 공시 내년부터 전체 상장사</td>
+<td>2027년부터 전체 상장사(이슈온·서울파이낸스)</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>징벌적 과징금 매출 10%</td>
+<td>정책브리핑: 반복·대규모 유출 시 매출액 10% 이내</td>
+<td>일치(시행 시점 «9월»은 확인 못 함)</td>
+</tr>
+<tr>
+<td>솔루션 2024→2025 +30%</td>
+<td>별도 솔루션 매출 미공시. 연결 1~3Q 솔루션 31.9억 → 44.9억(+40.7%, 편입 전)</td>
+<td>대조 불가(방향은 맞음)</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box mint"><h2>핵심 결론</h2>
+<ul>
+<li><strong>두 엔진의 회사</strong> — 관제 서비스(매출의 약 70%, 이탈 거의 없음, 연 6~11% 성장)가 바닥을 받치고, 솔루션(4분기 몰림)이 이익을 끌어올린다. 2025년 별도 영업이익 +72%는 이 구조가 처음 숫자로 드러난 해</li>
+<li><strong>병목은 수요가 아니라 사람</strong> — 인력은 연 3%만 늘어 회사는 신규 수주를 골라 받는다. 회사 논리는 «공급 부족 → 단가 상승 → 수익성 개선», 다만 단가 숫자는 공시되지 않는다</li>
+<li><strong>정책이 민간 수요를 연다</strong> — 정보보호 공시 전체 상장사 확대(2027년)와 매출 10% 징벌적 과징금이 «보안은 비용»이라던 민간을 움직이기 시작했다는 게 회사 설명</li>
+<li><strong>판정은 4Q26 별도 숫자</strong> — 1~3분기 별도 영업이익이 전년보다 나빠진 상태라, 회사가 말한 솔루션 +30%와 «이익률 10% 가까이»가 4분기에 실제로 나오는지가 관건</li>
+<li><strong>한 줄:</strong><mark> 관제 인력 부족과 솔루션 레버리지라는 회사 이야기는 그럴듯하지만, 탐방 뒤 +90% 오른 주가는 업종 테마가 만든 것이고 회사 이야기의 검증은 4분기 별도 영업이익에 달려 있다</mark></li>
+</ul>
+<p><em>본 노트는 탐방 녹음과 공시·외부 자료를 바탕으로 한 개인 기록이며 투자 권유가 아님. 음성 인식 오류로 회사 발언 일부는 해석이 들어감.</em></p>
+</section><h2>부록 A. 용어 설명집</h2>
+<table>
+<thead>
+<tr>
+<th>약어·용어</th>
+<th>원어</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SOC</td>
+<td>Security Operations Center</td>
+<td>보안운영센터. 보안 경보를 24시간 감시·분석·대응하는 조직·공간</td>
+</tr>
+<tr>
+<td>Autonomous SOC</td>
+<td>Autonomous Security Operations Center</td>
+<td>AI 에이전트가 감시·판단을 맡고 사람은 감독하는 자율형 보안운영센터</td>
+</tr>
+<tr>
+<td>보안관제</td>
+<td>Managed Security Service</td>
+<td>고객 대신 보안 장비를 운영·감시해 주는 서비스. 파견(상주)과 원격이 있음</td>
+</tr>
+<tr>
+<td>SIEM</td>
+<td>Security Information and Event Management</td>
+<td>여러 보안 장비의 로그·경보를 모아 분석하는 보안관리 솔루션</td>
+</tr>
+<tr>
+<td>XDR</td>
+<td>Extended Detection and Response</td>
+<td>네트워크·단말·클라우드를 아울러 위협을 탐지·대응하는 체계</td>
+</tr>
+<tr>
+<td>SOAR</td>
+<td>Security Orchestration, Automation and Response</td>
+<td>보안 대응 절차를 자동화하는 솔루션</td>
+</tr>
+<tr>
+<td>EDR</td>
+<td>Endpoint Detection and Response</td>
+<td>PC·서버 단말에서 위협을 탐지·대응하는 제품</td>
+</tr>
+<tr>
+<td>NAC</td>
+<td>Network Access Control</td>
+<td>허가된 기기만 네트워크에 붙게 하는 접근통제</td>
+</tr>
+<tr>
+<td>DRM</td>
+<td>Digital Rights Management</td>
+<td>문서 암호화·사용 통제(문서보안)</td>
+</tr>
+<tr>
+<td>IPS·IDS</td>
+<td>Intrusion Prevention/Detection System</td>
+<td>침입 차단·탐지 시스템</td>
+</tr>
+<tr>
+<td>UTM</td>
+<td>Unified Threat Management</td>
+<td>방화벽 등 여러 보안 기능을 묶은 통합 장비</td>
+</tr>
+<tr>
+<td>DDoS</td>
+<td>Distributed Denial of Service</td>
+<td>대량 트래픽으로 서비스를 마비시키는 공격</td>
+</tr>
+<tr>
+<td>ADC</td>
+<td>Application Delivery Controller</td>
+<td>트래픽을 여러 서버에 나눠 주는 장비(파이오링크 주력)</td>
+</tr>
+<tr>
+<td>온프레미스</td>
+<td>On-premises</td>
+<td>회사 안 서버실에 직접 두는 IT 환경</td>
+</tr>
+<tr>
+<td>검수확인서</td>
+<td>—</td>
+<td>설치가 문제없이 끝났다는 고객 확인서. 솔루션 매출 인식 시점</td>
+</tr>
+<tr>
+<td>BEP</td>
+<td>Break-Even Point</td>
+<td>손익분기점</td>
+</tr>
+<tr>
+<td>윈백</td>
+<td>Win-back</td>
+<td>경쟁사(외산) 제품을 쓰는 고객을 되찾아 오는 것</td>
+</tr>
+<tr>
+<td>레질리언스</td>
+<td>Resilience</td>
+<td>침해 뒤 빠르게 회복하는 능력</td>
+</tr>
+<tr>
+<td>RSU</td>
+<td>Restricted Stock Unit</td>
+<td>양도제한조건부주식. 임직원 보상용</td>
+</tr>
+<tr>
+<td>고배당기업</td>
+<td>—</td>
+<td>조세특례제한법상 요건을 갖춘 기업. 배당소득 분리과세 혜택</td>
+</tr>
+<tr>
+<td>염가매수차익</td>
+<td>Bargain Purchase Gain</td>
+<td>인수 대가가 순자산 공정가치보다 작을 때 생기는 이익</td>
+</tr>
+<tr>
+<td>PER·PBR</td>
+<td>Price to Earnings·Book-value Ratio</td>
+<td>주가수익비율·주가순자산비율</td>
+</tr>
+</tbody>
+</table>
+<h2>부록 B. 출처</h2>
+<ul>
+<li>원문: 2026-11-26 이글루 탐방 (오디오 52분, 탐방 컨콜 공유방(노돌)), 참고 2026-05-27 이글루 기업설명회(버틀러)</li>
+<li>DART: 2026년 3분기보고서(20261111000183), 반기보고서(20260814001978), 2025년 사업보고서(20260320000590), 2025년 3분기보고서(20251112000242), 2024년 3분기보고서(20241112000155), 현금·현물배당결정(20260225900685), 기업가치 제고 계획(20260330901250), 주식등의 대량보유상황보고서(20260305001015), 단일 계정 재무 API(연결·별도 2023~2026)</li>
+<li>보도: 매일경제 «공장까지 멈춰세운 해킹에 코스닥 보안株 8개 상한가»(2026-12-07), 더벨 «NHN, 파이오링크 매각…»(2021-10-27), 바이라인네트워크·비즈워치·아주경제(2021-10-27 파이오링크 지분 인수)</li>
+<li>정책: 금융위원회 «범부처 정보보호 종합대책 발표»(2025-10-22), 정책브리핑 «개인정보 반복·대규모 유출시 매출액 10% 내 징벌적 과징금», 이슈온 «정보보호 공시, 2027년부터 전체 상장사로»</li>
+<li>시세: 네이버 증권(2026-12-11 조회)</li>
+</ul><script type="module">import m from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";m.initialize({startOnLoad:true,theme:"base",themeVariables:{primaryColor:"#eaf2fd",primaryBorderColor:"#2f6fbf",lineColor:"#555",fontFamily:"-apple-system,Apple SD Gothic Neo,sans-serif"}});</script></body></html>
