@@ -1,0 +1,567 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>[에너지] 세미나 · 연료전지 산업, 데이터센터 병목이 전력에서 인허가로 옮겨 간 반사수혜</title><style>
+:root{--ink:#222;--mut:#555;--line:#e3e6ea;--blue:#2f6fbf;--pink:#c2185b;--mint:#e9f7f2;--mintb:#3aa57a;
+--info:#eaf2fd;--infob:#3b7dd8;--warn:#fff4e5;--warnb:#e08a00;--mark:#fff3a3}
+*{box-sizing:border-box}
+body{font-family:-apple-system,"Pretendard","Apple SD Gothic Neo",sans-serif;background:#fff;color:var(--ink);
+max-width:860px;margin:0 auto;padding:36px 20px 80px;line-height:1.75;font-size:16px}
+h1{font-size:28px;line-height:1.35;margin:0 0 20px;letter-spacing:-.3px}
+h2{font-size:22px;color:var(--ink);margin:44px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:18px;color:var(--blue);margin:28px 0 10px}
+p{margin:8px 0}ul,ol{padding-left:22px;margin:8px 0}li{margin:5px 0}li>ul{margin:3px 0}
+strong{font-weight:700}
+li>strong:first-child,p>strong:first-child{color:var(--pink)}
+.src{color:var(--pink);font-weight:600;font-size:.92em}
+mark{background:var(--mark);padding:0 2px;border-radius:2px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#f4f6f8;font-weight:700}tr:nth-child(even) td{background:#fafbfc}
+blockquote{border-left:4px solid var(--infob);background:var(--info);margin:12px 0;padding:8px 14px;border-radius:0 6px 6px 0}
+code{background:#f2f3f5;padding:1px 5px;border-radius:4px;font-size:.9em}
+a{color:var(--blue)}
+.box{border-radius:10px;padding:6px 20px 12px;margin:22px 0;border:1px solid}
+.box>h2{border:0;margin:12px 0 6px;font-size:19px;padding:0}
+.box.mint{background:var(--mint);border-color:#bfe6d6}.box.mint>h2{color:var(--mintb)}
+.box.info{background:var(--info);border-color:#c9dcf7}.box.info>h2{color:var(--infob)}
+.box.warn{background:var(--warn);border-color:#f3d8a8}.box.warn>h2{color:var(--warnb)}
+.box table td{background:#fff}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:22px 0;background:#fbfcfd}
+.kpi .kt{font-weight:700;font-size:17px}.kpi .ks{color:var(--mut);font-size:13.5px;margin-bottom:12px}
+.kpi .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi .c{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .l{font-size:13px;color:var(--mut)}.kpi .v{font-size:26px;font-weight:800;color:var(--blue);line-height:1.3}
+.kpi .d{font-size:12.5px;color:var(--mut)}
+.chart{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:20px 0;background:#fff}
+.chart .ct{font-weight:700}.chart .cs{color:var(--mut);font-size:13px}
+.chart svg{width:100%;height:auto;display:block;margin-top:6px}
+pre.mermaid{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+</style></head><body><h1>연료전지 산업 스터디 정리 — 2026-11-27</h1>
+<section class="box mint"><h2>핵심 요약</h2>
+<ul>
+<li><strong>한 줄:</strong><mark> AI 데이터센터의 병목이 «전기가 모자람»에서 <mark>«주민 반발로 허가가 안 남»</mark>으로 넓어졌고, 규제는 데이터센터 전체엔 악재지만 굴뚝 배출이 적은 연료전지엔 반사수혜라는 326자 메모</mark></li>
+<li><strong>병목 이동 (작성자 메모):</strong> 기존 최대 병목은 전력 부족. 최근엔 전기요금 상승·대기오염에 따른 주민 반발 → 인허가가 새 병목</li>
+<li><strong>2027 규제 (작성자 메모):</strong> 미국 중간선거(2026-11-03)에서 데이터센터 규제 강화를 지지한 후보들이 당선 → 2027년부터 본격 규제 강화 예상</li>
+<li><strong>반사수혜 (작성자 메모):</strong> 가스터빈·가스엔진보다 환경 면에서 유리한 연료전지가 규제의 수혜. 오라클·네비우스 등이 가스터빈·가스엔진을 블룸에너지 연료전지로 바꾸는 사례 증가</li>
+<li><strong>선거 결과 (뉴스):</strong> 11/3 지역 데이터센터 제한 주민투표 41건 중 40건 가결(Ballotpedia). 텍사스·조지아·오하이오 주지사 당선인이 신규 데이터센터 중단·조건부 허용을 공약, 텍사스 주의회 2027-01-12 개회·주지사 1/19 취임 → «2027년부터»라는 시점은 일정과 맞음</li>
+<li><strong>전환 사례 (회사 발표·백과):</strong> 오라클 뉴멕시코 Jupiter = 가스터빈·디젤 대신 블룸 연료전지 최대 2.45GW, NOx 약 -92%(오라클 추산). 네비우스 = 블룸과 계약, 첫 프로젝트 328MW(2026-05)</li>
+<li><strong>주의: 인과 순서 <span class="src">(내 판단)</span>:</strong> 메모가 든 두 사례는 모두 선거 전(2026-04·05)에 나왔다. 선거가 전환을 만든 게 아니라, 이미 진행 중이던 «대기허가·주민 반발 → 연료전지» 흐름을 선거가 굳혔다고 읽는 편이 정확</li>
+<li><strong>주의: 연료전지도 못 피하는 규제 <span class="src">(내 판단)</span>:</strong> 모라토리엄(건설 중단)·물 사용 보고·비용 부담 요구는 데이터센터 자체에 걸린다. 허가가 막히면 전원 종류와 무관. 가스관 인허가도 연료전지가 피할 수 없음(Jupiter 가스관 승인 미해결, 백과)</li>
+<li><strong>비용 (백과):</strong> 연료전지 발전단가는 여전히 비쌈 — SOFC 5년 PPA 99$/MWh vs GE 가스터빈 전력 60~70$/MWh(하나 인용). 수혜의 크기는 «속도·허가 프리미엄을 고객이 얼마나 내느냐»에 달림</li>
+</ul>
+<div class="kpi"><div class="kt">연료전지 산업 스터디 핵심 숫자</div><div class="ks">2026-11-27 세미나 메모 · 외부 뉴스·회사 발표·섹터 백과</div><div class="g"><div class="c"><div class="l">지역 DC 제한 주민투표</div><div class="v">40 / 41 가결</div><div class="d">2026-11-03 선거일 기준 (Ballotpedia)</div></div><div class="c"><div class="l">오라클 Jupiter</div><div class="v">2.45GW</div><div class="d">가스터빈·디젤 → 블룸 SOFC, NOx 약 -92% (오라클)</div></div><div class="c"><div class="l">네비우스 첫 프로젝트</div><div class="v">328MW</div><div class="d">2026-05 블룸 SOFC 계약 (DCD)</div></div><div class="c"><div class="l">블룸 캐파</div><div class="v">2GW → 5GW</div><div class="d">2026 말 → 2027 계획 (하나·메리츠)</div></div></div></div>
+</section><section class="box mint"><h2>시장의 시각 vs 연사 설명</h2>
+<table>
+<thead>
+<tr>
+<th>시장이 보는 것</th>
+<th>연사(메모) 설명</th>
+<th>남는 확인 사항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>데이터센터 병목은 전력 부족</td>
+<td>전력 부족에 더해 요금·대기오염 반발로 인한 인허가가 새 병목</td>
+<td>반대 사유 중 «대기오염»의 비중(갤럽 4월: 환경 14%, 물·전력 각 18%, 요금 15%)</td>
+</tr>
+<tr>
+<td>중간선거 뒤 규제는 데이터센터 업황 악재</td>
+<td>업황엔 악재가 맞지만 연료전지에는 반사수혜</td>
+<td>규제가 «건설 자체 중단»이면 연료전지도 같이 막힘</td>
+</tr>
+<tr>
+<td>규제는 당장 시작</td>
+<td>2027년부터 본격화</td>
+<td>텍사스 주의회 2027-01-12 개회, 정규회기 5월 말 · 모라토리엄 81%가 4Q26~3Q27 만료(키움 인용)</td>
+</tr>
+<tr>
+<td>온사이트 주력은 가스터빈</td>
+<td>오라클·네비우스가 가스터빈·가스엔진 → 연료전지로 바꾸는 사례 증가</td>
+<td>미국 확정 온사이트 비중 GT 55% · 연료전지 38%(대신, 6월) 이후 변화</td>
+</tr>
+<tr>
+<td>연료전지는 비싸다</td>
+<td>(메모에 비용 언급 없음)</td>
+<td>SOFC PPA 99$/MWh vs GT 60~70$/MWh, 하이퍼스케일러 프리미엄 수용 10~15%(블룸 3Q 콜)</td>
+</tr>
+<tr>
+<td>수혜는 블룸에너지 한 곳</td>
+<td>(메모는 블룸만 언급)</td>
+<td>국내 공급망(슈퍼커패시터·인클로저·전극셀 장비·변압기) 수주 지속 여부</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box info"><h2>자료 안내</h2>
+<ul>
+<li>원자료: 텔레그램 채널 «11월 4주차 주요 내용» 2026-11-27 07:37 게시 글 1건(326자) → 2026-11-27 연료전지 산업 스터디 (메시지 2817). 같은 채널 번호(c/4421517798)의 다른 보관 노트는 «피터케이 채널»로 분류돼 있어 같은 작성자로 추정(확인 필요)</li>
+<li>형식: 작성자 메모 4문단. 연사·주최·숫자·출처 표기 없음. 녹음이 아니라 글이므로 «(작성자 메모)»로 표시하고, 메모에 없는 숫자는 모두 외부 자료에서 가져와 출처를 붙임</li>
+<li>표시 규칙: (작성자 메모) = 원문 주장, (뉴스) = 외부 보도, (회사 발표) = 오라클·블룸·네비우스 보도자료, (백과) = <code>산업의 이해/에너지/</code> 누적 내용(괄호 안 증권사·날짜), <span class="src">(내 계산)</span>, <span class="src">(내 판단)</span></li>
+<li>DART 대조: 해당 없음(산업 메모). 대신 뉴스 3건과 섹터 백과 02·06·04_BE 노트로 대조</li>
+<li>음성 인식 정정: 해당 없음(글 자료). 원문 오탈자(«후보들이당선되면서»)는 그대로 둠</li>
+<li>외부 대조: <a href="https://www.oracle.com/news/announcement/oracle-borderplex-and-bloom-energy-to-power-project-jupiter-with-fuel-cell-technology-2026-04-27/">Oracle 2026-04-27 Project Jupiter 연료전지</a> / <a href="https://www.datacenterdynamics.com/en/news/nebius-to-deploy-bloom-energy-fuel-cells-to-power-its-us-data-centers/">DCD 2026-05-21 네비우스-블룸</a> / <a href="https://sambanova.ai/blog/data-center-moratoriums-after-the-2026-midterms">SambaNova 2026-12-01 중간선거 뒤 모라토리엄</a> / <a href="https://e360.yale.edu/features/2026-midterm-elections-states-environment">Yale E360 2026-11-12 중간선거와 주 정부</a></li>
+</ul>
+<hr />
+</section><h2>1. 연사 주장 흐름</h2>
+<pre class="mermaid">flowchart LR
+  A[AI 데이터센터 급증] --&gt; B[전력 부족&lt;br/&gt;기존 병목]
+  A --&gt; C[전기요금 상승·대기오염&lt;br/&gt;주민 반발]
+  C --&gt; D[인허가 지연&lt;br/&gt;새 병목]
+  D --&gt; E[중간선거: 규제 지지 후보 당선&lt;br/&gt;2027 규제 강화]
+  E --&gt; F[데이터센터 전반: 악재]
+  E --&gt; G[연료전지: 반사수혜&lt;br/&gt;가스터빈·엔진보다 배출 적음]
+  G --&gt; H[오라클·네비우스&lt;br/&gt;GT·엔진 → 블룸 연료전지]
+</pre>
+<h3>1-1. 병목이 전력에서 인허가로 (작성자 메모)</h3>
+<ul>
+<li>지금까지 데이터센터를 못 짓는 가장 큰 이유는 «쓸 전기가 없다»였다. 메모는 여기에 «동네가 허락을 안 한다»가 더해졌다고 본다</li>
+<li>주민이 반대하는 이유로 두 가지를 든다: 데이터센터가 전기를 많이 써서 가정 요금이 오른다는 것, 그리고 현장에 세우는 가스발전기가 공기를 더럽힌다는 것</li>
+</ul>
+<h3>1-2. 중간선거와 2027년 (작성자 메모)</h3>
+<ul>
+<li>중간선거에서 데이터센터 규제 강화를 지지한 후보들이 당선됐다 → 이들이 취임하고 주의회가 열리는 2027년부터 규제가 본격화한다는 논리</li>
+</ul>
+<h3>1-3. 왜 연료전지만 수혜인가 (작성자 메모)</h3>
+<ul>
+<li>규제는 데이터센터 산업 전반에는 악재다. 그러나 같은 «현장 발전»이라도 연료전지는 가스를 태우지 않고 전기화학 반응으로 전기를 만들어 가스터빈·가스엔진보다 환경 면에서 유리하다 → 허가가 까다로워질수록 연료전지가 선택된다</li>
+<li>근거로 오라클·네비우스가 가스터빈·가스엔진 계획을 블룸에너지 연료전지로 바꾼 사례를 든다</li>
+</ul>
+<h2>2. 최근 뉴스·지표와 섹터 백과 대조</h2>
+<h3>2-1. 선거 결과: 규제 지지가 실제로 이겼나 (뉴스·백과)</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>값</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>11/3 지역 데이터센터 제한 주민투표</td>
+<td>41건 중 40건 가결</td>
+<td>Ballotpedia(SambaNova 인용)</td>
+</tr>
+<tr>
+<td>2026년 전체 지역 주민투표</td>
+<td>47건 중 46건 가결</td>
+<td>Ballotpedia(SambaNova 인용)</td>
+</tr>
+<tr>
+<td>주지사 후보 중 모라토리엄·금지 지지</td>
+<td>74명 중 43%</td>
+<td>Data Center Watch(Texas Tribune 인용)</td>
+</tr>
+<tr>
+<td>주지사 당선인 금지·유예 / 조건부 지지</td>
+<td>36명 중 12명 / 22명</td>
+<td>메리츠 2026-11-24(백과 02)</td>
+</tr>
+<tr>
+<td>신규 중단·조건 공약 주지사 당선인</td>
+<td>텍사스·조지아·오하이오(교보는 미시간·뉴멕시코 추가)</td>
+<td>SambaNova·교보 2026-11-25(백과 02)</td>
+</tr>
+<tr>
+<td>모라토리엄 법안 발의 주</td>
+<td>16곳</td>
+<td>NCSL(iM증권 2026-11-06, 백과 02)</td>
+</tr>
+<tr>
+<td>뉴욕주 50MW 초과 대형 DC</td>
+<td>인허가 무기한 금지</td>
+<td>메리츠 2026-12-01(백과 02)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>텍사스: 주지사 당선인(1/19 취임)이 «주민 보호법 통과 전 신규 승인 중단» 공약. 주의회 첫날(11/9 법안 제출)부터 데이터센터 판매세 면제 폐지(SB 293)·물 사용 보고 의무(HB 529) 법안이 나옴 (뉴스)</li>
+<li>오하이오 당선인의 조건부 허용 조건에 «환경 기준 충족»이 들어감 → 배출이 적은 전원이 허가에 유리하다는 메모의 논리와 가장 가까운 사례 (뉴스, 내 판단)</li>
+<li>공통 방향은 «데이터센터가 자기 몫의 전력망 비용을 내라»(텍사스 명령·오하이오 공약·연방 BAAJA 2107조) (뉴스) → 계통을 안 쓰는 현장 발전은 이 비용 논쟁을 비켜 갈 수 있음 <span class="src">(내 판단)</span></li>
+</ul>
+<h3>2-2. 전환 사례의 규모 (회사 발표·백과)</h3>
+<div class="chart"><div class="ct">연소식 → 연료전지 전환·신청 규모 (MW)</div><svg viewBox="0 0 760 124" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">스타베이스(SOFC 대기허가 신청)</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">4,300MW</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">오라클 Jupiter(GT·디젤 대체)</text><rect x="170" y="48" width="250.7" height="22" rx="3" fill="#2f6fbf"/><text x="428.7" y="64" font-size="13" fill="#222">2,450MW</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">Vineland(가스엔진 32기 대체)</text><rect x="170" y="84" width="33.6" height="22" rx="3" fill="#2f6fbf"/><text x="211.6" y="100" font-size="13" fill="#222">328MW</text></svg></div>
+<table>
+<thead>
+<tr>
+<th>프로젝트(지역)</th>
+<th>원 계획</th>
+<th>변경</th>
+<th>시점</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>오라클 Jupiter(뉴멕시코)</td>
+<td>가스터빈·디젤 발전기</td>
+<td>블룸 SOFC 최대 2.45GW, NOx 약 -92%</td>
+<td>2026-04</td>
+<td>오라클 보도자료</td>
+</tr>
+<tr>
+<td>네비우스 첫 프로젝트</td>
+<td>(미공개 부지)</td>
+<td>블룸 SOFC 328MW, 연내 가동 목표</td>
+<td>2026-05</td>
+<td>DCD</td>
+</tr>
+<tr>
+<td>Vineland(뉴저지)</td>
+<td>가스엔진 32기</td>
+<td>SOFC 328MW</td>
+<td>2026-04~07</td>
+<td>메리츠(백과 06)</td>
+</tr>
+<tr>
+<td>Remington(버지니아)</td>
+<td>가스터빈 13기</td>
+<td>연료전지 488대</td>
+<td>2026-04~07</td>
+<td>메리츠(백과 06)</td>
+</tr>
+<tr>
+<td>스타베이스(텍사스, SpaceX)</td>
+<td>가스터빈 35기 약 750MW 별도 신청</td>
+<td>SOFC 약 4.3GW 대기허가 신청(계약 아님)</td>
+<td>2026-11-13</td>
+<td>메리츠·DS(백과 06)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>네비우스의 미국 부지 중 뉴저지 Vineland(DataOne)가 있고 메리츠 사례도 328MW라 같은 프로젝트로 보임 (추정, 확인 필요)</li>
+<li>메리츠는 Jupiter·Vineland·Remington 세 건 모두 계기를 «대기 인허가·주민 반발»로 봄 (백과 06) → 메모의 «환경 장점 → 전환» 논리와 같음</li>
+<li>네비우스 임원은 블룸을 고른 이유로 «전력이 핵심 제약, 고객이 원하는 일정에 현장 배치»를 먼저 들고 «오염물질이 거의 없음»을 함께 듦 (DCD) → 전환 동기는 환경만이 아니라 속도(Time-to-Power)도 큼</li>
+<li>스타베이스는 선거 직후(11/13) 나온 첫 대형 신청 → «주민 수용성 = 연료전지» 논리의 첫 대형 사례(메리츠). 다만 «발주»가 아닌 «허가 신청 단계»로 읽는 하우스도 있어 해석이 갈림 (백과 06·10)</li>
+</ul>
+<h3>2-3. «환경 장점»의 숫자 (백과)</h3>
+<table>
+<thead>
+<tr>
+<th>비교</th>
+<th>SOFC</th>
+<th>단순 가스터빈</th>
+<th>가스엔진(왕복엔진)</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>발전효율(HHV)</td>
+<td>48~59%</td>
+<td>32~38%</td>
+<td>42~45%</td>
+<td>메리츠 11-24</td>
+</tr>
+<tr>
+<td>물 사용(L/MWh)</td>
+<td>약 4</td>
+<td>—</td>
+<td>—</td>
+<td>메리츠 11-24 (가스복합은 1만 L 이상)</td>
+</tr>
+<tr>
+<td>가동까지</td>
+<td>3~4개월(오라클 사례 55일)</td>
+<td>건설 2년, 대형 납기 2030년 이후</td>
+<td>—</td>
+<td>한화·하나·미래에셋</td>
+</tr>
+<tr>
+<td>발전단가</td>
+<td>SOFC PPA 99$/MWh, LCOE 103~152$/MWh</td>
+<td>GE GT 전력 60~70$/MWh, LCOE 41~74$/MWh</td>
+<td>—</td>
+<td>하나 09-16(Lazard 2019)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>화염 없이 반응 → NOx가 거의 안 생김 → 대기허가상 «소규모 배출원»으로 분류될 수 있음(Jupiter 수정안: NOx 약 -92%, CO -67%, VOC -38%) (백과 06)</li>
+<li>같은 이유로 대가는 단가: 연료전지 LCOE가 가스터빈의 약 1.4~3.7배 범위(Lazard 2019 구간 대비, 내 계산). 하이퍼스케일러는 포집 포함 10~15% 전력가격 프리미엄을 수용 가능하다고 블룸이 3Q 콜에서 말함 (백과 06)</li>
+</ul>
+<h3>2-4. 공급이 수요를 따라가나 (백과)</h3>
+<div class="chart"><div class="ct">블룸에너지 생산능력 (GW)</div><svg viewBox="0 0 760 160" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">2025</text><rect x="170" y="12" width="55.0" height="22" rx="3" fill="#2f6fbf"/><text x="233.0" y="28" font-size="13" fill="#222">1GW</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">2026 말</text><rect x="170" y="48" width="110.0" height="22" rx="3" fill="#2f6fbf"/><text x="288.0" y="64" font-size="13" fill="#222">2GW</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">2027 계획</text><rect x="170" y="84" width="275.0" height="22" rx="3" fill="#2f6fbf"/><text x="453.0" y="100" font-size="13" fill="#222">5GW</text><text x="160" y="136" font-size="13.5" text-anchor="end" fill="#222">2028 추정(메리츠)</text><rect x="170" y="120" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="136" font-size="13" fill="#222">8GW</text></svg></div>
+<ul>
+<li>블룸 2026 매출 가이던스 31~33억$(연초) → 44~46억$(3Q)로 세 번 상향, 3Q26 매출 12.4억$(전년 +138.2%) (블룸 실적 발표, 백과 04_BE·06)</li>
+<li>데이터센터향 연료전지 점유율 90% 후반 (하나 09-16) → 메모가 블룸만 언급한 이유</li>
+<li>병목은 공급 쪽: 스칸듐(SOFC 전해질 희토류) 5GW면 185톤 필요 = 2025 세계 생산의 2.3배, 공급 50~60%가 중국 (메리츠, 백과 06)</li>
+</ul>
+<h3>2-5. 같은 시각 / 다른 시각 / 새 정보</h3>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th>내용</th>
+<th>근거</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>같은 시각</td>
+<td>병목이 «전력 확보 속도» → «사회적 수용 확보 속도»로 넓어짐</td>
+<td>메리츠 11-24(백과 02 4.5)</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>중간선거 뒤 인허가 관문이 대기·소음·물로 이동 → 연료전지는 소규모 배출원으로 유리</td>
+<td>백과 06 3.6</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>전환 계기는 대기 인허가·주민 반발</td>
+<td>메리츠 11-24(백과 06 3.7)</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>규제 영향은 이미 착공한 2027 물량보다 2028 이후 가동분 → «취소»보다 «지연»</td>
+<td>하나 11-23·메리츠 11-24(백과 02)</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>모라토리엄 81%가 4Q26~3Q27 만료 → 몇 개월짜리 중단에 그칠 수 있음</td>
+<td>키움 12-02(백과 02)</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>연료전지 LCOE 99$/MWh로 «여전히 비쌈»</td>
+<td>하나 11-23(백과 06)</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>가스관 인허가는 연료전지도 피할 수 없음(Jupiter 가스관 FERC 직원 이의·주 토지청 거부)</td>
+<td>메리츠 11-24(백과 06)</td>
+</tr>
+<tr>
+<td>새 정보</td>
+<td>없음 — 메모의 주장·사례는 모두 백과에 이미 있음. 메모의 의미는 «11월 4주차 시점 채널 관점이 연료전지 반사수혜 쪽»이라는 점</td>
+<td>내 판단</td>
+</tr>
+</tbody>
+</table>
+<h2>3. 국내 공급망과의 연결 (백과)</h2>
+<p>메모는 국내 종목을 언급하지 않았다. 반사수혜가 맞다면 돈이 흘러가는 한국 쪽 길목은 백과에 정리된 블룸 공급망이다.</p>
+<pre class="mermaid">flowchart LR
+  R[주민 반발·대기허가] --&gt; B[블룸에너지&lt;br/&gt;셀·스택·최종 조립]
+  B --&gt; K1[한국 벤더&lt;br/&gt;슈퍼커패시터·인클로저]
+  B --&gt; K2[한국 벤더&lt;br/&gt;전극셀 장비·변압기·세라믹 기판]
+  B --&gt; O[해외 외주&lt;br/&gt;인도 핫박스·대만 열교환기]
+  R --&gt; D[두산퓨얼셀 PAFC&lt;br/&gt;미국 DC 첫 진입]
+</pre>
+<table>
+<thead>
+<tr>
+<th>품목</th>
+<th>계약 규모</th>
+<th>시점</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>북미 DC 연료전지 전력설비</td>
+<td>3,190억원</td>
+<td>2026-04</td>
+<td>한투 08-13(백과 06)</td>
+</tr>
+<tr>
+<td>서버용 전극셀 자동화 장비</td>
+<td>1,504억원</td>
+<td>2026-07</td>
+<td>한투 08-13(백과 06)</td>
+</tr>
+<tr>
+<td>SOFC 모듈·부품 생산</td>
+<td>785억원</td>
+<td>2026-07</td>
+<td>한투 08-13(백과 06)</td>
+</tr>
+<tr>
+<td>미국 DC용 변압기</td>
+<td>503억원</td>
+<td>2026-04</td>
+<td>한투 08-13(백과 06)</td>
+</tr>
+<tr>
+<td>DC용 슈퍼커패시터 시스템</td>
+<td>412억원</td>
+<td>2026-06</td>
+<td>한투 08-13(백과 06)</td>
+</tr>
+<tr>
+<td>SOFC용 슈퍼커패시터 셀 대형 수주 2건</td>
+<td>약 2,400억원</td>
+<td>2026-10</td>
+<td>메리츠 11-24(백과 06)</td>
+</tr>
+<tr>
+<td>두산퓨얼셀 → HyAxiom(미국) PAFC 2건</td>
+<td>5,014억 · 3,222억원</td>
+<td>2026-09</td>
+<td>메리츠 11-24(백과 06)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>메리츠의 국내 벤더 6곳 점검(2026-10~11): 주문 둔화·취소 없음, 오히려 증설 요구 → 벤더 실적은 4Q26~2Q27 본격 반영 (백과 06)</li>
+</ul>
+<h2>4. 리스크 (메모 논리 기준)</h2>
+<ul>
+<li><strong>규제가 전원이 아니라 건설 자체를 막는 경우:</strong> 텍사스·조지아식 «신규 데이터센터 중단»은 전원 종류를 가리지 않는다. 연료전지 수혜는 «조건부 허용(환경 기준)» 지역에서만 성립</li>
+<li><strong>비용 부담 규제의 역풍:</strong> 데이터센터에 비용을 물리는 흐름이 강해지면 비싼 전원(SOFC 99$/MWh vs GT 60~70$/MWh)에 대한 고객의 지불 여력이 줄 수 있음</li>
+<li><strong>가스관 인허가:</strong> 연료전지도 천연가스를 쓰므로 가스관 승인에서 막힐 수 있음(Jupiter 사례)</li>
+<li><strong>공급 병목:</strong> 스칸듐 중국 의존, 블룸 캐파 2→5GW 증설 속도, 성능보증 충당금 증가(2,001만 → 7,027만$, 설비 열화 언급)</li>
+<li><strong>기간 한정:</strong> 모라토리엄 다수가 2027년 3분기까지 만료되면 «허가 프리미엄»이 짧게 끝날 수 있음</li>
+</ul>
+<section class="box warn"><h2>검증실</h2>
+<h3>이 해석이 틀릴 수 있는 곳</h3>
+<ol>
+<li><strong>인과 순서가 거꾸로일 수 있음.</strong> 메모는 «선거 → 2027 규제 → 연료전지 전환»으로 읽히지만, 근거로 든 오라클(2026-04)·네비우스(2026-05)는 선거 6개월 전 결정이다. 이 사례들은 «선거 효과»가 아니라 «이미 있던 대기허가·속도 문제»의 증거다. 선거 뒤 효과를 보여 주는 사례는 아직 스타베이스 대기허가 신청(계약 아님) 하나뿐</li>
+<li><strong>«악재지만 연료전지엔 호재»는 규제 형태에 달림.</strong> 건설 중단형(텍사스 공약·조지아 행정명령 예고·뉴욕 50MW 초과 금지)이면 연료전지도 같이 막힌다. 환경 기준형(오하이오)·대기허가형(뉴멕시코·텍사스 TCEQ)이어야 연료전지가 유리. 어느 형태가 다수가 될지는 2027 상반기 주의회 입법을 봐야 앎</li>
+<li><strong>«전환 사례 증가»의 기준이 없음.</strong> 메모는 건수·기간을 밝히지 않았다. 백과 기준 확인된 전환은 2026-04~07 세 건 + 11월 신청 한 건이고, 미국 확정 온사이트 비중은 여전히 가스터빈 55% · 연료전지 38%(대신, 6월). «증가»는 맞지만 «대세 전환»으로 읽을 근거는 아직 부족</li>
+</ol>
+<h3>숫자 대조</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>메모</th>
+<th>외부</th>
+<th>판정</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>규제 지지 후보 당선</td>
+<td>숫자 없음</td>
+<td>주민투표 41건 중 40건 가결(Ballotpedia) / Yale E360은 «44개 도시 가결, 1곳 부결»</td>
+<td>방향 일치. 집계 기준(선거일만 vs 도시 수)이 달라 숫자가 다름</td>
+</tr>
+<tr>
+<td>규제 지지 주지사</td>
+<td>숫자 없음</td>
+<td>74명 중 43% 모라토리엄·금지 지지(Data Center Watch) vs 36명 중 12명 금지·유예 + 22명 조건부(메리츠)</td>
+<td>후보 전체 vs 당선인 기준 차이. 당선인 기준으로는 «금지»보다 «조건부»가 다수</td>
+</tr>
+<tr>
+<td>규제 시점 2027년</td>
+<td>2027년부터</td>
+<td>텍사스 주지사 1/19 취임·주의회 1/12 개회, 조지아 당선인 «취임 후 행정명령»</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>텍사스 현재 상태</td>
+<td>—</td>
+<td>9/21 주지사가 TCEQ에 데이터센터 인허가 중단 지시(SambaNova) vs 텍사스 환경 인허가 11/16 재개(교보, 백과 02)</td>
+<td>두 자료 시점이 달라 현재 중단 여부 확인 필요</td>
+</tr>
+<tr>
+<td>오라클 전환</td>
+<td>가스터빈 → 연료전지</td>
+<td>가스터빈·디젤 → 블룸 최대 2.45GW(오라클 2026-04-27)</td>
+<td>일치(디젤 발전기도 포함)</td>
+</tr>
+<tr>
+<td>네비우스 전환</td>
+<td>가스터빈·가스엔진 → 연료전지</td>
+<td>블룸 SOFC 328MW 계약(DCD 2026-05-21). 메리츠 Vineland 사례는 «가스엔진 32기 → SOFC 328MW»</td>
+<td>대체로 일치. 네비우스 = Vineland는 추정</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box mint"><h2>핵심 결론</h2>
+<ul>
+<li>메모의 뼈대(병목이 인허가로 넓어짐 → 배출 적은 연료전지가 유리)는 섹터 백과에 쌓인 증권사 시각(메리츠·하나)과 같다. 새 숫자는 없다</li>
+<li>선거 결과 자체는 메모 방향과 맞다: 지역 데이터센터 제한 주민투표 41건 중 40건 가결, 주요 주 당선인이 2027년 1월 취임</li>
+<li>다만 근거 사례(오라클·네비우스)는 선거 전 결정이라 «선거 효과»의 증거는 아직 스타베이스 대기허가 신청 하나뿐</li>
+<li>수혜 크기는 규제 형태(건설 중단형이냐 환경 기준형이냐)와 고객이 내는 «속도·허가 프리미엄»(SOFC 99$/MWh vs GT 60~70$/MWh)에 달림</li>
+<li><strong>한 줄:</strong><mark> 연료전지 반사수혜는 «선거가 새로 만든 호재»라기보다 이미 진행 중이던 인허가 병목을 선거가 2027년까지 연장한 것이고, 건설 중단형 규제에서는 연료전지도 같이 막힌다</mark></li>
+</ul>
+</section><h2>부록 A. 용어 설명집</h2>
+<table>
+<thead>
+<tr>
+<th>약어·용어</th>
+<th>원어</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>연료전지</td>
+<td>Fuel Cell</td>
+<td>연료(수소·천연가스 개질)를 태우지 않고 전기화학 반응으로 전기를 만드는 장치</td>
+</tr>
+<tr>
+<td>SOFC</td>
+<td>Solid Oxide Fuel Cell</td>
+<td>고체산화물 연료전지. 500~1,000℃ 고온형, 블룸에너지 주력</td>
+</tr>
+<tr>
+<td>PAFC</td>
+<td>Phosphoric Acid Fuel Cell</td>
+<td>인산형 연료전지. 150~250℃ 저온형, 두산퓨얼셀 주력</td>
+</tr>
+<tr>
+<td>GT</td>
+<td>Gas Turbine</td>
+<td>가스터빈. 가스를 태워 터빈을 돌리는 발전기</td>
+</tr>
+<tr>
+<td>가스엔진</td>
+<td>Reciprocating Engine</td>
+<td>왕복엔진 발전기. 자동차 엔진처럼 피스톤으로 발전</td>
+</tr>
+<tr>
+<td>온사이트 발전</td>
+<td>Behind-the-Meter</td>
+<td>전력망 대신 데이터센터 부지 안에서 직접 발전</td>
+</tr>
+<tr>
+<td>NOx</td>
+<td>Nitrogen Oxides</td>
+<td>질소산화물. 연소 시 생기는 대기오염 물질, 대기허가의 핵심 기준</td>
+</tr>
+<tr>
+<td>인허가</td>
+<td>Permitting</td>
+<td>건축·대기·물 사용 등 지방·주 정부 승인</td>
+</tr>
+<tr>
+<td>모라토리엄</td>
+<td>Moratorium</td>
+<td>신규 허가·건설의 일시 중단</td>
+</tr>
+<tr>
+<td>LCOE</td>
+<td>Levelized Cost of Electricity</td>
+<td>균등화 발전단가. 설비 수명 동안 MWh당 평균 비용</td>
+</tr>
+<tr>
+<td>PPA</td>
+<td>Power Purchase Agreement</td>
+<td>전력 구매 계약</td>
+</tr>
+<tr>
+<td>Time-to-Power</td>
+<td>—</td>
+<td>데이터센터가 전기를 받기까지 걸리는 시간</td>
+</tr>
+<tr>
+<td>TCEQ</td>
+<td>Texas Commission on Environmental Quality</td>
+<td>텍사스 환경품질위원회(대기허가 담당)</td>
+</tr>
+<tr>
+<td>BAAJA</td>
+<td>Bipartisan American Affordability and Jobs Act</td>
+<td>연방 인허가 개혁 법안(S.5653), 2107조가 데이터센터 송전 비용 부담 규정</td>
+</tr>
+</tbody>
+</table>
+<h2>부록 B. 출처</h2>
+<ul>
+<li>원문: 2026-11-27 연료전지 산업 스터디 (텔레그램 채널 «11월 4주차 주요 내용», 메시지 2817, 2026-11-27 07:37)</li>
+<li>뉴스·회사 발표: Oracle 보도자료 2026-04-27(Project Jupiter) / DatacenterDynamics 2026-05-21(Nebius-Bloom) / SambaNova 블로그 2026-12-01(Ballotpedia·Data Center Watch·Texas Tribune 인용) / Yale E360 2026-11-12(Michael Gerrard)</li>
+<li>섹터 백과: <code>산업의 이해/에너지/02_에너지_전력수요</code> 4.5 / <code>06_에너지_발전설비와가스</code> 3.2~3.9 / <code>해외기업/발전설비/04_BE</code></li>
+<li>백과가 인용한 증권사: 메리츠 2026-11-24·12-01, 하나 2026-09-16·11-23, 한투 2026-08-13, 대신 2026-06-18, DS 2026-11-24·12-02, 교보 2026-11-25, 키움 2026-12-02, iM 2026-11-06, 한화 2026-08-03, 미래에셋 2026-07-16</li>
+</ul><script type="module">import m from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";m.initialize({startOnLoad:true,theme:"base",themeVariables:{primaryColor:"#eaf2fd",primaryBorderColor:"#2f6fbf",lineColor:"#555",fontFamily:"-apple-system,Apple SD Gothic Neo,sans-serif"}});</script></body></html>
