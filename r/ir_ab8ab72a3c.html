@@ -1,0 +1,846 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>[래블업(IT)] 261125 탐방 · 벤더 중립 GPU 운영 소프트웨어와 내년 영업이익 67억 계획</title><style>
+:root{--ink:#222;--mut:#555;--line:#e3e6ea;--blue:#2f6fbf;--pink:#c2185b;--mint:#e9f7f2;--mintb:#3aa57a;
+--info:#eaf2fd;--infob:#3b7dd8;--warn:#fff4e5;--warnb:#e08a00;--mark:#fff3a3}
+*{box-sizing:border-box}
+body{font-family:-apple-system,"Pretendard","Apple SD Gothic Neo",sans-serif;background:#fff;color:var(--ink);
+max-width:860px;margin:0 auto;padding:36px 20px 80px;line-height:1.75;font-size:16px}
+h1{font-size:28px;line-height:1.35;margin:0 0 20px;letter-spacing:-.3px}
+h2{font-size:22px;color:var(--ink);margin:44px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:18px;color:var(--blue);margin:28px 0 10px}
+p{margin:8px 0}ul,ol{padding-left:22px;margin:8px 0}li{margin:5px 0}li>ul{margin:3px 0}
+strong{font-weight:700}
+li>strong:first-child,p>strong:first-child{color:var(--pink)}
+.src{color:var(--pink);font-weight:600;font-size:.92em}
+mark{background:var(--mark);padding:0 2px;border-radius:2px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#f4f6f8;font-weight:700}tr:nth-child(even) td{background:#fafbfc}
+blockquote{border-left:4px solid var(--infob);background:var(--info);margin:12px 0;padding:8px 14px;border-radius:0 6px 6px 0}
+code{background:#f2f3f5;padding:1px 5px;border-radius:4px;font-size:.9em}
+a{color:var(--blue)}
+.box{border-radius:10px;padding:6px 20px 12px;margin:22px 0;border:1px solid}
+.box>h2{border:0;margin:12px 0 6px;font-size:19px;padding:0}
+.box.mint{background:var(--mint);border-color:#bfe6d6}.box.mint>h2{color:var(--mintb)}
+.box.info{background:var(--info);border-color:#c9dcf7}.box.info>h2{color:var(--infob)}
+.box.warn{background:var(--warn);border-color:#f3d8a8}.box.warn>h2{color:var(--warnb)}
+.box table td{background:#fff}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:22px 0;background:#fbfcfd}
+.kpi .kt{font-weight:700;font-size:17px}.kpi .ks{color:var(--mut);font-size:13.5px;margin-bottom:12px}
+.kpi .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi .c{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .l{font-size:13px;color:var(--mut)}.kpi .v{font-size:26px;font-weight:800;color:var(--blue);line-height:1.3}
+.kpi .d{font-size:12.5px;color:var(--mut)}
+.chart{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:20px 0;background:#fff}
+.chart .ct{font-weight:700}.chart .cs{color:var(--mut);font-size:13px}
+.chart svg{width:100%;height:auto;display:block;margin-top:6px}
+pre.mermaid{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+</style></head><body><h1>래블업(0147B0) 탐방 정리 — 2026-11-25</h1>
+<section class="box mint"><h2>핵심 요약</h2>
+<ul>
+<li><strong>한 줄:</strong><mark> GPU·NPU를 한 플랫폼에서 관리하는 «AI 인프라 운영체제» Backend.AI 회사. 회사가 «보수적»이라 부른 2027년 매출 222억·영업이익 67억은 <mark>투자설명서상 보수 시나리오가 아니라 중립 시나리오</mark>이고, 탐방 당일 주가는 공모가의 절반(9,380원)이었다</mark></li>
+<li><strong>상장 (DART·보도):</strong> 2026-11-03 코스닥 기술성장기업 특례 상장. 공모가 19,000원(희망범위 하단), 공모 218만 주·414.2억, 상장주식 14,565,939주, 주관 NH투자증권</li>
+<li><strong>실적 흐름 <span class="src">(DART)</span>:</strong> 매출 2024년 59.3억 → 2025년 67.2억 → 2026년 3분기 누적 69.9억(+48.2%). 영업이익 9.1억 → 6.8억 → 9.0억. 회사가 말한 «24년 59억·영익 9억, 25년 67억·영익 7억»과 일치</li>
+<li><strong>3Q26 <span class="src">(DART)</span>:</strong> 매출 22.4억(+30.8%), 영업이익 3.4억(-59.2%), 영업이익률 15.2%<span class="src">(내 계산)</span>. 3분기 누적 순손실 24.0억은 RCPS(상환전환우선주) 전환 전까지의 파생상품평가손실 28.6억<span class="src">(DART)</span> 때문, 3분기 단독 순이익 3.6억</li>
+<li><strong>2026·2027 계획 <span class="src">(회사·DART)</span>:</strong> 올해 매출 99억·영업이익 10억, 내년 매출 222억·영업이익 67억. 투자설명서 추정(중립) 2026E 99.4억/10.4억, 2027E 221.9억/67.1억과 같은 숫자. 같은 서류의 보수 시나리오 2027년 매출은 155.0억</li>
+<li><strong>주의: 올해 4분기 숫자 <span class="src">(내 계산)</span>:</strong> 2026E를 맞추려면 4분기 매출 29.4억(분기 최대)·영업이익 1.4억이 필요. 3분기 누적 매출의 35.5%(24.8억)가 영구 라이선스 일시 인식이라 «구독 82%» 구조와 올해 실제 구성은 다르다</li>
+<li><strong>반복매출 <span class="src">(회사·DART)</span>:</strong> 구독 라이선스 비중 82%, 반복매출(구독+기술지원) 94.7%는 모두 2025년 연간 수치(DART: 82.4%, 82.4+12.3=94.7%). 2026년 3분기 누적은 구독 55.3%, 반복매출 63.8%<span class="src">(내 계산)</span></li>
+<li><strong>NRR (회사 vs DART):</strong> 회사 «5개년 평균 NRR 137.9%». 투자설명서상 2021~2025년 산술평균은 120.1%, 2024~2025년 기하평균은 131.9% — 137.9%는 공시에서 확인되지 않음</li>
+<li><strong>경쟁 구도 <span class="src">(회사)</span>:</strong> 엔비디아가 인수한 Run:ai(2024-12)는 엔비디아 GPU에 묶이지만 래블업은 벤더 중립(이기종 가속기·온프레미스·클라우드 모두 지원). SI 용역과 달리 100여 개 고객에게 파는 제품이라는 설명</li>
+<li><strong>주가 (네이버 증권):</strong> 탐방 당일 종가 9,380원(공모가 대비 -50.6%), 시가총액 약 1,366억<span class="src">(내 계산)</span>. 2026-12-14 종가 12,140원, 시가총액 1,768억</li>
+</ul>
+<div class="kpi"><div class="kt">래블업 탐방 핵심 숫자</div><div class="ks">2026-11-25 탐방 · DART 3분기보고서·투자설명서, 회사 발언</div><div class="g"><div class="c"><div class="l">2027E 영업이익</div><div class="v">67억</div><div class="d">매출 222억 기준, 투자설명서 중립 시나리오 (회사·DART)</div></div><div class="c"><div class="l">반복매출 비중</div><div class="v">94.7%</div><div class="d">2025년 연간 구독+기술지원, 올해 3분기 누적은 63.8% (DART, 내 계산)</div></div><div class="c"><div class="l">3Q26 누적 매출</div><div class="v">69.9억</div><div class="d">전년 같은 기간 대비 +48.2%, 영업이익 9.0억 (DART)</div></div><div class="c"><div class="l">탐방일 주가</div><div class="v">9,380원</div><div class="d">공모가 19,000원 대비 -50.6% (네이버 증권, 내 계산)</div></div></div></div>
+</section><section class="box mint"><h2>시장의 시각 vs 회사 설명</h2>
+<table>
+<thead>
+<tr>
+<th>시장이 보는 것</th>
+<th>회사 설명</th>
+<th>남는 확인 사항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>공모가 하단 확정, 상장 첫날 -25%, 탐방일 공모가 반토막</td>
+<td>주가 언급은 원문에 없음. 12년 준비한 회사, 2024년 흑자 전환, 2027년 영업이익 67억(«보수적»)</td>
+<td>2027년 계획이 투자설명서 «중립» 시나리오라는 점을 회사가 어떻게 설명하는지</td>
+</tr>
+<tr>
+<td>매출 60~70억짜리 소형 소프트웨어 회사</td>
+<td>120개 이상 사이트, 단일 사이트 GPU 2천 개 이상 운영 경험. 삼성전자·LG전자·신한은행·해군·경기도 등</td>
+<td>상위 3개 고객 비중 67.3%(보도) — 집중도 완화 속도</td>
+</tr>
+<tr>
+<td>엔비디아가 자체 소프트웨어(Run:ai)로 직접 경쟁</td>
+<td>Run:ai는 엔비디아 종속, 래블업은 벤더 중립 풀스택. 이기종 가속기·스토리지 통합</td>
+<td>국산 NPU 확산 속도, 엔비디아 생태계 밖 수요의 크기</td>
+</tr>
+<tr>
+<td>구독 매출이라더니 올해는 영구 라이선스가 큼</td>
+<td>구독 82%, 반복매출 94.7%(2025년 기준 발언)</td>
+<td>2026년 3분기 누적 영구 라이선스 35.5% — 4분기·2027년 구독 전환</td>
+</tr>
+<tr>
+<td>SI 용역 회사와 무엇이 다른가</td>
+<td>한 고객 프로젝트가 아니라 100여 고객에게 같은 제품을 판매</td>
+<td>고객별 구축 인력(APC 조직) 비용이 매출과 함께 얼마나 늘지</td>
+</tr>
+<tr>
+<td>기존 고객 성장(NRR)이 계획의 핵심</td>
+<td>5개년 평균 NRR 137.9%, 기존 고객만으로 안정 성장</td>
+<td>공시 NRR은 연도별 69.9~178.9%로 변동이 큼. 2026년 연간 NRR</td>
+</tr>
+<tr>
+<td>해외 매출은 아직 미미</td>
+<td>글로벌 리셀러 계약 다수, 네오클라우드(KT클라우드·NHN클라우드 등) 진출</td>
+<td>리셀러 경유 해외 매출 첫 숫자, 일본 법인(2027)</td>
+</tr>
+<tr>
+<td>보호예수 해제 물량 부담</td>
+<td>언급 없음</td>
+<td>상장 1개월(12/3) 해제 약 75.5만 주(5.2%), 3개월(2027-02 초) 해제 약 80.7만 주(5.5%)(DART, 내 계산)</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box info"><h2>자료 안내</h2>
+<ul>
+<li>원자료: 글 메모(1,811자) → 2026-11-25 래블업 탐방. 팀 이너프 자료방, 게시자 enough, 2026-11-25 20:15 게시. 회사 방문 탐방(탐방일자 261125), 답변자 이름·직함은 원문에 없음</li>
+<li>형식: 작성자가 회사 설명을 항목별(개요·AI 인프라·연혁·제품·고객·파트너·기타·기술·BM·레퍼런스·경영성과)로 받아 적은 메모. 질의응답 형식 아님</li>
+<li>작성자 메모 vs 회사: 본문 대부분은 회사 설명을 옮긴 것으로 보고 <span class="src">(회사)</span>로 표시. «즉 기존 고객만으로도 안정적인 성장을 할 수 있다는 뜻임»과 NRR 괄호 풀이는 <strong>작성자 메모</strong>(작성자 해석)로 구분</li>
+<li>표시 규칙: <span class="src">(회사)</span> = 탐방 설명, <span class="src">(DART)</span> = 공시 확인, <span class="src">(내 계산)</span> = 공시 숫자로 계산, <span class="src">(내 판단)</span> = 해석, (보도) = 언론</li>
+<li>재무 숫자: DART 연결. 2026년 3분기보고서(2026-11-19 제출, 접수번호 20261119000039), [기재정정]투자설명서(2026-10-21, 20261021000341: 2023~2025년·2026년 반기 실적, 매출 유형, GRR·NRR, 2026~2029년 추정). 분기값은 누적 차감<span class="src">(내 계산)</span>. 2023년은 K-GAAP 별도, 2024년부터 K-IFRS 연결</li>
+<li>음성 인식 정정: 해당 없음(글 자료)</li>
+<li>원문 오기 정정: «내년 영익은 222억원에 67억 영익» = <strong>내년 매출 222억, 영업이익 67억</strong>(투자설명서 2027E 매출 221.9억·영업이익 67.1억으로 확인) / «매출로 성» = <strong>매출로 구성</strong> / «NHN크라우드» = <strong>NHN클라우드</strong> / «RUN.AI» = <strong>Run:ai</strong> / «backend.AI» = <strong>Backend.AI</strong> / «AI:GO» = <strong>Backend.AI:GO</strong></li>
+<li>확인 필요: «19년 엔터프라이즈 모델 공개하고 흑전»(2019년 흑자 여부 공시 미확인, DART상 2023년 영업손실 10.1억 → 2024년 흑자) / «21년 아태 최초 엔비디아 인증»(투자설명서는 «아시아태평양 최초 NVIDIA DGX-Ready Software Partner», 연도는 미확인) / «단일 사이트 GPU 2천 개 이상»(투자설명서는 누적 16,000장 이상 GPU 운영)</li>
+<li>외부 대조: <a href="https://zdnet.co.kr/view?no=20261023155138">지디넷 2026-10-23 공모가 하단 확정</a> / <a href="https://ddaily.co.kr/page/view/2026110316495304839">디지털데일리 2026-11-03 상장 첫날</a> / <a href="https://aitimes.com/news/articleView.html?idxno=217558">AI타임스 2026-11-19 3분기 실적</a> / <a href="https://news.mtn.co.kr/article/2026111913530016554">MTN 2026-11-19 3분기 실적</a> / <a href="https://backend.ai/ko/blog/customer-story/2026-01-sovereign-ai-with-lablup-and-upstage">래블업 블로그 업스테이지 사례</a> / <a href="https://edaily.co.kr/News/Read?mediaCodeNo=257&amp;newsId=03571926645614560">이데일리 IPO 출사표(반복매출 94.7%)</a> / 네이버 증권 일별 시세(2026-12-15 조회)</li>
+</ul>
+<hr />
+</section><h2>1. 회사 개요</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>내용</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>하는 일</td>
+<td>AI 인프라 운영 플랫폼 Backend.AI 개발·공급. GPU·NPU 자원 관리(가상화·스케줄링)부터 모델 개발·학습·추론 운영까지 한 플랫폼</td>
+<td>회사·DART</td>
+</tr>
+<tr>
+<td>설립·상장</td>
+<td>2015년 설립, 2026-11-03 코스닥(기술성장기업부)</td>
+<td>DART·보도</td>
+</tr>
+<tr>
+<td>최대주주</td>
+<td>신정규 대표(설립 이후 변동 없음). 특수관계인 포함 공모 후 약 51%</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>고객</td>
+<td>삼성전자, LG전자, 현대모비스, KT·KT클라우드, 신한은행, 대한민국 해군, 경기도, 삼성서울병원, USC 등. 약 120개 사이트</td>
+<td>회사·DART</td>
+</tr>
+<tr>
+<td>파트너</td>
+<td>엔비디아, 인텔, KT클라우드, Dell, VAST Data 등</td>
+<td>회사·DART</td>
+</tr>
+<tr>
+<td>인력</td>
+<td>종업원 48명(상장 승인 시점)</td>
+<td>보도</td>
+</tr>
+<tr>
+<td>제품군</td>
+<td>Backend.AI Core, FastTrack(MLOps), Reservoir(폐쇄망), Backend.AI:GO(개인 PC·엣지), Continuum(LLM 게이트웨이·토큰 정산) — 같은 코드 기반의 기능 묶음</td>
+<td>DART</td>
+</tr>
+</tbody>
+</table>
+<p><strong>매출 구성 (DART, 백만원)</strong></p>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th style="text-align: right;">2023</th>
+<th style="text-align: right;">2024</th>
+<th style="text-align: right;">2025</th>
+<th style="text-align: right;">2026 3Q 누적</th>
+<th style="text-align: right;">2026 3Q 누적 비중</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>구독 라이선스</td>
+<td style="text-align: right;">1,585</td>
+<td style="text-align: right;">3,054</td>
+<td style="text-align: right;">5,535</td>
+<td style="text-align: right;">3,862</td>
+<td style="text-align: right;">55.3%</td>
+</tr>
+<tr>
+<td>영구 라이선스</td>
+<td style="text-align: right;">1,211</td>
+<td style="text-align: right;">1,955</td>
+<td style="text-align: right;">256</td>
+<td style="text-align: right;">2,481</td>
+<td style="text-align: right;">35.5%</td>
+</tr>
+<tr>
+<td>기술지원연장</td>
+<td style="text-align: right;">155</td>
+<td style="text-align: right;">572</td>
+<td style="text-align: right;">826</td>
+<td style="text-align: right;">598</td>
+<td style="text-align: right;">8.6%</td>
+</tr>
+<tr>
+<td>기타</td>
+<td style="text-align: right;">52</td>
+<td style="text-align: right;">351</td>
+<td style="text-align: right;">101</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">0.7%</td>
+</tr>
+<tr>
+<td>합계</td>
+<td style="text-align: right;">3,003</td>
+<td style="text-align: right;">5,932</td>
+<td style="text-align: right;">6,718</td>
+<td style="text-align: right;">6,991</td>
+<td style="text-align: right;">100%</td>
+</tr>
+<tr>
+<td>반복매출 비중(구독+기술지원)</td>
+<td style="text-align: right;">57.9%</td>
+<td style="text-align: right;">61.1%</td>
+<td style="text-align: right;">94.7%</td>
+<td style="text-align: right;">63.8%</td>
+<td style="text-align: right;"><span class="src">(내 계산)</span></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>영구 라이선스는 도입 연도에 전액 인식, 다음 해부터 계약금액의 약 20%가 유상 기술지원 매출로 바뀜<span class="src">(DART)</span>. 그래서 영구 라이선스가 큰 해는 매출이 튀고 다음 해 꺼짐</li>
+</ul>
+<pre class="mermaid">flowchart LR
+  H[가속기 공급&lt;br/&gt;엔비디아·인텔·AMD&lt;br/&gt;국산 NPU] --&gt; B[래블업 Backend.AI&lt;br/&gt;자원 가상화·스케줄링&lt;br/&gt;스토리지 통합·추론 서빙]
+  S[스토리지·서버&lt;br/&gt;Dell·VAST Data] --&gt; B
+  B --&gt; C1[대기업·제조&lt;br/&gt;삼성전자·LG전자·현대모비스]
+  B --&gt; C2[클라우드·네오클라우드&lt;br/&gt;KT클라우드·NHN클라우드]
+  B --&gt; C3[금융·공공·국방&lt;br/&gt;신한은행·해군·경기도]
+  B --&gt; C4[연구·대학&lt;br/&gt;업스테이지 컨소시엄·USC]
+  B --&gt; C5[개인 PC·엣지&lt;br/&gt;Backend.AI:GO]
+</pre>
+<ul>
+<li>흐름의 뜻<span class="src">(내 판단)</span>: 래블업은 하드웨어를 팔지 않고 «고객이 산 GPU를 더 많이 쓰게 하는» 소프트웨어를 판다. 매출은 고객의 GPU 보유 규모에 연동된 구독 계약<span class="src">(DART)</span>이라, 고객 GPU 증설이 곧 매출 확대 경로</li>
+</ul>
+<h2>2. 실적 흐름과 가이던스</h2>
+<div class="chart"><div class="ct">연간 매출과 영업이익률</div><div class="cs">2024~2025 DART 연결. 2026E·2027E는 투자설명서 중립 시나리오 추정(회사가 탐방에서 말한 99억·10억, 222억·67억과 같음). 분기 단독 공시가 2026년 3분기부터라 연간으로 표시</div><svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><line x1="60" x2="700" y1="290.0" y2="290.0" stroke="#e3e6ea"/><text x="52" y="294.0" font-size="12" text-anchor="end" fill="#555">0</text><line x1="60" x2="700" y1="222.5" y2="222.5" stroke="#e3e6ea"/><text x="52" y="226.5" font-size="12" text-anchor="end" fill="#555">125</text><line x1="60" x2="700" y1="155.0" y2="155.0" stroke="#e3e6ea"/><text x="52" y="159.0" font-size="12" text-anchor="end" fill="#555">250</text><line x1="60" x2="700" y1="87.5" y2="87.5" stroke="#e3e6ea"/><text x="52" y="91.5" font-size="12" text-anchor="end" fill="#555">375</text><line x1="60" x2="700" y1="20.0" y2="20.0" stroke="#e3e6ea"/><text x="52" y="24.0" font-size="12" text-anchor="end" fill="#555">500</text><text x="708" y="294.0" font-size="12" fill="#c2185b">0%</text><text x="708" y="226.5" font-size="12" fill="#c2185b">12.5%</text><text x="708" y="159.0" font-size="12" fill="#c2185b">25%</text><text x="708" y="91.5" font-size="12" fill="#c2185b">37.5%</text><text x="708" y="24.0" font-size="12" fill="#c2185b">50%</text><rect x="95.2" y="258.0" width="89.6" height="32.0" rx="3" fill="#2f6fbf"/><text x="140.0" y="252.0" font-size="12" text-anchor="middle" fill="#222">59.3</text><text x="140.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">2024</text><rect x="255.2" y="253.7" width="89.6" height="36.3" rx="3" fill="#2f6fbf"/><text x="300.0" y="247.7" font-size="12" text-anchor="middle" fill="#222">67.2</text><text x="300.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">2025</text><rect x="415.2" y="236.3" width="89.6" height="53.7" rx="3" fill="#a9c6ec"/><text x="460.0" y="230.3" font-size="12" text-anchor="middle" fill="#222">99.4</text><text x="460.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">2026E</text><rect x="575.2" y="170.2" width="89.6" height="119.8" rx="3" fill="#a9c6ec"/><text x="620.0" y="164.2" font-size="12" text-anchor="middle" fill="#222">222</text><text x="620.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">2027E</text><polyline fill="none" stroke="#c2185b" stroke-width="2.5" points="140.0,206.8 300.0,235.5 460.0,233.3 620.0,126.9"/><circle cx="140.0" cy="206.8" r="4" fill="#c2185b"/><text x="140.0" y="197.8" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">15.4%</text><circle cx="300.0" cy="235.5" r="4" fill="#c2185b"/><text x="300.0" y="226.5" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">10.1%</text><circle cx="460.0" cy="233.3" r="4" fill="#c2185b"/><text x="460.0" y="224.3" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">10.5%</text><circle cx="620.0" cy="126.9" r="4" fill="#c2185b"/><text x="620.0" y="117.9" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">30.2%</text><rect x="60" y="318" width="12" height="12" fill="#2f6fbf"/><text x="78" y="328" font-size="12.5">매출(억원)</text><line x1="250" x2="270" y1="324" y2="324" stroke="#c2185b" stroke-width="2.5"/><text x="276" y="328" font-size="12.5">영업이익률(%)</text></svg></div>
+<h3>2-1. 반기·분기 실적 (연결, DART)</h3>
+<table>
+<thead>
+<tr>
+<th>기간</th>
+<th style="text-align: right;">매출</th>
+<th style="text-align: right;">YoY</th>
+<th style="text-align: right;">영업이익</th>
+<th style="text-align: right;">영업이익률</th>
+<th style="text-align: right;">순이익</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2023(별도, K-GAAP)</td>
+<td style="text-align: right;">30.0억</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">-10.1억</td>
+<td style="text-align: right;">-33.7%</td>
+<td style="text-align: right;">-7.1억</td>
+</tr>
+<tr>
+<td>2024</td>
+<td style="text-align: right;">59.3억</td>
+<td style="text-align: right;">+97.5%</td>
+<td style="text-align: right;">9.1억</td>
+<td style="text-align: right;">15.4%</td>
+<td style="text-align: right;">-4.2억</td>
+</tr>
+<tr>
+<td>2025</td>
+<td style="text-align: right;">67.2억</td>
+<td style="text-align: right;">+13.3%</td>
+<td style="text-align: right;">6.8억</td>
+<td style="text-align: right;">10.1%</td>
+<td style="text-align: right;">-15.2억</td>
+</tr>
+<tr>
+<td>1H25</td>
+<td style="text-align: right;">30.0억</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">-1.7억</td>
+<td style="text-align: right;">-5.8%</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>3Q25</td>
+<td style="text-align: right;">17.2억</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">8.4억</td>
+<td style="text-align: right;">48.7%</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>1H26</td>
+<td style="text-align: right;">47.5억</td>
+<td style="text-align: right;">+58.2%</td>
+<td style="text-align: right;">5.6억</td>
+<td style="text-align: right;">11.8%</td>
+<td style="text-align: right;">-27.6억</td>
+</tr>
+<tr>
+<td>3Q26</td>
+<td style="text-align: right;">22.4억</td>
+<td style="text-align: right;">+30.8%</td>
+<td style="text-align: right;">3.4억</td>
+<td style="text-align: right;">15.2%</td>
+<td style="text-align: right;">3.6억</td>
+</tr>
+<tr>
+<td>4Q26E<span class="src">(내 계산)</span></td>
+<td style="text-align: right;">29.4억</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">1.4억</td>
+<td style="text-align: right;">4.9%</td>
+<td style="text-align: right;">—</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>1H25·4Q26E는 내 계산: 1H25 = 2025년 3분기 누적(47.2억, 영업이익 6.6억) − 3Q25. 4Q26E = 투자설명서 2026E(99.4억, 10.4억) − 2026년 3분기 누적(69.9억, 9.0억)</li>
+<li>2026년 3분기 누적 순손실 24.0억: 금융비용 34.9억 중 RCPS 파생상품평가손실 28.6억<span class="src">(DART)</span>. RCPS는 2026년 5월 전량 보통주 전환(3,760,801주), 9월 말 잔액 없음 — 반복되지 않는 항목</li>
+<li>2026년 9월 말 자본총계 154.5억(전년 말 -22.7억 자본잠식에서 RCPS 전환으로 플러스 전환, DART). 공모 자금 414.2억은 11월 유입이라 9월 말에는 미반영</li>
+</ul>
+<h3>2-2. 회사가 말한 연도별 숫자 (회사 vs DART)</h3>
+<table>
+<thead>
+<tr>
+<th>연도</th>
+<th>회사 발언</th>
+<th>DART·투자설명서</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2024</td>
+<td>매출 59억, 영업이익 9억, 흑자 전환</td>
+<td>59.3억, 9.1억(2023년 -10.1억)</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>2025</td>
+<td>매출 67억, 영업이익 7억</td>
+<td>67.2억, 6.8억</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>2026</td>
+<td>매출 99억, 영업이익 10억 전망</td>
+<td>추정(중립) 99.4억, 10.4억</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>2027</td>
+<td>매출 222억, 영업이익 67억(«보수적»)</td>
+<td>추정(중립) 221.9억, 67.1억 / 보수 시나리오 매출 155.0억</td>
+<td>숫자 일치, «보수적» 표현은 불일치</td>
+</tr>
+</tbody>
+</table>
+<h3>2-3. 2027년 시나리오 (DART 투자설명서, 회사 추정)</h3>
+<div class="chart"><div class="ct">2027년 매출 추정 시나리오 (투자설명서)</div><svg viewBox="0 0 760 124" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">낙관</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">248억</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">중립(회사 발언 222억)</text><rect x="170" y="48" width="392.9" height="22" rx="3" fill="#2f6fbf"/><text x="570.9" y="64" font-size="13" fill="#222">222억</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">보수</text><rect x="170" y="84" width="274.4" height="22" rx="3" fill="#2f6fbf"/><text x="452.4" y="100" font-size="13" fill="#222">155억</text></svg></div>
+<ul>
+<li>중립 시나리오 가정: 기존 고객 NRR 131.9%, 국내 분리망·규제산업 목표시장 침투율 30%(2029년), 네오클라우드는 고객 GPU 증설 곡선, 해외 리셀러는 파트너 수 × 파트너당 고객<span class="src">(DART)</span></li>
+<li>2027년 중립 매출 내 기존 고객(계약 갱신·확대) 113.8억, 국내 분리망·규제산업 신규 25.2억<span class="src">(DART)</span></li>
+<li>구독 라이선스 추정: 2026E 51.4억 → 2027E 176.0억<span class="src">(DART)</span>. 2026년 3분기 누적 구독 매출 38.6억은 전년 같은 기간보다 -2.0%(보도) — 2027년 구독 3.4배 계획과의 간격이 크다<span class="src">(내 판단)</span></li>
+</ul>
+<h2>3. 사업 구조와 기술</h2>
+<h3>3-1. 왜 AI 인프라에 소프트웨어가 필요한가 <span class="src">(회사)</span></h3>
+<ul>
+<li>기존 IT 인프라는 CPU 중심, AI 인프라는 GPU 중심의 고밀도 연산이라 열이 많고 작업 성격도 다름</li>
+<li>GPU는 공장 출하 때부터 성능 편차 약 10%, 대규모 클러스터에서는 연간 약 3%가 불량. 저성능·불량 GPU 하나가 전체 작업에 영향</li>
+<li>연혁: 2015년 «GPU 한 장을 잘 쓰는 법» → 10~100장 단위 병목 → 2017년 오픈소스 공개, 2019년 엔터프라이즈 버전 → 2022년 말 ChatGPT 이후 «만 장 단위 병목» → 학습에서 추론으로 넘어가는 흐름을 미리 준비 → 최근 1~2년은 «토큰» 영역</li>
+<li>보도 대조: 회사는 상장 후 «토큰팩토리» 전략, AI 모델 호출·토큰 비용 관리 제품 2종을 국내 기업에 공급했다고 설명(보도 2026-11-19)</li>
+</ul>
+<h3>3-2. 기술 요소 <span class="src">(회사)</span></h3>
+<table>
+<thead>
+<tr>
+<th>기술</th>
+<th>회사 설명</th>
+<th>대조</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GPU 분할·공유</td>
+<td>CUDA MIG·MPS 방식의 한계를 넘은 자체 방식</td>
+<td>컨테이너 단위 GPU 가상화(CUDA API 가로채기), 한·미·일 특허(보도)</td>
+</tr>
+<tr>
+<td>워크로드 오케스트레이션</td>
+<td>자체 개발</td>
+<td>—</td>
+</tr>
+<tr>
+<td>이기종 가속기 통합</td>
+<td>여러 회사 가속기를 한 플랫폼에서</td>
+<td>12종 이상 가속기 지원(보도)</td>
+</tr>
+<tr>
+<td>스토리지 가상화</td>
+<td>기존 스토리지를 바꾸지 않고 통합, 공유 환경에서도 속도 유지</td>
+<td>—</td>
+</tr>
+<tr>
+<td>엔터프라이즈 추론 서비스</td>
+<td>접속 창구 하나, 토큰은 예산 안에서 쓰도록 관리</td>
+<td>Continuum Router·Hub<span class="src">(DART)</span></td>
+</tr>
+<tr>
+<td>인증</td>
+<td>2021년 아태 최초 엔비디아 인증</td>
+<td>아태 최초 NVIDIA DGX-Ready Software Partner(DART, 연도 미확인)</td>
+</tr>
+</tbody>
+</table>
+<h3>3-3. 레퍼런스 (회사 vs 외부)</h3>
+<table>
+<thead>
+<tr>
+<th>회사 설명</th>
+<th>외부 대조</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>고객 A사 GPU 활용률 2.8배</td>
+<td>투자설명서 «GPU 활용률 최대 2.8배», 보도 «30% → 85%»</td>
+<td>일치(«최대» 수치)</td>
+</tr>
+<tr>
+<td>KT클라우드 기본 소프트웨어가 Backend.AI</td>
+<td>보도: KT클라우드 도입으로 고객당 비용 평균 60% 절감</td>
+<td>공급 관계 확인</td>
+</tr>
+<tr>
+<td>업스테이지 컨소시엄 사전학습 120일 → 66일</td>
+<td>래블업 블로그: Backend.AI 운영 자동화로 장애 복구 시간 47% 단축 + 업스테이지 커널·학습 코드 최적화로 120일 → 66일. B200 504장</td>
+<td>단축분 전부가 래블업 몫은 아님</td>
+</tr>
+<tr>
+<td>사이트 120개 이상</td>
+<td>투자설명서 약 120개 사이트</td>
+<td>일치</td>
+</tr>
+</tbody>
+</table>
+<h3>3-4. 경쟁 구도 <span class="src">(회사)</span></h3>
+<ul>
+<li>Run:ai(2024-12 엔비디아 인수)는 엔비디아에 종속, 래블업은 «모든 영역을 아우르는 벤더 중립 풀스택». 온프레미스·클라우드 모두 지원</li>
+<li>SI 업체는 한 고객에게 프로젝트성 용역, 래블업은 100여 고객에게 같은 제품</li>
+<li>DART 대조: 투자설명서도 엔비디아의 Run:ai·SchedMD 인수로 «AI 인프라 운영 플랫폼 경쟁에 직접 뛰어들고 있다»를 위험 요인으로 적음</li>
+</ul>
+<h2>4. 비즈니스 모델과 반복매출</h2>
+<h3>4-1. 매출 구성 변화</h3>
+<div class="chart"><div class="ct">2026년 3분기 누적 매출 구성 (DART)</div><svg viewBox="0 0 760 160" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">구독 라이선스</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">38.6억 (55%)</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">영구 라이선스</text><rect x="170" y="48" width="282.7" height="22" rx="3" fill="#2f6fbf"/><text x="460.7" y="64" font-size="13" fill="#222">24.8억 (35%)</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">기술지원연장</text><rect x="170" y="84" width="68.4" height="22" rx="3" fill="#2f6fbf"/><text x="246.4" y="100" font-size="13" fill="#222">6억 (9%)</text><text x="160" y="136" font-size="13.5" text-anchor="end" fill="#222">기타</text><rect x="170" y="120" width="5.7" height="22" rx="3" fill="#2f6fbf"/><text x="183.7" y="136" font-size="13" fill="#222">0.5억 (1%)</text></svg></div>
+<ul>
+<li>회사 발언 «구독 라이선스 비중 82%»는 2025년 연간(82.4%, DART). 2026년 3분기 누적은 55.3%로 영구 라이선스가 다시 커짐(1~9월 영구 24.8억, 전년 같은 기간 약 2억의 12배 — 보도)</li>
+<li>영구 라이선스는 다음 해 약 20%만 기술지원으로 남음<span class="src">(DART)</span> → 2027년 매출 성장률 계산의 출발점이 올해 일회성 매출만큼 높아진다<span class="src">(내 판단)</span></li>
+</ul>
+<h3>4-2. GRR·NRR (DART 투자설명서)</h3>
+<table>
+<thead>
+<tr>
+<th>연도</th>
+<th style="text-align: right;">전년 말 ARR</th>
+<th style="text-align: right;">GRR(이탈·축소만)</th>
+<th style="text-align: right;">NRR(확장 포함)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2021</td>
+<td style="text-align: right;">2.1억</td>
+<td style="text-align: right;">100.0%</td>
+<td style="text-align: right;">141.1%</td>
+</tr>
+<tr>
+<td>2022</td>
+<td style="text-align: right;">7.5억</td>
+<td style="text-align: right;">88.4%</td>
+<td style="text-align: right;">113.4%</td>
+</tr>
+<tr>
+<td>2023</td>
+<td style="text-align: right;">13.1억</td>
+<td style="text-align: right;">65.0%</td>
+<td style="text-align: right;">69.9%</td>
+</tr>
+<tr>
+<td>2024</td>
+<td style="text-align: right;">43.7억(GRR 기준 24.7억)</td>
+<td style="text-align: right;">94.8%</td>
+<td style="text-align: right;">97.3%</td>
+</tr>
+<tr>
+<td>2025</td>
+<td style="text-align: right;">45.0억</td>
+<td style="text-align: right;">88.2%</td>
+<td style="text-align: right;">178.9%</td>
+</tr>
+<tr>
+<td>평균</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">산술 120.1% / 2024~25 기하 131.9%</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>회사 «5개년 평균 NRR 137.9%»는 위 어느 값과도 맞지 않음. 최초 증권신고서(2026-08-25)의 적용 NRR은 120.1%, 정정 후 131.9%<span class="src">(DART)</span></li>
+<li>2024년 ARR 기준이 GRR(24.7억)과 NRR(43.7억)에서 다르다 — 투자설명서는 2023년 말 A사 영구 라이선스·B사 용역 계약을 NRR용 ARR에 넣었다고 설명. A·B사를 빼면 2023·2024년 NRR은 각각 73%·160%<span class="src">(DART)</span></li>
+<li>작성자 메모: «기존 고객만으로도 안정적인 성장을 할 수 있다는 뜻» — 2023년 NRR 69.9%처럼 해마다 크게 흔들려 «안정»이라 보기는 이르다<span class="src">(내 판단)</span></li>
+</ul>
+<h3>4-3. 고객 집중 (DART·보도)</h3>
+<ul>
+<li>상위 2개 매출처 비중 2025년 68.6% → 2026년 48.9%, 상위 5개 85.8% → 81.4%(투자설명서, 2026년은 반기 기준으로 추정)</li>
+<li>3분기보고서 기준 상위 3개 고객사 비중 67.3%(보도)</li>
+</ul>
+<h2>5. 성장 전략 <span class="src">(회사)</span></h2>
+<ul>
+<li><strong>국내:</strong> 금융·의료·국방 등 분리망·규제산업. 망분리 규제 완화가 진행 중이지만 투자설명서는 «온프레미스 수요는 당분간 지속»으로 봄<span class="src">(DART)</span></li>
+<li><strong>네오클라우드:</strong> KT클라우드·NHN클라우드 등. 투자설명서상 전 세계 네오클라우드 215개사 중 21개사와 영업 논의<span class="src">(DART)</span></li>
+<li><strong>해외 리셀러:</strong> «작년·올해 리셀러 계약 많이 맺었다». 영국·싱가포르 리셀러, 미국 USC 첫 매출, 2027년 일본 법인·2029년 싱가포르 거점(DART·보도)</li>
+<li><strong>개인 PC:</strong> 로컬 PC에서 LLM을 돌리는 흐름에 대비한 Backend.AI:GO(CES 2026 공개, DART). 회사도 «미래 부분»이라 함</li>
+<li><strong>공모 자금:</strong> 운영자금 약 221억(글로벌 마케팅·해외 거점·R&amp;D 인력), GPU·NPU 테스트팜 구축(보도)</li>
+</ul>
+<h2>6. 주요 질의응답</h2>
+<p>원문은 질의응답 형식이 아니다. 회사 설명을 질문 형태로 재구성했다.</p>
+<table>
+<thead>
+<tr>
+<th>질문(재구성)</th>
+<th>회사 답</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>무엇을 하는 회사인가</td>
+<td>백엔드단 AI 인프라 운영 플랫폼. AI 인프라의 복잡성을 소프트웨어로 해결</td>
+</tr>
+<tr>
+<td>GPU 운영이 왜 어려운가</td>
+<td>출하 시 성능 편차 10%, 클러스터 내 연간 불량 3%, 불량 GPU 하나가 전체에 영향</td>
+</tr>
+<tr>
+<td>엔비디아 Run:ai와 차이</td>
+<td>Run:ai는 엔비디아 종속, 래블업은 벤더 중립 풀스택·온프레미스/클라우드 모두</td>
+</tr>
+<tr>
+<td>SI 업체와 차이</td>
+<td>SI는 한 고객 프로젝트 용역, 래블업은 100여 고객에 응용 가능한 제품</td>
+</tr>
+<tr>
+<td>매출 구조</td>
+<td>구독 라이선스·기술지원·영구 라이선스, 구독 비중 82%, 반복매출 94.7%</td>
+</tr>
+<tr>
+<td>실적 전망</td>
+<td>2026년 매출 99억·영업이익 10억, 2027년 매출 222억·영업이익 67억(보수적)</td>
+</tr>
+<tr>
+<td>성장 경로</td>
+<td>기존 고객 NRR, 글로벌 리셀러, 네오클라우드, 개인 PC용 AI:GO</td>
+</tr>
+</tbody>
+</table>
+<h2>7. 밸류에이션</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th style="text-align: right;">값</th>
+<th>기준</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>공모가</td>
+<td style="text-align: right;">19,000원</td>
+<td>희망 19,000~22,000원 하단, 수요예측 284.53대 1(보도)</td>
+</tr>
+<tr>
+<td>상장 첫날 종가</td>
+<td style="text-align: right;">13,320원</td>
+<td>네이버 증권 일별 시세(보도 14,220원과 다름, 확인 필요)</td>
+</tr>
+<tr>
+<td>탐방일 종가</td>
+<td style="text-align: right;">9,380원</td>
+<td>2026-11-25, 상장 후 최저 종가(네이버 증권)</td>
+</tr>
+<tr>
+<td>탐방일 시가총액</td>
+<td style="text-align: right;">약 1,366억</td>
+<td>상장주식 14,565,939주 × 종가<span class="src">(내 계산)</span></td>
+</tr>
+<tr>
+<td>최근 종가</td>
+<td style="text-align: right;">12,140원</td>
+<td>2026-12-14, 시가총액 1,768억(네이버 증권)</td>
+</tr>
+<tr>
+<td>PER(2025)</td>
+<td style="text-align: right;">해당 없음</td>
+<td>2025년 순손실 -15.2억<span class="src">(DART)</span></td>
+</tr>
+<tr>
+<td>PER(2027E, 회사 추정 순이익 63.4억)</td>
+<td style="text-align: right;">21.6배 / 27.9배</td>
+<td>탐방일 / 12-14 시가총액 기준(내 계산, 회사 추정치 기준이며 컨센서스 아님)</td>
+</tr>
+<tr>
+<td>PBR(참고)</td>
+<td style="text-align: right;">약 2.4배</td>
+<td>탐방일 시가총액 ÷ (9월 말 자본 154.5억 + 공모 414.2억, 공모 비용 차감 전)<span class="src">(내 계산)</span></td>
+</tr>
+<tr>
+<td>컨센서스</td>
+<td style="text-align: right;">없음</td>
+<td>네이버 증권 추정 EPS N/A(2026-12-15 조회)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>공모가 산정(DART 투자설명서·보도): 2029년 추정 순이익 211.7억을 연 15%로 할인한 약 130억 × 비교기업(와이즈넛·슈어소프트테크·뉴타닉스) 평균 PER 33.6배 → 주당 29,551원, 공모가는 여기서 약 35.7% 할인</li>
+<li>보호예수<span class="src">(DART)</span>: 상장일 유통 가능 35.57% → 1개월 뒤 40.75%(12/3 해제) → 3개월 뒤 46.31%(2027-02 초) → 1년 뒤 50.08%. 최대주주 측 726만 주는 50%씩 2년·3년 의무보유</li>
+<li>회사가 주가에 대해 한 말: 원문에 없음</li>
+</ul>
+<h2>8. 리스크</h2>
+<ol>
+<li><strong>추정 달성:</strong> 2027년 매출 222억은 올해 99억의 2.2배. 같은 서류의 보수 시나리오는 155억이고, 보수 시나리오에서는 «추가 외부 자금 조달이 필요할 수 있다»고 적음<span class="src">(DART)</span></li>
+<li><strong>매출 성격 변동:</strong> 올해 영구 라이선스 비중이 35.5%로 높아 내년 기저가 부담. 영구 라이선스는 다음 해 약 20%만 남음</li>
+<li><strong>고객 집중:</strong> 상위 3개 고객 67.3%(보도). 주요 고객이 자체 플랫폼을 만들면 매출이 크게 줄 수 있음(투자설명서가 2023년 SI 고객 이탈 사례를 적음)</li>
+<li><strong>엔비디아의 수직 통합:</strong> Run:ai·SchedMD 인수로 엔비디아 GPU 환경에서 경쟁 심화. 벤더 중립이 강점이 되려면 엔비디아 외 가속기 수요가 커져야 함</li>
+<li><strong>수급:</strong> 기술특례 상장 초기, 1·3개월 보호예수 해제 물량과 낮은 수익 규모</li>
+</ol>
+<section class="box warn"><h2>검증실</h2>
+<h3>이 해석이 틀릴 수 있는 곳</h3>
+<ul>
+<li><strong>«보수적 222억»을 과장으로 읽는 것</strong> — 회사가 내부적으로 투자설명서보다 낮은 기준을 «보수적»이라 불렀을 수 있다. 원문은 작성자 메모라 «보수적»이 2027년 전체에 붙은 말인지, 일부 고객군에 붙은 말인지 알 수 없다. 다만 숫자가 투자설명서 중립값과 소수점 단위까지 같아(221.9억·67.1억) 같은 추정으로 판단했다</li>
+<li><strong>영구 라이선스 비중 상승을 «후퇴»로 읽는 것</strong> — 영구 라이선스는 고객 조달 방식(예산 편성·입찰) 때문에 생기고, 올해 큰 영구 계약이 신규 대형 고객 확보일 수도 있다. 고객 이름이 공시되지 않아 일회성인지 구조 변화인지 가를 수 없다</li>
+<li><strong>NRR 137.9%의 출처</strong> — 회사가 IR 자료에서 다른 기간·다른 산식(예: 구독 고객만)으로 낸 값일 수 있다. 작성자의 받아 적기 오류일 가능성도 있다. 공시 값(120.1%·131.9%)과 다르다는 사실만 확정</li>
+</ul>
+<h3>숫자 대조</h3>
+<table>
+<thead>
+<tr>
+<th>회사 발언</th>
+<th>대조</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2024년 매출 59억·영업이익 9억, 흑자 전환</td>
+<td>DART 59.3억·9.1억, 2023년 영업손실 10.1억</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>2025년 매출 67억·영업이익 7억</td>
+<td>DART 67.2억·6.8억</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>2026년 99억·10억 전망</td>
+<td>투자설명서 2026E 99.4억·10.4억, 3분기 누적 69.9억·9.0억</td>
+<td>일치, 4분기 29.4억 필요<span class="src">(내 계산)</span></td>
+</tr>
+<tr>
+<td>2027년 222억·67억(보수적)</td>
+<td>투자설명서 중립 221.9억·67.1억, 보수 매출 155.0억</td>
+<td>숫자 일치, «보수적» 불일치</td>
+</tr>
+<tr>
+<td>구독 라이선스 82%</td>
+<td>DART 2025년 82.4%, 2026년 3분기 누적 55.3%</td>
+<td>2025년 기준으로만 맞음</td>
+</tr>
+<tr>
+<td>반복매출 94.7%</td>
+<td>DART 2025년 82.4%+12.3%=94.7%, 2026년 3분기 누적 63.8%</td>
+<td>2025년 기준으로만 맞음</td>
+</tr>
+<tr>
+<td>5개년 평균 NRR 137.9%</td>
+<td>DART 산술 120.1%, 2개년 기하 131.9%</td>
+<td>불일치</td>
+</tr>
+<tr>
+<td>사이트 120개 이상</td>
+<td>DART 약 120개</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>단일 사이트 GPU 2천 개 이상</td>
+<td>DART 누적 16,000장 이상, 단일 사이트 수치는 없음</td>
+<td>확인 불가</td>
+</tr>
+<tr>
+<td>GPU 활용률 2.8배</td>
+<td>DART «최대 2.8배», 보도 30% → 85%</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>사전학습 120일 → 66일</td>
+<td>래블업 블로그: 래블업 운영 자동화 + 업스테이지 코드 최적화의 합산 효과</td>
+<td>사실이나 단독 기여 아님</td>
+</tr>
+<tr>
+<td>2021년 아태 최초 엔비디아 인증</td>
+<td>DART «아태 최초 DGX-Ready Software Partner»</td>
+<td>연도 미확인</td>
+</tr>
+<tr>
+<td>2019년 흑자 전환</td>
+<td>2019년 재무 공시 없음</td>
+<td>확인 불가</td>
+</tr>
+<tr>
+<td>RCPS 평가손실 «약 34.9억»(보도)</td>
+<td>DART 파생상품평가손실 28.6억, 금융비용 합계 34.9억</td>
+<td>보도는 금융비용 합계를 평가손실로 표현</td>
+</tr>
+<tr>
+<td>상장 첫날 종가 14,220원(보도)</td>
+<td>네이버 증권 일별 시세 13,320원</td>
+<td>불일치, 확인 필요</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box mint"><h2>핵심 결론</h2>
+<ul>
+<li><strong>사업은 «고객이 산 GPU를 더 쓰게 하는» 벤더 중립 소프트웨어</strong> — 120개 사이트, 업스테이지·KT클라우드 레퍼런스는 외부 자료로 확인된다</li>
+<li><strong>과거 숫자는 회사 발언과 공시가 맞는다</strong> — 2024년 59억·9억, 2025년 67억·7억, 올해 3분기 누적 69.9억·9.0억</li>
+<li><strong>계획 숫자는 투자설명서 중립 시나리오 그대로</strong> — 2027년 222억·67억을 회사는 «보수적»이라 했지만 같은 서류의 보수 시나리오는 155억</li>
+<li><strong>«구독 82%·반복매출 94.7%»는 2025년 이야기</strong> — 올해 3분기 누적은 영구 라이선스가 35.5%로 반복매출 63.8%</li>
+<li><strong>한 줄:</strong><mark> 탐방일 시가총액 약 1,366억은 회사 추정 2027년 순이익의 약 22배 — 4분기 29억 매출과 2027년 구독 매출 3배 성장이 그 숫자를 받쳐 줄지가 남은 질문</mark></li>
+</ul>
+<p><em>본 노트는 탐방 메모와 공시·외부 자료를 바탕으로 한 개인 기록이며 투자 권유가 아님. 원문은 작성자가 받아 적은 글이라 회사 발언 일부는 요약·해석이 들어가 있음.</em></p>
+</section><h2>부록 A. 용어 설명집</h2>
+<table>
+<thead>
+<tr>
+<th>약어·용어</th>
+<th>원어</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Backend.AI</td>
+<td>Backend.AI</td>
+<td>래블업의 AI 인프라 운영 플랫폼(GPU·NPU 자원 관리, 학습·추론 운영)</td>
+</tr>
+<tr>
+<td>Backend.AI:GO</td>
+<td>—</td>
+<td>개인 PC·엣지에서 돌리는 Backend.AI 기능</td>
+</tr>
+<tr>
+<td>NPU</td>
+<td>Neural Processing Unit</td>
+<td>AI 연산 전용 칩(리벨리온·퓨리오사AI 등)</td>
+</tr>
+<tr>
+<td>MIG·MPS</td>
+<td>Multi-Instance GPU · Multi-Process Service</td>
+<td>엔비디아의 GPU 분할·공유 방식</td>
+</tr>
+<tr>
+<td>오케스트레이션</td>
+<td>Orchestration</td>
+<td>여러 작업을 GPU 자원에 배분·스케줄링하는 일</td>
+</tr>
+<tr>
+<td>온프레미스</td>
+<td>On-premise</td>
+<td>고객이 자기 시설에 장비를 두고 운영</td>
+</tr>
+<tr>
+<td>네오클라우드</td>
+<td>NeoCloud</td>
+<td>GPU 임대에 특화한 신생 클라우드 사업자</td>
+</tr>
+<tr>
+<td>Run:ai</td>
+<td>Run:ai</td>
+<td>GPU 오케스트레이션 회사, 2024-12 엔비디아 인수</td>
+</tr>
+<tr>
+<td>구독 라이선스</td>
+<td>Subscription</td>
+<td>기간 단위 사용권, 계약 기간에 나눠 매출 인식</td>
+</tr>
+<tr>
+<td>영구 라이선스</td>
+<td>Perpetual</td>
+<td>한 번 사는 사용권, 계약 시점에 전액 매출 인식</td>
+</tr>
+<tr>
+<td>ARR</td>
+<td>Annual Recurring Revenue</td>
+<td>유효한 구독·기술지원 계약을 연 단위로 환산한 금액</td>
+</tr>
+<tr>
+<td>GRR</td>
+<td>Gross Revenue Retention</td>
+<td>기존 고객 ARR 중 이탈·축소 뒤 남은 비율(확장 제외)</td>
+</tr>
+<tr>
+<td>NRR</td>
+<td>Net Revenue Retention</td>
+<td>기존 고객 ARR의 1년 뒤 비율(확장 포함)</td>
+</tr>
+<tr>
+<td>RCPS</td>
+<td>Redeemable Convertible Preferred Stock</td>
+<td>상환전환우선주. 전환권 평가손익이 금융손익에 잡힘</td>
+</tr>
+<tr>
+<td>기술성장기업 특례</td>
+<td>—</td>
+<td>이익 요건 대신 기술평가로 코스닥에 상장하는 제도</td>
+</tr>
+<tr>
+<td>SI</td>
+<td>System Integration</td>
+<td>고객별 시스템 구축 용역</td>
+</tr>
+</tbody>
+</table>
+<h2>부록 B. 출처</h2>
+<ul>
+<li>원문: 2026-11-25 래블업 탐방 (글 메모 1,811자, 팀 이너프 자료방, 게시자 enough)</li>
+<li>DART: 분기보고서(2026.09, 20261119000039), [기재정정]투자설명서(20261021000341), 투자설명서(20261019000009), [발행조건확정]증권신고서(20261021000334), 증권신고서 최초(20260825000318)·정정 3회, 증권발행실적보고서(20261027000261), 2025년 연결감사보고서(20260413002757)</li>
+<li>보도: 지디넷 2026-10-23(공모가)·2026-11-19(3분기), 이데일리 2026-11-03(상장)·IPO 출사표, 디지털데일리 2026-11-03·2026-11-19, AI타임스 2026-11-19, MTN 2026-11-19, 연합뉴스 2026-10-19(IPO 간담회), 벤처스퀘어(신정규 대표 인터뷰)</li>
+<li>회사: 래블업 블로그(업스테이지 컨소시엄 사례, 2026-01)</li>
+<li>시세: 네이버 증권(2026-12-15 조회, 일별 시세 2026-11-03 ~ 2026-12-14)</li>
+</ul><script type="module">import m from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";m.initialize({startOnLoad:true,theme:"base",themeVariables:{primaryColor:"#eaf2fd",primaryBorderColor:"#2f6fbf",lineColor:"#555",fontFamily:"-apple-system,Apple SD Gothic Neo,sans-serif"}});</script></body></html>
