@@ -1,0 +1,889 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>[심텍(전기전자)] 261214 콥데이 · ASP와 SOCAMM이 끌어올린 분기 영업이익 1,000억</title><style>
+:root{--ink:#222;--mut:#555;--line:#e3e6ea;--blue:#2f6fbf;--pink:#c2185b;--mint:#e9f7f2;--mintb:#3aa57a;
+--info:#eaf2fd;--infob:#3b7dd8;--warn:#fff4e5;--warnb:#e08a00;--mark:#fff3a3}
+*{box-sizing:border-box}
+body{font-family:-apple-system,"Pretendard","Apple SD Gothic Neo",sans-serif;background:#fff;color:var(--ink);
+max-width:860px;margin:0 auto;padding:36px 20px 80px;line-height:1.75;font-size:16px}
+h1{font-size:28px;line-height:1.35;margin:0 0 20px;letter-spacing:-.3px}
+h2{font-size:22px;color:var(--ink);margin:44px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:18px;color:var(--blue);margin:28px 0 10px}
+p{margin:8px 0}ul,ol{padding-left:22px;margin:8px 0}li{margin:5px 0}li>ul{margin:3px 0}
+strong{font-weight:700}
+li>strong:first-child,p>strong:first-child{color:var(--pink)}
+.src{color:var(--pink);font-weight:600;font-size:.92em}
+mark{background:var(--mark);padding:0 2px;border-radius:2px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#f4f6f8;font-weight:700}tr:nth-child(even) td{background:#fafbfc}
+blockquote{border-left:4px solid var(--infob);background:var(--info);margin:12px 0;padding:8px 14px;border-radius:0 6px 6px 0}
+code{background:#f2f3f5;padding:1px 5px;border-radius:4px;font-size:.9em}
+a{color:var(--blue)}
+.box{border-radius:10px;padding:6px 20px 12px;margin:22px 0;border:1px solid}
+.box>h2{border:0;margin:12px 0 6px;font-size:19px;padding:0}
+.box.mint{background:var(--mint);border-color:#bfe6d6}.box.mint>h2{color:var(--mintb)}
+.box.info{background:var(--info);border-color:#c9dcf7}.box.info>h2{color:var(--infob)}
+.box.warn{background:var(--warn);border-color:#f3d8a8}.box.warn>h2{color:var(--warnb)}
+.box table td{background:#fff}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:22px 0;background:#fbfcfd}
+.kpi .kt{font-weight:700;font-size:17px}.kpi .ks{color:var(--mut);font-size:13.5px;margin-bottom:12px}
+.kpi .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi .c{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .l{font-size:13px;color:var(--mut)}.kpi .v{font-size:26px;font-weight:800;color:var(--blue);line-height:1.3}
+.kpi .d{font-size:12.5px;color:var(--mut)}
+.chart{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:20px 0;background:#fff}
+.chart .ct{font-weight:700}.chart .cs{color:var(--mut);font-size:13px}
+.chart svg{width:100%;height:auto;display:block;margin-top:6px}
+pre.mermaid{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+</style></head><body><h1>심텍(222800) 콥데이 정리 — 2026-12-14</h1>
+<section class="box mint"><h2>핵심 요약</h2>
+<ul>
+<li><strong>한 줄:</strong><mark> 3분기 물량은 3% 남짓 늘었을 뿐인데 <mark>판가(ASP)와 SOCAMM·비메모리 믹스로 영업이익이 1,018억</mark>까지 올랐다. 회사는 4분기도 «3분기와 비슷하거나 소폭 개선», 오더컷(주문 축소) 루머는 «체감 없음»이라고 했다</mark></li>
+<li><strong>3Q26 <span class="src">(DART)</span>:</strong> 매출 5,359억(+43.7% YoY, +4.2% QoQ), 영업이익 1,018억(+722% YoY), 영업이익률 19.0%<span class="src">(내 계산)</span>. 순이익 255억은 금융손익 -622억(외화 환산손 중심)에 눌려 2분기(449억)보다 적음<span class="src">(내 계산)</span></li>
+<li><strong>3분기 이익의 원인 <span class="src">(회사)</span>:</strong> 물량은 전분기 대비 약 3% 증가에 그쳤고 호실적은 ASP 상승 덕분. 매출총이익률이 2Q26 18.5% → 3Q26 26.1%로 뛴 것이 공시로도 보임(DART, 내 계산)</li>
+<li><strong>4Q26 <span class="src">(회사)</span>:</strong> 4분기 평균 환율 1,350원(3분기 평균 약 1,460원) 가정에서 3분기와 비슷하거나 소폭 상승. 환율 100원 변동 시 영업이익률 약 2%p 영향</li>
+<li><strong>주의: 8월 하반기 전망 공시와 차이 (DART, 내 계산):</strong> 8월 공시한 하반기 영업이익 1,631억에서 3분기 1,018억을 빼면 4분기는 613억이다. 회사 말대로 4분기가 3분기와 비슷하면 하반기 영업이익은 약 2,036억으로 공시 전망보다 약 25% 높다. 공시 전망은 아직 정정되지 않음</li>
+<li><strong>SOCAMM <span class="src">(회사)</span>:</strong> 올해 SOCAMM향 매출 약 2,000억, 내년 약 4,000억 추정. 점유율 50~60%의 퍼스트 벤더, 향후 2~3년 50% 이상 유지 목표. 모듈 PCB 최대 생산능력 연 약 3,000억은 내년 풀가동 예상</li>
+<li><strong>가격·LTA <span class="src">(회사)</span>:</strong> 4월 원재료 상승으로 1차 인상, 지금은 수급이 빠듯해 메모리 제품 추가 인상 협의 중. 주요 고객사와 선수금 등 옵션을 포함한 장기공급계약(LTA) 협의 중. 현재는 수주 후 매출까지 약 2개월, 그 뒤 물량은 구속력 없는 구두 포캐스트</li>
+<li><strong>증설·조달 <span class="src">(회사·DART)</span>:</strong> 8월 2,742억 투자(청주 SOCAMM 전용 공장 1,500억·고다층 MSAP 1,000억·RFSiP 200~300억, 2027년 말 완료 → 2028년 1분기 온기 반영). 재원으로 영구 CB 1,500억 + 영구 BW 1,500억 = 3,000억(12/4 납입, DART). 11월 1,054억 투자는 생산·물류·사무공간 확충<span class="src">(DART)</span></li>
+<li><strong>주가 (네이버 증권):</strong> 2026-12-14 종가 97,300원, 시가총액 약 3조 8,700억, 최근 4분기 순이익 적자라 PER 산출 불가, 추정 PER 20.6배, PBR 5.7배. 52주 최고 182,600원 대비 -47%<span class="src">(내 계산)</span></li>
+</ul>
+<div class="kpi"><div class="kt">심텍 콥데이 핵심 숫자</div><div class="ks">2026-12-14 콥데이 · DART 3분기보고서, 회사 발언(IR노트)</div><div class="g"><div class="c"><div class="l">3Q26 영업이익률</div><div class="v">19.0%</div><div class="d">매출 5,359억 · 영업이익 1,018억 (DART)</div></div><div class="c"><div class="l">3Q26 매출총이익률</div><div class="v">26.1%</div><div class="d">2Q26 18.5%에서 상승, ASP 효과 (DART, 내 계산)</div></div><div class="c"><div class="l">SOCAMM 매출</div><div class="v">약 2,000억 → 4,000억</div><div class="d">2026년 기대 → 2027년 추정 (회사)</div></div><div class="c"><div class="l">영구 CB·BW</div><div class="v">3,000억</div><div class="d">연 3%, 2029-12 이후 금리 상향 (DART)</div></div></div></div>
+</section><section class="box mint"><h2>시장의 시각 vs 회사 설명</h2>
+<table>
+<thead>
+<tr>
+<th>시장이 보는 것</th>
+<th>회사 설명</th>
+<th>남는 확인 사항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>메모리 고객의 오더컷 루머</td>
+<td>내부 확인 결과 감소 추세 없음. 1월 바닥 이후 수주가 안정적으로 우상향</td>
+<td>수주 가시성이 약 2개월뿐이라 1Q27 주문</td>
+</tr>
+<tr>
+<td>3분기 이익은 일시적 판가 효과</td>
+<td>물량 +3%, ASP 상승이 이익을 끌었고 메모리 추가 인상 협의 중</td>
+<td>추가 인상 폭과 적용 시점(원문에 숫자 없음)</td>
+</tr>
+<tr>
+<td>원화 강세가 이익을 깎는다</td>
+<td>4분기 환율 1,350원 가정에서도 3분기와 비슷하거나 소폭 상승</td>
+<td>환율 110원 하락의 약 2%p 손실을 판가로 메우는지</td>
+</tr>
+<tr>
+<td>SOCAMM은 한 제품·소수 고객 의존</td>
+<td>점유율 50~60% 퍼스트 벤더, LPDDR6 버전 선행 개발, 2~3년 50% 이상 목표</td>
+<td>2027년 4,000억이 생산능력(모듈 PCB 3,000억) 안에서 나오는 구성</td>
+</tr>
+<tr>
+<td>증설 자금이 주주가치를 희석</td>
+<td>영구 CB·BW 3,000억으로 추가 조달 이슈 제한적</td>
+<td>전환가 106,390원, 최대 약 282만 주(7.1%) 희석과 2029년 금리 상향</td>
+</tr>
+<tr>
+<td>8월 전망 공시보다 실적이 빠르다</td>
+<td>4분기도 3분기 수준</td>
+<td>하반기 전망 공시(영업이익 1,631억)의 정정 여부</td>
+</tr>
+<tr>
+<td>2027년 숫자가 없다</td>
+<td>1~2월 고객 포캐스트를 받은 뒤 공시</td>
+<td>LTA 체결 여부와 함께 나올 2027년 가이던스</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box info"><h2>자료 안내</h2>
+<ul>
+<li>원자료: 팀 이너프 자료방에 2026-12-14 10:46 Chan이 올린 글 «[IR노트] 심텍»(심텍 부분 약 1,500자) → 2026-12-14 심텍 IR. 같은 묶음에 두산테스나·LS ELECTRIC·LIG D&amp;A·대덕전자·HD현대마린솔루션 IR노트가 함께 올라옴(이 정리는 심텍만 다룸). 첫 줄 «#달바글로벌»은 심텍과 무관한 태그로 보임</li>
+<li>작성자: 게시자는 Chan이지만 글쓴이는 표기 없음. 같은 묶음의 «[IR노트] 대덕전자»가 피터케이 채널 2026-12-07 글과 문장이 같아, 피터케이의 IR노트를 옮겨 온 것으로 추정(확인 필요). 녹음이 아니라 <strong>글 리포트</strong>이고, 항목 대부분이 회사 설명을 옮긴 것이어서 «<span class="src">(회사)</span>»로 표기. «전망·기대» 표현에는 작성자 해석이 섞였을 수 있음</li>
+<li>행사 형식·주최: 원문에 주최·날짜·답변자가 없다. 진행일은 게시일. DART 기업설명회 안내공시는 2026-11-03(3분기 실적)이 마지막이라 증권사 콥데이로 분류했지만 주최 증권사는 확인 못 함. 질의응답 구분도 없음</li>
+<li>표시 규칙: <span class="src">(회사)</span> = IR노트에 적힌 회사 발언, <span class="src">(DART)</span> = 공시 확인, <span class="src">(내 계산)</span> = 공시 숫자로 계산, <span class="src">(내 판단)</span> = 해석</li>
+<li>재무 숫자: DART 연결, 2026년 3분기보고서(2026-11-13 제출, 20261113000938), 반기보고서(20260813001430), 1분기보고서(20260514000895), 2025년 사업보고서(20260317000641)와 각 분기보고서. 반기·3분기는 3개월 값 사용, 4Q25는 연간 − 3분기 누적<span class="src">(내 계산)</span>. 사업부(MSAP·HDI·Tenting)와 SOCAMM·System IC 매출은 회사 3Q26 실적 자료(버틀러 요약)</li>
+<li>공시: 신규시설투자 2026-08-25(20260825900407), 2026-11-03(20261103900663) / 영구 CB(20261126000689·20261126000700) / 영구 BW(20261126000721·20261126000735) / 하반기 영업실적 전망 2026-08-05(20260805900462) / 배당 기준일 결정 2026-12-09(20261209900485)</li>
+<li>녹취 품질·음성 인식 정정: 해당 없음(글 자료). 원문 표기 «2000억»은 다른 숫자와 맞춰 «2,000억»으로 적음</li>
+<li>외부 대조: <a href="https://fnnews.com/news/202612071549468121">파이낸셜뉴스 12/7 영구 CB·BW 조건</a> / <a href="https://dealsite.co.kr/articles/173648">딜사이트 CB·BW 3,000억</a> / <a href="https://mpenews.co.kr/news/articleView.html?idxno=5773">엠피이뉴스 희석 282만 주</a> / <a href="https://theviewers.co.kr/View.aspx?No=4346056">더뷰어스 12/7 메모리 기판 판가</a> / <a href="https://etnews.com/20261211000327">전자신문 12/11 태성 SOCAMM 장비 수주</a> / <a href="http://popcornnews.net/news/articleViewAmp.html?idxno=143548">팝콘뉴스 12/10 다올 메모리 기판 가격</a> / 메리츠증권 NDR 후기 2026-11-09 심텍 NDR / 네이버 증권(2026-12-15 조회)</li>
+</ul>
+<hr />
+</section><h2>1. 회사 개요</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>내용</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>하는 일</td>
+<td>반도체용 인쇄회로기판(PCB). 메모리 모듈 PCB와 반도체 패키지 기판</td>
+<td>DART·회사</td>
+</tr>
+<tr>
+<td>사업부</td>
+<td>모듈 PCB(서버·PC·SSD용 메모리 모듈, SOCAMM 모듈) / 기판(SiP, FC-CSP, GDDR, MCP 4개 제품군)</td>
+<td>회사</td>
+</tr>
+<tr>
+<td>지배구조</td>
+<td>최대주주 심텍홀딩스(지주사). 이 노트는 사업회사 심텍(222800)</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>고객</td>
+<td>글로벌 메모리 칩 메이커·패키징 회사. 수출 비중 88.4%</td>
+<td>한국IR협의회 리포트(버틀러 요약)</td>
+</tr>
+<tr>
+<td>생산</td>
+<td>충북 청주(본사·청주2지점). SOCAMM 전용 공장도 청주</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>재무</td>
+<td>3Q26 말 부채 1조 2,261억, 자본 6,561억, 부채비율 186.9%</td>
+<td>DART<span class="src">(내 계산)</span></td>
+</tr>
+</tbody>
+</table>
+<p><strong>매출 구성 (3Q26, 회사 실적 자료)</strong></p>
+<div class="chart"><div class="ct">3Q26 사업부별 매출</div><svg viewBox="0 0 760 124" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">MSAP(패키지 기판)</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">3,312억 (62%)</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">HDI(모듈 PCB)</text><rect x="170" y="48" width="189.2" height="22" rx="3" fill="#2f6fbf"/><text x="367.2" y="64" font-size="13" fill="#222">1,424억 (27%)</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">Tenting(비주력)</text><rect x="170" y="84" width="82.8" height="22" rx="3" fill="#2f6fbf"/><text x="260.8" y="100" font-size="13" fill="#222">623억 (12%)</text></svg></div>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th style="text-align: right;">매출</th>
+<th style="text-align: right;">비중<span class="src">(내 계산)</span></th>
+<th style="text-align: right;">전년 대비</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MSAP(고부가 패키지 기판: FC-CSP·SiP 등)</td>
+<td style="text-align: right;">3,312억</td>
+<td style="text-align: right;">61.8%</td>
+<td style="text-align: right;">+45%</td>
+</tr>
+<tr>
+<td>HDI(모듈 PCB, SOCAMM 모듈 포함)</td>
+<td style="text-align: right;">1,424억</td>
+<td style="text-align: right;">26.6%</td>
+<td style="text-align: right;">+62%</td>
+</tr>
+<tr>
+<td>Tenting(비주력)</td>
+<td style="text-align: right;">623억</td>
+<td style="text-align: right;">11.6%</td>
+<td style="text-align: right;">+12%</td>
+</tr>
+<tr>
+<td>합계</td>
+<td style="text-align: right;">5,359억</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">+44%</td>
+</tr>
+<tr>
+<td>참고: SOCAMM향</td>
+<td style="text-align: right;">569억</td>
+<td style="text-align: right;">10.6%</td>
+<td style="text-align: right;">QoQ +45%</td>
+</tr>
+<tr>
+<td>참고: System IC향</td>
+<td style="text-align: right;">946억</td>
+<td style="text-align: right;">17.7%</td>
+<td style="text-align: right;">QoQ +24%</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>사업부 합계 5,359억은 DART 3분기 매출 5,359.3억과 일치<span class="src">(내 계산)</span>. SOCAMM·System IC는 제품군을 가로지르는 분류라 사업부와 겹침</li>
+</ul>
+<pre class="mermaid">flowchart LR
+  M[메모리 3사&lt;br/&gt;DRAM·LPDDR·NAND 칩] --&gt; S[심텍&lt;br/&gt;패키지 기판 + 모듈 PCB]
+  N[시스템 반도체 고객&lt;br/&gt;SSD 컨트롤러·RF·전장] --&gt; S
+  S --&gt; P1[메모리 패키지&lt;br/&gt;GDDR·MCP·FC-CSP]
+  S --&gt; P2[메모리 모듈&lt;br/&gt;서버·PC·SSD 모듈 PCB]
+  S --&gt; P3[SOCAMM&lt;br/&gt;AI 서버용 저전력 모듈]
+  S --&gt; P4[System IC&lt;br/&gt;SiP·FC-CSP]
+</pre>
+<ul>
+<li>흐름의 뜻<span class="src">(내 판단)</span>: SOCAMM 한 장에는 칩 패키지 기판 여러 장과 모듈 PCB 한 장이 들어간다(더뷰어스 보도). 심텍은 둘 다 만들기 때문에 SOCAMM 물량이 늘면 두 사업부가 함께 는다</li>
+</ul>
+<h2>2. 실적 흐름과 가이던스</h2>
+<div class="chart"><div class="ct">분기 매출과 영업이익률</div><div class="cs">DART 연결(4Q25는 연간 − 3분기 누적, 내 계산). 1Q25는 영업적자(-163억)라 표에만 적음. 4Q26은 회사가 숫자 없이 «3분기와 비슷하거나 소폭 상승»이라고만 해 그리지 않음</div><svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><line x1="60" x2="700" y1="290.0" y2="290.0" stroke="#e3e6ea"/><text x="52" y="294.0" font-size="12" text-anchor="end" fill="#555">0</text><line x1="60" x2="700" y1="222.5" y2="222.5" stroke="#e3e6ea"/><text x="52" y="226.5" font-size="12" text-anchor="end" fill="#555">2,500</text><line x1="60" x2="700" y1="155.0" y2="155.0" stroke="#e3e6ea"/><text x="52" y="159.0" font-size="12" text-anchor="end" fill="#555">5,000</text><line x1="60" x2="700" y1="87.5" y2="87.5" stroke="#e3e6ea"/><text x="52" y="91.5" font-size="12" text-anchor="end" fill="#555">7,500</text><line x1="60" x2="700" y1="20.0" y2="20.0" stroke="#e3e6ea"/><text x="52" y="24.0" font-size="12" text-anchor="end" fill="#555">10,000</text><text x="708" y="294.0" font-size="12" fill="#c2185b">0%</text><text x="708" y="226.5" font-size="12" fill="#c2185b">6.2%</text><text x="708" y="159.0" font-size="12" fill="#c2185b">12.5%</text><text x="708" y="91.5" font-size="12" fill="#c2185b">18.8%</text><text x="708" y="24.0" font-size="12" fill="#c2185b">25%</text><rect x="83.5" y="198.0" width="59.7" height="92.0" rx="3" fill="#2f6fbf"/><text x="113.3" y="192.0" font-size="12" text-anchor="middle" fill="#222">3,408</text><text x="113.3" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q25</text><rect x="190.1" y="189.3" width="59.7" height="100.7" rx="3" fill="#2f6fbf"/><text x="220.0" y="183.3" font-size="12" text-anchor="middle" fill="#222">3,728</text><text x="220.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q25</text><rect x="296.8" y="183.8" width="59.7" height="106.2" rx="3" fill="#2f6fbf"/><text x="326.7" y="177.8" font-size="12" text-anchor="middle" fill="#222">3,934</text><text x="326.7" y="308" font-size="12.5" text-anchor="middle" fill="#222">4Q25</text><rect x="403.5" y="176.0" width="59.7" height="114.0" rx="3" fill="#2f6fbf"/><text x="433.3" y="170.0" font-size="12" text-anchor="middle" fill="#222">4,224</text><text x="433.3" y="308" font-size="12.5" text-anchor="middle" fill="#222">1Q26</text><rect x="510.1" y="151.1" width="59.7" height="138.9" rx="3" fill="#2f6fbf"/><text x="540.0" y="145.1" font-size="12" text-anchor="middle" fill="#222">5,146</text><text x="540.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q26</text><rect x="616.8" y="145.3" width="59.7" height="144.7" rx="3" fill="#2f6fbf"/><text x="646.7" y="139.3" font-size="12" text-anchor="middle" fill="#222">5,359</text><text x="646.7" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q26</text><polyline fill="none" stroke="#c2185b" stroke-width="2.5" points="113.3,272.7 220.0,254.4 326.7,261.9 433.3,255.4 540.0,158.2 646.7,84.8"/><circle cx="113.3" cy="272.7" r="4" fill="#c2185b"/><text x="113.3" y="263.7" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">1.6%</text><circle cx="220.0" cy="254.4" r="4" fill="#c2185b"/><text x="220.0" y="245.4" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">3.3%</text><circle cx="326.7" cy="261.9" r="4" fill="#c2185b"/><text x="326.7" y="252.9" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">2.6%</text><circle cx="433.3" cy="255.4" r="4" fill="#c2185b"/><text x="433.3" y="246.4" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">3.2%</text><circle cx="540.0" cy="158.2" r="4" fill="#c2185b"/><text x="540.0" y="149.2" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">12.2%</text><circle cx="646.7" cy="84.8" r="4" fill="#c2185b"/><text x="646.7" y="75.8" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">19%</text><rect x="60" y="318" width="12" height="12" fill="#2f6fbf"/><text x="78" y="328" font-size="12.5">매출(억원)</text><line x1="250" x2="270" y1="324" y2="324" stroke="#c2185b" stroke-width="2.5"/><text x="276" y="328" font-size="12.5">영업이익률(%)</text></svg></div>
+<h3>2-1. 분기 실적 (연결, DART)</h3>
+<table>
+<thead>
+<tr>
+<th>분기</th>
+<th style="text-align: right;">매출</th>
+<th style="text-align: right;">QoQ</th>
+<th style="text-align: right;">YoY</th>
+<th style="text-align: right;">매출총이익률</th>
+<th style="text-align: right;">영업이익</th>
+<th style="text-align: right;">영업이익률</th>
+<th style="text-align: right;">순이익</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1Q25</td>
+<td style="text-align: right;">3,036억</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">3.4%</td>
+<td style="text-align: right;">-163억</td>
+<td style="text-align: right;">-5.4%</td>
+<td style="text-align: right;">-358억</td>
+</tr>
+<tr>
+<td>2Q25</td>
+<td style="text-align: right;">3,408억</td>
+<td style="text-align: right;">+12.2%</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">10.6%</td>
+<td style="text-align: right;">55억</td>
+<td style="text-align: right;">1.6%</td>
+<td style="text-align: right;">-187억</td>
+</tr>
+<tr>
+<td>3Q25</td>
+<td style="text-align: right;">3,728억</td>
+<td style="text-align: right;">+9.4%</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">11.0%</td>
+<td style="text-align: right;">124억</td>
+<td style="text-align: right;">3.3%</td>
+<td style="text-align: right;">67억</td>
+</tr>
+<tr>
+<td>4Q25</td>
+<td style="text-align: right;">3,934억</td>
+<td style="text-align: right;">+5.5%</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">9.1%</td>
+<td style="text-align: right;">103억</td>
+<td style="text-align: right;">2.6%</td>
+<td style="text-align: right;">-1,168억</td>
+</tr>
+<tr>
+<td>1Q26</td>
+<td style="text-align: right;">4,224억</td>
+<td style="text-align: right;">+7.4%</td>
+<td style="text-align: right;">+39.1%</td>
+<td style="text-align: right;">10.4%</td>
+<td style="text-align: right;">137억</td>
+<td style="text-align: right;">3.2%</td>
+<td style="text-align: right;">144억</td>
+</tr>
+<tr>
+<td>2Q26</td>
+<td style="text-align: right;">5,146억</td>
+<td style="text-align: right;">+21.8%</td>
+<td style="text-align: right;">+51.0%</td>
+<td style="text-align: right;">18.5%</td>
+<td style="text-align: right;">629억</td>
+<td style="text-align: right;">12.2%</td>
+<td style="text-align: right;">449억</td>
+</tr>
+<tr>
+<td>3Q26</td>
+<td style="text-align: right;">5,359억</td>
+<td style="text-align: right;">+4.2%</td>
+<td style="text-align: right;">+43.7%</td>
+<td style="text-align: right;">26.1%</td>
+<td style="text-align: right;">1,018억</td>
+<td style="text-align: right;">19.0%</td>
+<td style="text-align: right;">255억</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>연간: 2025년 매출 1조 4,106억, 영업이익 119억, 순이익 -1,646억<span class="src">(DART)</span>. 2026년 3분기 누적 매출 1조 4,729억(+44.8%), 영업이익 1,784억<span class="src">(DART)</span></li>
+<li>4Q25 순손실 -1,168억은 4분기 금융원가 약 1,122억(연간 − 3분기 누적, 내 계산)이 컸던 탓. 이 때문에 최근 4분기 순이익이 아직 적자(-319억, 내 계산)</li>
+</ul>
+<h3>2-2. 3분기: 물량보다 가격 <span class="src">(회사)</span></h3>
+<ul>
+<li>물량은 전분기 대비 약 3% 증가. 호실적 요인은 ASP 상승, 특히 SOCAMM향과 비메모리 믹스 개선</li>
+<li>공시로 보면<span class="src">(내 계산)</span>: 매출은 QoQ +4.2%인데 매출총이익은 951억 → 1,397억(+47%). 매출총이익률 18.5% → 26.1%. 매출 증가 대부분이 가격·믹스라는 회사 설명과 맞는다</li>
+<li>외부: 심텍의 2026년 1~9월 평균 판매단가가 34.1% 올랐다는 보도(더뷰어스 12/7, 분기보고서 인용으로 추정)</li>
+</ul>
+<h3>2-3. 4분기와 2027년 <span class="src">(회사)</span></h3>
+<ul>
+<li>4Q26: 평균 환율 1,350원 가정, 3분기와 비슷하거나 소폭 상승</li>
+<li>2027년: 공식 가이던스는 1~2월 고객사 포캐스트를 받은 뒤 공시</li>
+<li><strong>8월 하반기 전망 공시와 비교 (DART, 내 계산):</strong></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th style="text-align: right;">8월 공시 하반기 전망</th>
+<th style="text-align: right;">3Q26 실적</th>
+<th style="text-align: right;">4Q26 역산</th>
+<th style="text-align: right;">4Q26 = 3Q26이라면 하반기</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>매출</td>
+<td style="text-align: right;">1조 719억(1조 619~1조 819억)</td>
+<td style="text-align: right;">5,359억</td>
+<td style="text-align: right;">5,360억</td>
+<td style="text-align: right;">1조 719억</td>
+</tr>
+<tr>
+<td>영업이익</td>
+<td style="text-align: right;">1,631억(1,581~1,681억)</td>
+<td style="text-align: right;">1,018억</td>
+<td style="text-align: right;">613억</td>
+<td style="text-align: right;">2,036억</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>매출은 회사 말(«3분기와 비슷»)과 8월 전망이 정확히 맞는다. 영업이익은 회사 말대로면 8월 전망보다 약 400억(25%) 많다. 8월 전망은 하반기 환율 약 1,420원 가정이었다(2026-09-01 심텍 IR)</li>
+</ul>
+<h3>2-4. 순이익이 줄어든 이유 (DART, 내 계산)</h3>
+<table>
+<thead>
+<tr>
+<th>3개월</th>
+<th style="text-align: right;">2Q26</th>
+<th style="text-align: right;">3Q26</th>
+<th style="text-align: right;">차이</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>영업이익</td>
+<td style="text-align: right;">628.9억</td>
+<td style="text-align: right;">1,017.9억</td>
+<td style="text-align: right;">+389.0억</td>
+</tr>
+<tr>
+<td>금융수익</td>
+<td style="text-align: right;">330.9억</td>
+<td style="text-align: right;">-234.2억</td>
+<td style="text-align: right;">-565.1억</td>
+</tr>
+<tr>
+<td>금융원가</td>
+<td style="text-align: right;">358.0억</td>
+<td style="text-align: right;">387.8억</td>
+<td style="text-align: right;">+29.8억</td>
+</tr>
+<tr>
+<td>법인세차감전순이익</td>
+<td style="text-align: right;">601.8억</td>
+<td style="text-align: right;">328.7억</td>
+<td style="text-align: right;">-273.1억</td>
+</tr>
+<tr>
+<td>순이익</td>
+<td style="text-align: right;">449.5억</td>
+<td style="text-align: right;">254.8억</td>
+<td style="text-align: right;">-194.7억</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>3분기 금융수익이 음수로 잡힌 것은 앞선 분기에 쌓인 외화 이익이 되돌려진 것으로 추정(확인 필요). 회사 자료(버틀러 요약)는 «외화환산손실 등 영업외비용 영향»으로 설명. IR노트에는 순이익 언급 없음</li>
+</ul>
+<h2>3. SOCAMM</h2>
+<h3>3-1. 회사 설명 <span class="src">(회사)</span></h3>
+<ul>
+<li>현재 점유율 50~60%의 퍼스트 벤더(고객이 가장 먼저 쓰는 공급사). LPDDR6를 탑재한 다음 버전을 선행 개발 중</li>
+<li>올해 SOCAMM향 매출 약 2,000억 기대, 내년 약 4,000억 추정. 향후 2~3년 점유율 50% 이상 유지 목표</li>
+<li>SOCAMM 모듈 PCB 최대 생산능력은 연 약 3,000억, 내년 풀가동 예상. 시장이 커지면 라인 리밸런싱(다른 제품 라인 일부를 돌려 씀)으로 추가 대응 가능</li>
+</ul>
+<div class="chart"><div class="ct">SOCAMM 매출 기대와 모듈 PCB 생산능력</div><svg viewBox="0 0 760 124" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">2027E SOCAMM향 매출</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">4,000억</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">모듈 PCB 최대 생산능력(연)</text><rect x="170" y="48" width="330.0" height="22" rx="3" fill="#2f6fbf"/><text x="508.0" y="64" font-size="13" fill="#222">3,000억</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">2026E SOCAMM향 매출</text><rect x="170" y="84" width="220.0" height="22" rx="3" fill="#2f6fbf"/><text x="398.0" y="100" font-size="13" fill="#222">2,000억</text></svg></div>
+<h3>3-2. 숫자 경로 맞춰 보기</h3>
+<table>
+<thead>
+<tr>
+<th>시점</th>
+<th>SOCAMM 관련 숫자</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026년 8월 초</td>
+<td>2026년 연간 약 2,300억(상향)</td>
+<td>2026-09-01 심텍 IR</td>
+</tr>
+<tr>
+<td>2026-11-04</td>
+<td>3Q26 569억, 4Q26E 989억, 2026E 2,140억</td>
+<td>회사 실적 자료(버틀러 요약)</td>
+</tr>
+<tr>
+<td>2026-11-04~05 NDR</td>
+<td>2Q26 390억 → 3Q26 560억 → 4Q26 1,000억, 2027년 모듈 PCB 약 3,000억 + MCP 700억 이상</td>
+<td>메리츠증권 NDR 후기</td>
+</tr>
+<tr>
+<td>2026-12-14</td>
+<td>2026년 약 2,000억, 2027년 약 4,000억</td>
+<td>이번 IR노트</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>2027년 «약 4,000억»은 NDR에서 말한 모듈 PCB 약 3,000억 + MCP(칩 패키지 기판) 700억 이상과 비슷한 크기<span class="src">(내 판단)</span>. 모듈 PCB만으로는 생산능력 3,000억이 상한이라 나머지는 패키지 기판 쪽에서 나와야 함</li>
+<li>2026년 연간 숫자는 8월 약 2,300억 → 11월 2,140억 → 12월 약 2,000억으로 조금씩 낮아짐(주의). 집계 범위(모듈만, 혹은 MCP 포함) 차이일 수 있어 확인 필요</li>
+<li>외부: 장비사 태성이 심텍 SOCAMM 증설 라인용 비아필 동도금 장비 약 46억을 수주했다고 12/11 공시(전자신문) — 증설이 실제로 진행 중이라는 방증</li>
+</ul>
+<h2>4. 가격·LTA·수주</h2>
+<h3>4-1. 판가 인상 <span class="src">(회사)</span></h3>
+<ul>
+<li>올해 4월 원재료 가격 상승으로 가격 인상</li>
+<li>지금은 원가가 아니라 «수급이 빠듯해서» 메모리 제품 대상 추가 인상 협의 중. 인상 폭·시점은 원문에 없음</li>
+<li>업계 대조: 같은 날 묶음의 대덕전자 IR노트는 «2026년 4월 대부분 기판 업체가 메모리 기판 가격 약 10~15% 인상, 4분기 추가 인상은 4월보다 유의미하게 높음». 다올투자증권(12/10)은 하반기 15% 안팎 인상, 2027년 1분기부터 온전히 반영 전망</li>
+</ul>
+<h3>4-2. LTA <span class="src">(회사)</span></h3>
+<ul>
+<li>현재 수주 후 매출 인식까지 약 2개월. 그 뒤 물량은 구속력 없는 구두 포캐스트</li>
+<li>주요 고객사와 선수금 등 옵션을 포함한 LTA 협의 중</li>
+<li>11월 NDR(메리츠)에서는 «메모리 3사 모두와 3~4년 LTA 협의, 체결 시 양산 물량의 약 60%가 LTA, 선수금 대신 ASP 프리미엄 구조 가능성»이라고 전해짐. 이번 노트는 «선수금 등 옵션»이라고만 해 구조가 아직 정해지지 않은 것으로 보임<span class="src">(내 판단)</span></li>
+</ul>
+<h3>4-3. 오더컷 루머 <span class="src">(회사)</span></h3>
+<ul>
+<li>시장의 오더컷 루머는 내부 확인 결과 감소 추세 없음, 체감도 없음</li>
+<li>1월 바닥 이후 수주가 안정적으로 우상향</li>
+</ul>
+<h3>4-4. CXL <span class="src">(회사)</span></h3>
+<ul>
+<li>CXL(서버 메모리를 늘리는 새 연결 규격)은 테스트 매출 단계. 3분기 소폭 매출, 4분기 추가 매출 전망</li>
+</ul>
+<h2>5. 증설과 조달</h2>
+<h3>5-1. 투자 <span class="src">(회사·DART)</span></h3>
+<table>
+<thead>
+<tr>
+<th>공시</th>
+<th style="text-align: right;">금액</th>
+<th>회사가 말한 용도</th>
+<th>공시상 목적·기간</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026-08-25 신규시설투자</td>
+<td style="text-align: right;">2,742억</td>
+<td>청주 SOCAMM 전용 공장 1,500억, 고다층 MSAP 1,000억, RFSiP 200~300억</td>
+<td>AI향 SOCAMM 모듈 기판·고다층 MSAP 생산능력 확대, ~2027-12-31</td>
+</tr>
+<tr>
+<td>2026-11-03 신규시설투자</td>
+<td style="text-align: right;">1,054억</td>
+<td>청주 사무동 신축과 창고 확대</td>
+<td>신규 생산·물류 시설 및 사무공간 확충, ~2028-08-31, 내부 유보자금</td>
+</tr>
+<tr>
+<td>합계</td>
+<td style="text-align: right;">3,796억</td>
+<td></td>
+<td><span class="src">(내 계산)</span></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>8월 투자는 2027년 말 완료, 2028년 1분기부터 온기 반영<span class="src">(회사)</span></li>
+<li>11월 투자를 회사는 «사무동·창고»라고 했지만 공시 목적에는 «신규 생산» 시설도 들어 있다. 언론은 System IC 설비 투자도 포함된다고 전함(데일리인베스트)</li>
+</ul>
+<h3>5-2. 영구 CB·BW (DART·보도)</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>영구 CB(11회)</th>
+<th>영구 BW(12회)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>금액</td>
+<td>1,500억</td>
+<td>1,500억</td>
+</tr>
+<tr>
+<td>목적</td>
+<td>시설자금 전액</td>
+<td>시설자금 전액</td>
+</tr>
+<tr>
+<td>표면·만기이자율</td>
+<td>연 3.0%</td>
+<td>연 3.0%</td>
+</tr>
+<tr>
+<td>만기</td>
+<td>2056-12-04(30년)</td>
+<td>2056-12-04(30년)</td>
+</tr>
+<tr>
+<td>전환·행사가</td>
+<td>106,390원</td>
+<td>106,390원</td>
+</tr>
+<tr>
+<td>주식 대비</td>
+<td>3.54%</td>
+<td>3.54%</td>
+</tr>
+<tr>
+<td>권리 행사 시작</td>
+<td>2027-12-04</td>
+<td>2027-12-04</td>
+</tr>
+<tr>
+<td>납입</td>
+<td>2026-12-04</td>
+<td>2026-12-04</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>금리 상향: 발행 3년 뒤 2029-12-04부터 연 4%p 가산(=7%, DART), 이후 매년 1%p씩 올라 최고 19%(파이낸셜뉴스). 같은 날부터 회사가 조기 상환 가능(조선비즈)</li>
+<li>최대주주 심텍홀딩스가 각 발행액의 31.7%(합계 951억)에 대한 매도청구권 보유(파이낸셜뉴스)</li>
+<li>모두 주식으로 바뀌면 약 282만 주, 기존 주식의 7.09%(보도, 내 계산 2.82백만 주와 일치)</li>
+<li>회사: «추가적인 자금조달 이슈 제한적»</li>
+<li>참고(내 계산, 회사 수치 아님): 영구채는 회계상 자본. 3Q26 말 재무에 3,000억을 자본으로만 더하면 부채비율 186.9% → 약 128%</li>
+</ul>
+<h2>6. 환율 <span class="src">(회사)</span></h2>
+<ul>
+<li>영업이익률 민감도: 원/달러 100원 변동 시 영업이익률 약 2%p. 9월 IR의 «50원에 약 1%p»와 같은 크기</li>
+<li>3분기 평균 약 1,460원, 4분기 전망 가정 1,350원 → 약 110원 하락</li>
+<li>참고(내 계산, 회사 수치 아님): 110원 × 2%p/100원 ≈ 영업이익률 -2.2%p. 3분기 매출 기준 약 118억. 4분기가 3분기와 비슷하려면 판가·믹스로 이만큼을 메워야 함</li>
+</ul>
+<h2>7. 주요 질의응답</h2>
+<p>원문에 문답 구분이 없어, 회사 답을 주제별로 묶었다.</p>
+<table>
+<thead>
+<tr>
+<th>질문(주제)</th>
+<th>회사 답</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3분기 호실적의 원인</td>
+<td>물량은 약 3% 증가, ASP 상승(SOCAMM·비메모리 믹스)이 핵심</td>
+</tr>
+<tr>
+<td>4분기 전망</td>
+<td>환율 1,350원 가정에서 3분기와 비슷하거나 소폭 상승</td>
+</tr>
+<tr>
+<td>오더컷 루머</td>
+<td>내부 확인 결과 감소 추세 없음, 1월 바닥 이후 우상향</td>
+</tr>
+<tr>
+<td>SOCAMM 점유율·매출</td>
+<td>50~60% 퍼스트 벤더. 올해 약 2,000억, 내년 약 4,000억. 2~3년 50% 이상 유지 목표</td>
+</tr>
+<tr>
+<td>SOCAMM 생산능력</td>
+<td>모듈 PCB 연 약 3,000억, 내년 풀가동. 리밸런싱으로 일부 추가 대응</td>
+</tr>
+<tr>
+<td>2027년 가이던스</td>
+<td>1~2월 고객 포캐스트 접수 후 공시</td>
+</tr>
+<tr>
+<td>판가</td>
+<td>4월 원재료발 인상, 지금은 수급발 메모리 추가 인상 협의</td>
+</tr>
+<tr>
+<td>LTA</td>
+<td>수주 가시성 약 2개월, 선수금 등 옵션 포함 LTA 협의</td>
+</tr>
+<tr>
+<td>증설</td>
+<td>8월 2,742억은 2027년 말 완료, 2028년 1분기 온기. 11월 1,054억은 사무동·창고</td>
+</tr>
+<tr>
+<td>자금조달</td>
+<td>영구 CB·BW 3,000억, 추가 조달 이슈 제한적</td>
+</tr>
+<tr>
+<td>CXL</td>
+<td>테스트 매출 단계, 3분기 소폭·4분기 추가</td>
+</tr>
+</tbody>
+</table>
+<h2>8. 밸류에이션</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th style="text-align: right;">값</th>
+<th>기준</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>종가</td>
+<td style="text-align: right;">97,300원</td>
+<td>2026-12-14(IR노트 게시일), 네이버 증권</td>
+</tr>
+<tr>
+<td>시가총액</td>
+<td style="text-align: right;">약 3조 8,700억</td>
+<td>네이버 증권 표시값(2026-12-15 조회)</td>
+</tr>
+<tr>
+<td>52주 고점 대비</td>
+<td style="text-align: right;">-46.7%</td>
+<td>52주 최고 182,600원<span class="src">(내 계산)</span></td>
+</tr>
+<tr>
+<td>PER(최근 4분기)</td>
+<td style="text-align: right;">산출 불가</td>
+<td>EPS -860원(4Q25 순손실 -1,168억 포함)</td>
+</tr>
+<tr>
+<td>추정 PER</td>
+<td style="text-align: right;">20.6배</td>
+<td>추정 EPS 4,725원(네이버 증권 컨센서스, 2026-12-15 조회)</td>
+</tr>
+<tr>
+<td>PBR</td>
+<td style="text-align: right;">5.7배</td>
+<td>BPS 17,054원</td>
+</tr>
+<tr>
+<td>주당배당금</td>
+<td style="text-align: right;">100원</td>
+<td>2025년(네이버 증권). 2026년 배당 기준일 12-31 결정(DART 12-09)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>회사가 주가에 대해 한 말: 원문에 없음</li>
+<li>전환·행사가 106,390원은 12/14 종가보다 약 9% 높음<span class="src">(내 계산)</span></li>
+<li>외국인 소진율 8.89%(네이버 증권, 2026-12-15 조회 표시값)</li>
+</ul>
+<h2>9. 리스크</h2>
+<ol>
+<li><strong>가격 사이클:</strong> 이익 개선이 물량보다 판가에서 나왔다. 메모리 수급이 풀리면 이익이 빠르게 줄 수 있고, 수주 가시성은 약 2개월뿐이다</li>
+<li><strong>환율:</strong> 100원에 영업이익률 약 2%p. 4분기 가정(1,350원)보다 원화가 더 강해지면 «3분기 수준» 전망이 흔들림</li>
+<li><strong>SOCAMM 집중과 생산능력:</strong> 2027년 4,000억 기대는 모듈 PCB 생산능력(3,000억) 풀가동과 신규 공장(2028년 온기) 사이에 걸려 있다. 고객 다변화·LPDDR6 전환 시 점유율 유지가 관건</li>
+<li><strong>조달 비용과 희석:</strong> 영구채는 2029년 12월부터 금리가 7%로 오르고 매년 상승. 그 전에 상환하거나 주식 전환(최대 7.1% 희석)이 일어나야 함</li>
+<li><strong>영업외 변동:</strong> 4Q25 금융원가 약 1,122억, 3Q26 금융손익 -622억처럼 외화 손익이 순이익을 크게 흔듦</li>
+</ol>
+<section class="box warn"><h2>검증실</h2>
+<h3>이 해석이 틀릴 수 있는 곳</h3>
+<ul>
+<li><strong>«4분기도 3분기 수준»은 숫자 없는 말이다</strong> — 회사는 범위를 주지 않았고, 공시된 하반기 전망(영업이익 1,631억)대로면 4분기 영업이익은 613억이다. 환율 110원 하락 효과(약 -2.2%p)를 판가·믹스로 메운다는 가정 하나에 걸린 판단이다</li>
+<li><strong>IR노트는 2차 자료다</strong> — 글쓴이가 확인되지 않았고 질문·답변이 섞여 있지 않다. «오더컷 체감 없음», «추가 조달 이슈 제한적» 같은 문장이 회사 원말인지 작성자 요약인지 구분할 수 없다</li>
+<li><strong>SOCAMM 숫자의 범위가 매번 다르다</strong> — 2026년 연간 기대치가 2,300억 → 2,140억 → 약 2,000억으로 바뀌었고, 2027년 4,000억이 모듈 PCB만인지 패키지 기판(MCP)을 포함하는지 원문에 없다. 범위가 다르면 «하향»이 아닐 수도 있다</li>
+</ul>
+<h3>숫자 대조</h3>
+<table>
+<thead>
+<tr>
+<th>회사 발언</th>
+<th>대조</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3Q26 매출 5,360억</td>
+<td>DART 5,359.3억</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>3Q26 영업이익 약 1,018억</td>
+<td>DART 1,017.9억</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>물량 약 3% 증가, ASP가 이익 견인</td>
+<td>DART 매출 QoQ +4.2%, 매출총이익률 18.5% → 26.1%<span class="src">(내 계산)</span></td>
+<td>방향 일치</td>
+</tr>
+<tr>
+<td>4Q26 3분기와 유사 또는 소폭 상승</td>
+<td>8월 하반기 전망 공시 역산 4Q 매출 5,360억·영업이익 613억<span class="src">(내 계산)</span></td>
+<td>매출 일치, 영업이익은 회사 말이 약 400억 높음</td>
+</tr>
+<tr>
+<td>환율 100원에 영업이익률 약 2%p</td>
+<td>9월 IR «50원에 약 1%p»</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>8월 2,740억 투자, 2027년 말 완료</td>
+<td>DART 2,742억, 2027-12-31</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>11월 1,000억, 사무동·창고</td>
+<td>DART 1,054억, «신규 생산·물류 시설 및 사무공간»</td>
+<td>금액 일치, 용도는 공시가 더 넓음</td>
+</tr>
+<tr>
+<td>영구 CB 1,500억 + 영구 BW 1,500억</td>
+<td>DART 각 1,500억, 시설자금, 12/4 납입</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>SOCAMM 점유율 50~60% 퍼스트 벤더</td>
+<td>메리츠 NDR «3사 모두 퍼스트 벤더, 고객별 50% 이상»</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>SOCAMM 모듈 PCB 캐파 연 약 3,000억</td>
+<td>메리츠 NDR «2027년 약 3,000억, 리밸런싱으로 최대 4,000억»</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>올해 SOCAMM 약 2,000억</td>
+<td>회사 자료 2,140억(11/4), 9월 IR 약 2,300억</td>
+<td>낮아짐(범위 차이 가능)</td>
+</tr>
+<tr>
+<td>사업부 매출 합</td>
+<td>MSAP 3,312 + HDI 1,424 + Tenting 623 = 5,359억</td>
+<td>DART와 일치<span class="src">(내 계산)</span></td>
+</tr>
+</tbody>
+</table>
+</section><section class="box mint"><h2>핵심 결론</h2>
+<ul>
+<li><strong>3분기는 가격의 분기</strong> — 물량 +3%에 영업이익률 19.0%, 매출총이익률 26.1%. 메모리 기판 수급이 빠듯해 추가 인상을 협의 중이다</li>
+<li><strong>4분기 말은 공시 전망보다 강하다</strong> — 회사 말대로면 하반기 영업이익은 약 2,036억으로 8월 공시(1,631억)를 약 25% 웃돈다. 다만 환율 하락분을 판가로 메운다는 전제</li>
+<li><strong>SOCAMM이 2027년 성장의 축</strong> — 올해 약 2,000억에서 내년 약 4,000억, 모듈 PCB 생산능력 3,000억은 내년 풀가동. 신규 전용 공장은 2028년 1분기부터</li>
+<li><strong>증설 재원은 영구채로 마련</strong> — 3,000억(연 3%)으로 자본은 늘지만 2029년 12월 금리 상향 전 상환·전환이 과제</li>
+<li><strong>한 줄:</strong><mark> 가격과 SOCAMM으로 분기 영업이익 1,000억대에 올라섰고, 이 수준이 이어질지는 4분기 실적과 1~2월 2027년 가이던스·LTA 체결이 확인해 줄 차례</mark></li>
+</ul>
+<p><em>본 노트는 IR노트(글 자료)와 공시·외부 자료를 바탕으로 한 개인 기록이며 투자 권유가 아님.</em></p>
+</section><h2>부록 A. 용어 설명집</h2>
+<table>
+<thead>
+<tr>
+<th>약어·용어</th>
+<th>원어</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PCB</td>
+<td>Printed Circuit Board</td>
+<td>인쇄회로기판</td>
+</tr>
+<tr>
+<td>모듈 PCB</td>
+<td>Memory Module PCB</td>
+<td>메모리 칩 여러 개를 올려 하나의 모듈(RAM 스틱 등)로 만드는 기판</td>
+</tr>
+<tr>
+<td>패키지 기판</td>
+<td>Package Substrate</td>
+<td>칩 하나를 감싸 메인보드와 연결하는 기판</td>
+</tr>
+<tr>
+<td>SOCAMM</td>
+<td>Small Outline Compression Attached Memory Module</td>
+<td>AI 서버용 저전력 D램(LPDDR) 모듈. 끼우고 뺄 수 있음</td>
+</tr>
+<tr>
+<td>LPDDR6</td>
+<td>Low Power DDR 6</td>
+<td>차세대 저전력 D램</td>
+</tr>
+<tr>
+<td>MSAP</td>
+<td>Modified Semi-Additive Process</td>
+<td>미세 회로를 만드는 기판 공법. 심텍 고부가 패키지 기판 사업부 이름</td>
+</tr>
+<tr>
+<td>HDI</td>
+<td>High Density Interconnect</td>
+<td>고밀도 기판. 심텍 모듈 PCB 사업부 이름</td>
+</tr>
+<tr>
+<td>Tenting</td>
+<td>Tenting Process</td>
+<td>전통 기판 공법(비주력)</td>
+</tr>
+<tr>
+<td>SiP</td>
+<td>System in Package</td>
+<td>여러 칩을 한 패키지에 넣은 제품</td>
+</tr>
+<tr>
+<td>RFSiP</td>
+<td>Radio Frequency SiP</td>
+<td>통신(RF)용 SiP</td>
+</tr>
+<tr>
+<td>FC-CSP</td>
+<td>Flip Chip Chip Scale Package</td>
+<td>칩을 뒤집어 붙이는 소형 패키지 기판</td>
+</tr>
+<tr>
+<td>MCP</td>
+<td>Multi-Chip Package</td>
+<td>여러 메모리 칩을 한 패키지에 넣은 제품</td>
+</tr>
+<tr>
+<td>GDDR</td>
+<td>Graphics DDR</td>
+<td>그래픽용 D램</td>
+</tr>
+<tr>
+<td>CXL</td>
+<td>Compute Express Link</td>
+<td>서버에서 메모리를 확장·공유하는 연결 규격</td>
+</tr>
+<tr>
+<td>ASP</td>
+<td>Average Selling Price</td>
+<td>평균 판매 단가</td>
+</tr>
+<tr>
+<td>LTA</td>
+<td>Long-Term Agreement</td>
+<td>장기공급계약</td>
+</tr>
+<tr>
+<td>퍼스트 벤더</td>
+<td>First Vendor</td>
+<td>고객이 가장 먼저·가장 많이 쓰는 공급사</td>
+</tr>
+<tr>
+<td>영구 CB·BW</td>
+<td>Perpetual Convertible Bond·Bond with Warrant</td>
+<td>만기가 길고 회사가 상환 시점을 정할 수 있어 회계상 자본으로 보는 전환사채·신주인수권부사채</td>
+</tr>
+<tr>
+<td>스텝업</td>
+<td>Step-up</td>
+<td>일정 기간 뒤 금리가 오르는 조항</td>
+</tr>
+<tr>
+<td>PER·PBR</td>
+<td>Price to Earnings·Book-value Ratio</td>
+<td>주가수익비율·주가순자산비율</td>
+</tr>
+</tbody>
+</table>
+<h2>부록 B. 출처</h2>
+<ul>
+<li>원문: 2026-12-14 심텍 IR (팀 이너프 자료방, Chan 게시, «[IR노트] 심텍» 글 자료)</li>
+<li>DART: 2026년 3분기보고서(20261113000938), 반기보고서(20260813001430), 1분기보고서(20260514000895), 2025년 사업보고서(20260317000641)·분기보고서, 영업(잠정)실적 공정공시(20261103900445), 하반기 영업실적 전망 공정공시(20260805900462), 신규시설투자(20260825900407, 20261103900663), 영구 CB·BW 주요사항보고서(20261126000689·000700·000721·000735), 배당 기준일 결정(20261209900485)</li>
+<li>회사 자료(버틀러 요약): 2026-11-04 심텍 기업설명회(버틀러), 2026-12-14 심텍 한국IR협의회 기업리포트(버틀러)</li>
+<li>다른 원문: 2026-11-09 심텍 NDR(메리츠증권), 2026-09-01 심텍 IR</li>
+<li>보도: 파이낸셜뉴스 12/7, 딜사이트·엠피이뉴스·인베스트조선 11/26~27, 조선비즈 11/27, 더뷰어스 12/7, 전자신문 12/11, 데일리인베스트, 팝콘뉴스 12/10</li>
+<li>시세: 네이버 증권(2026-12-15 조회)</li>
+</ul><script type="module">import m from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";m.initialize({startOnLoad:true,theme:"base",themeVariables:{primaryColor:"#eaf2fd",primaryBorderColor:"#2f6fbf",lineColor:"#555",fontFamily:"-apple-system,Apple SD Gothic Neo,sans-serif"}});</script></body></html>
