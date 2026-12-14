@@ -1,0 +1,701 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>[삼아알미늄(금속)] 261101 탐방 · 2027년 배터리 믹스 전환과 스트립·코팅 내재화</title><style>
+:root{--ink:#222;--mut:#555;--line:#e3e6ea;--blue:#2f6fbf;--pink:#c2185b;--mint:#e9f7f2;--mintb:#3aa57a;
+--info:#eaf2fd;--infob:#3b7dd8;--warn:#fff4e5;--warnb:#e08a00;--mark:#fff3a3}
+*{box-sizing:border-box}
+body{font-family:-apple-system,"Pretendard","Apple SD Gothic Neo",sans-serif;background:#fff;color:var(--ink);
+max-width:860px;margin:0 auto;padding:36px 20px 80px;line-height:1.75;font-size:16px}
+h1{font-size:28px;line-height:1.35;margin:0 0 20px;letter-spacing:-.3px}
+h2{font-size:22px;color:var(--ink);margin:44px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:18px;color:var(--blue);margin:28px 0 10px}
+p{margin:8px 0}ul,ol{padding-left:22px;margin:8px 0}li{margin:5px 0}li>ul{margin:3px 0}
+strong{font-weight:700}
+li>strong:first-child,p>strong:first-child{color:var(--pink)}
+.src{color:var(--pink);font-weight:600;font-size:.92em}
+mark{background:var(--mark);padding:0 2px;border-radius:2px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#f4f6f8;font-weight:700}tr:nth-child(even) td{background:#fafbfc}
+blockquote{border-left:4px solid var(--infob);background:var(--info);margin:12px 0;padding:8px 14px;border-radius:0 6px 6px 0}
+code{background:#f2f3f5;padding:1px 5px;border-radius:4px;font-size:.9em}
+a{color:var(--blue)}
+.box{border-radius:10px;padding:6px 20px 12px;margin:22px 0;border:1px solid}
+.box>h2{border:0;margin:12px 0 6px;font-size:19px;padding:0}
+.box.mint{background:var(--mint);border-color:#bfe6d6}.box.mint>h2{color:var(--mintb)}
+.box.info{background:var(--info);border-color:#c9dcf7}.box.info>h2{color:var(--infob)}
+.box.warn{background:var(--warn);border-color:#f3d8a8}.box.warn>h2{color:var(--warnb)}
+.box table td{background:#fff}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:22px 0;background:#fbfcfd}
+.kpi .kt{font-weight:700;font-size:17px}.kpi .ks{color:var(--mut);font-size:13.5px;margin-bottom:12px}
+.kpi .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi .c{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .l{font-size:13px;color:var(--mut)}.kpi .v{font-size:26px;font-weight:800;color:var(--blue);line-height:1.3}
+.kpi .d{font-size:12.5px;color:var(--mut)}
+.chart{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:20px 0;background:#fff}
+.chart .ct{font-weight:700}.chart .cs{color:var(--mut);font-size:13px}
+.chart svg{width:100%;height:auto;display:block;margin-top:6px}
+pre.mermaid{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+</style></head><body><h1>삼아알미늄(006110) 탐방 정리 — 2026-11-01</h1>
+<section class="box mint"><h2>핵심 요약</h2>
+<ul>
+<li><strong>한 줄:</strong><mark> 올해는 매출만 늘고 마진은 그대로이며, <mark>이익이 한 단계 올라서는 시점은 2027년 1월 1일</mark>이라는 것이 이번 탐방 메모의 요지. 압연기 6대 중 5대를 배터리로 돌리고(1월), 탄소코팅(상반기)과 알루미늄 스트립(7월)을 차례로 내재화하는 순서</mark></li>
+<li><strong>올해 마진이 안 오르는 이유 <span class="src">(회사)</span>:</strong> 기존 산업재 고객과의 월별 계약 때문에 올해는 제품 믹스를 바꾸지 못함. 그래서 매출만 늘고 마진은 그대로</li>
+<li><strong>3Q26 <span class="src">(DART)</span>:</strong> 매출 1,072억(+60.8%), 영업이익 9.1억(영업이익률 0.9%), 순손실 21.7억. 2Q26(영업이익 17.4억, 1.8%)에 이어 두 분기 연속 영업흑자지만 매출총이익률은 7.8% → 4.6%로 내려옴<span class="src">(내 계산)</span></li>
+<li><strong>2027 압연기 배분 <span class="src">(회사)</span>:</strong> LG에너지솔루션 2대 고정, 삼성SDI 1대 고정(«2주 전 결정»), 기타 ESS 셀사 1대(SK온·포드·유럽 ACC 등), 스페이스X·보스턴다이내믹스향 NCA 1대, 산업재 1대(히타치 등 PCB향)</li>
+<li><strong>제품별 마진 <span class="src">(회사)</span>:</strong> 배터리향은 모두 영업이익률 10~15%, 그중 NCA가 가장 높음. 산업재(히타치향)는 약 15%로 배터리보다 높아 1대를 남김</li>
+<li><strong>스트립 내재화 <span class="src">(회사)</span>:</strong> LG에너지솔루션·도요타 투자금 약 1,200억으로 지은 용광로가 2027년 7월 본격 가동. 원가의 90%인 알루미늄 스트립을 노벨리스(영업이익률 10~20%)에서만 사 왔는데, 노벨리스 마진의 절반인 7~10%를 가져오는 것이 목표</li>
+<li><strong>탄소코팅 내재화 <span class="src">(회사)</span>:</strong> 1대 9월 완공·연말까지 시운전, 2027년 상반기까지 4대 추가(압연기와 1:1). 전부 내재화하면 영업이익률 +3%p. 가공사업부의 도포 설비와 구조가 같아 가능하고, 경쟁사(동일알미늄·조일알미늄)는 가공사업부가 없어 어렵다는 주장</li>
+<li><strong>주의: 숫자는 전달 메모 기준 (작성자):</strong> 원문은 탐방 녹음이 아니라 «팀 이너프»가 다른 전달 노트들을 비교해 정리한 메모. 11/10 노트와 LG 배정 대수(최대 3대 → 2대)·노벨리스 마진(15~20% → 10~20%)이 다르고, 어느 쪽이 최종인지 원문도 확인하지 못했다고 적음</li>
+<li><strong>재무 부담 (DART, 내 계산):</strong> 3Q26 말 순차입금 약 2,353억(차입금 2,438억 − 현금 85억), 3Q26 누적 영업현금흐름 -327억. 영업이익이 흑자여도 이자 등으로 3분기 순이익은 적자</li>
+<li><strong>주가 (네이버 증권):</strong> 2026-12-14 종가 59,600원, 시가총액 약 9,014억<span class="src">(내 계산)</span>, PBR 4.1배, 최근 4분기 순손실이라 PER 산출 불가. 원문 작성 시점 표기는 «PBR 2.85배»</li>
+</ul>
+<div class="kpi"><div class="kt">삼아알미늄 탐방 핵심 숫자</div><div class="ks">2026-11 탐방 메모(팀 이너프) · DART 3분기보고서</div><div class="g"><div class="c"><div class="l">3Q26 매출</div><div class="v">1,072억</div><div class="d">전년 대비 +60.8%, 영업이익 9.1억·이익률 0.9% (DART)</div></div><div class="c"><div class="l">2027 압연기 배분</div><div class="v">6대 중 5대 배터리</div><div class="d">LG 2·SDI 1·기타 ESS 1·NCA 1, 산업재 1 (회사)</div></div><div class="c"><div class="l">탄소코팅 내재화</div><div class="v">영업이익률 +3%p</div><div class="d">코팅 설비 5대 체제, 압연기와 1:1 (회사)</div></div><div class="c"><div class="l">스트립 내재화 목표</div><div class="v">마진 7~10% 확보</div><div class="d">용광로 2027년 7월 본격 가동, 노벨리스 마진의 절반 (회사)</div></div></div></div>
+</section><section class="box mint"><h2>시장의 시각 vs 회사 설명</h2>
+<table>
+<thead>
+<tr>
+<th>시장이 보는 것</th>
+<th>회사 설명</th>
+<th>남는 확인 사항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2분기 흑자 뒤 3분기 이익률이 0.9%로 다시 낮아졌다</td>
+<td>올해는 산업재 월별 계약 때문에 믹스를 못 바꿈. 매출만 늘고 마진은 그대로이며 레벨업은 2027년 1월 1일부터</td>
+<td>1Q27 영업이익률이 배터리 믹스 전환을 반영하는지</td>
+</tr>
+<tr>
+<td>LG에너지솔루션 한 곳에 너무 기대 있다</td>
+<td>2027년 LG 2대 고정, SDI 1대 고정, 기타 ESS 셀사 1대, NCA 1대로 나눔</td>
+<td>SDI·기타 셀사 물량의 계약·공시 여부(DART 수주 공시는 LG·ACC 2건뿐)</td>
+</tr>
+<tr>
+<td>원재료를 노벨리스에서만 사서 원가 협상력이 없다</td>
+<td>용광로 2027년 7월 본격 가동, 노벨리스 마진의 절반(7~10%)을 가져오는 것이 목표</td>
+<td>자체 스트립 투입 비율과 시점(작성자: 순차 투입이라 온기는 2028년)</td>
+</tr>
+<tr>
+<td>LFP용 탄소코팅을 중국에 맡겨 마진이 샌다</td>
+<td>코팅 설비를 압연기와 1:1로 깔아 전부 내재화하면 영업이익률 +3%p</td>
+<td>2027년 상반기 4대 추가 완공 여부</td>
+</tr>
+<tr>
+<td>압연기 6대가 꽉 차면 성장도 멈춘다</td>
+<td>원문에 회사 답 없음. 작성자는 2027년 이후 성장은 도요타향 증설(3자배정 유증 예상, 11/10 노트)에 달렸다고 봄</td>
+<td>증설 결정과 자금 조달 방식</td>
+</tr>
+<tr>
+<td>우주·로봇 고객은 이야깃거리일 뿐</td>
+<td>스페이스X·보스턴다이내믹스향 NCA에 압연기 1대 배정. 물량은 미정</td>
+<td>고객사 공시·보도 없음</td>
+</tr>
+<tr>
+<td>적자 회사인데 PBR이 높다</td>
+<td>원문에 회사 답 없음. 작성자는 «기대가 선반영된 구간»으로 봄</td>
+<td>2027년 분기 영업이익률</td>
+</tr>
+<tr>
+<td>최대주주가 지분을 판다</td>
+<td>원문에 언급 없음. DART상 도요알미늄이 10/30 계약으로 75만 주(4.96%)를 주당 50,750원에 매각</td>
+<td>남은 19.33%의 추가 매각 여부</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box info"><h2>자료 안내</h2>
+<ul>
+<li>원자료: 2026-11-01 삼아알미늄 탐방 — 팀 이너프 방에 enough가 2026-12-14 게시한 Notion 링크의 본문(2,144자). 첨부 사진의 글자는 «Notion»뿐</li>
+<li>자료 성격: 녹음 전사가 아니라 <strong>작성자(팀 이너프)가 정리한 글</strong>. 본문은 «핵심 스토리 / 기존 메모와 비교(11/10 Q&amp;A 노트, 5/14·10월 탐방) / 계산·해석 / 리스크» 네 부분. 앞의 두 부분은 회사 측 발언 전달, 뒤의 두 부분은 작성자의 해석. 이 노트에서는 <strong>«<span class="src">(회사)</span>»와 «(작성자)»로 나눠 적음</strong></li>
+<li>진행일: 원문 머리말 2026-11-01은 본문의 «26.11» 표기에서 잡은 값. 본문이 11/10 노트와 비교하고 «SDI 1대 고정(2주 전 결정)»이라고 적고 있어 실제 탐방(또는 정리)은 <strong>11월 10일 이후일 가능성</strong>이 있음(내 판단, 확인 필요)</li>
+<li>형식·답변자: 질의응답 녹취가 없고 답변자 직함도 없음. 회사 측 발언은 모두 전달된 내용</li>
+<li>표시 규칙: <span class="src">(회사)</span> = 원문이 전한 회사 측 발언, (작성자) = 원문 작성자의 해석·계산, <span class="src">(DART)</span> = 공시 확인, <span class="src">(내 계산)</span> = 공시 숫자로 계산, <span class="src">(내 판단)</span> = 해석</li>
+<li>재무 숫자: DART 연결, 2026년 3분기보고서 기재정정(2026-11-23 제출, 접수번호 20261123000065). 분기값은 반기·1분기·2025년 각 보고서 누적값을 빼서 계산</li>
+<li>녹취 품질: 해당 없음(글 자료). 음성 인식 정정 목록 해당 없음</li>
+<li>표기 정정(확인 필요): «도요타» 투자 주체 = DART상 <strong>Toyota Tsusho Corporation(도요타통상)</strong> / «동일알미늄» = 상장사 <strong>DI동일</strong> 계열 알루미늄박 사업으로 추정 / «LFP향 12미크론 / LFP향 8미크론» = 작성자도 둘 중 하나는 NCA 등의 오기로 봄</li>
+<li><strong>확보하지 못한 원문:</strong> 이 글이 비교 근거로 삼은 «11/10 Q&amp;A 노트», «5/14·10월 탐방» 메모, «12미크론/8미크론» 문구가 있던 전달 노트 본문은 받지 못함. Notion 공개 페이지는 2026-12-15 조회 시 제목과 «26.11»만 보임</li>
+<li>외부 대조: <a href="https://edaily.co.kr/News/Read?mediaCodeNo=257&amp;newsId=02479686645613248">이데일리 2026-10-15 신한투자증권 리포트 기사</a>(용광로 2025년 7월 완공, 2027년 하반기 배터리향 스트립 내재화 본격화) / <a href="https://newsroom.stockplus.com/breaking-news/39124">스톡플러스 2026-10-15</a>(평택 코팅설비로 중국 외주 축소) / <a href="https://v.daum.net/v/20260831144442362?f=p">한국경제TV 2026-08-31</a>(가동률 50% → 90% 전망, SK온 공급) / <a href="https://datatooza.com/article/20261102152953582152ef3d0e01_80">데이터투자 2026-11-02</a>·<a href="https://digitaltoday.co.kr/news/articleView.html?idxno=713018">디지털투데이</a>(도요알미늄 지분 매각) / 네이버 증권(2026-12-15 조회, 12-14 종가)</li>
+</ul>
+<hr />
+</section><h2>1. 회사 개요</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>내용</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>하는 일</td>
+<td>알루미늄박(호일) 압연. 2차전지 양극집전체용·파우치 외장재용 박과 식품·제약·담배 포장용 박, 이를 가공한 포장재</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>설립·상장</td>
+<td>1969년 일본 도요알미늄과 합작 설립, 1980년 유가증권시장 상장</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>주요 주주</td>
+<td>도요알미늄 19.33%(11/4 매각 뒤). LG에너지솔루션·도요타통상은 지분 20% 미만이지만 약정으로 이사회 의석·의결권을 확보해 특수관계자</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>2023년 자금 조달</td>
+<td>LG에너지솔루션·도요타통상·JKL PE 대상 3자배정 유증과 CB로 약 1,250억 조달, 같은 날 LG에너지솔루션과 약 7,000억 알루미늄박 공급계약(2030년 말까지)</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>원재료</td>
+<td>알루미늄 스트립(AL-STRIP)을 노벨리스코리아에서 주로 매입, 가격은 LME 연동</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>주요 고객</td>
+<td>압연: LG에너지솔루션, 율촌화학, SK온 / 가공: 오뚜기, KT&amp;G. 5곳이 매출의 약 53%</td>
+<td>DART 3Q26</td>
+</tr>
+<tr>
+<td>생산</td>
+<td>포승공장, 3교대. 압연 9개월 생산능력 25,200톤 중 18,689톤 생산(2025년 연간 15,457톤을 이미 넘음), 압연 가동률 74.6%(시간 기준)</td>
+<td>DART 3Q26</td>
+</tr>
+</tbody>
+</table>
+<p><strong>사업 부문 (3Q26 누적, DART)</strong></p>
+<div class="chart"><div class="ct">3Q26 누적 부문별 매출</div><svg viewBox="0 0 760 124" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">압연(배터리·포장용 박)</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">1,799억 (66%)</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">가공(포장재)</text><rect x="170" y="48" width="113.5" height="22" rx="3" fill="#2f6fbf"/><text x="291.5" y="64" font-size="13" fill="#222">464억 (17%)</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">전자부품판매(샌디스크 유통)</text><rect x="170" y="84" width="110.8" height="22" rx="3" fill="#2f6fbf"/><text x="288.8" y="100" font-size="13" fill="#222">453억 (17%)</text></svg></div>
+<table>
+<thead>
+<tr>
+<th>부문</th>
+<th style="text-align: right;">매출</th>
+<th style="text-align: right;">비중</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>압연</td>
+<td style="text-align: right;">1,799억</td>
+<td style="text-align: right;">66.2%</td>
+<td>수출 1,466억·내수 333억. 전년 연간 1,503억을 9개월 만에 넘음</td>
+</tr>
+<tr>
+<td>가공</td>
+<td style="text-align: right;">464억</td>
+<td style="text-align: right;">17.1%</td>
+<td>레토르트·담배·제약 포장재</td>
+</tr>
+<tr>
+<td>전자부품판매</td>
+<td style="text-align: right;">453억</td>
+<td style="text-align: right;">16.7%</td>
+<td>자회사 삼아소이전자, 샌디스크 제품 국내 유통</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>부문 영업손익(3Q26 누적, DART): 압연 및 가공 -43.7억, 전자부품 +27.7억. 이익을 낸 곳은 유통 자회사 쪽<span class="src">(내 계산)</span></li>
+<li>지역(3Q26 누적, DART): 국내 1,755억, 미주 478억(전년 259억), 아시아 430억, 유럽 62억(전년 183억)</li>
+<li>10% 이상 고객<span class="src">(DART)</span>: B사 551억(20.3%), C사 431억(15.9%). 이름은 공시하지 않음</li>
+<li>판매 단가<span class="src">(DART)</span>: 박 수출 단가 kg당 10,226원(2025년 8,491원). 같은 기간 LME 알루미늄 평균은 톤당 3,332.7달러로 2025년 평균보다 26.7% 높음</li>
+</ul>
+<pre class="mermaid">flowchart LR
+  N[노벨리스코리아&lt;br/&gt;알루미늄 스트립&lt;br/&gt;원가의 약 90%] --&gt; R[삼아알미늄 압연&lt;br/&gt;압연기 6대]
+  F[자체 용광로&lt;br/&gt;2027년 7월 본격 가동] -.내재화.-&gt; R
+  R --&gt; C[탄소코팅&lt;br/&gt;중국 외주 → 2027년 상반기 5대 내재화]
+  C --&gt; B1[LG에너지솔루션 2대&lt;br/&gt;ESS용 LFP]
+  C --&gt; B2[삼성SDI 1대&lt;br/&gt;북미 ESS]
+  C --&gt; B3[기타 ESS 셀사 1대&lt;br/&gt;SK온·포드·ACC 등]
+  R --&gt; B4[NCA 1대&lt;br/&gt;스페이스X·보스턴다이내믹스향]
+  R --&gt; B5[산업재 1대&lt;br/&gt;히타치 등 PCB향]
+  R --&gt; P[가공사업부&lt;br/&gt;포장재]
+</pre>
+<ul>
+<li>흐름의 뜻(회사 설명을 내가 정리): 2027년부터 원재료(스트립) → 압연 → 코팅까지 한 회사 안에서 처리하는 구조를 만들고, 그 과정에서 남에게 주던 마진(노벨리스 마진, 중국 코팅 외주비)을 가져오겠다는 계획. 회사는 «스트립부터 호일·코팅까지 전 공정 내재화는 2027년부터 글로벌 유일»이라고 주장</li>
+</ul>
+<h2>2. 실적 흐름과 가이던스</h2>
+<div class="chart"><div class="ct">분기 매출과 영업이익률</div><div class="cs">DART 연결, 분기값은 누적 차감(내 계산). 회사의 분기 가이던스는 원문에 없음</div><svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><line x1="60" x2="700" y1="290.0" y2="290.0" stroke="#e3e6ea"/><text x="52" y="294.0" font-size="12" text-anchor="end" fill="#555">0</text><line x1="60" x2="700" y1="222.5" y2="222.5" stroke="#e3e6ea"/><text x="52" y="226.5" font-size="12" text-anchor="end" fill="#555">500</text><line x1="60" x2="700" y1="155.0" y2="155.0" stroke="#e3e6ea"/><text x="52" y="159.0" font-size="12" text-anchor="end" fill="#555">1,000</text><line x1="60" x2="700" y1="87.5" y2="87.5" stroke="#e3e6ea"/><text x="52" y="91.5" font-size="12" text-anchor="end" fill="#555">1,500</text><line x1="60" x2="700" y1="20.0" y2="20.0" stroke="#e3e6ea"/><text x="52" y="24.0" font-size="12" text-anchor="end" fill="#555">2,000</text><text x="708" y="294.0" font-size="12" fill="#c2185b">-10.5%</text><text x="708" y="226.5" font-size="12" fill="#c2185b">-7.2%</text><text x="708" y="159.0" font-size="12" fill="#c2185b">-4%</text><text x="708" y="91.5" font-size="12" fill="#c2185b">-0.8%</text><text x="708" y="24.0" font-size="12" fill="#c2185b">2.5%</text><rect x="80.1" y="200.8" width="51.2" height="89.2" rx="3" fill="#2f6fbf"/><text x="105.7" y="194.8" font-size="12" text-anchor="middle" fill="#222">661</text><text x="105.7" y="308" font-size="12.5" text-anchor="middle" fill="#222">1Q25</text><rect x="171.5" y="199.0" width="51.2" height="91.0" rx="3" fill="#2f6fbf"/><text x="197.1" y="193.0" font-size="12" text-anchor="middle" fill="#222">674</text><text x="197.1" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q25</text><rect x="263.0" y="200.0" width="51.2" height="90.0" rx="3" fill="#2f6fbf"/><text x="288.6" y="194.0" font-size="12" text-anchor="middle" fill="#222">667</text><text x="288.6" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q25</text><rect x="354.4" y="193.7" width="51.2" height="96.3" rx="3" fill="#2f6fbf"/><text x="380.0" y="187.7" font-size="12" text-anchor="middle" fill="#222">713</text><text x="380.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">4Q25</text><rect x="445.8" y="199.0" width="51.2" height="91.0" rx="3" fill="#2f6fbf"/><text x="471.4" y="193.0" font-size="12" text-anchor="middle" fill="#222">674</text><text x="471.4" y="308" font-size="12.5" text-anchor="middle" fill="#222">1Q26</text><rect x="537.3" y="159.2" width="51.2" height="130.8" rx="3" fill="#2f6fbf"/><text x="562.9" y="153.2" font-size="12" text-anchor="middle" fill="#222">969</text><text x="562.9" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q26</text><rect x="628.7" y="145.3" width="51.2" height="144.7" rx="3" fill="#2f6fbf"/><text x="654.3" y="139.3" font-size="12" text-anchor="middle" fill="#222">1,072</text><text x="654.3" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q26</text><polyline fill="none" stroke="#c2185b" stroke-width="2.5" points="105.7,150.8 197.1,173.7 288.6,209.0 380.0,290.0 471.4,206.9 562.9,34.5 654.3,53.2"/><circle cx="105.7" cy="150.8" r="4" fill="#c2185b"/><text x="105.7" y="141.8" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">-3.8%</text><circle cx="197.1" cy="173.7" r="4" fill="#c2185b"/><text x="197.1" y="164.7" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">-4.9%</text><circle cx="288.6" cy="209.0" r="4" fill="#c2185b"/><text x="288.6" y="200.0" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">-6.6%</text><circle cx="380.0" cy="290.0" r="4" fill="#c2185b"/><text x="380.0" y="281.0" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">-10.5%</text><circle cx="471.4" cy="206.9" r="4" fill="#c2185b"/><text x="471.4" y="197.9" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">-6.5%</text><circle cx="562.9" cy="34.5" r="4" fill="#c2185b"/><text x="562.9" y="25.5" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">1.8%</text><circle cx="654.3" cy="53.2" r="4" fill="#c2185b"/><text x="654.3" y="44.2" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">0.9%</text><rect x="60" y="318" width="12" height="12" fill="#2f6fbf"/><text x="78" y="328" font-size="12.5">매출(억원)</text><line x1="250" x2="270" y1="324" y2="324" stroke="#c2185b" stroke-width="2.5"/><text x="276" y="328" font-size="12.5">영업이익률(%)</text></svg></div>
+<h3>2-1. 분기 실적 (연결, DART)</h3>
+<table>
+<thead>
+<tr>
+<th>분기</th>
+<th style="text-align: right;">매출</th>
+<th style="text-align: right;">QoQ</th>
+<th style="text-align: right;">YoY</th>
+<th style="text-align: right;">매출총이익률</th>
+<th style="text-align: right;">영업이익</th>
+<th style="text-align: right;">영업이익률</th>
+<th style="text-align: right;">순이익</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1Q25</td>
+<td style="text-align: right;">661.0억</td>
+<td style="text-align: right;">+2.3%</td>
+<td style="text-align: right;">+4.4%</td>
+<td style="text-align: right;">2.6%</td>
+<td style="text-align: right;">-25.0억</td>
+<td style="text-align: right;">-3.8%</td>
+<td style="text-align: right;">-39.1억</td>
+</tr>
+<tr>
+<td>2Q25</td>
+<td style="text-align: right;">674.1억</td>
+<td style="text-align: right;">+2.0%</td>
+<td style="text-align: right;">-1.7%</td>
+<td style="text-align: right;">2.1%</td>
+<td style="text-align: right;">-32.7억</td>
+<td style="text-align: right;">-4.9%</td>
+<td style="text-align: right;">-36.6억</td>
+</tr>
+<tr>
+<td>3Q25</td>
+<td style="text-align: right;">667.0억</td>
+<td style="text-align: right;">-1.1%</td>
+<td style="text-align: right;">+20.7%</td>
+<td style="text-align: right;">-0.2%</td>
+<td style="text-align: right;">-43.9억</td>
+<td style="text-align: right;">-6.6%</td>
+<td style="text-align: right;">-56.4억</td>
+</tr>
+<tr>
+<td>4Q25</td>
+<td style="text-align: right;">712.5억</td>
+<td style="text-align: right;">+6.8%</td>
+<td style="text-align: right;">+10.3%</td>
+<td style="text-align: right;">-1.3%</td>
+<td style="text-align: right;">-74.9억</td>
+<td style="text-align: right;">-10.5%</td>
+<td style="text-align: right;">-116.8억</td>
+</tr>
+<tr>
+<td>1Q26</td>
+<td style="text-align: right;">674.3억</td>
+<td style="text-align: right;">-5.4%</td>
+<td style="text-align: right;">+2.0%</td>
+<td style="text-align: right;">1.3%</td>
+<td style="text-align: right;">-43.9억</td>
+<td style="text-align: right;">-6.5%</td>
+<td style="text-align: right;">-55.0억</td>
+</tr>
+<tr>
+<td>2Q26</td>
+<td style="text-align: right;">969.2억</td>
+<td style="text-align: right;">+43.7%</td>
+<td style="text-align: right;">+43.8%</td>
+<td style="text-align: right;">7.8%</td>
+<td style="text-align: right;">17.4억</td>
+<td style="text-align: right;">1.8%</td>
+<td style="text-align: right;">2.6억</td>
+</tr>
+<tr>
+<td>3Q26</td>
+<td style="text-align: right;">1,072.3억</td>
+<td style="text-align: right;">+10.6%</td>
+<td style="text-align: right;">+60.8%</td>
+<td style="text-align: right;">4.6%</td>
+<td style="text-align: right;">9.1억</td>
+<td style="text-align: right;">0.9%</td>
+<td style="text-align: right;">-21.7억</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>연간: 2025년 매출 2,714.6억, 영업손실 176.5억, 순손실 248.9억<span class="src">(DART)</span>. 3Q26 누적 매출 2,715.9억(+35.7%)으로 2025년 연간을 이미 넘음, 누적 영업손실 17.3억(DART, 내 계산)</li>
+<li>최근 4분기 합계: 매출 3,428억, 영업손실 92억, 순손실 191억<span class="src">(내 계산)</span></li>
+<li>2분기 흑자는 2Q24(영업이익 4.0억) 이후 8분기 만의 분기 영업흑자<span class="src">(DART)</span>. 원문의 «4월 흑자전환은 25개월 만»은 월 단위 표현으로 공시로는 대조 불가</li>
+<li>회사가 이번 메모에서 내놓은 분기·연간 매출 가이던스는 없음. 9월 IR 메모(별도 원문)에는 «2026년 매출 4,000억 기본값, 2027년 5,000억 이상»이 있었음</li>
+</ul>
+<h3>2-2. 왜 매출만 늘고 마진은 그대로인가 <span class="src">(회사·DART)</span></h3>
+<ul>
+<li>회사: 기존 산업재 고객과 맺은 <strong>월별 계약</strong> 때문에 올해 안에는 압연기 배분을 배터리 쪽으로 바꿀 수 없음. 그래서 2026년은 «매출만 늘고 마진은 그대로»</li>
+<li>DART로 보면 3분기 매출은 10.6% 늘었는데 매출총이익률은 7.8% → 4.6%로 낮아짐<span class="src">(내 계산)</span>. 같은 기간 LME 알루미늄 평균이 2025년보다 26.7% 높았던 점도 겹침. 9월 IR 메모에서 회사는 «LME가 오르면 구매가는 오르고 판매가는 과거 가격이라 스프레드가 불리하다»고 설명했음</li>
+<li>3분기 순이익이 적자인 이유는 원문에 설명 없음. 3Q26 말 차입금 2,438억(단기 1,116억, 장기 1,322억)으로 연초(1,863억)보다 늘어 이자 부담이 커진 것으로 추정(내 판단, 확인 필요)</li>
+</ul>
+<h3>2-3. 2027년 이익 구조 순서 (작성자)</h3>
+<table>
+<thead>
+<tr>
+<th>시점</th>
+<th>무엇이 바뀌나</th>
+<th>회사가 말한 효과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2027년 1월 1일</td>
+<td>압연기 6대 중 5대 배터리, 1대 산업재로 믹스 전환</td>
+<td>배터리향 영업이익률 10~15%</td>
+</tr>
+<tr>
+<td>2027년 상반기</td>
+<td>탄소코팅 설비 4대 추가(총 5대, 압연기와 1:1)</td>
+<td>전부 내재화 시 영업이익률 +3%p</td>
+</tr>
+<tr>
+<td>2027년 7월</td>
+<td>용광로 본격 가동, 스트립 일부 자체 조달</td>
+<td>노벨리스 마진의 절반(7~10%) 확보 목표</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>작성자 해석: «마진 개선 요인이 분기마다 하나씩 붙는 순서». 코팅 효과는 설비가 다 깔리는 2027년 하반기부터 온기, 용광로는 순차 투입이라 2027년 하반기 일부만 반영되고 온기는 2028년(작성자 추정)</li>
+</ul>
+<h2>3. 압연기 배분과 고객</h2>
+<h3>3-1. 2027년 배분 <span class="src">(회사)</span></h3>
+<div class="chart"><div class="ct">2027년 압연기 6대 배분</div><svg viewBox="0 0 760 196" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">LG에너지솔루션(고정)</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">2대 (33%)</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">삼성SDI(고정)</text><rect x="170" y="48" width="220.0" height="22" rx="3" fill="#2f6fbf"/><text x="398.0" y="64" font-size="13" fill="#222">1대 (17%)</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">기타 ESS 셀사</text><rect x="170" y="84" width="220.0" height="22" rx="3" fill="#2f6fbf"/><text x="398.0" y="100" font-size="13" fill="#222">1대 (17%)</text><text x="160" y="136" font-size="13.5" text-anchor="end" fill="#222">NCA(스페이스X·보스턴다이내믹스향)</text><rect x="170" y="120" width="220.0" height="22" rx="3" fill="#2f6fbf"/><text x="398.0" y="136" font-size="13" fill="#222">1대 (17%)</text><text x="160" y="172" font-size="13.5" text-anchor="end" fill="#222">산업재(히타치 등 PCB향)</text><rect x="170" y="156" width="220.0" height="22" rx="3" fill="#2f6fbf"/><text x="398.0" y="172" font-size="13" fill="#222">1대 (17%)</text></svg></div>
+<ul>
+<li><strong>LG에너지솔루션 2대 고정</strong> — 대주주이자 최대 고객. DART상 2023년 체결한 알루미늄박 공급계약(2030년 말까지)이 있음</li>
+<li><strong>삼성SDI 1대 고정</strong> — «2주 전 결정». 원문 비교란은 «SDI 북미 ESS 1대 고정»으로 적음</li>
+<li><strong>기타 ESS 셀사 1대</strong> — SK온·포드·유럽 ACC 등. DART상 ACC와는 2022년 공급계약(2030년 말까지)이 있음. 다만 유럽 매출은 3Q26 누적 62억으로 전년(183억)보다 줄어 있음<span class="src">(DART)</span></li>
+<li><strong>NCA 1대</strong> — 스페이스X·보스턴다이내믹스향. 물량 미정</li>
+<li><strong>산업재 1대</strong> — 히타치 등 PCB향, 영업이익률 약 15%라 남김</li>
+</ul>
+<h3>3-2. 스페이스X·보스턴다이내믹스 표기 (작성자)</h3>
+<ul>
+<li>11/10 노트는 «SDI의 스페이스X 우주 태양광 연결 ESS», 이번 메모는 «SPACE X향 태양전지 제작에 들어갈 NCA»로 표기</li>
+<li>작성자 해석: 태양전지가 아니라 태양광과 연결되는 배터리용 NCA 박으로 읽는 것이 맞아 보임<span class="src">(추정)</span></li>
+<li>보스턴다이내믹스 «전고체» 탑재, 스페이스X·SDI 물량은 고객사 공시가 없음(작성자)</li>
+</ul>
+<h3>3-3. 성장 상한 (작성자)</h3>
+<ul>
+<li>압연기 6대·3교대 평일 기준이라 2027년 물량은 대부분 정해져 있음</li>
+<li>2027년 이후 성장은 도요타향 증설 여부에 달림(3자배정 유증 예상, 11/10 노트 내용으로 전달). 9월 IR 메모에서는 «도요타 전용 압연기 3대, 1대 약 400억, 3대 약 1,200억»이 언급됐음</li>
+</ul>
+<h2>4. 원가 내재화 — 스트립과 탄소코팅</h2>
+<h3>4-1. 용광로(스트립 내재화)</h3>
+<ul>
+<li>회사: LG에너지솔루션·도요타 투자금 약 1,200억으로 건설, <strong>2027년 7월 본격 가동</strong>. 원가의 90%가 스트립인데 그동안 노벨리스(영업이익률 10~20%)에만 의존 → 노벨리스 마진의 절반인 7~10%를 가져오는 것이 목표</li>
+<li>DART: 2023-07-13 «안정적인 원자재 조달을 위해» Cold Mill Line 등에 1,170억 투자를 결정했고 2025년 12월 완료. 원재료 주요 매입처는 3Q26 보고서에서도 노벨리스코리아</li>
+<li>외부: 신한투자증권 리포트 기사(2026-10-15)는 용광로가 2025년 7월 완공됐고 2027년 하반기부터 배터리향 스트립 내재화가 본격화된다고 전함 — 회사의 «2027년 7월 본격 가동»과 같은 방향</li>
+<li>작성자 계산(조건부): 스트립이 원가의 90%이고 내재화 물량에 7~10% 마진을 가져온다면, 내재화 비율 100% 가정 시 원가 절감 약 6~9%. 순차 투입이라 2027년 하반기 일부만 반영, 온기는 2028년(작성자 추정)</li>
+</ul>
+<h3>4-2. 탄소코팅</h3>
+<ul>
+<li>회사: LFP용 박은 탄소(카본)코팅이 필요한데 지금은 중국 외주. 1대 9월 완공·연말까지 시운전, 2027년 상반기까지 4대 추가해 압연기와 1:1. 전부 내재화하면 영업이익률 +3%p</li>
+<li>회사 주장: 가공사업부의 도포(코팅) 설비와 구조가 같아 내재화 가능. 경쟁사 동일알미늄·조일알미늄은 가공사업부가 없어 어렵다</li>
+<li>작성자: +3%p는 지금 100% 중국 외주인 비용을 대체하는 효과로, 2027년 하반기부터 온기로 봐야 함<span class="src">(추정)</span></li>
+<li>외부: 스톡플러스(2026-10-15, 신한투자증권 리포트 요약)는 «탄소코팅 대응이 가능한 국내 유일 기업, 평택 코팅설비 완공으로 중국 외주 축소»라고 전함. 9월 IR 메모는 «평택 카본코팅 2대 증설, 연말 완공»이었음</li>
+</ul>
+<h3>4-3. 제품별 마진 <span class="src">(회사)</span></h3>
+<table>
+<thead>
+<tr>
+<th>제품</th>
+<th>영업이익률</th>
+<th>비고</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>배터리향 전체</td>
+<td>10~15%</td>
+<td>NCA가 가장 높음</td>
+</tr>
+<tr>
+<td>산업재(히타치향, PCB)</td>
+<td>약 15%</td>
+<td>배터리보다 높아 1대 유지</td>
+</tr>
+<tr>
+<td>노벨리스(참고, 원재료 공급사)</td>
+<td>10~20%</td>
+<td>11/10 노트는 15~20%</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>주의(작성자): 마진 숫자(10~15%, +3%p, 7~10%)는 모두 회사 측 발언 전달이며 2027년 연결 영업이익률로 바로 옮기면 안 됨</li>
+</ul>
+<h2>5. 주요 질의응답</h2>
+<p>원문은 문답 녹취가 아니라 요점 정리라, 쟁점별로 회사 측 답을 다시 묶음.</p>
+<table>
+<thead>
+<tr>
+<th>쟁점</th>
+<th>회사 답(원문 전달)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>실적은 언제 한 단계 올라가나</td>
+<td>2027년 1월 1일부터. 올해는 산업재 월별 계약 때문에 믹스를 못 바꿈</td>
+</tr>
+<tr>
+<td>2027년 압연기는 어떻게 나누나</td>
+<td>LG 2대·SDI 1대 고정, 기타 ESS 1대, NCA 1대, 산업재 1대</td>
+</tr>
+<tr>
+<td>왜 산업재 1대를 남기나</td>
+<td>히타치 등 PCB향 영업이익률 약 15%로 배터리(10~15%)보다 높음</td>
+</tr>
+<tr>
+<td>원재료 원가는 어떻게 낮추나</td>
+<td>용광로 2027년 7월 본격 가동, 노벨리스 마진의 절반(7~10%) 확보 목표</td>
+</tr>
+<tr>
+<td>탄소코팅은</td>
+<td>1대 9월 완공, 2027년 상반기 4대 추가. 전부 내재화하면 영업이익률 +3%p</td>
+</tr>
+<tr>
+<td>경쟁사도 코팅을 내재화할 수 있나</td>
+<td>가공사업부 도포 설비가 있어야 하는데 동일알미늄·조일알미늄은 없음</td>
+</tr>
+<tr>
+<td>차별점은</td>
+<td>스트립부터 호일·코팅까지 전 공정 내재화는 2027년부터 글로벌 유일(회사 주장)</td>
+</tr>
+<tr>
+<td>새로 나온 숫자</td>
+<td>3월 중순 LG에너지솔루션 첫 포캐스트(예측 물량), 4월 흑자전환은 25개월 만(원문 비교란, 맥락 설명 없음)</td>
+</tr>
+</tbody>
+</table>
+<h2>6. 밸류에이션</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th style="text-align: right;">값</th>
+<th>기준</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>종가</td>
+<td style="text-align: right;">59,600원</td>
+<td>2026-12-14, 네이버 증권</td>
+</tr>
+<tr>
+<td>시가총액</td>
+<td style="text-align: right;">약 9,014억</td>
+<td>발행주식 15,123,455주 × 종가<span class="src">(내 계산)</span></td>
+</tr>
+<tr>
+<td>52주 범위</td>
+<td style="text-align: right;">22,500 ~ 104,700원</td>
+<td>네이버 증권</td>
+</tr>
+<tr>
+<td>PER(최근 4분기)</td>
+<td style="text-align: right;">산출 불가</td>
+<td>EPS -1,273원(네이버 증권), 최근 4분기 순손실 191억(DART, 내 계산)</td>
+</tr>
+<tr>
+<td>컨센서스 PER</td>
+<td style="text-align: right;">표시 없음</td>
+<td>네이버 증권 추정 EPS N/A(2026-12-15 조회)</td>
+</tr>
+<tr>
+<td>PBR</td>
+<td style="text-align: right;">4.1배</td>
+<td>BPS 14,514원(3Q26 자본총계 2,195억 기준)</td>
+</tr>
+<tr>
+<td>순차입금</td>
+<td style="text-align: right;">약 2,353억</td>
+<td>3Q26 말 차입금 2,438억 − 현금 85억(DART, 내 계산, 리스부채 제외)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>원문의 «PBR 2.85배»는 같은 BPS로 환산하면 주가 약 41,400원 수준<span class="src">(내 계산)</span>. 원문에 기준일이 없어 작성 시점을 특정하지 못함</li>
+<li>최대주주 도요알미늄이 2026-10-30 계약으로 75만 주(4.96%)를 주당 50,750원(약 381억)에 얼터너티브투자자문자산운용에 매각, 지분 24.29% → 19.33%(DART·보도). 탐방 메모에는 이 내용이 없음</li>
+<li>회사가 주가에 대해 한 말: 원문에 없음. 작성자 메모는 «현재 EPS 적자, 2027년 마진 개선이 숫자로 확인되기 전까지는 기대가 선반영된 구간»</li>
+</ul>
+<h2>7. 리스크</h2>
+<ol>
+<li><strong>믹스 전환 지연:</strong> 2027년 1월 전환은 산업재 월별 계약이 끝나야 가능. 고객 물량(특히 SDI·기타 셀사)이 계획대로 오지 않으면 «레벨업» 시점이 밀림</li>
+<li><strong>원가 내재화 실행:</strong> 용광로 본격 가동(2027년 7월)과 코팅 4대 추가(상반기)가 늦어지면 회사가 말한 마진 개선(+3%p, 7~10%)이 2027년 숫자에 덜 들어옴</li>
+<li><strong>LME와 스프레드:</strong> 알루미늄 가격이 오르면 원가가 먼저 오르고 판매가는 늦게 따라옴. 3Q26 매출총이익률 하락과 같은 방향</li>
+<li><strong>재무 부담:</strong> 순차입금 약 2,353억, 3Q26 누적 영업현금흐름 -327억, 재고 1,215억(연초 879억). 영업이익이 작으면 이자로 순이익 적자가 이어짐</li>
+<li><strong>고객 집중과 주주 변화:</strong> 상위 2개 고객이 매출의 36%<span class="src">(DART)</span>. 최대주주 도요알미늄 지분 일부 매각</li>
+</ol>
+<section class="box warn"><h2>검증실</h2>
+<h3>이 해석이 틀릴 수 있는 곳</h3>
+<ul>
+<li><strong>원문이 1차 자료가 아니다</strong> — 회사와의 대화를 직접 받아 적은 것이 아니라 전달 노트를 다시 정리한 메모다. 작성자 스스로 11/10 노트와 LG 배정 대수(최대 3대 → 2대), 노벨리스 마진(15~20% → 10~20%)이 다르고 어느 쪽이 최종인지 모른다고 적었다. 압연기 배분과 마진 숫자는 한 단계 걸러진 숫자로 봐야 한다</li>
+<li><strong>«마진은 그대로»가 정확하지 않을 수 있다</strong> — 회사는 올해 마진이 그대로라고 했지만 공시 숫자는 2Q26 매출총이익률 7.8% → 3Q26 4.6%로 오히려 낮아졌다. 믹스뿐 아니라 LME 상승·스프레드가 함께 움직이고 있어, 2027년 믹스 전환만으로 회사가 말한 배터리향 10~15%가 연결 이익률로 나온다고 보기 어렵다</li>
+<li><strong>진행일이 불확실하다</strong> — 원문 머리말은 11/1이지만 본문은 11/10 노트와 비교하고 있다. 탐방 시점이 11월 중순 이후라면 도요알미늄 지분 매각(11/4 결제) 이후의 대화일 수 있고, 그 내용이 빠진 이유도 달라진다</li>
+</ul>
+<h3>숫자 대조</h3>
+<table>
+<thead>
+<tr>
+<th>원문 내용</th>
+<th>대조</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>올해 매출만 늘고 마진은 그대로</td>
+<td>DART 3Q26 매출 +60.8%, 영업이익률 0.9%(2Q26 1.8%), 매출총이익률 7.8% → 4.6%</td>
+<td>매출 증가 일치, 마진은 «그대로»보다 약간 하락</td>
+</tr>
+<tr>
+<td>4월 흑자전환은 25개월 만</td>
+<td>DART 분기 기준 2Q26 영업이익 17.4억, 직전 흑자 분기 2Q24(4.0억)</td>
+<td>분기로는 8분기 만. 월 단위는 대조 불가</td>
+</tr>
+<tr>
+<td>LG엔솔·도요타 투자금 1,200억으로 용광로 건설</td>
+<td>DART: 2023년 LG엔솔·도요타통상·JKL PE에서 약 1,250억 조달, Cold Mill Line 등 1,170억 투자 결정(2023-07) → 2025년 12월 완료</td>
+<td>금액 대체로 일치. 투자 주체는 도요타통상, JKL PE 포함</td>
+</tr>
+<tr>
+<td>용광로 2027년 7월 본격 가동</td>
+<td>신한투자증권 기사: 2025년 7월 완공, 2027년 하반기 배터리향 스트립 내재화 본격화</td>
+<td>같은 방향(완공과 본격 가동은 다른 시점)</td>
+</tr>
+<tr>
+<td>원가 90% 스트립, 노벨리스 단독 의존</td>
+<td>DART: AL-STRIP 주요 매입처 노벨리스코리아</td>
+<td>매입처 일치. 90% 비중은 공시로 대조 불가</td>
+</tr>
+<tr>
+<td>기타 ESS 셀사에 유럽 ACC</td>
+<td>DART: ACC 공급계약(2022-05 ~ 2030-12) 존재. 유럽 매출 3Q26 누적 62억(전년 183억)</td>
+<td>계약은 있으나 최근 유럽 매출은 감소</td>
+</tr>
+<tr>
+<td>LG 2대 고정</td>
+<td>DART: LG에너지솔루션 공급계약(2023-01 ~ 2030-12), 주요 매출처 1순위</td>
+<td>관계 일치. 대수는 공시로 대조 불가</td>
+</tr>
+<tr>
+<td>압연기 6대·3교대</td>
+<td>DART: 포승공장 3교대, 압연 9개월 생산능력 25,200톤, 가동률 74.6%</td>
+<td>3교대 일치. 대수는 공시에 없음</td>
+</tr>
+<tr>
+<td>배터리향 OPM 10~15%, 산업재 15%</td>
+<td>9월 IR 메모: 삼원계 15%, LFP 12%, 산업재 10%</td>
+<td>산업재 마진이 9월 10% → 이번 15%로 다름(전달 경로 차이 가능)</td>
+</tr>
+<tr>
+<td>탄소코팅 1대 9월 완공</td>
+<td>9월 IR 메모: 평택 카본코팅 2대, 연말 완공 예정</td>
+<td>대수·시점 표현이 다름</td>
+</tr>
+<tr>
+<td>PBR 2.85배</td>
+<td>12-14 기준 PBR 4.1배(BPS 14,514원), 2.85배는 주가 약 41,400원 수준<span class="src">(내 계산)</span></td>
+<td>작성 시점 주가 기준으로 추정</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box mint"><h2>핵심 결론</h2>
+<ul>
+<li><strong>2026년은 «물량의 해»</strong> — 3분기 누적 매출이 이미 2025년 연간을 넘었지만, 산업재 월별 계약에 묶여 믹스를 못 바꿔 영업이익률은 0~2%에 머묾</li>
+<li><strong>2027년 이익 개선은 세 단계로 예고됨</strong> — 1월 믹스 전환(5대 배터리), 상반기 탄소코팅 내재화(+3%p), 7월 스트립 내재화(노벨리스 마진 절반) <span class="src">(회사)</span></li>
+<li><strong>고객은 LG 중심에서 분산</strong> — LG 2대·SDI 1대·기타 ESS 1대·NCA 1대. 다만 SDI·기타 셀사·우주·로봇 고객은 공시로 확인되지 않음</li>
+<li><strong>숫자는 한 단계 걸러진 메모</strong> — 이전 노트와 배정 대수·마진이 다르고, 공시 매출총이익률은 오히려 낮아짐</li>
+<li><strong>재무 부담이 남아 있음</strong> — 순차입금 약 2,353억, 영업현금흐름 마이너스, 최대주주 일부 지분 매각</li>
+<li><strong>한 줄:</strong><mark> 2027년 1월 믹스 전환과 하반기 원가 내재화가 실제 분기 영업이익률로 나오는지가 이 메모의 주장을 확인하는 지점</mark></li>
+</ul>
+<p><em>본 노트는 팀 이너프의 탐방 정리 메모와 공시·외부 자료를 바탕으로 한 개인 기록이며 투자 권유가 아님. 회사 발언은 모두 전달된 내용임.</em></p>
+</section><h2>부록 A. 용어 설명집</h2>
+<table>
+<thead>
+<tr>
+<th>약어·용어</th>
+<th>원어</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>알루미늄박(알박)</td>
+<td>Aluminium Foil</td>
+<td>알루미늄을 종이보다 얇게 눌러 편 박. 배터리 양극집전체·포장재에 씀</td>
+</tr>
+<tr>
+<td>양극집전체</td>
+<td>Cathode Current Collector</td>
+<td>양극재를 바르는 얇은 금속판, 전류를 모아 밖으로 전달</td>
+</tr>
+<tr>
+<td>알루미늄 스트립</td>
+<td>AL-STRIP</td>
+<td>박으로 압연하기 전 단계의 얇은 알루미늄 판(원재료)</td>
+</tr>
+<tr>
+<td>압연기</td>
+<td>Rolling Mill</td>
+<td>금속을 롤 사이로 통과시켜 얇게 만드는 설비</td>
+</tr>
+<tr>
+<td>탄소코팅</td>
+<td>Carbon Coating</td>
+<td>박 표면에 탄소를 입혀 전도성을 높이는 공정. LFP 배터리용에 필요</td>
+</tr>
+<tr>
+<td>LFP</td>
+<td>Lithium Iron Phosphate</td>
+<td>리튬인산철 배터리. ESS에 많이 씀</td>
+</tr>
+<tr>
+<td>NCA</td>
+<td>Nickel Cobalt Aluminium</td>
+<td>니켈·코발트·알루미늄 양극재를 쓰는 삼원계 배터리</td>
+</tr>
+<tr>
+<td>ESS</td>
+<td>Energy Storage System</td>
+<td>에너지저장장치</td>
+</tr>
+<tr>
+<td>PCB</td>
+<td>Printed Circuit Board</td>
+<td>인쇄회로기판</td>
+</tr>
+<tr>
+<td>LME</td>
+<td>London Metal Exchange</td>
+<td>런던금속거래소, 알루미늄 가격 기준</td>
+</tr>
+<tr>
+<td>스프레드</td>
+<td>Spread</td>
+<td>판매가와 원재료 구매가의 차이</td>
+</tr>
+<tr>
+<td>믹스</td>
+<td>Product Mix</td>
+<td>제품 구성 비율</td>
+</tr>
+<tr>
+<td>3자배정 유상증자</td>
+<td>Third-party Allotment</td>
+<td>특정 투자자에게 새 주식을 발행해 자금을 받는 방식</td>
+</tr>
+<tr>
+<td>CB</td>
+<td>Convertible Bond</td>
+<td>전환사채</td>
+</tr>
+<tr>
+<td>OPM</td>
+<td>Operating Profit Margin</td>
+<td>영업이익률</td>
+</tr>
+<tr>
+<td>PER·PBR</td>
+<td>Price to Earnings·Book-value Ratio</td>
+<td>주가수익비율·주가순자산비율</td>
+</tr>
+</tbody>
+</table>
+<h2>부록 B. 출처</h2>
+<ul>
+<li>원문: 2026-11-01 삼아알미늄 탐방 (팀 이너프, enough 2026-12-14 게시, Notion 링크 본문)</li>
+<li>참고 원문: 2026-09-08 삼아알미늄 IR (9월 IR 메모, 비교용)</li>
+<li>DART: 2026년 3분기보고서 기재정정(20261123000065), 반기보고서(20260814003238), 1분기보고서(20260515001558), 2025년 사업보고서(20260318000860)·분기·반기보고서, 2024년 사업·분기보고서, 주식등의대량보유상황보고서(도요알미늄 20261102000172·20261105000272, J.P. Morgan 20261109000027·20261211000597), 최대주주등소유주식변동신고서(20261106800797)</li>
+<li>보도: 이데일리·스톡플러스 2026-10-15(신한투자증권 리포트), 한국경제TV 2026-08-31, 데이터투자 2026-11-02, 디지털투데이 2026-11-05</li>
+<li>시세: 네이버 증권(2026-12-15 조회, 12-14 종가)</li>
+</ul><script type="module">import m from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";m.initialize({startOnLoad:true,theme:"base",themeVariables:{primaryColor:"#eaf2fd",primaryBorderColor:"#2f6fbf",lineColor:"#555",fontFamily:"-apple-system,Apple SD Gothic Neo,sans-serif"}});</script></body></html>
