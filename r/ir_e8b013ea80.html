@@ -1,0 +1,780 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>[오라클(IT)] 261215 컨콜 · AI 클라우드 인프라 매출 146% 급증과 현금 소진 확대</title><style>
+:root{--ink:#222;--mut:#555;--line:#e3e6ea;--blue:#2f6fbf;--pink:#c2185b;--mint:#e9f7f2;--mintb:#3aa57a;
+--info:#eaf2fd;--infob:#3b7dd8;--warn:#fff4e5;--warnb:#e08a00;--mark:#fff3a3}
+*{box-sizing:border-box}
+body{font-family:-apple-system,"Pretendard","Apple SD Gothic Neo",sans-serif;background:#fff;color:var(--ink);
+max-width:860px;margin:0 auto;padding:36px 20px 80px;line-height:1.75;font-size:16px}
+h1{font-size:28px;line-height:1.35;margin:0 0 20px;letter-spacing:-.3px}
+h2{font-size:22px;color:var(--ink);margin:44px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:18px;color:var(--blue);margin:28px 0 10px}
+p{margin:8px 0}ul,ol{padding-left:22px;margin:8px 0}li{margin:5px 0}li>ul{margin:3px 0}
+strong{font-weight:700}
+li>strong:first-child,p>strong:first-child{color:var(--pink)}
+.src{color:var(--pink);font-weight:600;font-size:.92em}
+mark{background:var(--mark);padding:0 2px;border-radius:2px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#f4f6f8;font-weight:700}tr:nth-child(even) td{background:#fafbfc}
+blockquote{border-left:4px solid var(--infob);background:var(--info);margin:12px 0;padding:8px 14px;border-radius:0 6px 6px 0}
+code{background:#f2f3f5;padding:1px 5px;border-radius:4px;font-size:.9em}
+a{color:var(--blue)}
+.box{border-radius:10px;padding:6px 20px 12px;margin:22px 0;border:1px solid}
+.box>h2{border:0;margin:12px 0 6px;font-size:19px;padding:0}
+.box.mint{background:var(--mint);border-color:#bfe6d6}.box.mint>h2{color:var(--mintb)}
+.box.info{background:var(--info);border-color:#c9dcf7}.box.info>h2{color:var(--infob)}
+.box.warn{background:var(--warn);border-color:#f3d8a8}.box.warn>h2{color:var(--warnb)}
+.box table td{background:#fff}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:22px 0;background:#fbfcfd}
+.kpi .kt{font-weight:700;font-size:17px}.kpi .ks{color:var(--mut);font-size:13.5px;margin-bottom:12px}
+.kpi .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi .c{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .l{font-size:13px;color:var(--mut)}.kpi .v{font-size:26px;font-weight:800;color:var(--blue);line-height:1.3}
+.kpi .d{font-size:12.5px;color:var(--mut)}
+.chart{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:20px 0;background:#fff}
+.chart .ct{font-weight:700}.chart .cs{color:var(--mut);font-size:13px}
+.chart svg{width:100%;height:auto;display:block;margin-top:6px}
+pre.mermaid{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+</style></head><body><h1>오라클(ORCL) 컨콜 정리 — 2026-12-15</h1>
+<section class="box mint"><h2>핵심 요약</h2>
+<ul>
+<li><strong>한 줄:</strong><mark> 오라클 FY27 2분기(2026년 9~11월)는 <mark>클라우드 인프라(OCI) 매출 +146%</mark>로 매출·EPS 모두 자체 가이던스 상단을 넘었지만, 데이터센터 투자를 앞당기며 분기 잉여현금흐름이 -244억 달러로 커졌고 수주잔고(RPO)는 전 분기보다 줄었다</mark></li>
+<li><strong>자료 성격 (캡처):</strong> 원문은 증권앱 «어닝콜» AI 실시간 번역 화면 캡처 1장(한국시간 12/15 07:05, 콜 시작 4분 32초 시점). 경영진(CFO) 발언 두 문장과 영어 자막 한 줄만 담김 → 본문 숫자는 회사 보도자료·컨콜 녹취로 보강</li>
+<li><strong>FY27 2Q 실적 (회사 발표):</strong> 매출 220.9억 달러(+38%), 총 클라우드 매출 143.3억 달러(+80%), non-GAAP 영업이익 93.4억 달러(+39%, 이익률 42%), non-GAAP EPS 2.04달러(전년 일회성 이익 제외 +33%). GAAP EPS 1.58달러</li>
+<li><strong>클라우드 구성 (회사 발표):</strong> 클라우드 인프라(IaaS) 100.4억 달러(+146%, 1Q 121%·4Q FY26 93%에서 3분기 연속 가속), 클라우드 애플리케이션(SaaS) 42.9억 달러(+10%). IaaS가 전사 매출의 45%<span class="src">(내 계산)</span></li>
+<li><strong>가이던스 (회사 발표):</strong> 3Q 매출 +36~40%, 클라우드 +75~81%(USD), non-GAAP EPS 2.03~2.11달러. FY27 매출 900억 달러 이상 유지, non-GAAP EPS «8.10달러 이상»으로 상향 표현</li>
+<li><strong>주의: 이익률 <span class="src">(회사)</span>:</strong> CFO는 «텍사스 Shackelford(섀클퍼드) 데이터센터 가동 시작으로 3Q·4Q 영업이익률이 다소 낮아질 것»이라고 언급. 캡처 첫 문장이 이 대목</li>
+<li><strong>주의: 현금흐름 (회사 발표):</strong> 분기 설비투자 308억 달러, 잉여현금흐름 -244억 달러. FY27 설비투자 900~950억 달러 유지, 하반기 잉여현금흐름 약 -50억 달러 예상. 차입금 약 1,349억 달러<span class="src">(내 계산)</span></li>
+<li><strong>RPO (회사 발표):</strong> 6,380억 달러, 전년 대비 +1,150억 달러지만 1Q(6,640억)보다 -260억 달러. 미 상무부 첨단 반도체 원격접근 임시 규정에 따른 일부 계약 제외가 원인이고, 신규 클라우드 인프라 계약 420억 달러(구글·메타 등)로 대부분 메웠다고 설명</li>
+<li><strong>주가 (시세 자료):</strong> 발표 전 12/14 종가 98.60달러(+1.46%), 12/15 장 마감 후 약 107.92달러(+9.5%, 내 계산). 시가총액 약 3,400억 달러, FY27 non-GAAP EPS 가이던스(8.10달러) 기준 약 13.3배<span class="src">(내 계산)</span></li>
+</ul>
+<div class="kpi"><div class="kt">오라클 컨콜 핵심 숫자</div><div class="ks">2026-12-15 컨콜(한국시간) · FY27 2Q 회사 보도자료, 화면 캡처</div><div class="g"><div class="c"><div class="l">총 클라우드 매출</div><div class="v">143.3억 달러</div><div class="d">전년 대비 +80%, 가이던스(+65~71%) 상회 (회사 발표)</div></div><div class="c"><div class="l">클라우드 인프라(IaaS)</div><div class="v">+146%</div><div class="d">100.4억 달러, 1Q 121%에서 가속 (회사 발표)</div></div><div class="c"><div class="l">non-GAAP EPS</div><div class="v">2.04달러</div><div class="d">가이던스 1.85~1.93달러 상단 초과, 일회성 제외 +33% (회사 발표)</div></div><div class="c"><div class="l">잉여현금흐름</div><div class="v">-244억 달러</div><div class="d">분기 설비투자 308억 달러, 매출의 1.4배 (회사 발표·내 계산)</div></div></div></div>
+</section><section class="box mint"><h2>시장의 시각 vs 회사 설명</h2>
+<table>
+<thead>
+<tr>
+<th>시장이 보는 것</th>
+<th>회사 설명</th>
+<th>남는 확인 사항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OCI 성장은 데이터센터 완공 일정에 달려 있다</td>
+<td>2Q에 77개 프로젝트(7개국) 인도, GPU 대부분을 계획보다 6주 이상 앞당겨 인도. 애빌린 캠퍼스(GB200 45.5만 개, 832MW) 완전 인도</td>
+<td>뉴멕시코·위스콘신 인허가, 섀클퍼드(1월)·미시간(2027년 여름) 일정</td>
+</tr>
+<tr>
+<td>수주잔고(RPO)가 줄었다</td>
+<td>규제(첨단 반도체 원격접근 규정)로 일부 계약을 뺐고, 분기 중 대부분, 12월 초 나머지 가치를 재계약으로 채움</td>
+<td>12월 재계약분은 3Q RPO에서 확인. 3Q 실적 2027-03-11 예정</td>
+</tr>
+<tr>
+<td>OpenAI 쏠림</td>
+<td>OpenAI 재무·사업을 가까이 보고 있고 감사받은 RPO에 반영. 수요가 공급보다 많아 다른 고객으로 재배치 가능(마이크로소프트 반납 클러스터를 12% 비싸게 재판매)</td>
+<td>고객별 RPO 비중은 공시 없음</td>
+</tr>
+<tr>
+<td>현금 소진과 부채</td>
+<td>FY27~FY30 투자 자금은 확보 완료(2Q 주식 100억+회사채 100억 달러). 고객 선수금 400억·고객 제공 하드웨어 450억·공급사 금융 250억 달러로 약 1,100억 달러 선지출을 미룸</td>
+<td>공급사 금융(157억 달러, 고정 5.5%) 등 사실상 부채성 조달의 규모</td>
+</tr>
+<tr>
+<td>이익률이 꺾이나</td>
+<td>2Q non-GAAP 이익률 42%로 1Q와 비슷. 3Q·4Q는 섀클퍼드 가동 초기 비용으로 다소 하락</td>
+<td>하락 폭은 숫자로 제시 안 함</td>
+</tr>
+<tr>
+<td>기존 소프트웨어 사업</td>
+<td>라이선스·지원 매출 -4%, 하드웨어 -7%는 클라우드 이전 때문. SaaS 이전 시 매출 3~4배</td>
+<td>소프트웨어 지원 매출(48.4억 달러, -2%) 감소 속도</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box info"><h2>자료 안내</h2>
+<ul>
+<li>원자료: 사진 1장 <code>24899.jpg</code> → 2026-12-15 오라클 컨콜. 팀 이너프 방, 2026-12-15 07:05 게시(게시자 enough). OCR 437자</li>
+<li>화면 정체: 증권앱의 해외 기업 «어닝콜» AI 실시간 번역 화면(앱 이름은 캡처에 없음). 상단 «오라클 133,163원 +1.4%», «12월 15일 오전 7:00», «실적 예상보다 12.1% 상회», 탭 «AI 분석 / 발표 내용 / 지난 발표», 재생 위치 04:32, 711명 시청 중</li>
+<li>진행일 판단: 오라클은 미 동부 2026-12-14 16:05에 실적을 발표하고 16:00 미 중부(= 17:00 동부 = <strong>한국시간 12/15 07:00</strong>)에 컨콜. 캡처의 «12월 15일 오전 7:00»과 일치 → 진행일은 한국시간 2026-12-15(현지 12/14)</li>
+<li>형식: 실적 발표 컨콜 앞부분 CFO(힐러리 맥슨) 발표. 캡처에는 02:56·03:41 두 문장의 한국어 번역과 영어 자막 일부만 있음. 질의응답은 캡처에 없음 → 녹취(Motley Fool·Investing.com)로 보강</li>
+<li>표시 규칙: (캡처) = 화면 글자, (회사 발표) = 보도자료·8-K·컨콜 발언, <span class="src">(내 계산)</span>, <span class="src">(내 판단)</span></li>
+<li>재무 숫자 기준: 오라클 FY27 2Q 보도자료(2026-12-14, 분기 말 2026-11-30, 8-K 첨부 99.1과 같은 표). 회계연도는 6월 시작(FY27 = 2026-06~2027-05)</li>
+<li>DART 대조: <strong>해당 없음</strong>(미국 상장 해외 기업). 대신 회사 보도자료·SEC 공시 표로 대조</li>
+<li>캡처 품질: 이미지 자체는 선명. OCR 오인식이 많아 원본 사진을 직접 읽어 정정</li>
+<li><strong>OCR 정정 목록:</strong> «+7.496» = <strong>+1.4%</strong> / «모든 어딩클» = <strong>모든 어닝콜</strong> / «12월 75일 오전 7 00» = <strong>12월 15일 오전 7:00</strong> / «IlIllu surong acceleration after growthrates o 12196in Q7and» = <strong>(음성 표시 아이콘) strong acceleration after growth rates of 121% in Q1 and</strong> / «03.41» = <strong>03:41</strong> / «영업이익물» = <strong>영업이익률</strong> / «낮아지켓지만» = <strong>낮아지겠지만</strong> / «주당순이의은» = <strong>주당순이익은</strong> / «웃돌앗고» = <strong>웃돌았고</strong> / «3396 증가햇습니다» = <strong>33% 증가했습니다</strong> / «0256» = <strong>02:56</strong> / «플라우드» = <strong>클라우드</strong> / «809 늘여» = <strong>80% 늘며</strong> / «가이터스트 상회햇고» = <strong>가이던스를 상회했고</strong> / «429틀» = <strong>42%를</strong> / «0432» = <strong>04:32</strong> / «기1명 시청 중» = <strong>711명 시청 중</strong> / «한 EN» = <strong>한 / EN(언어 전환 버튼)</strong></li>
+<li>번역 정정(캡처 → 원어): «Shackleford» = 회사 표기 <strong>Shackelford</strong>(텍사스 섀클퍼드 카운티 데이터센터). «하반기 영업이익률»은 원어 «Q3 and Q4»(FY27 하반기 = 2026-12~2027-05). 캡처 03:41 문장은 원어로 이익률 전망과 EPS 문장 두 개가 한 문장으로 합쳐진 번역</li>
+<li>외부 대조: <a href="https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion">오라클 보도자료(IR)</a> / <a href="https://s23.q4cdn.com/440135859/files/content_files/2q27-pressrelease-December_FINAL.pdf">보도자료 PDF</a> / <a href="https://investor.oracle.com/files/content_files/Q2-FY27-Oracle-Earnings-Slides.pdf">실적 슬라이드</a> / <a href="https://fool.com/earnings/call-transcripts/2026/12/15/oracle-orcl-q2-2027-earnings-call-transcript">Motley Fool 녹취</a> / <a href="https://uk.investing.com/news/stock-market-news/earnings-call-transcript-oracle-tops-q2-2027-estimates-as-cloud-growth-accelerates-93CH-5036031">Investing.com 녹취 요약</a> / <a href="https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat">SiliconANGLE</a> / <a href="https://finance.yahoo.com/markets/stocks/articles/oracle-beats-quarterly-forecasts-cloud-213900560.html">Yahoo(Proactive)</a> / <a href="https://marketbeat.com/instant-alerts/price-oracle-nyse-orcl-shares-gap-up-after-better-than-expected-earnings-2026-12-15">MarketBeat 12/15 시세</a> / <a href="https://qz.com/oracle-stock-jumps-earnings-analysts-ai-data-centers-121526">Quartz 12/15</a> / 과거 분기: <a href="https://sec.gov/Archives/edgar/data/1341439/000119312526265848/orcl-ex99_1.htm">FY26 4Q 8-K</a>·<a href="https://sec.gov/Archives/edgar/data/1341439/000119312526100148/orcl-ex99_1.htm">FY26 3Q 8-K</a> / 환율 <a href="https://yna.co.kr/amp/view/AKR20261214132800002">연합뉴스 12/14</a></li>
+</ul>
+<hr />
+</section><h2>1. 회사 개요</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>내용</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>정체</td>
+<td>미국 기업용 소프트웨어·클라우드 회사(NYSE: ORCL), 본사 텍사스 오스틴. 회계연도 6월~이듬해 5월</td>
+<td>회사 발표</td>
+</tr>
+<tr>
+<td>경영진</td>
+<td>CEO 2인 체제(클레이 마구엑: 인프라, 마이크 시실리아: 애플리케이션), CFO 힐러리 맥슨</td>
+<td>컨콜</td>
+</tr>
+<tr>
+<td>매출 구분</td>
+<td>클라우드(IaaS + SaaS) / 소프트웨어(라이선스·지원) / 하드웨어 / 서비스</td>
+<td>회사 발표</td>
+</tr>
+<tr>
+<td>FY26 실적</td>
+<td>매출 673.6억 달러, non-GAAP 영업이익 289.3억 달러(이익률 43%), non-GAAP EPS 7.63달러</td>
+<td>회사 발표(FY26 4Q 8-K)</td>
+</tr>
+<tr>
+<td>주요 인프라 고객</td>
+<td>OpenAI, 구글(TPU 클러스터·GPU 임차), 메타(GPU 10만 개 이상), 마이크로소프트(멀티클라우드)</td>
+<td>컨콜</td>
+</tr>
+<tr>
+<td>중기 목표</td>
+<td>FY28 하반기 잉여현금흐름 흑자 전환, FY29 잉여현금흐름 300억 달러 이상, FY30 매출 2,250억 달러 이상, 순부채/조정 EBITDA 3.5배 미만</td>
+<td>회사 발표(투자자의 날 재확인)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>FY27 2Q 매출 구성 (회사 발표, 백만 달러)</strong></p>
+<div class="chart"><div class="ct">FY27 2Q 매출 구성 (회사 발표)</div><svg viewBox="0 0 760 232" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">클라우드 인프라(IaaS)</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">10,037백만 달러 (45%)</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">클라우드 앱(SaaS)</text><rect x="170" y="48" width="188.1" height="22" rx="3" fill="#2f6fbf"/><text x="366.1" y="64" font-size="13" fill="#222">4,291백만 달러 (19%)</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">소프트웨어 지원</text><rect x="170" y="84" width="212.4" height="22" rx="3" fill="#2f6fbf"/><text x="390.4" y="100" font-size="13" fill="#222">4,844백만 달러 (22%)</text><text x="160" y="136" font-size="13.5" text-anchor="end" fill="#222">소프트웨어 라이선스</text><rect x="170" y="120" width="34.8" height="22" rx="3" fill="#2f6fbf"/><text x="212.8" y="136" font-size="13" fill="#222">793백만 달러 (4%)</text><text x="160" y="172" font-size="13.5" text-anchor="end" fill="#222">서비스</text><rect x="170" y="156" width="61.4" height="22" rx="3" fill="#2f6fbf"/><text x="239.4" y="172" font-size="13" fill="#222">1,401백만 달러 (6%)</text><text x="160" y="208" font-size="13.5" text-anchor="end" fill="#222">하드웨어</text><rect x="170" y="192" width="31.7" height="22" rx="3" fill="#2f6fbf"/><text x="209.7" y="208" font-size="13" fill="#222">723백만 달러 (3%)</text></svg></div>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th style="text-align: right;">FY27 2Q</th>
+<th style="text-align: right;">전년 동기</th>
+<th style="text-align: right;">증감</th>
+<th style="text-align: right;">비중</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>클라우드 인프라(IaaS)</td>
+<td style="text-align: right;">10,037</td>
+<td style="text-align: right;">4,079</td>
+<td style="text-align: right;">+146%</td>
+<td style="text-align: right;">45%</td>
+</tr>
+<tr>
+<td>클라우드 앱(SaaS)</td>
+<td style="text-align: right;">4,291</td>
+<td style="text-align: right;">3,898</td>
+<td style="text-align: right;">+10%</td>
+<td style="text-align: right;">19%</td>
+</tr>
+<tr>
+<td>소프트웨어(라이선스+지원)</td>
+<td style="text-align: right;">5,637</td>
+<td style="text-align: right;">5,877</td>
+<td style="text-align: right;">-4%</td>
+<td style="text-align: right;">26%</td>
+</tr>
+<tr>
+<td>하드웨어</td>
+<td style="text-align: right;">723</td>
+<td style="text-align: right;">776</td>
+<td style="text-align: right;">-7%</td>
+<td style="text-align: right;">3%</td>
+</tr>
+<tr>
+<td>서비스</td>
+<td style="text-align: right;">1,401</td>
+<td style="text-align: right;">1,428</td>
+<td style="text-align: right;">-2%</td>
+<td style="text-align: right;">6%</td>
+</tr>
+<tr>
+<td>합계</td>
+<td style="text-align: right;">22,089</td>
+<td style="text-align: right;">16,058</td>
+<td style="text-align: right;">+38%</td>
+<td style="text-align: right;">100%</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>단위 백만 달러(회사 발표). IaaS 비중 45%는 내 계산(전년 동기 25%)</li>
+</ul>
+<pre class="mermaid">flowchart LR
+  A[엔비디아·AMD·브로드컴&lt;br/&gt;GPU·가속기] --&gt; C[오라클 데이터센터&lt;br/&gt;애빌린·섀클퍼드 등]
+  P[전력·부지&lt;br/&gt;인허가] --&gt; C
+  F[고객 선수금·공급사 금융&lt;br/&gt;회사채·주식] --&gt; C
+  C --&gt; I[클라우드 인프라 IaaS&lt;br/&gt;AI 학습·추론 임대]
+  I --&gt; I1[OpenAI·메타·구글&lt;br/&gt;AI 연구소·기업]
+  D[오라클 DB·Fusion·NetSuite&lt;br/&gt;헬스·산업 앱] --&gt; S[클라우드 앱 SaaS&lt;br/&gt;멀티클라우드 DB]
+  S --&gt; S1[기업 고객&lt;br/&gt;설치 기반 클라우드 이전]
+</pre>
+<ul>
+<li>흐름의 뜻<span class="src">(내 판단)</span>: 매출 성장은 «데이터센터를 얼마나 빨리 짓고 GPU를 넣어 고객에게 넘기느냐»로 결정된다. 2Q 실적 초과도 인도를 앞당긴 결과라고 회사가 설명했고, 같은 이유로 설비투자도 앞당겨졌다</li>
+</ul>
+<h2>2. 실적 흐름과 가이던스</h2>
+<div class="chart"><div class="ct">분기 매출과 non-GAAP 영업이익률</div><div class="cs">회사 보도자료 수치. 이익률은 non-GAAP 영업이익 ÷ 매출(내 계산). 1Q FY26·1Q FY27 영업이익은 반기 누계에서 2분기를 뺀 값. 3Q FY27은 회사가 이익률 수치를 주지 않아 E 표시 안 함</div><svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><line x1="60" x2="700" y1="290.0" y2="290.0" stroke="#e3e6ea"/><text x="52" y="294.0" font-size="12" text-anchor="end" fill="#555">0</text><line x1="60" x2="700" y1="222.5" y2="222.5" stroke="#e3e6ea"/><text x="52" y="226.5" font-size="12" text-anchor="end" fill="#555">12,500</text><line x1="60" x2="700" y1="155.0" y2="155.0" stroke="#e3e6ea"/><text x="52" y="159.0" font-size="12" text-anchor="end" fill="#555">25,000</text><line x1="60" x2="700" y1="87.5" y2="87.5" stroke="#e3e6ea"/><text x="52" y="91.5" font-size="12" text-anchor="end" fill="#555">37,500</text><line x1="60" x2="700" y1="20.0" y2="20.0" stroke="#e3e6ea"/><text x="52" y="24.0" font-size="12" text-anchor="end" fill="#555">50,000</text><text x="708" y="294.0" font-size="12" fill="#c2185b">0%</text><text x="708" y="226.5" font-size="12" fill="#c2185b">25%</text><text x="708" y="159.0" font-size="12" fill="#c2185b">50%</text><text x="708" y="91.5" font-size="12" fill="#c2185b">75%</text><text x="708" y="24.0" font-size="12" fill="#c2185b">100%</text><rect x="83.5" y="209.4" width="59.7" height="80.6" rx="3" fill="#2f6fbf"/><text x="113.3" y="203.4" font-size="12" text-anchor="middle" fill="#222">14,926</text><text x="113.3" y="308" font-size="12.5" text-anchor="middle" fill="#222">1Q FY26</text><rect x="190.1" y="203.3" width="59.7" height="86.7" rx="3" fill="#2f6fbf"/><text x="220.0" y="197.3" font-size="12" text-anchor="middle" fill="#222">16,058</text><text x="220.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q FY26</text><rect x="296.8" y="197.2" width="59.7" height="92.8" rx="3" fill="#2f6fbf"/><text x="326.7" y="191.2" font-size="12" text-anchor="middle" fill="#222">17,190</text><text x="326.7" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q FY26</text><rect x="403.5" y="186.4" width="59.7" height="103.6" rx="3" fill="#2f6fbf"/><text x="433.3" y="180.4" font-size="12" text-anchor="middle" fill="#222">19,184</text><text x="433.3" y="308" font-size="12.5" text-anchor="middle" fill="#222">4Q FY26</text><rect x="510.1" y="185.5" width="59.7" height="104.5" rx="3" fill="#2f6fbf"/><text x="540.0" y="179.5" font-size="12" text-anchor="middle" fill="#222">19,345</text><text x="540.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">1Q FY27</text><rect x="616.8" y="170.7" width="59.7" height="119.3" rx="3" fill="#2f6fbf"/><text x="646.7" y="164.7" font-size="12" text-anchor="middle" fill="#222">22,089</text><text x="646.7" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q FY27</text><polyline fill="none" stroke="#c2185b" stroke-width="2.5" points="113.3,177.1 220.0,176.9 326.7,174.2 433.3,169.0 540.0,176.3 646.7,175.8"/><circle cx="113.3" cy="177.1" r="4" fill="#c2185b"/><text x="113.3" y="168.1" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">41.8%</text><circle cx="220.0" cy="176.9" r="4" fill="#c2185b"/><text x="220.0" y="167.9" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">41.9%</text><circle cx="326.7" cy="174.2" r="4" fill="#c2185b"/><text x="326.7" y="165.2" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">42.9%</text><circle cx="433.3" cy="169.0" r="4" fill="#c2185b"/><text x="433.3" y="160.0" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">44.8%</text><circle cx="540.0" cy="176.3" r="4" fill="#c2185b"/><text x="540.0" y="167.3" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">42.1%</text><circle cx="646.7" cy="175.8" r="4" fill="#c2185b"/><text x="646.7" y="166.8" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">42.3%</text><rect x="60" y="318" width="12" height="12" fill="#2f6fbf"/><text x="78" y="328" font-size="12.5">매출(백만 달러)</text><line x1="250" x2="270" y1="324" y2="324" stroke="#c2185b" stroke-width="2.5"/><text x="276" y="328" font-size="12.5">non-GAAP 영업이익률(%)</text></svg></div>
+<h3>2-1. 분기 실적 (회사 발표, 백만 달러)</h3>
+<table>
+<thead>
+<tr>
+<th>분기(종료월)</th>
+<th style="text-align: right;">매출</th>
+<th style="text-align: right;">YoY</th>
+<th style="text-align: right;">클라우드 매출</th>
+<th style="text-align: right;">클라우드 YoY</th>
+<th style="text-align: right;">IaaS YoY</th>
+<th style="text-align: right;">non-GAAP 영업이익</th>
+<th style="text-align: right;">이익률</th>
+<th style="text-align: right;">non-GAAP EPS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1Q FY26 (2025-08)</td>
+<td style="text-align: right;">14,926</td>
+<td style="text-align: right;">+12%</td>
+<td style="text-align: right;">7,186</td>
+<td style="text-align: right;">+28%</td>
+<td style="text-align: right;">+55%</td>
+<td style="text-align: right;">6,236</td>
+<td style="text-align: right;">41.8%</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>2Q FY26 (2025-11)</td>
+<td style="text-align: right;">16,058</td>
+<td style="text-align: right;">+14%</td>
+<td style="text-align: right;">7,977</td>
+<td style="text-align: right;">+34%</td>
+<td style="text-align: right;">+68%</td>
+<td style="text-align: right;">6,721</td>
+<td style="text-align: right;">41.9%</td>
+<td style="text-align: right;">2.26*</td>
+</tr>
+<tr>
+<td>3Q FY26 (2026-02)</td>
+<td style="text-align: right;">17,190</td>
+<td style="text-align: right;">+22%</td>
+<td style="text-align: right;">8,914</td>
+<td style="text-align: right;">+44%</td>
+<td style="text-align: right;">+84%</td>
+<td style="text-align: right;">7,378</td>
+<td style="text-align: right;">42.9%</td>
+<td style="text-align: right;">1.79</td>
+</tr>
+<tr>
+<td>4Q FY26 (2026-05)</td>
+<td style="text-align: right;">19,184</td>
+<td style="text-align: right;">+21%</td>
+<td style="text-align: right;">9,913</td>
+<td style="text-align: right;">+47%</td>
+<td style="text-align: right;">+93%</td>
+<td style="text-align: right;">8,590</td>
+<td style="text-align: right;">44.8%</td>
+<td style="text-align: right;">2.11</td>
+</tr>
+<tr>
+<td>1Q FY27 (2026-08)</td>
+<td style="text-align: right;">19,345</td>
+<td style="text-align: right;">+30%</td>
+<td style="text-align: right;">11,607</td>
+<td style="text-align: right;">+62%</td>
+<td style="text-align: right;">+121%</td>
+<td style="text-align: right;">8,151</td>
+<td style="text-align: right;">42.1%</td>
+<td style="text-align: right;">1.92</td>
+</tr>
+<tr>
+<td>2Q FY27 (2026-11)</td>
+<td style="text-align: right;">22,089</td>
+<td style="text-align: right;">+38%</td>
+<td style="text-align: right;">14,328</td>
+<td style="text-align: right;">+80%</td>
+<td style="text-align: right;">+146%</td>
+<td style="text-align: right;">9,337</td>
+<td style="text-align: right;">42.3%</td>
+<td style="text-align: right;">2.04</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>*2Q FY26 EPS에는 암페어(Ampere) 지분 매각 차익(세전 27억 달러)이 포함. 이를 빼면 2Q FY27 EPS는 +33%(회사 발표)</li>
+<li>1Q FY26·1Q FY27 영업이익과 1Q FY27 EPS(3.96 − 2.04)는 반기 누계 차감<span class="src">(내 계산)</span>. 이익률은 회사 표기 반올림 값(42%·42%·43%·45%·42%·42%)과 일치</li>
+<li>GAAP: 2Q FY27 영업이익 74.3억 달러(+57%, 이익률 34%), 순이익 49.6억 달러(-19%, 전년 암페어 차익 기저), 희석 EPS 1.58달러(-25%)(회사 발표)</li>
+<li>이자비용 15.3억 달러(+45%) — 차입 확대 영향(회사 발표)</li>
+</ul>
+<h3>2-2. 가이던스 대비 (회사 발표, 내 계산)</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>2Q 가이던스(USD)</th>
+<th>실제</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>총 클라우드 매출</td>
+<td>+65~71% (약 131.6~136.4억 달러, 내 계산)</td>
+<td>+80%, 143.3억 달러</td>
+<td>상회</td>
+</tr>
+<tr>
+<td>non-GAAP EPS</td>
+<td>1.85~1.93달러</td>
+<td>2.04달러</td>
+<td>상단 초과</td>
+</tr>
+<tr>
+<td>총매출</td>
+<td>회사 «가이던스보다 약 10억 달러 많음»</td>
+<td>220.9억 달러</td>
+<td>상회</td>
+</tr>
+</tbody>
+</table>
+<h3>2-3. 3Q FY27·연간 가이던스 (회사 발표)</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>3Q FY27 (USD)</th>
+<th>고정환율</th>
+<th>금액 환산<span class="src">(내 계산)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>총매출</td>
+<td>+36~40%</td>
+<td>+38~42%</td>
+<td>약 233.8~240.7억 달러</td>
+</tr>
+<tr>
+<td>총 클라우드 매출</td>
+<td>+75~81%</td>
+<td>+77~83%</td>
+<td>약 156.0~161.3억 달러</td>
+</tr>
+<tr>
+<td>non-GAAP EPS</td>
+<td>2.03~2.11달러</td>
+<td>2.07~2.15달러</td>
+<td>희석주식 약 31.5억 주 가정</td>
+</tr>
+<tr>
+<td>FY27 매출</td>
+<td>900억 달러 이상(유지)</td>
+<td>—</td>
+<td>FY26 대비 +34% 이상</td>
+</tr>
+<tr>
+<td>FY27 non-GAAP EPS</td>
+<td>8.10달러 이상(«+» 강조, 상향 표현)</td>
+<td>—</td>
+<td>희석주식 약 31억 주 가정</td>
+</tr>
+<tr>
+<td>FY27 설비투자</td>
+<td>900~950억 달러(유지), 순현금 지출 약 700억 달러</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>3Q 실적 발표 예정일: 2027-03-11(컨콜 마지막 IR 발언). 보도 일부는 3/15로 적었으나 회사 발언을 따름</li>
+</ul>
+<h2>3. 클라우드와 OCI(클라우드 인프라)</h2>
+<h3>3-1. 성장 동력 <span class="src">(회사)</span></h3>
+<ul>
+<li>IaaS 성장률 93%(4Q FY26) → 121%(1Q) → 146%(2Q). 캡처 영어 자막 «strong acceleration after growth rates of 121% in Q1 and»가 이 대목(02:56 직후)</li>
+<li>데이터센터 전력 확보부터 매출 발생까지 평균 35일 미만. GPU 가동률 98%</li>
+<li>GPU 제외 핵심 컴퓨팅·스토리지 +63%, 멀티클라우드 DB +208%, DB 사업 +24%</li>
+<li>2Q 신규 계약 총액 420억 달러, 3,600개 이상 고객, 100만 달러 이상 계약 348곳. 대부분 선수금 조건</li>
+<li>2Q 인도 용량의 70%는 대형 캠퍼스 밖(100~500MW급 12개 부지)에서 나옴</li>
+</ul>
+<h3>3-2. 주요 데이터센터 일정 <span class="src">(회사)</span></h3>
+<table>
+<thead>
+<tr>
+<th>부지</th>
+<th>상태</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>텍사스 애빌린</td>
+<td>완전 인도. GB200 45.5만 개, IT 부하 832MW</td>
+</tr>
+<tr>
+<td>텍사스 섀클퍼드</td>
+<td>마지막 인허가 확보, 2027년 1월 베라 루빈(엔비디아 차세대) 용량 인도 시작. 3Q·4Q 이익률 하락 요인</td>
+</tr>
+<tr>
+<td>미시간 세일린</td>
+<td>인허가 완료, 2027년 여름 인도 시작</td>
+</tr>
+<tr>
+<td>위스콘신</td>
+<td>전력망 연결 신청 12/2 접수 완료, 최종 인허가 진행</td>
+</tr>
+<tr>
+<td>뉴멕시코</td>
+<td>«더 까다로움». 가스관 FERC 승인 12월 기대, 자체 발전·전력망 병행 검토</td>
+</tr>
+</tbody>
+</table>
+<h3>3-3. SaaS <span class="src">(회사)</span></h3>
+<ul>
+<li>클라우드 앱 +10%(42.9억 달러), Fusion·산업 앱은 그 이상</li>
+<li>Fusion 안 AI 토큰 소비 1조 개 이상(전 분기 대비 +41%), NetSuite AI 사용 고객 3.1만 곳 이상</li>
+<li>사용량·성과 기반 과금이 산업 SaaS 매출의 25%, 전년 대비 +25%</li>
+</ul>
+<h2>4. 현금흐름·투자·부채</h2>
+<div class="chart"><div class="ct">FY27 하반기~FY28 하반기 선지출 이연 계획 (회사 발표)</div><svg viewBox="0 0 760 124" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">고객 제공 하드웨어</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">450억 달러 (41%)</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">고객 선수금</text><rect x="170" y="48" width="391.1" height="22" rx="3" fill="#2f6fbf"/><text x="569.1" y="64" font-size="13" fill="#222">400억 달러 (36%)</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">공급사 금융</text><rect x="170" y="84" width="244.4" height="22" rx="3" fill="#2f6fbf"/><text x="422.4" y="100" font-size="13" fill="#222">250억 달러 (23%)</text></svg></div>
+<table>
+<thead>
+<tr>
+<th>항목 (백만 달러)</th>
+<th style="text-align: right;">1Q FY26</th>
+<th style="text-align: right;">2Q FY26</th>
+<th style="text-align: right;">3Q FY26</th>
+<th style="text-align: right;">4Q FY26</th>
+<th style="text-align: right;">1Q FY27</th>
+<th style="text-align: right;">2Q FY27</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>영업현금흐름</td>
+<td style="text-align: right;">8,140</td>
+<td style="text-align: right;">2,066</td>
+<td style="text-align: right;">7,151</td>
+<td style="text-align: right;">14,620</td>
+<td style="text-align: right;">23,103</td>
+<td style="text-align: right;">6,407</td>
+</tr>
+<tr>
+<td>설비투자</td>
+<td style="text-align: right;">8,502</td>
+<td style="text-align: right;">12,033</td>
+<td style="text-align: right;">18,635</td>
+<td style="text-align: right;">16,493</td>
+<td style="text-align: right;">28,499</td>
+<td style="text-align: right;">30,825</td>
+</tr>
+<tr>
+<td>잉여현금흐름</td>
+<td style="text-align: right;">-362</td>
+<td style="text-align: right;">-9,967</td>
+<td style="text-align: right;">-11,484</td>
+<td style="text-align: right;">-1,873</td>
+<td style="text-align: right;">-5,396</td>
+<td style="text-align: right;">-24,418</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>잉여현금흐름이 전부 음수라 그래프 대신 표(회사 발표)</li>
+<li>2Q 잉여현금흐름이 크게 나빠진 이유<span class="src">(회사)</span>: (1) 1Q에는 선수금 110억 달러 이상을 받았지만 2Q에는 큰 선수금 회수가 없었음, (2) 애빌린 등 인도를 앞당기며 3Q 설비투자가 2Q로 당겨짐. 3Q·4Q 설비투자는 줄고 하반기 잉여현금흐름은 약 -50억 달러</li>
+<li>조달(회사 발표): 2Q에 주식 8,620만 주(주당 116달러, 약 100억 달러) + 회사채 100억 달러 → «FY27~FY30 투자 사이클 자금 확보 완료(기존 부채 차환 제외)». 1Q에도 ATM 방식으로 1.41억 주 발행</li>
+<li>공급사 금융: 한 공급사와 157억 달러 약정, 장비 담보, 고정금리 5.5%, 5년 분할 상환(10-Q 공시 예정이라고 언급)</li>
+<li>재무상태(2026-11-30, 회사 발표): 현금·유가증권 약 347억 달러, 차입금(유동 99.2억 + 비유동 1,249.3억) 약 1,349억 달러, 순차입금 약 1,001억 달러<span class="src">(내 계산)</span>. 운용리스 부채 378억 달러 별도. 자기자본 817억 달러(5월 말 431억 달러에서 증자로 증가)</li>
+<li>유형자산 1,528억 달러(5월 말 1,000억 달러), 반기 감가상각비 73.3억 달러(전년 30.6억 달러)(회사 발표)</li>
+</ul>
+<h2>5. 주요 질의응답 (녹취 보강, 캡처에는 없음)</h2>
+<table>
+<thead>
+<tr>
+<th>질문</th>
+<th>회사 답</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>하반기 설비투자 감소가 수요 둔화 신호인가 (구겐하임)</td>
+<td>설비투자는 프로젝트를 얼마나 앞당기느냐에 달린 것. 수요는 «지금까지 본 것 중 가장 높고» 고객 폭도 넓어짐. 매출 900억+·EPS 8.10+의 «+»를 강조</td>
+</tr>
+<tr>
+<td>매출 초과 폭과 OpenAI 관계 (웰스파고)</td>
+<td>가이던스 중간값 대비 USD 기준 8억 달러 이상 초과. 애빌린만이 아니라 전 부지 조기 인도 덕. OpenAI는 재무·사업을 가까이 보고 있고 RPO에 반영된 공급에 자신</td>
+</tr>
+<tr>
+<td>뉴멕시코·위스콘신 지연 위험 (도이체방크)</td>
+<td>대형 계약에 지연 위약금은 없음. 계획에 여유를 두고 포트폴리오로 흡수. 뉴멕시코는 정치 변화로 까다롭지만 대안 병행</td>
+</tr>
+<tr>
+<td>RPO에서 뺀 계약은 무엇인가 (에버코어·BofA)</td>
+<td>미 상무부 첨단 반도체 원격접근 임시 규정 때문에 제외. 분기 중 대부분, 12월 초 나머지 가치를 비슷하거나 더 좋은 조건으로 재계약</td>
+</tr>
+<tr>
+<td>고객 제공 하드웨어 비중이 커도 매출 전망이 그대로인가 (번스타인)</td>
+<td>새 내용 없음. 투자자의 날 자금 계획의 구성만 공개한 것이고 중기 전망에 이미 반영</td>
+</tr>
+<tr>
+<td>하이퍼스케일러(구글·메타)가 왜 오라클 용량을 빌리나 (바클레이스)</td>
+<td>최대 수요에 맞춰 전부 직접 짓는 것보다 외부 용량을 완충으로 쓰는 것이 효율적. 자체 증설 일정이 어긋날 때 빈자리를 채움</td>
+</tr>
+</tbody>
+</table>
+<h2>6. 밸류에이션</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th style="text-align: right;">값</th>
+<th>기준</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>발표 전 종가</td>
+<td style="text-align: right;">98.60달러 (+1.46%)</td>
+<td>2026-12-14 정규장, 시세 보도(Investing.com·markets.com)</td>
+</tr>
+<tr>
+<td>발표 다음 날</td>
+<td style="text-align: right;">약 107.92달러 (+9.5%, 내 계산)</td>
+<td>2026-12-15 16:18 ET 장 마감 직후 시세(keenable 시세 카드). 시가 103.03달러(MarketBeat)</td>
+</tr>
+<tr>
+<td>캡처의 «133,163원 +1.4%»</td>
+<td style="text-align: right;">원화 환산 표시</td>
+<td>등락률 +1.4%는 12/14 정규장 +1.46%와 일치. 98.60달러 × 12/14 서울 종가 환율 1,322.3원 = 약 130,379원<span class="src">(내 계산)</span>으로 캡처와 약 2% 차이 → 133,163원 ÷ 1,322.3원 = 약 100.71달러로, 앱이 시간외 가격(장후 +0.6~+6% 범위 보도)이나 다른 환율을 쓴 것으로 추정(확인 필요)</td>
+</tr>
+<tr>
+<td>시가총액</td>
+<td style="text-align: right;">약 3,400억 달러</td>
+<td>12/15 장 마감 직후 시세 카드(3,399.7억 달러, 주식 약 31.5억 주 × 107.92달러와 부합). 원화 약 450조 원(12/14 환율, 내 계산)</td>
+</tr>
+<tr>
+<td>PER(최근 4분기, GAAP)</td>
+<td style="text-align: right;">약 18.4배</td>
+<td>GAAP 희석 EPS 합계 5.86달러(3Q FY26 1.27 + 4Q FY26 1.45 + FY27 반기 3.14), 내 계산. 시세 카드 표기 18.61배</td>
+</tr>
+<tr>
+<td>PER(FY27 non-GAAP 가이던스)</td>
+<td style="text-align: right;">약 13.3배</td>
+<td>107.92 ÷ 8.10달러, 내 계산</td>
+</tr>
+<tr>
+<td>연초 대비</td>
+<td style="text-align: right;">약 -43%</td>
+<td>Quartz(12/15 장중 109달러 기준). 52주 최고 250.25달러(Investing.com)</td>
+</tr>
+<tr>
+<td>배당</td>
+<td style="text-align: right;">분기 0.50달러</td>
+<td>기준일 2027-01-08, 지급 2027-01-25(회사 발표)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>컨센서스(보도 기준, 발표 전): 매출 213.2억 달러, non-GAAP EPS 1.89달러 → 실제는 각각 +3.6%, +7.9%<span class="src">(내 계산)</span>. RPO 예상 약 6,810~6,920억 달러보다 낮음(SiliconANGLE·Investing.com)</li>
+<li>회사가 주가에 대해 한 말: 직접 언급 없음</li>
+</ul>
+<h2>7. 리스크</h2>
+<ol>
+<li><strong>현금 소진과 부채:</strong> 분기 잉여현금흐름 -244억 달러, 차입금 약 1,349억 달러, 이자비용 +45%. 흑자 전환은 FY28 하반기 목표로, 그 전까지 선수금·공급사 금융에 기대는 구조</li>
+<li><strong>수주잔고 집중·규제:</strong> RPO가 처음으로 전 분기보다 줄었고(규제로 계약 제외), 일부 분석은 OpenAI 비중을 약 절반으로 추정(Investing.com 인용 보도, 회사 미확인)</li>
+<li><strong>데이터센터 인허가·전력:</strong> 뉴멕시코·위스콘신 등 대형 부지 인허가가 남아 있음. 대형 계약에 지연 위약금은 없지만 매출 인식 시점이 밀림</li>
+<li><strong>이익률 하락:</strong> 3Q·4Q 섀클퍼드 가동 초기 비용과 IaaS 비중 확대(저마진 믹스)로 non-GAAP 이익률이 42%에서 낮아질 것<span class="src">(회사)</span>. 감가상각비가 1년 새 2배 이상</li>
+<li><strong>희석:</strong> FY27에 주식 약 2.27억 주 발행(ATM 1.41억 + 공모 0.862억 주) → 순이익이 늘어도 주당 지표 증가 폭은 작아짐</li>
+</ol>
+<section class="box warn"><h2>검증실</h2>
+<h3>이 해석이 틀릴 수 있는 곳</h3>
+<ul>
+<li><strong>«하반기 영업이익률 하락»의 범위</strong> — 캡처 번역은 «하반기»라고 했지만 원어는 «Q3 and Q4»(오라클 회계연도 하반기)다. 달력상 2027년 상반기(12~5월)를 뜻하므로 «2026년 하반기»로 읽으면 안 된다. 하락 폭은 회사가 숫자로 주지 않았다</li>
+<li><strong>«실적 예상보다 12.1% 상회»의 기준</strong> — 앱이 무엇을 기준으로 계산했는지 화면에 없다. 공개 컨센서스로는 EPS +7.9%, 매출 +3.6%<span class="src">(내 계산)</span>로 12.1%와 맞지 않는다. 2.04달러 ÷ 1.82달러 = 1.121이라 앱 자체 EPS 추정치(약 1.82달러)를 썼을 가능성이 있으나 근거 없음(확인 필요)</li>
+<li><strong>RPO 감소의 해석</strong> — 회사는 «규제로 뺀 계약을 12월 초까지 모두 재계약»이라고 했지만 그 숫자는 3Q RPO에야 나온다. 현재로선 회사 설명뿐이다</li>
+</ul>
+<h3>숫자 대조 (캡처 ↔ 공식 발표)</h3>
+<table>
+<thead>
+<tr>
+<th>캡처 내용</th>
+<th>공식 발표</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>총 클라우드 매출 143억 달러, 전년 대비 80% (02:56)</td>
+<td>14,328백만 달러, +80%(USD·고정환율)</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>가이던스 상회 (02:56)</td>
+<td>2Q 클라우드 가이던스 +65~71%</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>비GAAP 영업이익 93억 달러 (02:56)</td>
+<td>9,337백만 달러, +39%</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>비GAAP 영업이익률 42% (02:56)</td>
+<td>42%(non-GAAP), 내 계산 42.3%</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>비GAAP 주당순이익 2.04달러 (03:41)</td>
+<td>2.04달러</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>가이던스 상단을 웃돌았고 (03:41)</td>
+<td>2Q EPS 가이던스 1.85~1.93달러</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>전년 대비 33% 증가 (03:41)</td>
+<td>암페어 매각 차익 제외 시 +33%. 보고 기준으로는 2.26 → 2.04달러, -10%</td>
+<td>조건부 일치(«일회성 제외» 단서가 번역에서 빠짐)</td>
+</tr>
+<tr>
+<td>Shackleford 가동 준비로 하반기 영업이익률 다소 하락 (03:41)</td>
+<td>CFO: «Q3·Q4 영업이익률 다소 하락, 섀클퍼드 가동 시작»</td>
+<td>일치(지명 철자 Shackelford)</td>
+</tr>
+<tr>
+<td>영어 자막 «growth rates of 121% in Q1»</td>
+<td>IaaS 성장률 1Q FY27 +121%</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>12월 15일 오전 7:00</td>
+<td>컨콜 16:00 CT = 12/15 07:00 KST</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>오라클 133,163원 +1.4%</td>
+<td>12/14 종가 98.60달러 +1.46%</td>
+<td>등락률 일치, 원화 금액은 환산 기준 불명(밸류에이션 표 참고)</td>
+</tr>
+<tr>
+<td>실적 예상보다 12.1% 상회</td>
+<td>공개 컨센서스 대비 EPS +7.9%, 매출 +3.6%</td>
+<td>불일치(앱 기준 미확인)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>DART 대조: 해당 없음(해외 상장). 회사 보도자료 표(8-K 첨부와 동일 양식)로 대조</li>
+</ul>
+</section><section class="box mint"><h2>핵심 결론</h2>
+<ul>
+<li><strong>캡처 숫자는 모두 공식 발표와 맞는다</strong> — 클라우드 143억 달러(+80%), non-GAAP 영업이익 93억 달러·이익률 42%, EPS 2.04달러. 다만 «EPS +33%»는 전년 일회성 이익을 뺀 기준</li>
+<li><strong>성장의 원천은 데이터센터 조기 인도</strong> — IaaS 성장률이 93% → 121% → 146%로 3분기 연속 가속했고, 회사는 «GPU를 계획보다 6주 이상 앞당겨 인도»를 초과 달성 이유로 들었다</li>
+<li><strong>같은 이유로 현금은 더 빠르게 나갔다</strong> — 설비투자 308억 달러(매출의 1.4배), 잉여현금흐름 -244억 달러. 회사는 자금 조달 완료와 하반기 -50억 달러를 제시</li>
+<li><strong>남은 질문은 수주잔고와 이익률</strong> — RPO 6,380억 달러로 전 분기보다 260억 달러 감소(규제 영향), 3Q·4Q 이익률은 섀클퍼드 비용으로 하락 예고</li>
+<li><strong>한 줄:</strong><mark> 오라클 FY27 2분기는 AI 클라우드 인프라 수요가 숫자로 확인된 분기였지만, 그 성장을 사기 위한 설비투자·부채가 함께 커져 현금흐름 흑자 전환(FY28 하반기)까지는 조달 구조가 관건이다</mark></li>
+</ul>
+<p><em>본 노트는 증권앱 번역 화면 캡처 1장과 회사 발표·보도를 바탕으로 한 개인 기록이며 투자 권유가 아님. 캡처에 없는 발언은 공개 녹취로 보강함.</em></p>
+</section><h2>부록 A. 용어 설명집</h2>
+<table>
+<thead>
+<tr>
+<th>약어·용어</th>
+<th>원어</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OCI</td>
+<td>Oracle Cloud Infrastructure</td>
+<td>오라클의 클라우드 인프라(서버·GPU·스토리지 임대) 사업</td>
+</tr>
+<tr>
+<td>IaaS</td>
+<td>Infrastructure as a Service</td>
+<td>컴퓨팅 자원을 빌려주는 클라우드</td>
+</tr>
+<tr>
+<td>SaaS</td>
+<td>Software as a Service</td>
+<td>웹으로 쓰는 구독형 소프트웨어(Fusion·NetSuite 등)</td>
+</tr>
+<tr>
+<td>RPO</td>
+<td>Remaining Performance Obligations</td>
+<td>계약했지만 아직 매출로 인식하지 않은 금액(수주잔고)</td>
+</tr>
+<tr>
+<td>non-GAAP</td>
+<td>Non-GAAP</td>
+<td>주식보상비·무형자산 상각·구조조정 비용 등을 뺀 회사 기준 이익</td>
+</tr>
+<tr>
+<td>고정환율</td>
+<td>Constant Currency</td>
+<td>환율 변동 효과를 뺀 성장률</td>
+</tr>
+<tr>
+<td>잉여현금흐름</td>
+<td>Free Cash Flow</td>
+<td>영업현금흐름 − 설비투자</td>
+</tr>
+<tr>
+<td>순현금 지출(설비투자)</td>
+<td>Net Cash Outlay for CapEx</td>
+<td>설비투자에서 고객 선수금·단기 금융 등을 뺀 실제 현금 지출</td>
+</tr>
+<tr>
+<td>공급사 금융</td>
+<td>Vendor Financing</td>
+<td>장비 공급사가 대금을 나눠 받도록 빌려주는 조달</td>
+</tr>
+<tr>
+<td>ATM 발행</td>
+<td>At-the-Market Offering</td>
+<td>시장 가격으로 수시로 신주를 파는 방식</td>
+</tr>
+<tr>
+<td>GB200 / 베라 루빈</td>
+<td>NVIDIA GB200 / Vera Rubin</td>
+<td>엔비디아 블랙웰 세대 AI 칩 / 차세대 GPU 아키텍처</td>
+</tr>
+<tr>
+<td>TPU</td>
+<td>Tensor Processing Unit</td>
+<td>구글이 만든 AI 가속기</td>
+</tr>
+<tr>
+<td>MW</td>
+<td>Megawatt</td>
+<td>데이터센터 전력 용량 단위</td>
+</tr>
+<tr>
+<td>암페어</td>
+<td>Ampere Computing</td>
+<td>오라클이 지분을 매각한 반도체 회사(FY26 2Q 세전 27억 달러 차익)</td>
+</tr>
+<tr>
+<td>PER</td>
+<td>Price to Earnings Ratio</td>
+<td>주가 ÷ 주당순이익</td>
+</tr>
+</tbody>
+</table>
+<h2>부록 B. 출처</h2>
+<ul>
+<li>원문: 2026-12-15 오라클 컨콜 (사진 1장 <code>daily/team/media/24899.jpg</code>, 팀 이너프 방, 메시지 24899)</li>
+<li>회사 발표: FY27 2Q 보도자료(2026-12-14, investor.oracle.com·PR Newswire·s23.q4cdn.com PDF), FY27 2Q 실적 슬라이드, FY26 4Q 보도자료(SEC 8-K 첨부 99.1, 2026-06-10), FY26 3Q 보도자료(SEC 8-K 첨부 99.1, 2026-03-10)</li>
+<li>컨콜 녹취: Motley Fool(2026-12-15), Investing.com, Benzinga, MarketBeat</li>
+<li>보도: SiliconANGLE·Yahoo Finance(Proactive·Investing.com·Stocktwits)·Investing.com 분석·Quartz·earningsquant(2026-12-14~15)</li>
+<li>시세: MarketBeat(12/15 시가), keenable 시세 카드(12/15 16:18 ET, 시가총액·PER), markets.com(12/14 종가), 환율 연합뉴스·SNM뉴스(12/14 15:30 기준 1,322.3원)</li>
+<li>DART: 해당 없음(해외 기업)</li>
+</ul><script type="module">import m from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";m.initialize({startOnLoad:true,theme:"base",themeVariables:{primaryColor:"#eaf2fd",primaryBorderColor:"#2f6fbf",lineColor:"#555",fontFamily:"-apple-system,Apple SD Gothic Neo,sans-serif"}});</script></body></html>
