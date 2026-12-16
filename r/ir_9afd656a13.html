@@ -1,0 +1,845 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>[삼성SDI(배터리)] 261124 콥데이 · 10월까지 ESS 신규 수주 60GWh, 미국·울산 라인 2028년분까지 확보</title><style>
+:root{--ink:#222;--mut:#555;--line:#e3e6ea;--blue:#2f6fbf;--pink:#c2185b;--mint:#e9f7f2;--mintb:#3aa57a;
+--info:#eaf2fd;--infob:#3b7dd8;--warn:#fff4e5;--warnb:#e08a00;--mark:#fff3a3}
+*{box-sizing:border-box}
+body{font-family:-apple-system,"Pretendard","Apple SD Gothic Neo",sans-serif;background:#fff;color:var(--ink);
+max-width:860px;margin:0 auto;padding:36px 20px 80px;line-height:1.75;font-size:16px}
+h1{font-size:28px;line-height:1.35;margin:0 0 20px;letter-spacing:-.3px}
+h2{font-size:22px;color:var(--ink);margin:44px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:18px;color:var(--blue);margin:28px 0 10px}
+p{margin:8px 0}ul,ol{padding-left:22px;margin:8px 0}li{margin:5px 0}li>ul{margin:3px 0}
+strong{font-weight:700}
+li>strong:first-child,p>strong:first-child{color:var(--pink)}
+.src{color:var(--pink);font-weight:600;font-size:.92em}
+mark{background:var(--mark);padding:0 2px;border-radius:2px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#f4f6f8;font-weight:700}tr:nth-child(even) td{background:#fafbfc}
+blockquote{border-left:4px solid var(--infob);background:var(--info);margin:12px 0;padding:8px 14px;border-radius:0 6px 6px 0}
+code{background:#f2f3f5;padding:1px 5px;border-radius:4px;font-size:.9em}
+a{color:var(--blue)}
+.box{border-radius:10px;padding:6px 20px 12px;margin:22px 0;border:1px solid}
+.box>h2{border:0;margin:12px 0 6px;font-size:19px;padding:0}
+.box.mint{background:var(--mint);border-color:#bfe6d6}.box.mint>h2{color:var(--mintb)}
+.box.info{background:var(--info);border-color:#c9dcf7}.box.info>h2{color:var(--infob)}
+.box.warn{background:var(--warn);border-color:#f3d8a8}.box.warn>h2{color:var(--warnb)}
+.box table td{background:#fff}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:22px 0;background:#fbfcfd}
+.kpi .kt{font-weight:700;font-size:17px}.kpi .ks{color:var(--mut);font-size:13.5px;margin-bottom:12px}
+.kpi .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi .c{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .l{font-size:13px;color:var(--mut)}.kpi .v{font-size:26px;font-weight:800;color:var(--blue);line-height:1.3}
+.kpi .d{font-size:12.5px;color:var(--mut)}
+.chart{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:20px 0;background:#fff}
+.chart .ct{font-weight:700}.chart .cs{color:var(--mut);font-size:13px}
+.chart svg{width:100%;height:auto;display:block;margin-top:6px}
+pre.mermaid{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+</style></head><body><h1>삼성SDI(006400) 콥데이 정리 — 2026-11-24</h1>
+<section class="box mint"><h2>핵심 요약</h2>
+<ul>
+<li><strong>한 줄:</strong><mark> 3분기 흑자 전환(영업이익 4,078억) 뒤 회사가 내세운 것은 <mark>미국 ESS 수주</mark>다. 10월까지 누적 신규 수주 60GWh 이상으로 미국 SPE와 울산 라인은 2028년까지 풀가동 물량을 채웠고, 연말까지 60GWh를 더 받아 누적 120GWh가 목표라고 함. 원문은 녹음이 아니라 채널 작성자(피터케이)의 2,650자 메모라 질의응답 원형은 없음</mark></li>
+<li><strong>3Q26 <span class="src">(DART)</span>:</strong> 매출액 및 기타수익 4조 6,856억(QoQ +20.9%, YoY +52.6%), 영업이익 4,078억(영업이익률 8.7%), 순이익 6,480억. 3분기부터 미국 AMPC(생산세액공제)를 매출에 넣어 표시하며 과거 분기도 같은 기준으로 다시 씀</li>
+<li><strong>AMPC와 일회성 (DART·회사):</strong> 3Q26 영업이익에는 AMPC 1,225억이 들어 있음(잠정실적 공시). 빼면 2,853억<span class="src">(내 계산)</span>. 메모는 «고객 보상금(일회성 포함)»도 실적 개선 이유로 들었으나 금액은 원문·공시 어디에도 없음</li>
+<li><strong>부문 (회사·내 계산):</strong> 배터리 매출 4조 4,099억(메모 표기 «4조 499억»은 자릿수 누락으로 보임)·영업이익 3,619억(8.2%), 전자재료 매출 2,757억·영업이익 459억(16.6%)</li>
+<li><strong>ESS 생산 <span class="src">(회사)</span>:</strong> 2026년 10월 SPE(스텔란티스 합작) 첫 ESS용 LFP 라인 양산, 12월 SBB 완제품 첫 인도 예정. 2027년 상반기 기존 NCA 라인 2개를 LFP로 바꿔 단계적으로 가동하며 이 물량도 수주를 마쳤다고 함. 2028년 하반기~2029년 초 GM 지분을 사들인 시너지셀즈에서 ESS용 LFP 양산 목표</li>
+<li><strong>주의: 2030년 AMPC 축소 <span class="src">(회사)</span>:</strong> 2030년부터 AMPC가 단계적으로 줄어 고객과 가격 협상·원가 절감을 함께 진행 중. 2030년 이후 공급 물량은 주요 고객과 협의 중</li>
+<li><strong>BBU <span class="src">(회사)</span>:</strong> AI 데이터센터용 BBU 시장 2030년까지 연평균 약 30% 성장 전망. 18650보다 큰 21700 원형 셀 채용이 늘고, 고출력 21700 셀과 BBU용 LFP 셀로 제품을 넓힘</li>
+<li><strong>신규 응용처 <span class="src">(회사)</span>:</strong> 휴머노이드·우주항공 선도 업체를 새 고객으로 확보, 2027년부터 공급 증가, 2028년 원형 배터리 사업 안 신규 응용 매출 비중 10% 예상. 휴머노이드용 전고체 배터리는 2026년 9월부터 복수 고객에 샘플을 주고 있으며 2027년 하반기 상용화 목표</li>
+<li><strong>EV <span class="src">(회사)</span>:</strong> 유럽은 저가형 모델 판매 증가로 2분기부터 공급을 시작한 제품이 4분기에 더 늘 것. 3Q26 차세대 LFP·미드니켈 프로젝트를 따냈고 하이니켈 각형·46파이 원형은 논의 중. 미국은 수요 부진이 이어지고 기존 프로젝트 물량 감소 부담이 남음</li>
+<li><strong>4Q26 <span class="src">(회사)</span>:</strong> ESS·소형전지 성장으로 전사 흑자 유지 전망. 숫자 가이던스는 없음</li>
+<li><strong>주가 <span class="src">(DART)</span>:</strong> 2026-11-25 종가 보통주 418,000원(자사주 소각 공시에 적힌 값). 소각 뒤 주식 수 기준 시가총액 약 32.5조, PER(최근 4분기 지배순이익) 약 55배, PBR 1.42배<span class="src">(내 계산)</span>. 11/24 당일 종가는 미확인</li>
+</ul>
+<div class="kpi"><div class="kt">삼성SDI 콥데이 핵심 숫자</div><div class="ks">2026-11-24 콥데이 · 피터케이 메모, DART 3분기보고서</div><div class="g"><div class="c"><div class="l">ESS 신규 수주</div><div class="v">60GWh+</div><div class="d">2026년 10월 누적, 연말 누적 120GWh 목표 (회사)</div></div><div class="c"><div class="l">3Q26 영업이익</div><div class="v">4,078억</div><div class="d">영업이익률 8.7%, AMPC 1,225억 포함 (DART)</div></div><div class="c"><div class="l">BBU 시장 성장</div><div class="v">연 30%</div><div class="d">2030년까지 연평균 전망 (회사)</div></div><div class="c"><div class="l">전고체 상용화</div><div class="v">2027 하반기</div><div class="d">휴머노이드용, 2026년 9월부터 샘플 공급 (회사)</div></div></div></div>
+</section><section class="box mint"><h2>시장의 시각 vs 회사 설명</h2>
+<table>
+<thead>
+<tr>
+<th>시장이 보는 것</th>
+<th>회사 설명</th>
+<th>남는 확인 사항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3분기 흑자는 AMPC·보상금 덕분</td>
+<td>ESS·BBU·EV 신규 프로젝트 판매 증가에 고객 보상금이 더해졌다고 설명</td>
+<td>AMPC 1,225억을 빼면 2,853억<span class="src">(내 계산)</span>. 보상금 금액은 공시 없음</td>
+</tr>
+<tr>
+<td>EV 부진으로 가동률이 낮다</td>
+<td>미국 SPE와 울산 라인은 ESS 수주로 2028년까지 풀가동 물량 확보</td>
+<td>수주 60GWh의 고객·단가·기간 공개 없음</td>
+</tr>
+<tr>
+<td>LFP 대응이 경쟁사보다 늦다</td>
+<td>10월 미국 LFP 양산 시작, 2027년 상반기 2개 라인 추가, 2028년 하반기~2029년 초 시너지셀즈</td>
+<td>실제 가동 시점과 수율. 12월 SBB 첫 인도가 첫 점검 지점</td>
+</tr>
+<tr>
+<td>미국 보조금이 사라지면 수익성이 꺾인다</td>
+<td>2030년부터 AMPC 축소를 가격 협상과 원가 절감에 반영 중</td>
+<td>2030년 이후 계약 가격에 AMPC 축소분이 얼마나 넘어가는지</td>
+</tr>
+<tr>
+<td>BBU는 작은 사업</td>
+<td>AI 데이터센터로 시장이 2030년까지 연 30% 성장, 21700 원형·LFP 셀로 확대</td>
+<td>BBU 매출 규모는 원문·공시에 없음</td>
+</tr>
+<tr>
+<td>휴머노이드·전고체는 먼 이야기</td>
+<td>원형 배터리는 2027년부터 공급 증가, 2028년 신규 응용 비중 10%. 전고체는 2027년 하반기 상용화</td>
+<td>고객사 이름 비공개. 전고체 성능 평가 결과</td>
+</tr>
+<tr>
+<td>유럽 EV도 약하다</td>
+<td>고유가와 보조금으로 저가형 모델이 늘고 헝가리 공장 중요도가 커짐</td>
+<td>4분기 EV 물량에서 기존 프로젝트 감소분을 넘는지</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box info"><h2>자료 안내</h2>
+<ul>
+<li>원자료: 텍스트 메모 «[IR노트] 삼성 SDI» 2,650자 → 2026-11-24 삼성SDI IR. 출처방 피터케이 채널(26년 하반기), 게시자 피터케이, 메시지 2763, 2026-11-24 게시. 진행일은 채널 게시일 기준(실제 행사일은 원문에 없음)</li>
+<li>종류·주최: 메모 제목이 «IR노트»이고 회사 방문 표시가 없어 같은 채널의 다른 «IR노트»(예: 삼성전기 2026-11-30)와 같이 증권사 행사(콥데이)로 분류. 원문 머리말 <code>주최:</code> 빈칸, 본문에도 증권사 이름 없음. DART 기업설명회(IR) 개최 안내공시는 2026-10-12 공시(10/29 3분기 실적 컨퍼런스콜, 자사 주관)가 마지막이고 11월 안내공시는 없음 → 주최 확인 못 함</li>
+<li>형식: 작성자가 항목별로 정리한 메모(핵심요약 → 사업 구조 → 3분기 실적 → ESS → BBU → 휴머노이드·우주항공 → EV → 4분기 전망 → 실적 현황 → 가이던스 → 리스크). 질문·답 구분, 답변자 정보 없음</li>
+<li>작성자 메모와 회사 발언의 구분: 메모 전체가 회사 설명을 옮긴 형식이라 이 노트에서는 <span class="src">(회사)</span>로 표시. 다만 «리스크 및 체크포인트»(미국 EV 부진·기존 물량 감소)와 «실적 현황»의 증감률은 작성자가 정리한 것이라 «작성자 메모:»로 따로 적음</li>
+<li>표시 규칙: <span class="src">(회사)</span> = 메모에 옮겨진 회사 설명, <span class="src">(DART)</span> = 공시 확인, <span class="src">(내 계산)</span> = 공시·메모 숫자로 계산, <span class="src">(내 판단)</span> = 해석, (외부) = 보도</li>
+<li>재무 숫자: DART 연결. 2026년 3분기보고서(2026-11-16 제출, 20261116002248), 반기(20260814003578)·1분기(20260515002408), 2025년 사업보고서(20260310002954)와 2025년 각 분기보고서. 잠정실적 공시(20261029800053)와 순이익 정정(20261116801515)</li>
+<li>매출 기준: 3분기보고서부터 AMPC를 기타영업수익에서 «매출액 및 기타수익»으로 옮겨 표시. 이 노트의 분기 매출은 모두 이 기준으로 맞춤. 3Q25·1H25·2025 연간은 3분기보고서의 재작성 숫자, 1Q25·2Q25·1Q26·2Q26은 «매출액 + 기타영업수익»으로 계산(내 계산, 누적 재작성 숫자와 1억 이내로 일치)</li>
+<li>녹취 품질: 해당 없음(텍스트 메모). 음성 인식 정정 목록: 해당 없음</li>
+<li>메모 표기 정리: «고출량» → 고출력, «20GWH»식 단위 표기 → GWh, «추가 수주 목표(60GW)» → 60GWh로 읽음<span class="src">(내 판단)</span>, «4조 499억»(배터리 매출) → 4조 4,099억(DART 계산과 잠정실적 보도 일치, 아래 검증실)</li>
+<li>외부 대조: <a href="https://www.samsungsdi.co.kr/sdi-now/sdi-news/5065.html">삼성SDI 3분기 실적 보도자료</a> / <a href="https://ceoscoredaily.com/page/view/2026102909260352305">CEO스코어데일리 2026-10-29 ESS 수주 60GWh 확보</a> / <a href="https://newstomato.com/ReadNews.aspx?no=1318440">뉴스토마토 미국 ESS 수주로 3분기 흑자전환</a> / <a href="https://www.ddaily.co.kr/page/view/2026081114184865302">디지털데일리 2026-08-11 GM 합작 독자 전환</a> / <a href="https://www.ceoscoredaily.com/page/view/2026081113501551418">CEO스코어데일리 2026-08-11 GM 지분 49.99% 인수</a></li>
+<li>같은 회사 이전 자료: 2026-09-03 삼성SDI IR(같은 작성자, 9월 메모), 2026-11-05 삼성SDI 26Q3 실적발표(버틀러), 2026-11-08 삼성SDI 탐방(실적 발표 슬라이드 사진)</li>
+</ul>
+<hr />
+</section><h2>1. 회사 개요</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>내용</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>하는 일</td>
+<td>리튬이온 2차전지(EV용 각형·원형, ESS, 소형 원형·파우치)를 만드는 에너지솔루션 부문과 반도체·디스플레이 소재의 전자재료 부문</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>매출 비중</td>
+<td>3Q26 누적 에너지솔루션 11조 4,714억(94%), 전자재료 7,475억(6%)</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>사업 구조(메모)</td>
+<td>EV 36.3% / ESS 26.3% / 소형전지 30.9% / 전자재료 6.2%(기준 기간 표시 없음)</td>
+<td>회사</td>
+</tr>
+<tr>
+<td>미국 거점</td>
+<td>SPE(StarPlus Energy, 스텔란티스 합작) — ESS용 LFP·NCA 라인. 시너지셀즈(인디애나, GM 합작이었으나 2026-08 GM 지분 49.99% 인수 발표)</td>
+<td>회사·외부</td>
+</tr>
+<tr>
+<td>국내 거점</td>
+<td>울산 ESS 생산라인</td>
+<td>회사</td>
+</tr>
+<tr>
+<td>유럽 거점</td>
+<td>헝가리 공장(EV)</td>
+<td>회사</td>
+</tr>
+<tr>
+<td>주요 매출처</td>
+<td>삼성전자, 현대자동차, BMW, 폭스바겐그룹, 탑솔라 등</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>3Q26 누적 설비투자</td>
+<td>2조 194억(에너지솔루션 2조 10억, 전자재료 184억)</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>자사주 소각</td>
+<td>2026-11-26 결정, 보통주 3,331,391주·우선주 178,400주, 12-03 소각 예정. 소각 뒤 보통주 77,254,139주</td>
+<td>DART</td>
+</tr>
+</tbody>
+</table>
+<p><strong>매출 구성 (메모 기준, 기간 표시 없음)</strong></p>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th style="text-align: right;">비중</th>
+<th>메모 설명</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>EV 배터리</td>
+<td style="text-align: right;">36.3%</td>
+<td>유럽 저가형 모델 증가, 미국 부진</td>
+</tr>
+<tr>
+<td>소형전지</td>
+<td style="text-align: right;">30.9%</td>
+<td>BBU·원형, 휴머노이드·우주항공</td>
+</tr>
+<tr>
+<td>ESS 배터리</td>
+<td style="text-align: right;">26.3%</td>
+<td>미국 LFP 양산, 데이터센터 UPS</td>
+</tr>
+<tr>
+<td>전자재료</td>
+<td style="text-align: right;">6.2%</td>
+<td>반도체 패터닝·폴더블 디스플레이 소재</td>
+</tr>
+</tbody>
+</table>
+<div class="chart"><div class="ct">메모에 적힌 사업 구조 비중</div><svg viewBox="0 0 760 160" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">EV 배터리</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">36.3%</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">소형전지</text><rect x="170" y="48" width="374.5" height="22" rx="3" fill="#2f6fbf"/><text x="552.5" y="64" font-size="13" fill="#222">30.9%</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">ESS 배터리</text><rect x="170" y="84" width="318.8" height="22" rx="3" fill="#2f6fbf"/><text x="496.8" y="100" font-size="13" fill="#222">26.3%</text><text x="160" y="136" font-size="13.5" text-anchor="end" fill="#222">전자재료</text><rect x="170" y="120" width="75.2" height="22" rx="3" fill="#2f6fbf"/><text x="253.2" y="136" font-size="13" fill="#222">6.2%</text></svg></div>
+<ul>
+<li>메모의 비중 합은 99.7%. 전자재료 6.2%는 3Q26 분기(5.9%)보다 3Q26 누적(6.1%)에 가까워 누적 기준일 가능성(내 계산·내 판단). 회사 공시는 배터리 안의 EV·ESS·소형 구분 매출을 싣지 않음</li>
+</ul>
+<pre class="mermaid">flowchart LR
+  M[원재료&lt;br/&gt;극판자재·양극재 등&lt;br/&gt;유미코아·에코프로 등] --&gt; S[삼성SDI&lt;br/&gt;에너지솔루션 94%&lt;br/&gt;전자재료 6%]
+  S --&gt; E1[ESS&lt;br/&gt;미국 SPE·울산&lt;br/&gt;LFP·NCA 각형]
+  S --&gt; E2[EV&lt;br/&gt;헝가리·미국&lt;br/&gt;각형·원형]
+  S --&gt; E3[소형전지&lt;br/&gt;원형 21700·46파이&lt;br/&gt;파우치]
+  S --&gt; E4[전자재료&lt;br/&gt;반도체 패터닝&lt;br/&gt;디스플레이 소재]
+  E1 --&gt; C1[전력회사·데이터센터&lt;br/&gt;UPS·SBB]
+  E2 --&gt; C2[유럽·미국 완성차]
+  E3 --&gt; C3[AI 서버 BBU&lt;br/&gt;휴머노이드·우주항공&lt;br/&gt;스마트폰]
+  E4 --&gt; C4[반도체·디스플레이&lt;br/&gt;업체]
+</pre>
+<ul>
+<li>흐름의 뜻<span class="src">(내 판단)</span>: 메모의 중심은 맨 위 줄(미국 ESS)이다. EV 수요가 약한 미국 공장을 ESS용 LFP로 돌려 가동률을 채우는 구조이고, AMPC가 미국 생산분에만 붙어 미국 라인의 가동률이 곧 이익과 연결된다</li>
+</ul>
+<h2>2. 실적 흐름과 가이던스</h2>
+<div class="chart"><div class="ct">분기 매출(AMPC 포함)과 영업이익률</div><div class="cs">DART 연결, 3분기보고서의 AMPC 포함 기준. 1Q25·2Q25·1Q26·2Q26은 매출액+기타영업수익, 4Q25는 재작성 연간−누적(내 계산). 4Q26 숫자 가이던스 없음</div><svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><line x1="60" x2="700" y1="290.0" y2="290.0" stroke="#e3e6ea"/><text x="52" y="294.0" font-size="12" text-anchor="end" fill="#555">0</text><line x1="60" x2="700" y1="222.5" y2="222.5" stroke="#e3e6ea"/><text x="52" y="226.5" font-size="12" text-anchor="end" fill="#555">25,000</text><line x1="60" x2="700" y1="155.0" y2="155.0" stroke="#e3e6ea"/><text x="52" y="159.0" font-size="12" text-anchor="end" fill="#555">50,000</text><line x1="60" x2="700" y1="87.5" y2="87.5" stroke="#e3e6ea"/><text x="52" y="91.5" font-size="12" text-anchor="end" fill="#555">75,000</text><line x1="60" x2="700" y1="20.0" y2="20.0" stroke="#e3e6ea"/><text x="52" y="24.0" font-size="12" text-anchor="end" fill="#555">100,000</text><text x="708" y="294.0" font-size="12" fill="#c2185b">-19.3%</text><text x="708" y="226.5" font-size="12" fill="#c2185b">-9.5%</text><text x="708" y="159.0" font-size="12" fill="#c2185b">0.3%</text><text x="708" y="91.5" font-size="12" fill="#c2185b">10.2%</text><text x="708" y="24.0" font-size="12" fill="#c2185b">20.0%</text><rect x="80.1" y="201.3" width="51.2" height="88.7" rx="3" fill="#2f6fbf"/><text x="105.7" y="195.3" font-size="12" text-anchor="middle" fill="#222">32,862</text><text x="105.7" y="308" font-size="12.5" text-anchor="middle" fill="#222">1Q25</text><rect x="171.5" y="202.4" width="51.2" height="87.6" rx="3" fill="#2f6fbf"/><text x="197.1" y="196.4" font-size="12" text-anchor="middle" fill="#222">32,458</text><text x="197.1" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q25</text><rect x="263.0" y="207.1" width="51.2" height="82.9" rx="3" fill="#2f6fbf"/><text x="288.6" y="201.1" font-size="12" text-anchor="middle" fill="#222">30,714</text><text x="288.6" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q25</text><rect x="354.4" y="183.7" width="51.2" height="106.3" rx="3" fill="#2f6fbf"/><text x="380.0" y="177.7" font-size="12" text-anchor="middle" fill="#222">39,386</text><text x="380.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">4Q25</text><rect x="445.8" y="191.3" width="51.2" height="98.7" rx="3" fill="#2f6fbf"/><text x="471.4" y="185.3" font-size="12" text-anchor="middle" fill="#222">36,569</text><text x="471.4" y="308" font-size="12.5" text-anchor="middle" fill="#222">1Q26</text><rect x="537.3" y="185.3" width="51.2" height="104.7" rx="3" fill="#2f6fbf"/><text x="562.9" y="179.3" font-size="12" text-anchor="middle" fill="#222">38,765</text><text x="562.9" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q26</text><rect x="628.7" y="163.5" width="51.2" height="126.5" rx="3" fill="#2f6fbf"/><text x="654.3" y="157.5" font-size="12" text-anchor="middle" fill="#222">46,856</text><text x="654.3" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q26</text><polyline fill="none" stroke="#c2185b" stroke-width="2.5" points="105.7,248.1 197.1,241.9 288.6,290.0 380.0,209.6 471.4,186.9 562.9,121.0 654.3,97.6"/><circle cx="105.7" cy="248.1" r="4" fill="#c2185b"/><text x="105.7" y="239.1" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">-13.2%</text><circle cx="197.1" cy="241.9" r="4" fill="#c2185b"/><text x="197.1" y="232.9" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">-12.3%</text><circle cx="288.6" cy="290.0" r="4" fill="#c2185b"/><text x="288.6" y="281.0" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">-19.3%</text><circle cx="380.0" cy="209.6" r="4" fill="#c2185b"/><text x="380.0" y="200.6" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">-7.6%</text><circle cx="471.4" cy="186.9" r="4" fill="#c2185b"/><text x="471.4" y="177.9" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">-4.3%</text><circle cx="562.9" cy="121.0" r="4" fill="#c2185b"/><text x="562.9" y="112.0" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">5.3%</text><circle cx="654.3" cy="97.6" r="4" fill="#c2185b"/><text x="654.3" y="88.6" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">8.7%</text><rect x="60" y="318" width="12" height="12" fill="#2f6fbf"/><text x="78" y="328" font-size="12.5">매출액 및 기타수익(억원)</text><line x1="250" x2="270" y1="324" y2="324" stroke="#c2185b" stroke-width="2.5"/><text x="276" y="328" font-size="12.5">영업이익률(%)</text></svg></div>
+<h3>2-1. 분기 실적 (연결, DART)</h3>
+<table>
+<thead>
+<tr>
+<th>분기</th>
+<th style="text-align: right;">매출액 및 기타수익</th>
+<th style="text-align: right;">QoQ</th>
+<th style="text-align: right;">YoY</th>
+<th style="text-align: right;">매출총이익률</th>
+<th style="text-align: right;">영업이익</th>
+<th style="text-align: right;">영업이익률</th>
+<th style="text-align: right;">순이익</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1Q25</td>
+<td style="text-align: right;">32,862억</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">9.5%</td>
+<td style="text-align: right;">-4,341억</td>
+<td style="text-align: right;">-13.2%</td>
+<td style="text-align: right;">-2,160억</td>
+</tr>
+<tr>
+<td>2Q25</td>
+<td style="text-align: right;">32,458억</td>
+<td style="text-align: right;">-1.2%</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">10.7%</td>
+<td style="text-align: right;">-3,978억</td>
+<td style="text-align: right;">-12.3%</td>
+<td style="text-align: right;">-1,667억</td>
+</tr>
+<tr>
+<td>3Q25</td>
+<td style="text-align: right;">30,714억</td>
+<td style="text-align: right;">-5.4%</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">6.1%</td>
+<td style="text-align: right;">-5,913억</td>
+<td style="text-align: right;">-19.3%</td>
+<td style="text-align: right;">57억</td>
+</tr>
+<tr>
+<td>4Q25</td>
+<td style="text-align: right;">39,386억</td>
+<td style="text-align: right;">+28.2%</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">22.6%</td>
+<td style="text-align: right;">-2,992억</td>
+<td style="text-align: right;">-7.6%</td>
+<td style="text-align: right;">-2,079억</td>
+</tr>
+<tr>
+<td>1Q26</td>
+<td style="text-align: right;">36,569억</td>
+<td style="text-align: right;">-7.2%</td>
+<td style="text-align: right;">+11.3%</td>
+<td style="text-align: right;">18.2%</td>
+<td style="text-align: right;">-1,556억</td>
+<td style="text-align: right;">-4.3%</td>
+<td style="text-align: right;">561억</td>
+</tr>
+<tr>
+<td>2Q26</td>
+<td style="text-align: right;">38,765억</td>
+<td style="text-align: right;">+6.0%</td>
+<td style="text-align: right;">+19.4%</td>
+<td style="text-align: right;">27.0%</td>
+<td style="text-align: right;">2,038억</td>
+<td style="text-align: right;">5.3%</td>
+<td style="text-align: right;">4,716억</td>
+</tr>
+<tr>
+<td>3Q26</td>
+<td style="text-align: right;">46,856억</td>
+<td style="text-align: right;">+20.9%</td>
+<td style="text-align: right;">+52.6%</td>
+<td style="text-align: right;">29.3%</td>
+<td style="text-align: right;">4,078억</td>
+<td style="text-align: right;">8.7%</td>
+<td style="text-align: right;">6,480억</td>
+</tr>
+<tr>
+<td>4Q26</td>
+<td style="text-align: right;">숫자 가이던스 없음(«전사 흑자 유지», 회사)</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>매출총이익도 AMPC 포함 기준(재작성 매출총이익 = 종전 매출총이익 + 기타영업수익, 3Q25 재작성값으로 확인)으로 계산. 4Q25 매출총이익률 22.6%는 연간 − 누적 계산값인데 영업이익은 적자라 판관비가 커진 분기(원인은 원문에 없음, 내 계산)</li>
+<li>순이익은 계속·중단영업 합계. 2025년 3분기 순이익 57억은 편광필름 사업의 중단영업이익 2,686억이 포함된 값(3분기보고서 비교 숫자). 3Q26 순이익은 잠정 공시 3,422억에서 법인세 회계처리 변경으로 6,480억으로 정정(DART 2026-11-16)</li>
+<li>연간(DART, 원래 표시 기준): 2024년 매출 16조 5,922억·영업이익 3,633억, 2025년 13조 2,667억·영업손실 1조 7,224억. AMPC 포함 재작성 기준 2024년 16조 6,821억, 2025년 13조 5,419억</li>
+<li>작성자 메모(실적 현황): 2026년 1분기 매출 YoY +12%·영업적자, 2분기 +18%·흑자 전환, 3분기 +50%·흑자 전환. 원래 표시 기준으로는 1Q26 +12.6%, 2Q26 +18.5%, AMPC 포함 기준으로는 +11.3%, +19.4%, 3Q26은 +52.6%<span class="src">(내 계산)</span></li>
+</ul>
+<h3>2-2. 3Q26 영업이익의 구성 (DART·내 계산)</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th style="text-align: right;">금액</th>
+<th>비고</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>배터리(에너지솔루션) 영업이익</td>
+<td style="text-align: right;">3,619억</td>
+<td>매출 4조 4,099억, 영업이익률 8.2%<span class="src">(내 계산)</span></td>
+</tr>
+<tr>
+<td>전자재료 영업이익</td>
+<td style="text-align: right;">459억</td>
+<td>매출 2,757억, 영업이익률 16.6%<span class="src">(내 계산)</span></td>
+</tr>
+<tr>
+<td>전사 영업이익</td>
+<td style="text-align: right;">4,078억</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>그중 AMPC</td>
+<td style="text-align: right;">1,225억</td>
+<td>잠정실적 공시 주석</td>
+</tr>
+<tr>
+<td>AMPC 제외 영업이익</td>
+<td style="text-align: right;">2,853억</td>
+<td>영업이익률 6.3%(AMPC 뺀 매출 대비, 내 계산)</td>
+</tr>
+<tr>
+<td>고객 보상금</td>
+<td style="text-align: right;">금액 미공개</td>
+<td>메모 «고객 보상금(일회성 포함)»</td>
+</tr>
+</tbody>
+</table>
+<div class="chart"><div class="ct">3Q26 영업이익 4,078억: AMPC와 그 밖</div><svg viewBox="0 0 760 88" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">AMPC 제외 영업이익</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">2,853억 (70%)</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">AMPC</text><rect x="170" y="48" width="188.9" height="22" rx="3" fill="#2f6fbf"/><text x="366.9" y="64" font-size="13" fill="#222">1,225억 (30%)</text></svg></div>
+<ul>
+<li>3Q26 누적 AMPC는 3,107억(DART 영업부문 «정부보조금 수익»), 누적 매출의 2.5%</li>
+<li>에너지솔루션 부문은 3Q26 누적 영업이익 3,445억<span class="src">(DART)</span>인데 3분기만 3,619억이라 상반기는 -174억<span class="src">(내 계산)</span></li>
+<li>회사 설명<span class="src">(회사)</span>: 배터리는 ESS·BBU·EV 신규 프로젝트 판매 증가와 고객 보상금 반영, 전자재료는 반도체 패터닝 소재와 폴더블 디스플레이 소재 판매 증가</li>
+</ul>
+<h3>2-3. 회사가 말한 4분기와 그 뒤 <span class="src">(회사)</span></h3>
+<table>
+<thead>
+<tr>
+<th>시점</th>
+<th>부문</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4Q26</td>
+<td>ESS</td>
+<td>미국 LFP 양산, 기존 NCA 물량 증가, 데이터센터 UPS 공급 확대로 매출 큰 폭 증가</td>
+</tr>
+<tr>
+<td>4Q26</td>
+<td>소형전지</td>
+<td>미주 EV용 원형 배터리 판매 재개, 새 스마트폰용 파우치 공급 확대</td>
+</tr>
+<tr>
+<td>4Q26</td>
+<td>EV</td>
+<td>유럽 볼륨 모델 판매 증가에도 기존 프로젝트 물량 감소 부담 지속</td>
+</tr>
+<tr>
+<td>4Q26</td>
+<td>전자재료</td>
+<td>반도체 패터닝 소재 호조 지속, 디스플레이 소재는 계절적 비수기</td>
+</tr>
+<tr>
+<td>4Q26</td>
+<td>전사</td>
+<td>ESS·소형전지 성장으로 흑자 유지</td>
+</tr>
+<tr>
+<td>2027</td>
+<td>ESS·BBU</td>
+<td>미국 LFP 2개 라인 추가 가동, BBU 공급 확대</td>
+</tr>
+<tr>
+<td>2H27</td>
+<td>전고체</td>
+<td>휴머노이드용 상용화 목표</td>
+</tr>
+<tr>
+<td>2028</td>
+<td>ESS·신규</td>
+<td>SPE·울산 ESS 라인 풀가동 물량 확보, 휴머노이드·우주항공 매출 확대</td>
+</tr>
+</tbody>
+</table>
+<h2>3. ESS: 수주와 미국 LFP 증설</h2>
+<h3>3-1. 수주 <span class="src">(회사)</span></h3>
+<ul>
+<li>2026년 10월까지 누적 신규 수주 60GWh 이상. 이 물량으로 미국 SPE와 울산 라인은 2028년까지 풀가동 가능</li>
+<li>2029년 이후 SPE·울산 물량과 시너지셀즈 신규 생산 물량을 확보하는 중. 연말까지 60GWh를 더 받아 누적 120GWh가 목표</li>
+<li>ESS 계약은 한 건 규모가 커지고 공급 기간이 길어지는 추세. 2030년 이후 공급 물량을 주요 고객과 협의 중</li>
+<li>외부: 회사 3분기 실적 발표에서도 «올해 60GWh 이상 수주 확보»를 밝힘(CEO스코어데일리 2026-10-29). 보도에 따르면 2025년 12월 2조 원 이상, 2026년 3월 1조 5,000억 원 규모 LFP ESS 공급계약이 있었음(디지털데일리 등, 고객명은 보도마다 다름, 공시로 확인 안 함)</li>
+</ul>
+<h3>3-2. 미국 LFP 생산 일정 <span class="src">(회사)</span></h3>
+<table>
+<thead>
+<tr>
+<th>시점</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026-10</td>
+<td>SPE 첫 ESS용 LFP 라인 양산 시작</td>
+</tr>
+<tr>
+<td>2026-12</td>
+<td>SBB(삼성 배터리 박스) 완제품 고객 첫 인도 예정</td>
+</tr>
+<tr>
+<td>2027 상반기</td>
+<td>기존 NCA 라인 2개를 LFP로 전환, 단계적 가동. 이 2개 라인 물량도 수주 완료</td>
+</tr>
+<tr>
+<td>2028 하반기~2029 초</td>
+<td>GM 합작이던 시너지셀즈에서 ESS용 LFP 양산 목표</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>9월 메모와 비교(같은 작성자, 2026-09-03 삼성SDI IR): 9월에는 «4분기 LFP 12GWh 라인 추가, 연말 미국 ESS 생산능력 약 30GWh, 2027년 초 JV 마지막 라인 전환 시 10~12GWh 추가»라고 했음. 11월 메모에는 생산능력(GWh) 숫자가 없고 «2027년 상반기 2개 라인»으로 적혀 라인 수가 다름(9월 «마지막 라인», 11월 «2개 라인»)</li>
+<li>시너지셀즈(외부): 2026-08-11 GM 측 지분 49.99% 전량 인수 발표, 인디애나주 뉴칼라일. 생산능력은 보도마다 27GWh, 36GWh 이상으로 다름. 인수 대금·전환 투자액 미공개</li>
+</ul>
+<h3>3-3. 2030년 AMPC 축소 <span class="src">(회사·DART)</span></h3>
+<ul>
+<li>회사: 2030년부터 AMPC가 단계적으로 줄어 고객과 이를 반영한 가격 협상, 제조원가 절감을 추진 중</li>
+<li>DART: 3분기보고서는 AMPC를 매출에 넣어 표시하는 이유로 «주요 고객들이 AMPC 혜택을 고려하여 거래조건 및 판매가격을 협상»한다고 적음. 이익·순자산 영향은 없음</li>
+<li>뜻<span class="src">(내 판단)</span>: 지금 영업이익의 30%(3Q26 1,225억 / 4,078억, 내 계산)가 AMPC다. 2030년 이후 계약 가격에 축소분을 얼마나 넘기느냐가 ESS 이익의 지속성을 정한다</li>
+</ul>
+<h2>4. BBU와 신규 응용처 <span class="src">(회사)</span></h2>
+<h3>4-1. BBU</h3>
+<ul>
+<li>AI 데이터센터 투자 확대로 BBU 시장은 2030년까지 연평균 약 30% 성장</li>
+<li>GPU 성능 향상과 서버당 전력 소비 증가로 고출력·고용량 배터리 수요 확대. 기존 글로벌 CSP 고객 외에 새 고객 확보 추진</li>
+<li>18650보다 용량이 큰 21700 원형 셀 채용이 늘 전망. 서버랙 안이 아니라 별도 랙으로 분리하는 구조가 퍼지고 있기 때문</li>
+<li>제품: 고출력 21700 셀과 BBU용 LFP 셀(9월 DCW 행사에서 원형 LFP 셀 공개, 버틀러 요약·탐방 사진)</li>
+<li>9월 메모 대조: 9월 메모는 «회사 BBU 매출 성장 연초 예상 +20% → 현재 약 +70%, 시장 +30%»라고 적었음. 11월 메모는 시장 성장률(연 30%)만 적음</li>
+</ul>
+<h3>4-2. 휴머노이드·우주항공</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>원형 배터리</th>
+<th>전고체 배터리</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>고객</td>
+<td>휴머노이드·우주항공 글로벌 선도 업체(이름 비공개)</td>
+<td>복수의 휴머노이드 고객과 프로젝트</td>
+</tr>
+<tr>
+<td>일정</td>
+<td>2027년부터 공급 물량 점진 증가</td>
+<td>2026-09부터 셀·팩 샘플 공급, 성능 평가 중. 2027 하반기 상용화</td>
+</tr>
+<tr>
+<td>숫자</td>
+<td>2028년 원형 배터리 사업 안 신규 응용 매출 비중 10% 예상</td>
+<td>없음</td>
+</tr>
+<tr>
+<td>남은 일</td>
+<td>—</td>
+<td>고객 요구에 맞춘 성능 개선, 핵심 소재 공급망 구축</td>
+</tr>
+</tbody>
+</table>
+<h2>5. EV <span class="src">(회사)</span></h2>
+<ul>
+<li>유럽: 고유가와 주요국 보조금 확대로 저가형 모델 판매 증가. 2분기부터 주요 고객사에 배터리 공급을 시작했고 4분기부터 판매가 늘 것</li>
+<li>3Q26 수주: 차세대 LFP 프로젝트, 미드니켈 프로젝트 확보. 하이니켈 각형 신규 프로젝트와 46파이 원형 신규 프로젝트는 논의 중</li>
+<li>유럽 완성차가 역내 공급망을 강화하면서 헝가리 공장 중요성이 커지는 중</li>
+<li>미국: 수요 부진 지속</li>
+<li>작성자 메모(리스크): 미국 EV 시장 부진과 기존 프로젝트 물량 감소 지속</li>
+</ul>
+<h2>6. 주요 질의응답</h2>
+<p>원문은 메모라 질문·답 형식이 없다. 메모의 항목을 질문 형태로 다시 묶었다.</p>
+<table>
+<thead>
+<tr>
+<th>질문(정리자 구성)</th>
+<th>회사 답(메모)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3분기 흑자의 원인은?</td>
+<td>ESS·BBU·EV 신규 프로젝트 판매 증가, 고객 보상금 반영. 전자재료는 패터닝·폴더블 소재</td>
+</tr>
+<tr>
+<td>ESS 수주는 어디까지 찼나?</td>
+<td>10월 누적 60GWh 이상, SPE·울산 2028년까지 풀가동</td>
+</tr>
+<tr>
+<td>연말 목표는?</td>
+<td>추가 60GWh, 누적 120GWh</td>
+</tr>
+<tr>
+<td>2029년 이후 물량은?</td>
+<td>SPE·울산과 시너지셀즈 신규 물량을 확보 중, 2030년 이후는 주요 고객과 협의</td>
+</tr>
+<tr>
+<td>AMPC 축소 대응은?</td>
+<td>고객과 가격 협상, 제조원가 절감</td>
+</tr>
+<tr>
+<td>BBU 성장 근거는?</td>
+<td>GPU 성능·서버당 전력 증가, 별도 랙 구조 확산으로 21700 채용 증가</td>
+</tr>
+<tr>
+<td>전고체 일정은?</td>
+<td>2026-09 샘플 공급, 2027 하반기 휴머노이드용 상용화</td>
+</tr>
+<tr>
+<td>EV는 언제 나아지나?</td>
+<td>유럽 저가형 모델 공급이 4분기부터 늘지만 기존 프로젝트 감소와 미국 부진은 계속</td>
+</tr>
+<tr>
+<td>4분기 전사 실적은?</td>
+<td>ESS·소형전지 성장으로 흑자 유지</td>
+</tr>
+</tbody>
+</table>
+<h2>7. 밸류에이션</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th style="text-align: right;">값</th>
+<th>기준</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>종가(보통주)</td>
+<td style="text-align: right;">418,000원</td>
+<td>2026-11-25, DART 주식소각결정 공시에 적힌 값</td>
+</tr>
+<tr>
+<td>종가(우선주)</td>
+<td style="text-align: right;">173,300원</td>
+<td>같은 공시</td>
+</tr>
+<tr>
+<td>11/24 종가</td>
+<td style="text-align: right;">미확인</td>
+<td>조회 못 함</td>
+</tr>
+<tr>
+<td>시가총액</td>
+<td style="text-align: right;">약 32.5조</td>
+<td>소각 뒤 보통주 77,254,139주·우선주 1,439,496주 × 11/25 종가<span class="src">(내 계산)</span>. 소각 전 보통주만으로는 약 33.7조</td>
+</tr>
+<tr>
+<td>PER(최근 4분기)</td>
+<td style="text-align: right;">약 55배</td>
+<td>4Q25~3Q26 지배순이익 5,902억(DART, 내 계산)</td>
+</tr>
+<tr>
+<td>PBR</td>
+<td style="text-align: right;">1.42배</td>
+<td>3Q26 말 지배기업 자본 22조 9,155억(DART, 내 계산)</td>
+</tr>
+<tr>
+<td>추정 PER</td>
+<td style="text-align: right;">미확인</td>
+<td>증권사 컨센서스 조회 못 함</td>
+</tr>
+<tr>
+<td>차입</td>
+<td style="text-align: right;">단기 3조 9,727억, 장기 4조 5,488억</td>
+<td>3Q26 말, 사채 제외<span class="src">(DART)</span>. 현금성자산 2조 3,573억</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>참고(외부): 시세 페이지에 2026-11-04 종가 545,000원, 연중 최고 688,000원(2026-05-29), 최저 358,500원(2026-07-30) 기록이 있음. 11/25 418,000원은 11/4보다 23% 낮은 값<span class="src">(내 계산)</span></li>
+<li>메모에는 회사가 주가에 대해 한 말이 없음. 11/26 자사주 소각(장부가 3,451억, 11/25 종가 기준 1조 4,234억)은 이 행사 이틀 뒤 결정</li>
+</ul>
+<h2>8. 리스크</h2>
+<ol>
+<li><strong>AMPC 의존:</strong> 3Q26 영업이익의 30%가 AMPC. 2030년부터 단계 축소가 예정돼 있고 미국 정책 변경에도 노출</li>
+<li><strong>일회성 보상금:</strong> 메모가 실적 개선 이유로 든 고객 보상금은 금액이 공개되지 않아, 4분기 이후 «반복되는 이익»이 얼마인지 가늠하기 어렵다</li>
+<li><strong>수주의 질:</strong> 60GWh·120GWh는 용량만 나와 있고 단가·기간·고객 구성은 없다. 대형·장기 계약일수록 가격 재협상(특히 AMPC 축소분 전가) 위험이 남는다</li>
+<li><strong>실행 일정:</strong> 2027년 상반기 2개 라인 전환, 2028년 하반기~2029년 초 시너지셀즈 양산이 늦어지면 2029년 이후 물량 확보 설명이 약해진다</li>
+<li><strong>EV 감소:</strong> 미국 수요 부진과 기존 프로젝트 물량 감소가 지속(작성자 메모). EV 비중이 아직 36%(메모)</li>
+</ol>
+<section class="box warn"><h2>검증실</h2>
+<h3>이 해석이 틀릴 수 있는 곳</h3>
+<ul>
+<li><strong>2차 자료다</strong> — 원문은 작성자가 회사 설명을 요약한 메모라 어느 문장이 회사의 말 그대로이고 어느 문장이 작성자의 정리인지 가를 수 없다. 숫자 오기도 보인다(배터리 매출 «4조 499억», 2025년 «YoY -1.67%»). 메모의 비중·증감률은 공시로 다시 맞춰 봐야 한다</li>
+<li><strong>행사 종류를 추정했다</strong> — «IR노트»를 같은 채널 관행대로 콥데이로 분류했지만, 내용 상당수(3분기 실적, 4분기 전망, 60GWh)가 10/29 3분기 실적 컨퍼런스콜 발표와 겹친다. 11월 행사가 아니라 컨퍼런스콜 내용을 정리한 메모일 가능성도 있다<span class="src">(내 판단)</span></li>
+<li><strong>흑자의 질을 다르게 읽을 수 있다</strong> — AMPC를 매출로 옮기면서 영업이익률이 «본업 마진»처럼 보이게 됐다. AMPC 1,225억을 빼면 3Q26 영업이익률은 6.3%이고, 여기에 금액을 모르는 고객 보상금까지 빼면 반복 이익은 더 작다. 반대로 회사는 AMPC가 판매가격 협상에 들어가 있어 매출의 일부라고 본다</li>
+</ul>
+<h3>숫자 대조</h3>
+<table>
+<thead>
+<tr>
+<th>메모(회사·작성자)</th>
+<th>대조</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3Q 매출 4조 6,856억</td>
+<td>DART 3분기 «매출액 및 기타수익» 46,856억(AMPC 1,225억 포함)</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>3Q 매출 YoY +52.6%, QoQ +20.9%</td>
+<td>DART 잠정실적 공시: 3Q25 30,714억, 2Q26 38,765억(모두 AMPC 포함 재작성)</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>3Q 영업이익 4,078억, OPM 8.7%</td>
+<td>DART 4,078억, 4,078/46,856 = 8.7%<span class="src">(내 계산)</span></td>
+<td>일치</td>
+</tr>
+<tr>
+<td>배터리 매출 4조 499억</td>
+<td>전사 46,856 − 전자재료 2,757 = 44,099억<span class="src">(내 계산)</span>, 버틀러 요약 4조 4,099억</td>
+<td>불일치(메모 자릿수 누락으로 보임)</td>
+</tr>
+<tr>
+<td>배터리 OP 3,619억, 전자재료 매출 2,757억·OP 459억</td>
+<td>3,619 + 459 = 4,078억 = 전사 영업이익<span class="src">(내 계산)</span>, 버틀러 요약 동일</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>전자재료 비중 6.2%</td>
+<td>3Q26 분기 5.9%, 누적 6.1%(DART, 내 계산)</td>
+<td>근사(기준 기간 불명)</td>
+</tr>
+<tr>
+<td>2025년 매출 132,667억</td>
+<td>DART 2025 사업보고서 13조 2,667억</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>2025년 매출 YoY -1.67%</td>
+<td>DART 2024년 16조 5,922억 대비 -20.0%, AMPC 포함 재작성 기준 -18.8%<span class="src">(내 계산)</span></td>
+<td>불일치</td>
+</tr>
+<tr>
+<td>2025년 영업이익 -17,224억</td>
+<td>DART -1조 7,224억</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>2026년 1분기 매출 YoY +12%, 영업적자</td>
+<td>DART 35,764억 vs 31,768억 = +12.6%, 영업손실 1,556억</td>
+<td>일치(원래 표시 기준)</td>
+</tr>
+<tr>
+<td>2분기 YoY +18%, 흑자 전환</td>
+<td>DART 37,688억 vs 31,794억 = +18.5%, 영업이익 2,038억</td>
+<td>일치(원래 표시 기준)</td>
+</tr>
+<tr>
+<td>3분기 YoY +50%</td>
+<td>DART +52.6%</td>
+<td>근사(메모 반올림)</td>
+</tr>
+<tr>
+<td>10월 누적 ESS 수주 60GWh+</td>
+<td>3분기 실적 발표 보도 «올해 60GWh 이상 수주»(CEO스코어데일리), 탐방 사진 슬라이드 «60+GWh 수주 확보»</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>10월 미국 LFP ESS 양산</td>
+<td>탐방 사진 슬라이드 «SPE LFP ESS 셀 양산 개시(10월)», 버틀러 요약 동일</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>시너지셀즈 = 기존 GM 합작공장 인수</td>
+<td>보도: 2026-08-11 GM 지분 49.99% 인수 발표</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>고객 보상금 반영</td>
+<td>DART·보도에서 금액 확인 못 함. 실적 전 보도는 «최소 구매 물량 미달 보상금» 반영 전망</td>
+<td>확인 불가</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box mint"><h2>핵심 결론</h2>
+<ul>
+<li><strong>흑자 전환은 숫자로 확인</strong> — 3Q26 영업이익 4,078억, 영업이익률 8.7%<span class="src">(DART)</span>. 다만 AMPC 1,225억이 포함돼 있고, 빼면 2,853억<span class="src">(내 계산)</span></li>
+<li><strong>이야기의 중심은 미국 ESS 수주</strong> — 10월까지 60GWh 이상으로 SPE·울산 라인 2028년분을 채웠다는 설명은 실적 발표·슬라이드와 맞는다. 단가·고객은 공개되지 않음</li>
+<li><strong>다음 검증 지점은 실행 일정</strong> — 12월 SBB 첫 인도, 2027년 상반기 LFP 2개 라인, 2028년 하반기~2029년 초 시너지셀즈</li>
+<li><strong>장기 변수는 AMPC 축소</strong> — 2030년부터 줄어드는 보조금을 가격에 얼마나 넘기느냐를 회사도 협상 중이라고 인정</li>
+<li><strong>한 줄:</strong><mark> EV 부진을 미국 ESS용 LFP 전환과 수주로 메우는 그림이 3Q26 흑자로 처음 숫자에 찍혔고, 남은 질문은 AMPC·보상금을 뺀 이익이 4분기 이후에도 늘어나는가다</mark></li>
+</ul>
+<p><em>본 노트는 피터케이 채널에 공유된 텍스트 메모와 공시·외부 자료를 바탕으로 한 개인 기록이며 투자 권유가 아님.</em></p>
+</section><h2>부록 A. 용어 설명집</h2>
+<table>
+<thead>
+<tr>
+<th>약어·용어</th>
+<th>원어</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ESS</td>
+<td>Energy Storage System</td>
+<td>전력을 저장했다가 꺼내 쓰는 에너지저장장치</td>
+</tr>
+<tr>
+<td>LFP</td>
+<td>Lithium Iron Phosphate</td>
+<td>리튬인산철 배터리. 에너지밀도는 낮지만 싸고 안전해 ESS에 많이 씀</td>
+</tr>
+<tr>
+<td>NCA</td>
+<td>Nickel Cobalt Aluminum</td>
+<td>니켈·코발트·알루미늄 양극재 배터리. 삼성SDI의 기존 주력</td>
+</tr>
+<tr>
+<td>AMPC</td>
+<td>Advanced Manufacturing Production Credit</td>
+<td>미국 IRA 45X 조항의 첨단제조 생산세액공제. 미국에서 만든 셀·모듈 용량당 지급</td>
+</tr>
+<tr>
+<td>SPE</td>
+<td>StarPlus Energy</td>
+<td>삼성SDI·스텔란티스 미국 합작 배터리 법인</td>
+</tr>
+<tr>
+<td>시너지셀즈</td>
+<td>Synergy Cells</td>
+<td>삼성SDI·GM의 인디애나 합작 공장. 2026-08 GM 지분 인수 발표</td>
+</tr>
+<tr>
+<td>SBB</td>
+<td>Samsung Battery Box</td>
+<td>삼성SDI의 컨테이너형 ESS 완제품</td>
+</tr>
+<tr>
+<td>BBU</td>
+<td>Battery Backup Unit</td>
+<td>정전 때 서버에 전기를 대는 보조 배터리 장치</td>
+</tr>
+<tr>
+<td>UPS</td>
+<td>Uninterruptible Power Supply</td>
+<td>무정전 전원장치</td>
+</tr>
+<tr>
+<td>CSP</td>
+<td>Cloud Service Provider</td>
+<td>클라우드 서비스 회사(데이터센터 운영사)</td>
+</tr>
+<tr>
+<td>CAGR</td>
+<td>Compound Annual Growth Rate</td>
+<td>연평균 성장률</td>
+</tr>
+<tr>
+<td>18650·21700</td>
+<td>—</td>
+<td>원형 배터리 규격(지름 18·21mm, 길이 65·70mm)</td>
+</tr>
+<tr>
+<td>46파이</td>
+<td>4680 등 46mm 원형</td>
+<td>지름 46mm 대형 원형 배터리</td>
+</tr>
+<tr>
+<td>미드니켈·하이니켈</td>
+<td>—</td>
+<td>양극재의 니켈 함량에 따른 배터리 구분</td>
+</tr>
+<tr>
+<td>전고체 배터리</td>
+<td>All-solid-state battery</td>
+<td>액체 전해질 대신 고체 전해질을 쓰는 배터리</td>
+</tr>
+<tr>
+<td>패터닝 소재</td>
+<td>—</td>
+<td>반도체 회로를 새기는 공정에 쓰는 소재</td>
+</tr>
+<tr>
+<td>PER·PBR</td>
+<td>Price to Earnings·Book-value Ratio</td>
+<td>주가수익비율·주가순자산비율</td>
+</tr>
+</tbody>
+</table>
+<h2>부록 B. 출처</h2>
+<ul>
+<li>원문: 2026-11-24 삼성SDI IR (피터케이 채널(26년 하반기), 메시지 2763, 텍스트 메모 2,650자)</li>
+<li>같은 회사 자료: 2026-09-03 삼성SDI IR, 2026-11-05 삼성SDI 26Q3 실적발표(버틀러), 2026-11-08 삼성SDI 탐방</li>
+<li>DART: 2026년 3분기보고서(20261116002248), 반기보고서(20260814003578), 1분기보고서(20260515002408), 2025년 사업보고서(20260310002954), 2025년 분기·반기보고서(20250430000991·20250814003107·20251114002598), 2024년 사업보고서(20250311001275), 연결 잠정실적(20261029800053)·정정(20261116801515), 기업설명회(IR) 개최 안내(20261012800501), 주식소각결정(20261126800186)</li>
+<li>보도: <a href="https://www.samsungsdi.co.kr/sdi-now/sdi-news/5065.html">삼성SDI 뉴스룸 3분기 실적</a>, <a href="https://ceoscoredaily.com/page/view/2026102909260352305">CEO스코어데일리 2026-10-29</a>, <a href="https://newstomato.com/ReadNews.aspx?no=1318440">뉴스토마토</a>, <a href="https://www.ddaily.co.kr/page/view/2026081114184865302">디지털데일리 2026-08-11</a>, <a href="https://www.ceoscoredaily.com/page/view/2026081113501551418">CEO스코어데일리 2026-08-11</a></li>
+<li>시세: DART 주식소각결정 공시의 2026-11-25 종가, <a href="https://www.etoday.co.kr/market/mkt_stkinfo?varIssCd=006400">이투데이 시세 페이지</a>(11/4 종가·연중 고저, 2026-12-17 조회)</li>
+</ul><script type="module">import m from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";m.initialize({startOnLoad:true,theme:"base",themeVariables:{primaryColor:"#eaf2fd",primaryBorderColor:"#2f6fbf",lineColor:"#555",fontFamily:"-apple-system,Apple SD Gothic Neo,sans-serif"}});</script></body></html>
