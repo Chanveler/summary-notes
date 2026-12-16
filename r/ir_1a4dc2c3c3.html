@@ -1,0 +1,713 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>[엔비디아(반도체)] 261118 컨콜 · 베라 루빈 첫 출하로 데이터센터 매출 2배</title><style>
+:root{--ink:#222;--mut:#555;--line:#e3e6ea;--blue:#2f6fbf;--pink:#c2185b;--mint:#e9f7f2;--mintb:#3aa57a;
+--info:#eaf2fd;--infob:#3b7dd8;--warn:#fff4e5;--warnb:#e08a00;--mark:#fff3a3}
+*{box-sizing:border-box}
+body{font-family:-apple-system,"Pretendard","Apple SD Gothic Neo",sans-serif;background:#fff;color:var(--ink);
+max-width:860px;margin:0 auto;padding:36px 20px 80px;line-height:1.75;font-size:16px}
+h1{font-size:28px;line-height:1.35;margin:0 0 20px;letter-spacing:-.3px}
+h2{font-size:22px;color:var(--ink);margin:44px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:18px;color:var(--blue);margin:28px 0 10px}
+p{margin:8px 0}ul,ol{padding-left:22px;margin:8px 0}li{margin:5px 0}li>ul{margin:3px 0}
+strong{font-weight:700}
+li>strong:first-child,p>strong:first-child{color:var(--pink)}
+.src{color:var(--pink);font-weight:600;font-size:.92em}
+mark{background:var(--mark);padding:0 2px;border-radius:2px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#f4f6f8;font-weight:700}tr:nth-child(even) td{background:#fafbfc}
+blockquote{border-left:4px solid var(--infob);background:var(--info);margin:12px 0;padding:8px 14px;border-radius:0 6px 6px 0}
+code{background:#f2f3f5;padding:1px 5px;border-radius:4px;font-size:.9em}
+a{color:var(--blue)}
+.box{border-radius:10px;padding:6px 20px 12px;margin:22px 0;border:1px solid}
+.box>h2{border:0;margin:12px 0 6px;font-size:19px;padding:0}
+.box.mint{background:var(--mint);border-color:#bfe6d6}.box.mint>h2{color:var(--mintb)}
+.box.info{background:var(--info);border-color:#c9dcf7}.box.info>h2{color:var(--infob)}
+.box.warn{background:var(--warn);border-color:#f3d8a8}.box.warn>h2{color:var(--warnb)}
+.box table td{background:#fff}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:22px 0;background:#fbfcfd}
+.kpi .kt{font-weight:700;font-size:17px}.kpi .ks{color:var(--mut);font-size:13.5px;margin-bottom:12px}
+.kpi .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi .c{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .l{font-size:13px;color:var(--mut)}.kpi .v{font-size:26px;font-weight:800;color:var(--blue);line-height:1.3}
+.kpi .d{font-size:12.5px;color:var(--mut)}
+.chart{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:20px 0;background:#fff}
+.chart .ct{font-weight:700}.chart .cs{color:var(--mut);font-size:13px}
+.chart svg{width:100%;height:auto;display:block;margin-top:6px}
+pre.mermaid{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+</style></head><body><h1>엔비디아(NVDA) 컨콜 정리 — 2026-11-18</h1>
+<section class="box mint"><h2>핵심 요약</h2>
+<ul>
+<li><strong>한 줄:</strong><mark> 엔비디아 3Q FY27(2026-10-25 마감 분기) 실적 발표 요약 메모. <mark>매출 $115.8B(YoY +103%), 데이터센터 $107.6B(YoY +110%)로 회사 가이던스 상단($110.2B)까지 넘었고</mark>, 4Q 가이던스 $130.0B ±3%도 시장 예상보다 높았다. 다만 이 분기는 젠슨 황 사임(11/12)과 재선임(11/22) 사이에 나온 발표이고, 10-Q는 내부통제 «중대한 취약점(material weakness)» 공시와 함께 늦게(12/09) 제출됐다</mark></li>
+<li><strong>3Q FY27 (보도자료·10-Q):</strong> 매출 $115.8B(QoQ +20%), GAAP 매출총이익률 74.8%, GAAP 영업이익 $77.5B(영업이익률 66.9%, 내 계산), GAAP 순이익 $65.3B, 희석 EPS $2.70(조정 $2.68)</li>
+<li><strong>데이터센터 (보도자료):</strong> $107.6B, 전체 매출의 92.9%<span class="src">(내 계산)</span>. 하이퍼스케일 $60.1B(YoY +71%), AI 클라우드·산업·기업(ACIE) $47.5B(YoY +195%). 엣지 컴퓨팅 $8.2B(YoY +42%)</li>
+<li><strong>컨센 대비 (작성자 메모):</strong> 매출 예상 $109.3B, 조정 EPS 예상 $2.47을 모두 넘음. LSEG 기준(CNBC)은 매출 $109.1B, EPS $2.48로 약간 다름</li>
+<li><strong>4Q FY27 가이던스 <span class="src">(회사)</span>:</strong> 매출 $130.0B ±3%(QoQ +12.2%, 내 계산), 매출총이익률 71.0~72.0%, 조정 영업비용 약 $10.7B(GAAP $11.0B). <mark>4분기는 한 주가 더 있는 14주 분기</mark>라 주당 매출로는 3Q 대비 약 +4%<span class="src">(내 계산)</span></li>
+<li><strong>주의: 마진 하락 <span class="src">(회사)</span>:</strong> 매출총이익률이 3Q 74.8% → 4Q 71~72%로 약 3%p 내려감. CFO 코멘트는 3Q의 소폭 하락을 «루빈 초기 램프» 때문이라고 설명. 공급 약정이 $279B → $390B로 늘었고 주로 «다년 메모리 조달»이라고 밝힘</li>
+<li><strong>베라 루빈 <span class="src">(회사)</span>:</strong> Vera Rubin NVL72 출하 시작, «회사 역사상 가장 빠른 제품 램프». 3Q 성장 동력으로 루빈, 단독 Vera CPU, 블랙웰 울트라를 꼽음</li>
+<li><strong>중국 (10-Q):</strong> 3Q 데이터센터 호퍼(Hopper) 중국 출하 $2.4B. 4Q 가이던스에는 중국 데이터센터 컴퓨트 매출을 넣지 않음. 1~3Q에 H200 관련 재고·구매약정 비용 $0.4B</li>
+<li><strong>주의: 지배구조 (SEC 공시):</strong> 11/08 이사회 독립조사 착수 → 11/12 젠슨 황 사임, CFO 콜레트 크레스 임시 CEO → 11/22 재선임. 12/04 10-Q 지연 신고(NT 10-Q), 12/09 10-Q 제출하며 내부통제 중대한 취약점 공시. 주가는 12/15 $119.22로 10월 고점 $243.37 대비 -51%(외부)</li>
+</ul>
+<div class="kpi"><div class="kt">엔비디아 컨콜 핵심 숫자</div><div class="ks">2026-11-18 컨콜 · 보도자료, CFO 코멘트, 10-Q(2026-12-09 제출)</div><div class="g"><div class="c"><div class="l">3Q FY27 매출</div><div class="v">$115.8B</div><div class="d">YoY +103%, QoQ +20%, 가이던스 $108.0B ±2% 상단 초과 (회사)</div></div><div class="c"><div class="l">데이터센터</div><div class="v">$107.6B</div><div class="d">YoY +110%, 매출의 92.9% (회사, 비중은 내 계산)</div></div><div class="c"><div class="l">4Q FY27 가이던스</div><div class="v">$130.0B ±3%</div><div class="d">14주 분기, 중국 데이터센터 컴퓨트 제외 (회사)</div></div><div class="c"><div class="l">4Q 매출총이익률</div><div class="v">71.0~72.0%</div><div class="d">3Q 74.8%에서 약 3%p 하락 전망 (회사)</div></div></div></div>
+</section><section class="box mint"><h2>시장의 시각 vs 회사 설명</h2>
+<table>
+<thead>
+<tr>
+<th>시장이 보는 것</th>
+<th>회사 설명</th>
+<th>남는 확인 사항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AI 투자 사이클의 정점이 가까움</td>
+<td>4분기 연속 YoY 성장 가속(2Q FY27 컨콜), 3Q QoQ +$19.6B로 분기 최대 증가폭<span class="src">(내 계산)</span>. FY28 매출 성장 전망을 약 70%에서 약 75%로 올림(외부 보도, 컨콜 발언)</td>
+<td>FY28 성장 전망은 보도자료에 없는 구두 발언. 4Q 실적(2027년 2월 말 발표)으로 확인</td>
+</tr>
+<tr>
+<td>4Q 가이던스 +12%는 감속</td>
+<td>4Q는 14주라 한 주가 더 있음</td>
+<td>주당 매출로는 3Q 대비 약 +4%<span class="src">(내 계산)</span>. 표면 성장률이 실제보다 높게 보임</td>
+</tr>
+<tr>
+<td>마진이 내려가기 시작함</td>
+<td>3Q 소폭 하락은 루빈 초기 램프. 4Q 71~72%</td>
+<td>메모리 가격 상승이 원인이라는 분석(외부). 회사가 «메모리»를 직접 원인으로 말했는지는 원문에 없음</td>
+</tr>
+<tr>
+<td>하이퍼스케일러 몇 곳에 의존</td>
+<td>ACIE(AI 클라우드·산업·기업)가 YoY +195%로 하이퍼스케일(+71%)보다 빠름. ACIE 비중 44.1%<span class="src">(내 계산)</span></td>
+<td>10-Q상 직접 고객 2곳이 매출채권의 18%·17%. 대형 고객에게 90일~1년 장기 결제 조건을 주기 시작</td>
+</tr>
+<tr>
+<td>중국 매출은 사라짐</td>
+<td>3Q 호퍼 중국 출하 $2.4B, 4Q 가이던스엔 중국 0</td>
+<td>10-Q 지역별(고객 본사 기준) 중국·홍콩 매출 $11.05B. 데이터센터 외 게임·네트워킹 포함 숫자</td>
+</tr>
+<tr>
+<td>매출채권·재고가 빠르게 늘어남</td>
+<td>DSO 60일 → 64일은 루빈 출하 시점과 대형 고객 장기 결제 조건 때문. 재고 $31.6B → $39.7B는 루빈 램프 대비</td>
+<td>영업현금흐름은 3Q $48.3B로 양호. 다음 분기에도 채권 증가가 매출보다 빠른지</td>
+</tr>
+<tr>
+<td>CEO 리스크</td>
+<td>원문에 없음. 보도자료는 크레스(임시 CEO) 명의</td>
+<td>독립조사 진행 중, 10-Q의 내부통제 중대한 취약점, 증권 집단소송(10-Q)</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box info"><h2>자료 안내</h2>
+<ul>
+<li>원자료: 2026-11-18 엔비디아 컨콜 — 팀 이너프 자료방, 게시자 enough, 2026-11-18 06:38 게시(메시지 20742). 녹음이 아니라 실적 발표 직후 핵심 숫자만 옮긴 짧은 메모(원문 399자) + 엔비디아 로고 사진 1장. <mark>원문 분량이 짧다</mark>: 질의응답·경영진 발언 원문이 없어 회사 설명은 공식 보도자료·CFO 코멘트·10-Q로 보강했다</li>
+<li>종류: 원문 머리말 «컨콜». 엔비디아 자체 실적 컨퍼런스콜(미국 2026-11-17 오후 2시 PT = 한국 11-18 오전 7시)에 맞춰 나온 숫자. 증권사 주최 행사 아님</li>
+<li>형식: 실적 4줄 → 4Q 가이던스 3줄 → 주요 업데이트 2줄. 작성자(또는 전달 채널)가 쓴 «예상치»는 작성자 메모로 구분</li>
+<li>표시 규칙: <span class="src">(회사)</span> = 보도자료·CFO 코멘트·컨콜 발언, (10-Q) = SEC 분기보고서 확인, (작성자 메모) = 원문 작성자가 붙인 컨센서스, <span class="src">(내 계산)</span>, <span class="src">(내 판단)</span>, (외부) = 보도·시세. 해외 기업이라 DART 대신 SEC 공시로 대조</li>
+<li>재무 숫자 기준: GAAP 연결. 3Q FY27 보도자료(2026-11-17, 8-K), CFO 코멘트(Q3FY27), 10-Q(2026-12-09 제출, 접수번호 0001045810-26-000101). 1Q FY27 = 9개월 누적 − 2Q − 3Q<span class="src">(내 계산)</span>. 4Q FY26·3Q FY26은 해당 분기 보도자료</li>
+<li>회계연도: 엔비디아 FY27 = 2026년 1월 말 ~ 2027년 1월 말. 3Q FY27 = 2026-07-27 ~ 2026-10-25</li>
+<li>음성 인식 정정 목록: 해당 없음(글로 온 자료). 이미지(20742.jpg)는 로고뿐이라 글자 없음</li>
+<li>원문 표기 풀이: «조정» = Non-GAAP / «조정 총마진» = Non-GAAP 매출총이익률 / «+140 bps» = +1.4%p / «Vera Rubin NVL72» = 베라 CPU 36개와 루빈 GPU 72개를 한 랙으로 묶은 시스템</li>
+<li>함께 본 원문: 같은 폴더 2026-08-27 엔비디아 컨콜(2Q FY27 요약 메모, 같은 게시자). 3Q 가이던스($108.0B ±2%, 조정 매출총이익률 74.0% ±50bp)와 대조에만 씀. 그 원문의 정리 노트는 없음</li>
+<li>외부 대조: <a href="https://cnbc.com/2026/11/17/nvidia-nvda-earnings-report-q3-2027.html">CNBC 2026-11-17</a>(LSEG 컨센서스, FY28 75% 성장 발언), <a href="https://thecompanychronicle.com/story/nvidia-q3-fy27-results-115-8-billion-q4-guide-130-billion-november-17-2026">The Company Chronicle</a>(가이던스 대비·14주 계산), <a href="https://fortune.com/2026/11/23/with-jensen-huang-back-ceo-nvidias-sec-probe-puts-cfo-colette-kress-in-spotlight">Fortune 2026-11-23</a>(재선임·SEC 조사 보도), <a href="https://marketbeat.com/stocks/NASDAQ/NVDA/chart">MarketBeat</a>·<a href="https://finance.yahoo.com/quote/NVDA">Yahoo Finance</a>(시세)</li>
+</ul>
+<hr />
+</section><h2>1. 회사 개요</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>내용</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>하는 일</td>
+<td>AI 가속 컴퓨팅 플랫폼. GPU·CPU(Vera)·네트워킹(NVLink, InfiniBand, Spectrum-X)·랙 시스템·소프트웨어(CUDA)</td>
+<td>회사</td>
+</tr>
+<tr>
+<td>보고 부문</td>
+<td>Compute &amp; Networking $106.0B, Graphics $9.9B(3Q FY27)</td>
+<td>10-Q</td>
+</tr>
+<tr>
+<td>시장 플랫폼</td>
+<td>1Q FY27부터 데이터센터(하이퍼스케일 / ACIE)와 엣지 컴퓨팅 두 축으로 공시 변경</td>
+<td>회사</td>
+</tr>
+<tr>
+<td>지역(고객 본사 기준)</td>
+<td>미국 $72.9B, 대만 $30.3B, 중국·홍콩 $11.05B, 기타 $1.6B(3Q FY27)</td>
+<td>10-Q</td>
+</tr>
+<tr>
+<td>대만 매출 집중</td>
+<td>대만 본사 상위 5개 직접 고객이 대만 매출의 91%</td>
+<td>10-Q</td>
+</tr>
+<tr>
+<td>지배구조</td>
+<td>11/12 젠슨 황 사임, 크레스 임시 CEO → 11/22 재선임(이사회 만장일치). 독립조사·국가안보·수출통제 위원회 신설, 최고준법책임자(CCO) 신설</td>
+<td>8-K, 외부</td>
+</tr>
+</tbody>
+</table>
+<p><strong>3Q FY27 매출 구성 <span class="src">(회사)</span></strong></p>
+<div class="chart"><div class="ct">3Q FY27 시장 플랫폼별 매출</div><svg viewBox="0 0 760 124" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">하이퍼스케일</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">60.1$B (52%)</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">AI 클라우드·산업·기업(ACIE)</text><rect x="170" y="48" width="347.8" height="22" rx="3" fill="#2f6fbf"/><text x="525.8" y="64" font-size="13" fill="#222">47.5$B (41%)</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">엣지 컴퓨팅</text><rect x="170" y="84" width="60.0" height="22" rx="3" fill="#2f6fbf"/><text x="238.0" y="100" font-size="13" fill="#222">8.2$B (7%)</text></svg></div>
+<div class="chart"><div class="ct">3Q FY27 지역별 매출(고객 본사 기준)</div><svg viewBox="0 0 760 160" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">미국</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">72.9$B (63%)</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">대만</text><rect x="170" y="48" width="182.9" height="22" rx="3" fill="#2f6fbf"/><text x="360.9" y="64" font-size="13" fill="#222">30.3$B (26%)</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">중국·홍콩</text><rect x="170" y="84" width="66.7" height="22" rx="3" fill="#2f6fbf"/><text x="244.7" y="100" font-size="13" fill="#222">11.1$B (10%)</text><text x="160" y="136" font-size="13.5" text-anchor="end" fill="#222">기타</text><rect x="170" y="120" width="9.7" height="22" rx="3" fill="#2f6fbf"/><text x="187.7" y="136" font-size="13" fill="#222">1.6$B (1%)</text></svg></div>
+<ul>
+<li>대만 매출은 대부분 서버 조립 ODM(대만 본사 직접 고객) 경유분이라 최종 수요처는 미국 클라우드 등일 가능성이 큼<span class="src">(내 판단)</span>. 10-Q도 «최종 고객과 선적지는 직접 고객 본사 소재지와 다를 수 있다»고 적음</li>
+</ul>
+<pre class="mermaid">flowchart LR
+  F[파운드리·패키징&lt;br/&gt;TSMC·Amkor·SPIL] --&gt; N[엔비디아&lt;br/&gt;GPU·Vera CPU·NVLink&lt;br/&gt;랙 시스템 설계]
+  M[메모리&lt;br/&gt;HBM·LPDDR&lt;br/&gt;다년 조달 약정] --&gt; N
+  S[기판·부품&lt;br/&gt;IBIDEN·Unimicron&lt;br/&gt;삼성전기] --&gt; N
+  N --&gt; O[ODM·OEM&lt;br/&gt;대만 서버 조립사]
+  O --&gt; H[하이퍼스케일&lt;br/&gt;$60.1B]
+  O --&gt; A[AI 클라우드·산업·기업&lt;br/&gt;$47.5B]
+  N --&gt; E[엣지 컴퓨팅&lt;br/&gt;PC·워크스테이션·자동차&lt;br/&gt;$8.2B]
+</pre>
+<ul>
+<li>흐름의 뜻<span class="src">(내 판단)</span>: 공급 약정 $390B가 «다년 메모리 조달» 중심이라는 회사 설명은 HBM·서버용 메모리를 만드는 한국 메모리 업체 수요가 몇 년 단위로 묶였다는 뜻이다. 같은 이유로 엔비디아 4Q 매출총이익률 하락(메모리 원가 상승)과 한국 메모리 가격 상승은 같은 현상의 양면일 수 있다</li>
+</ul>
+<h2>2. 실적 흐름과 가이던스</h2>
+<div class="chart"><div class="ct">분기 매출과 영업이익률</div><div class="cs">GAAP 연결. 1Q FY27 = 9개월 누적 − 2Q − 3Q(내 계산). 4Q FY27E는 회사 가이던스 매출 $130.0B, 매출총이익률 71.5%(중간값), GAAP 영업비용 $11.0B로 계산(내 계산). 4Q는 14주</div><svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><line x1="60" x2="700" y1="290.0" y2="290.0" stroke="#e3e6ea"/><text x="52" y="294.0" font-size="12" text-anchor="end" fill="#555">0</text><line x1="60" x2="700" y1="222.5" y2="222.5" stroke="#e3e6ea"/><text x="52" y="226.5" font-size="12" text-anchor="end" fill="#555">50</text><line x1="60" x2="700" y1="155.0" y2="155.0" stroke="#e3e6ea"/><text x="52" y="159.0" font-size="12" text-anchor="end" fill="#555">100</text><line x1="60" x2="700" y1="87.5" y2="87.5" stroke="#e3e6ea"/><text x="52" y="91.5" font-size="12" text-anchor="end" fill="#555">150</text><line x1="60" x2="700" y1="20.0" y2="20.0" stroke="#e3e6ea"/><text x="52" y="24.0" font-size="12" text-anchor="end" fill="#555">200</text><text x="708" y="294.0" font-size="12" fill="#c2185b">0%</text><text x="708" y="226.5" font-size="12" fill="#c2185b">25%</text><text x="708" y="159.0" font-size="12" fill="#c2185b">50%</text><text x="708" y="91.5" font-size="12" fill="#c2185b">75%</text><text x="708" y="24.0" font-size="12" fill="#c2185b">100%</text><rect x="83.5" y="213.1" width="59.7" height="77.0" rx="3" fill="#2f6fbf"/><text x="113.3" y="207.1" font-size="12" text-anchor="middle" fill="#222">57</text><text x="113.3" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q FY26</text><rect x="190.1" y="198.1" width="59.7" height="91.9" rx="3" fill="#2f6fbf"/><text x="220.0" y="192.1" font-size="12" text-anchor="middle" fill="#222">68.1</text><text x="220.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">4Q FY26</text><rect x="296.8" y="179.8" width="59.7" height="110.2" rx="3" fill="#2f6fbf"/><text x="326.7" y="173.8" font-size="12" text-anchor="middle" fill="#222">81.6</text><text x="326.7" y="308" font-size="12.5" text-anchor="middle" fill="#222">1Q FY27</text><rect x="403.5" y="160.1" width="59.7" height="129.9" rx="3" fill="#2f6fbf"/><text x="433.3" y="154.1" font-size="12" text-anchor="middle" fill="#222">96.2</text><text x="433.3" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q FY27</text><rect x="510.1" y="133.7" width="59.7" height="156.3" rx="3" fill="#2f6fbf"/><text x="540.0" y="127.7" font-size="12" text-anchor="middle" fill="#222">116</text><text x="540.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q FY27</text><rect x="616.8" y="114.5" width="59.7" height="175.5" rx="3" fill="#a9c6ec"/><text x="646.7" y="108.5" font-size="12" text-anchor="middle" fill="#222">130</text><text x="646.7" y="308" font-size="12.5" text-anchor="middle" fill="#222">4Q FY27E</text><polyline fill="none" stroke="#c2185b" stroke-width="2.5" points="113.3,119.4 220.0,114.5 326.7,112.9 433.3,111.3 540.0,109.4 646.7,119.9"/><circle cx="113.3" cy="119.4" r="4" fill="#c2185b"/><text x="113.3" y="110.4" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">63.2%</text><circle cx="220.0" cy="114.5" r="4" fill="#c2185b"/><text x="220.0" y="105.5" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">65%</text><circle cx="326.7" cy="112.9" r="4" fill="#c2185b"/><text x="326.7" y="103.9" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">65.6%</text><circle cx="433.3" cy="111.3" r="4" fill="#c2185b"/><text x="433.3" y="102.3" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">66.2%</text><circle cx="540.0" cy="109.4" r="4" fill="#c2185b"/><text x="540.0" y="100.4" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">66.9%</text><circle cx="646.7" cy="119.9" r="4" fill="#c2185b"/><text x="646.7" y="110.9" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">63%</text><rect x="60" y="318" width="12" height="12" fill="#2f6fbf"/><text x="78" y="328" font-size="12.5">매출($B)</text><line x1="250" x2="270" y1="324" y2="324" stroke="#c2185b" stroke-width="2.5"/><text x="276" y="328" font-size="12.5">영업이익률(%)</text></svg></div>
+<h3>2-1. 분기 실적 (GAAP 연결, 보도자료·10-Q)</h3>
+<table>
+<thead>
+<tr>
+<th>분기</th>
+<th style="text-align: right;">매출</th>
+<th style="text-align: right;">QoQ</th>
+<th style="text-align: right;">YoY</th>
+<th style="text-align: right;">매출총이익률</th>
+<th style="text-align: right;">영업이익</th>
+<th style="text-align: right;">영업이익률</th>
+<th style="text-align: right;">순이익</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3Q FY26</td>
+<td style="text-align: right;">$57.0B</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">+62%</td>
+<td style="text-align: right;">73.4%</td>
+<td style="text-align: right;">$36.0B</td>
+<td style="text-align: right;">63.2%</td>
+<td style="text-align: right;">$31.9B</td>
+</tr>
+<tr>
+<td>4Q FY26</td>
+<td style="text-align: right;">$68.1B</td>
+<td style="text-align: right;">+19.5%</td>
+<td style="text-align: right;">+73%</td>
+<td style="text-align: right;">75.0%</td>
+<td style="text-align: right;">$44.3B</td>
+<td style="text-align: right;">65.0%</td>
+<td style="text-align: right;">$43.0B</td>
+</tr>
+<tr>
+<td>1Q FY27</td>
+<td style="text-align: right;">$81.6B</td>
+<td style="text-align: right;">+19.8%</td>
+<td style="text-align: right;">+85%</td>
+<td style="text-align: right;">74.9%</td>
+<td style="text-align: right;">$53.5B</td>
+<td style="text-align: right;">65.6%</td>
+<td style="text-align: right;">$58.3B</td>
+</tr>
+<tr>
+<td>2Q FY27</td>
+<td style="text-align: right;">$96.2B</td>
+<td style="text-align: right;">+17.9%</td>
+<td style="text-align: right;">+106%</td>
+<td style="text-align: right;">75.0%</td>
+<td style="text-align: right;">$63.7B</td>
+<td style="text-align: right;">66.2%</td>
+<td style="text-align: right;">$59.7B</td>
+</tr>
+<tr>
+<td>3Q FY27</td>
+<td style="text-align: right;">$115.8B</td>
+<td style="text-align: right;">+20.4%</td>
+<td style="text-align: right;">+103%</td>
+<td style="text-align: right;">74.8%</td>
+<td style="text-align: right;">$77.5B</td>
+<td style="text-align: right;">66.9%</td>
+<td style="text-align: right;">$65.3B</td>
+</tr>
+<tr>
+<td>4Q FY27 가이던스</td>
+<td style="text-align: right;">$126.1~133.9B</td>
+<td style="text-align: right;">+12.2%(중간)</td>
+<td style="text-align: right;">+91%(중간)</td>
+<td style="text-align: right;">71.0~72.0%</td>
+<td style="text-align: right;">약 $82.0B(중간, 내 계산)</td>
+<td style="text-align: right;">약 63.0%</td>
+<td style="text-align: right;">—</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>3Q FY26 YoY는 회사 보도자료(당시) 기준 +62%. 나머지 QoQ·영업이익률·4Q 영업이익은 내 계산</li>
+<li>순이익은 주식 평가이익에 크게 흔들린다: 2Q FY27 기타수익 $7.8B(주식 평가이익 $7.8B), 3Q $1.5B. 그래서 2Q는 GAAP EPS $2.46 &gt; 조정 EPS $2.22, 3Q는 $2.70 vs $2.68로 차이가 줄었다<span class="src">(회사)</span></li>
+<li>1Q FY27부터 조정(Non-GAAP) 숫자에서 주식보상비용을 더는 빼지 않는다<span class="src">(회사)</span>. 과거 기사·리포트의 «조정 영업이익»과 기준이 달라 직접 비교 금지</li>
+<li>FY27 9개월 누적 매출 $293.7B + 4Q 가이던스 $130.0B = 약 $423.7B, FY26 $215.9B 대비 +96%<span class="src">(내 계산)</span></li>
+</ul>
+<h3>2-2. 3분기 가이던스 대비 (회사, 2026-08-27 원문 대조)</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th style="text-align: right;">8월 가이던스</th>
+<th style="text-align: right;">3Q 실적</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>매출</td>
+<td style="text-align: right;">$108.0B ±2%($105.8~110.2B)</td>
+<td style="text-align: right;">$115.8B</td>
+<td>상단보다 $5.6B 높음<span class="src">(내 계산)</span></td>
+</tr>
+<tr>
+<td>조정 매출총이익률</td>
+<td style="text-align: right;">74.0% ±50bp</td>
+<td style="text-align: right;">74.9%</td>
+<td>상단(74.5%) 초과</td>
+</tr>
+<tr>
+<td>조정 영업비용</td>
+<td style="text-align: right;">약 $9.0B</td>
+<td style="text-align: right;">$8.8B</td>
+<td>가이던스보다 낮음</td>
+</tr>
+<tr>
+<td>GAAP 영업비용</td>
+<td style="text-align: right;">$9.2B</td>
+<td style="text-align: right;">$9.2B</td>
+<td>일치</td>
+</tr>
+</tbody>
+</table>
+<h3>2-3. 4분기 가이던스 읽기 (회사 + 내 계산)</h3>
+<ul>
+<li>매출 $130.0B ±3%. 중국 데이터센터 컴퓨트 매출 가정 없음</li>
+<li>14주 분기: 주당 매출 3Q 약 $8.91B → 4Q 약 $9.29B, +4%<span class="src">(내 계산)</span>. 13주로 환산하면 약 $120.7B로 QoQ +4%(내 계산, 참고, 회사 수치 아님)</li>
+<li>매출총이익률 71.0~72.0%: 3Q 74.8%보다 약 3%p 낮음. 매출 $130B × 3%p ≈ $3.9B의 이익 차이<span class="src">(내 계산)</span></li>
+<li>GAAP 영업비용 $11.0B(3Q $9.2B, +20%). 14주 효과와 컴퓨트 인프라·인건비 증가(3Q 설명) 영향</li>
+</ul>
+<h2>3. 데이터센터와 베라 루빈</h2>
+<h3>3-1. 데이터센터 성장 구성 <span class="src">(회사)</span></h3>
+<table>
+<thead>
+<tr>
+<th>분기</th>
+<th style="text-align: right;">데이터센터</th>
+<th style="text-align: right;">하이퍼스케일</th>
+<th style="text-align: right;">ACIE</th>
+<th style="text-align: right;">엣지 컴퓨팅</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3Q FY26</td>
+<td style="text-align: right;">$51.2B</td>
+<td style="text-align: right;">$35.1B</td>
+<td style="text-align: right;">$16.1B</td>
+<td style="text-align: right;">$5.8B</td>
+</tr>
+<tr>
+<td>1Q FY27</td>
+<td style="text-align: right;">$75.2B</td>
+<td style="text-align: right;">$37.9B</td>
+<td style="text-align: right;">$37.4B</td>
+<td style="text-align: right;">$6.4B</td>
+</tr>
+<tr>
+<td>2Q FY27</td>
+<td style="text-align: right;">$89.0B</td>
+<td style="text-align: right;">$48.7B</td>
+<td style="text-align: right;">$40.3B</td>
+<td style="text-align: right;">$7.2B</td>
+</tr>
+<tr>
+<td>3Q FY27</td>
+<td style="text-align: right;">$107.6B</td>
+<td style="text-align: right;">$60.1B</td>
+<td style="text-align: right;">$47.5B</td>
+<td style="text-align: right;">$8.2B</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>3Q QoQ: 하이퍼스케일 +23%, ACIE +18%. YoY로는 ACIE +195%가 하이퍼스케일 +71%보다 훨씬 빠름<span class="src">(회사)</span></li>
+<li>ACIE는 AI 전용 클라우드(네오클라우드), 소버린(국가) AI, 산업·기업 고객. 1Q FY27 컨콜에서 회사는 «AI 클라우드 매출이 YoY 3배 이상»이라고 했음(외부 보도)</li>
+<li>4Q FY26까지 쓰던 구분(컴퓨트/네트워킹)은 1Q FY27부터 공시 기준이 바뀌어 직접 이어 볼 수 없음</li>
+</ul>
+<h3>3-2. 베라 루빈 램프 <span class="src">(회사)</span></h3>
+<ul>
+<li>Vera Rubin NVL72 양산·출하 시작. CoreWeave, Google Cloud, Microsoft Azure, Oracle Cloud Infrastructure, Nebius에서 랙 가동 중</li>
+<li>원문 «회사 역사상 가장 빠른 제품 출시 속도» = 보도자료 «the fastest product ramp in the company's history»</li>
+<li>2Q FY27 원문(8/27)에선 «8월 초 베라 루빈 생산 출하 시작». 3Q에 본격 매출 반영</li>
+<li>매출총이익률 영향: 3Q 소폭 하락은 «초기 루빈 램프» 영향(CFO 코멘트). 신제품 초기엔 수율·원가가 불리해 마진이 낮다가 오르는 패턴이 블랙웰 때도 있었음<span class="src">(내 판단)</span></li>
+<li>단독 Vera CPU 판매: CoreWeave, Meta, Nebius, Nscale, OpenAI 등이 채택<span class="src">(회사)</span></li>
+</ul>
+<h3>3-3. 약정·보증 — 숫자가 커진 곳 (CFO 코멘트)</h3>
+<div class="chart"><div class="ct">미래 약정 합계 (2026-10-25 기준)</div><svg viewBox="0 0 760 196" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">공급·생산능력</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">390$B (75%)</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">데이터센터 리스(미개시)</text><rect x="170" y="48" width="83.5" height="22" rx="3" fill="#2f6fbf"/><text x="261.5" y="64" font-size="13" fill="#222">74$B (14%)</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">클라우드 서비스</text><rect x="170" y="84" width="31.6" height="22" rx="3" fill="#2f6fbf"/><text x="209.6" y="100" font-size="13" fill="#222">28$B (5%)</text><text x="160" y="136" font-size="13.5" text-anchor="end" fill="#222">지분투자</text><rect x="170" y="120" width="22.6" height="22" rx="3" fill="#2f6fbf"/><text x="200.6" y="136" font-size="13" fill="#222">20$B (4%)</text><text x="160" y="172" font-size="13.5" text-anchor="end" fill="#222">설비투자</text><rect x="170" y="156" width="6.8" height="22" rx="3" fill="#2f6fbf"/><text x="184.8" y="172" font-size="13" fill="#222">6$B (1%)</text></svg></div>
+<ul>
+<li>공급 약정 $279B → $390B, «주로 다년 메모리 조달». 클라우드 서비스·데이터센터 리스 약정 $74B → $102B</li>
+<li>네오클라우드 약정 $32B(조건부: 네오클라우드가 자금을 구하고 설비가 가동돼야 효력)</li>
+<li>보증 최대 노출 $118.0B: SB Energy(오하이오 OpenAI 전용 캠퍼스 약 4.25GW) 신용보강 $105.0B가 대부분. 첫 효력은 FY29 예상, 아직 지급 없음</li>
+<li>뜻<span class="src">(내 판단)</span>: 엔비디아가 고객의 데이터센터 부지·전력·자금 조달까지 떠안기 시작했다. 수요를 붙잡는 수단이지만, 고객 신용이 흔들리면 엔비디아 대차대조표로 위험이 넘어오는 구조</li>
+</ul>
+<h2>4. 지배구조와 공시 — 원문에 없는 큰 사건 (SEC 공시·외부)</h2>
+<table>
+<thead>
+<tr>
+<th>날짜</th>
+<th>사건</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026-11-08</td>
+<td>이사회 독립조사 착수(젠슨 황과 Megaspeed 전 임원 관계, 회사 정책·미국법 위반 여부)</td>
+<td>NT 10-Q</td>
+</tr>
+<tr>
+<td>2026-11-12</td>
+<td>젠슨 황 사장·CEO·이사 사임, 콜레트 크레스 CFO 임시 CEO</td>
+<td>8-K</td>
+</tr>
+<tr>
+<td>2026-11-17</td>
+<td>3Q 실적 발표(이번 원문). 크레스 임시 CEO 명의</td>
+<td>보도자료</td>
+</tr>
+<tr>
+<td>2026-11-22</td>
+<td>이사회 만장일치로 젠슨 황 재선임(8-K 11/23). 국가안보·수출통제 위원회, CCO 신설</td>
+<td>8-K, 외부</td>
+</tr>
+<tr>
+<td>2026-12-04</td>
+<td>10-Q 기한 내 제출 불가 신고(NT 10-Q). 내부통제 중대한 취약점 식별</td>
+<td>NT 10-Q</td>
+</tr>
+<tr>
+<td>2026-12-09</td>
+<td>10-Q 제출. 경영진은 «추가 절차를 거쳐 재무제표가 중요한 측면에서 적정»이라고 결론</td>
+<td>10-Q</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>조사 범위(NT 10-Q): 황 CEO의 관계 문제, 전 영업총괄 부사장의 Super Micro 전 영업임원과의 관계, 수출통제 위반 여부</li>
+<li>중대한 취약점의 내용: «경영진이 적절한 최고위 기조(tone at the top)를 세우지 못함», «이해충돌 관계를 보고하지 않음», 그 정보가 재무보고 담당자에게 제때 전달되는 통제가 없었음</li>
+<li>10-Q 소송: 2024-12-19 ~ 2026-11-12 사이 Megaspeed 관련 정보 미공시를 이유로 증권 집단소송(10b-5) 제기</li>
+<li>SEC가 회계 처리도 조사 중이라는 보도(Reuters, Fortune 2026-11-23 인용). 회사·SEC 모두 확인하지 않음(외부)</li>
+</ul>
+<h2>5. 주요 질의응답</h2>
+<p>원문에 질의응답이 없다. 컨콜 질의응답은 아래 공개 보도에서 확인한 것만 적는다.</p>
+<table>
+<thead>
+<tr>
+<th>질문</th>
+<th>회사 답</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FY28(2027년 2월~2028년 1월) 70% 성장 전망을 유지하나 (외부 보도)</td>
+<td>크레스: 약 75%로 상향(CNBC)</td>
+</tr>
+<tr>
+<td>젠슨 황 사임 경위 (외부 보도)</td>
+<td>하비 존스 이사회 의장: 사임 경위·조사에 대한 질문은 받지 않음. 당시 «재선임 계획 없음»이라고 했다가 11/22 재선임</td>
+</tr>
+<tr>
+<td>4Q 마진 하락 이유 (CFO 코멘트)</td>
+<td>3Q 하락은 루빈 초기 램프. 4Q 원인은 보도자료에 명시 없음. 시장은 메모리 가격 상승으로 해석(외부)</td>
+</tr>
+<tr>
+<td>중국 (보도자료)</td>
+<td>4Q 전망에 중국 데이터센터 컴퓨트 매출 가정 없음</td>
+</tr>
+</tbody>
+</table>
+<h2>6. 밸류에이션</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th style="text-align: right;">값</th>
+<th>기준</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>종가</td>
+<td style="text-align: right;">$119.22</td>
+<td>2026-12-15, Yahoo Finance·MarketBeat</td>
+</tr>
+<tr>
+<td>시가총액</td>
+<td style="text-align: right;">약 $2.86T</td>
+<td>같은 날, MarketBeat</td>
+</tr>
+<tr>
+<td>실적 발표 전 종가</td>
+<td style="text-align: right;">$156.14</td>
+<td>2026-11-16, MarketBeat. 발표 뒤 시간외 +3%(CNBC)</td>
+</tr>
+<tr>
+<td>52주 범위</td>
+<td style="text-align: right;">$119.11 ~ $243.37</td>
+<td>Yahoo Finance. 10월 초 고점 대비 -51%</td>
+</tr>
+<tr>
+<td>PER(TTM, GAAP)</td>
+<td style="text-align: right;">12.8배</td>
+<td>TTM 희석 EPS $9.31(4Q FY26 $1.76 + 1Q $2.39 + 2Q $2.46 + 3Q $2.70, 내 계산). Yahoo 표시 12.81배와 같음</td>
+</tr>
+<tr>
+<td>선행 PER</td>
+<td style="text-align: right;">7.3배</td>
+<td>Yahoo Finance, 2026-12-14 기준</td>
+</tr>
+<tr>
+<td>PBR</td>
+<td style="text-align: right;">약 11배</td>
+<td>Yahoo Finance, 2026-12-14 기준</td>
+</tr>
+<tr>
+<td>배당</td>
+<td style="text-align: right;">분기 $0.25</td>
+<td>12/23 지급, 기준일 12/02<span class="src">(회사)</span></td>
+</tr>
+<tr>
+<td>자사주</td>
+<td style="text-align: right;">3Q 주주환원 $28.1B, 남은 한도 $227.3B(FY28까지 사용 계획)</td>
+<td>회사</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>참고(회사 수치 아님): GAAP 순이익에는 주식 평가이익이 크게 섞여 있어(9개월 누적 $25.5B) TTM PER은 본업 기준보다 낮게 나온다<span class="src">(내 판단)</span></li>
+<li>실적은 시장 예상을 넘었지만 주가는 발표 뒤 한 달간 하락. 가격을 움직인 건 실적보다 CEO·수출통제·회계 조사 뉴스(외부 보도, 내 판단)</li>
+</ul>
+<h2>7. 리스크</h2>
+<ol>
+<li><strong>지배구조·조사:</strong> 독립조사가 끝나지 않았고, 내부통제 중대한 취약점이 공시됐다. 10-Q 위험 요인은 재무제표 재작성 가능성을 일반 위험으로 적었다</li>
+<li><strong>마진:</strong> 4Q 매출총이익률 71~72%로 하락 전망. 메모리 등 원가 상승이 이어지면 75% 안팎 회복이 늦어질 수 있음</li>
+<li><strong>고객 신용·약정:</strong> 장기 결제 조건(90일~1년), 네오클라우드 약정 $32B, OpenAI 캠퍼스 보증 최대 $105B. 고객이 자금 조달에 실패하면 위험이 넘어옴</li>
+<li><strong>중국·수출통제:</strong> 3Q 호퍼 중국 출하 $2.4B가 4Q엔 가이던스에서 빠짐. H200 수출 허가분은 미국 내 검사·25% 관세 부담을 회사가 떠안음(10-Q)</li>
+<li><strong>매출채권·재고 증가:</strong> 매출채권 $81.0B(DSO 64일), 재고 $39.7B로 1월 말 대비 각각 2.1배·1.9배<span class="src">(내 계산)</span></li>
+</ol>
+<section class="box warn"><h2>검증실</h2>
+<h3>이 해석이 틀릴 수 있는 곳</h3>
+<ul>
+<li><strong>원문이 짧다</strong> — 399자 메모라 컨콜 질의응답·경영진 어조를 확인할 수 없다. 질의응답 절은 외부 보도에서 가져와 2차 자료다. 특히 «FY28 75% 성장»은 보도자료에 없는 구두 발언이라 CNBC 보도에 의존한다</li>
+<li><strong>14주 효과의 크기</strong> — 주당 매출 +4%는 13주와 14주 매출이 주마다 같다는 단순 가정이다. 루빈 출하가 분기 말에 몰리면 실제 체감 성장은 다를 수 있다</li>
+<li><strong>마진 하락 원인</strong> — 4Q 마진 하락을 메모리 원가로 보는 건 외부 분석이다. 회사는 3Q 하락을 루빈 램프로만 설명했고, 루빈 수율 개선만으로 회복될 수도 있다</li>
+</ul>
+<h3>숫자 대조</h3>
+<table>
+<thead>
+<tr>
+<th>원문 숫자</th>
+<th>대조</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>매출 $115.8B</td>
+<td>보도자료·10-Q $115,844M</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>예상치 $109.3B</td>
+<td>LSEG(CNBC) $109.10B. $109.3B를 쓴 매체도 있음</td>
+<td>컨센서스 출처 차이</td>
+</tr>
+<tr>
+<td>조정 EPS $2.68</td>
+<td>보도자료 Non-GAAP $2.68</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>EPS 예상 $2.47</td>
+<td>LSEG(CNBC) $2.48, 다른 매체 $2.47</td>
+<td>출처 차이</td>
+</tr>
+<tr>
+<td>데이터센터 $107.6B(+110%)</td>
+<td>보도자료 $107.6B, YoY +110%</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>조정 총마진 74.9%(+140bp)</td>
+<td>Non-GAAP 74.9%, 전년 73.5% → +1.4%p</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>4Q 매출 $130.0B ±3%</td>
+<td>보도자료 동일</td>
+<td>일치. 원문에 «14주 분기» 단서 빠짐</td>
+</tr>
+<tr>
+<td>4Q 예상치 $124.4B</td>
+<td>LSEG(CNBC) $125.1B</td>
+<td>출처 차이</td>
+</tr>
+<tr>
+<td>조정 총마진 71.0~72.0%</td>
+<td>보도자료 GAAP·Non-GAAP 모두 71.0~72.0%</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>조정 OpEx 약 $10.7B</td>
+<td>보도자료 Non-GAAP 약 $10.7B, GAAP 약 $11.0B</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>FY27 세율 16~18%</td>
+<td>보도자료 동일</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>Vera Rubin NVL72 출하</td>
+<td>보도자료 «has shipped», «fastest product ramp»</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>10-Q 숫자</td>
+<td>10-Q(12/09) 손익계산서 매출·영업이익·순이익이 보도자료와 같음</td>
+<td>일치(지연 제출 뒤에도 숫자 변경 없음)</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box mint"><h2>핵심 결론</h2>
+<ul>
+<li><strong>숫자는 또 기록</strong> — 매출 $115.8B, 데이터센터 $107.6B로 회사 가이던스 상단까지 넘었다. 성장 축이 하이퍼스케일에서 ACIE(AI 클라우드·소버린·기업)로 넓어지는 중</li>
+<li><strong>4Q 가이던스는 보기보다 덜 가파름</strong> — 14주 분기라 주당 매출 성장은 약 4%, 매출총이익률은 약 3%p 하락</li>
+<li><strong>루빈 램프와 메모리 약정</strong> — 공급 약정 $390B 중 상당 부분이 다년 메모리 조달. 한국 메모리 업체 수요의 가시성을 높이는 숫자<span class="src">(내 판단)</span></li>
+<li><strong>주가를 움직인 건 숫자 밖의 일</strong> — CEO 사임·재선임, 10-Q 지연과 내부통제 중대한 취약점, 수출통제 조사. 독립조사 결론이 다음 확인 지점</li>
+<li><strong>한 줄:</strong><mark> 루빈 첫 분기에 실적은 예상을 크게 넘었지만, 4분기 가이던스의 실질 성장률은 낮아졌고 지배구조·회계 통제 이슈가 실적보다 큰 변수로 올라선 분기</mark></li>
+</ul>
+<p><em>본 노트는 팀 이너프 자료방에 공유된 실적 요약 메모와 엔비디아 공식 보도자료·SEC 공시·시세를 바탕으로 한 개인 기록이며 투자 권유가 아님.</em></p>
+</section><h2>부록 A. 용어 설명집</h2>
+<table>
+<thead>
+<tr>
+<th>약어·용어</th>
+<th>원어</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>컨콜</td>
+<td>Conference Call</td>
+<td>실적 발표 뒤 회사가 투자자·애널리스트와 하는 전화 회의</td>
+</tr>
+<tr>
+<td>FY27</td>
+<td>Fiscal Year 2027</td>
+<td>엔비디아 회계연도(2026년 1월 말 ~ 2027년 1월 말)</td>
+</tr>
+<tr>
+<td>GAAP·Non-GAAP</td>
+<td>Generally Accepted Accounting Principles</td>
+<td>미국 회계기준 숫자·회사가 일부 항목을 뺀 조정 숫자</td>
+</tr>
+<tr>
+<td>bp</td>
+<td>basis point</td>
+<td>0.01%p</td>
+</tr>
+<tr>
+<td>EPS</td>
+<td>Earnings Per Share</td>
+<td>주당순이익</td>
+</tr>
+<tr>
+<td>ACIE</td>
+<td>AI Clouds, Industrial &amp; Enterprise</td>
+<td>AI 클라우드·산업·기업 고객(하이퍼스케일 외 데이터센터 고객)</td>
+</tr>
+<tr>
+<td>하이퍼스케일</td>
+<td>Hyperscale</td>
+<td>대형 퍼블릭 클라우드와 초대형 인터넷 기업</td>
+</tr>
+<tr>
+<td>네오클라우드</td>
+<td>Neocloud</td>
+<td>GPU 임대 전문 신흥 클라우드(CoreWeave, Nebius 등)</td>
+</tr>
+<tr>
+<td>NVL72</td>
+<td>NVLink 72</td>
+<td>GPU 72개를 NVLink로 묶은 랙 시스템</td>
+</tr>
+<tr>
+<td>Vera Rubin</td>
+<td>—</td>
+<td>블랙웰 다음 세대 플랫폼. Vera = CPU, Rubin = GPU</td>
+</tr>
+<tr>
+<td>호퍼</td>
+<td>Hopper</td>
+<td>블랙웰 이전 세대 GPU(H100·H20·H200)</td>
+</tr>
+<tr>
+<td>DSO</td>
+<td>Days Sales Outstanding</td>
+<td>매출채권 회수 일수</td>
+</tr>
+<tr>
+<td>10-Q·8-K·NT 10-Q</td>
+<td>—</td>
+<td>SEC 분기보고서·수시보고서·분기보고서 지연 제출 신고</td>
+</tr>
+<tr>
+<td>중대한 취약점</td>
+<td>Material Weakness</td>
+<td>재무제표 중요한 왜곡을 제때 막거나 찾지 못할 가능성이 있는 내부통제 결함</td>
+</tr>
+<tr>
+<td>HBM</td>
+<td>High Bandwidth Memory</td>
+<td>AI 가속기용 고대역폭 메모리</td>
+</tr>
+<tr>
+<td>ODM·OEM</td>
+<td>Original Design / Equipment Manufacturer</td>
+<td>서버를 설계·조립해 납품하는 제조사</td>
+</tr>
+<tr>
+<td>PER·PBR</td>
+<td>Price to Earnings·Book-value Ratio</td>
+<td>주가수익비율·주가순자산비율</td>
+</tr>
+<tr>
+<td>TTM</td>
+<td>Trailing Twelve Months</td>
+<td>최근 12개월</td>
+</tr>
+</tbody>
+</table>
+<h2>부록 B. 출처</h2>
+<ul>
+<li>원문: 2026-11-18 엔비디아 컨콜 (팀 이너프 자료방, 메시지 20742, 게시자 enough, 2026-11-18 06:38)</li>
+<li>함께 본 원문: 2026-08-27 엔비디아 컨콜 (팀 이너프 자료방, 메시지 14661)</li>
+<li>회사: <a href="https://globenewswire.com/news-release/2026/11/17/3405200/0/en/nvidia-announces-financial-results-for-third-quarter-fiscal-2027.html">3Q FY27 보도자료</a>, <a href="https://investor.nvidia.com/files/doc_financials/2027/Q327/Q3FY27-CFO-Commentary.pdf">Q3FY27 CFO 코멘트</a>, <a href="https://s201.q4cdn.com/141608511/files/doc_financials/2027/Q127/Q1FY27-CFO-Commentary.pdf">Q1FY27 CFO 코멘트</a>, <a href="https://sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26pr.htm">4Q FY26 보도자료</a></li>
+<li>SEC: 10-Q(2026-12-09, 0001045810-26-000101), NT 10-Q(2026-12-04, 0001045810-26-000095), 8-K(2026-11-12, 11-17, 11-23, 12-09)</li>
+<li>외부: <a href="https://cnbc.com/2026/11/17/nvidia-nvda-earnings-report-q3-2027.html">CNBC 2026-11-17</a>, <a href="https://thecompanychronicle.com/story/nvidia-q3-fy27-results-115-8-billion-q4-guide-130-billion-november-17-2026">The Company Chronicle</a>, <a href="https://fortune.com/2026/11/23/with-jensen-huang-back-ceo-nvidias-sec-probe-puts-cfo-colette-kress-in-spotlight">Fortune 2026-11-23</a>, <a href="https://marketreview.com/news/nvidia-reinstates-jensen-huang-ceo-investigation-continues">Market Review(재선임 8-K 요약)</a></li>
+<li>시세: <a href="https://finance.yahoo.com/quote/NVDA">Yahoo Finance NVDA</a>, <a href="https://marketbeat.com/stocks/NASDAQ/NVDA/chart">MarketBeat NVDA</a> (2026-12-15 종가, 2026-12-17 조회)</li>
+</ul><script type="module">import m from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";m.initialize({startOnLoad:true,theme:"base",themeVariables:{primaryColor:"#eaf2fd",primaryBorderColor:"#2f6fbf",lineColor:"#555",fontFamily:"-apple-system,Apple SD Gothic Neo,sans-serif"}});</script></body></html>
