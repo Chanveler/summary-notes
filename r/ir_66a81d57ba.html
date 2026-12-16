@@ -1,0 +1,496 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>[전기전자] 세미나 · 세트는 메모리 원가에 눌리고 MLCC·PCB는 AI 공급 부족으로 리레이팅</title><style>
+:root{--ink:#222;--mut:#555;--line:#e3e6ea;--blue:#2f6fbf;--pink:#c2185b;--mint:#e9f7f2;--mintb:#3aa57a;
+--info:#eaf2fd;--infob:#3b7dd8;--warn:#fff4e5;--warnb:#e08a00;--mark:#fff3a3}
+*{box-sizing:border-box}
+body{font-family:-apple-system,"Pretendard","Apple SD Gothic Neo",sans-serif;background:#fff;color:var(--ink);
+max-width:860px;margin:0 auto;padding:36px 20px 80px;line-height:1.75;font-size:16px}
+h1{font-size:28px;line-height:1.35;margin:0 0 20px;letter-spacing:-.3px}
+h2{font-size:22px;color:var(--ink);margin:44px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:18px;color:var(--blue);margin:28px 0 10px}
+p{margin:8px 0}ul,ol{padding-left:22px;margin:8px 0}li{margin:5px 0}li>ul{margin:3px 0}
+strong{font-weight:700}
+li>strong:first-child,p>strong:first-child{color:var(--pink)}
+.src{color:var(--pink);font-weight:600;font-size:.92em}
+mark{background:var(--mark);padding:0 2px;border-radius:2px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#f4f6f8;font-weight:700}tr:nth-child(even) td{background:#fafbfc}
+blockquote{border-left:4px solid var(--infob);background:var(--info);margin:12px 0;padding:8px 14px;border-radius:0 6px 6px 0}
+code{background:#f2f3f5;padding:1px 5px;border-radius:4px;font-size:.9em}
+a{color:var(--blue)}
+.box{border-radius:10px;padding:6px 20px 12px;margin:22px 0;border:1px solid}
+.box>h2{border:0;margin:12px 0 6px;font-size:19px;padding:0}
+.box.mint{background:var(--mint);border-color:#bfe6d6}.box.mint>h2{color:var(--mintb)}
+.box.info{background:var(--info);border-color:#c9dcf7}.box.info>h2{color:var(--infob)}
+.box.warn{background:var(--warn);border-color:#f3d8a8}.box.warn>h2{color:var(--warnb)}
+.box table td{background:#fff}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:22px 0;background:#fbfcfd}
+.kpi .kt{font-weight:700;font-size:17px}.kpi .ks{color:var(--mut);font-size:13.5px;margin-bottom:12px}
+.kpi .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi .c{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .l{font-size:13px;color:var(--mut)}.kpi .v{font-size:26px;font-weight:800;color:var(--blue);line-height:1.3}
+.kpi .d{font-size:12.5px;color:var(--mut)}
+.chart{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:20px 0;background:#fff}
+.chart .ct{font-weight:700}.chart .cs{color:var(--mut);font-size:13px}
+.chart svg{width:100%;height:auto;display:block;margin-top:6px}
+pre.mermaid{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+</style></head><body><h1>Best Analyst 2027 산업전망(전기전자·디스플레이) 정리 — 2026-11-24</h1>
+<blockquote>
+<p>원자료는 IRTV «Best Analyst 2027 산업전망 세미나»에서 메리츠증권 양승수 연구위원이 한 발표를, 팀 이너프 방 게시자(enough)가 요약해 올린 글(3,005자)이다. 녹음 받아쓰기가 아니라 «요약글»이라 연사 발언을 그대로 옮긴 문장은 없다. 이 정리는 요약글을 옮기고, 섹터 백과(<code>산업의 이해/전기전자</code>·<code>디스플레이</code>·<code>스마트폰</code>·<code>IT</code>)와 최근 보도로 대조만 했다. 표시: (연사) = 요약글이 연사 주장으로 적은 것, (작성자 메모) = 요약글 작성자의 해석·정리, (백과) = 섹터 백과에 쌓인 증권사 리포트 값, (뉴스) = 외부 보도, <span class="src">(내 계산)</span>, <span class="src">(내 판단)</span>.</p>
+</blockquote>
+<section class="box mint"><h2>핵심 요약</h2>
+<ul>
+<li><strong>한 줄:</strong><mark> 연사는 <mark>메모리 원가 급등으로 전통 IT 세트는 2027년에도 부진하지만, AI 인프라 수요는 비(非)빅테크로 넓어지며 견조하고, 공급 부족이 이어지는 MLCC·PCB가 실적 추정치 상향과 리레이팅을 함께 받을 핵심 투자처</mark>라고 했다(연사).</mark></li>
+<li><strong>IT 세트 (연사):</strong> 메모리 가격이 더 오른다고 보고, 2027년 스마트폰 출하량이 8~9년 만에 10억 대를 밑돌 것으로 예상. 중가폰 수요가 위축됐고, 원가를 가격에 넘길 수 있는 프리미엄만 상대적으로 견조. PC도 완제품 가격 인상으로 수요 부진 지속.</li>
+<li><strong>TV·패널 (연사):</strong> LCD 패널 가격이 안정된 것은 수요 때문이 아니라 LG디스플레이 광저우 공장이 중국 업체에 팔리며 생산 주도권이 중국으로 넘어간 결과. OLED는 가격 부담으로 노트북·태블릿 침투가 기대에 못 미쳐 TV·모니터 중심.</li>
+<li><strong>폴더블 (연사):</strong> 전통 IT에서 유일하게 밝은 시장. 애플 폴더블 패널 출하량 2026년 800만 개 → 2027년 1,500만 개(연중 판매 반영). 다만 관련 종목 주가는 이벤트 소멸로 다소 부진.</li>
+<li><strong>AI 수요 (연사):</strong> 마이크로소프트를 뺀 주요 빅테크 현금흐름이 적자로 돌아 capex 축소 우려가 있지만, CSP 매출 가속·수주잔고·에이전틱 AI 토큰 급증·개인형 AI 모델 확대로 실수요는 견조. 엔비디아 데이터센터 매출에서 비하이퍼스케일러향 성장률이 가속되는 것을 «투자 주체 확장»의 근거로 듦.</li>
+<li><strong>엔비디아 (연사):</strong> 2027년 매출 성장률 전망을 70%에서 75%로 올렸고 4분기부터 중국 매출을 0으로 반영. 중국 0에도 가이던스를 올린 것은 다른 지역 대기 수요가 크다는 뜻이며, 루빈 지연설도 공식 부인했다고 전함.</li>
+<li><strong>삼성전기 MLCC (연사):</strong> 2026년 AI용 MLCC 공급계약 공시 합계 약 3.3조 원으로 연초 컨센서스(1.5~2조 원)를 크게 넘음. 2027년 AI용 MLCC 매출 4조 원 전후 전망. AI용이 범용 캐파를 잠식하고 업계 가동률이 95% 전후라 쇼티지와 ASP 프리미엄이 범용으로 번질 수 있음.</li>
+<li><strong>PCB (연사):</strong> 전방이 B2C에서 B2B로 바뀌며 가격 전가력이 생긴 구조적 체질 개선 국면. ABF 기판·메모리 기판·SOCAMM·광모듈 PCB를 기회로 제시.</li>
+<li><strong>주의:</strong> 원문은 요약글이고, 요약 머리에는 MLCC·PCB 주장이 있지만 «섹션별 상세»는 AI 수익화 절에서 끝난다. MLCC·PCB 절의 근거·숫자는 받지 못했다. 앤트로픽 공모가 «상단 85달러»는 보도(83달러, 희망 범위 70~78달러)와 다르다(검증실).</li>
+</ul>
+<div class="kpi"><div class="kt">전기전자 2027 산업전망 세미나 핵심 숫자</div><div class="ks">2026-11-24 세미나(메리츠증권 양승수) · 요약글 3,005자</div><div class="g"><div class="c"><div class="l">삼성전기 AI용 MLCC 공시 합계</div><div class="v">약 3.3조 원</div><div class="d">2026년 누적, 연초 컨센서스 1.5~2조 원을 크게 웃돎 (연사)</div></div><div class="c"><div class="l">삼성전기 2027 AI용 MLCC 매출</div><div class="v">4조 원 전후</div><div class="d">연사 전망 (연사)</div></div><div class="c"><div class="l">애플 폴더블 패널 출하</div><div class="v">800만 → 1,500만 개</div><div class="d">2026년 → 2027년, 연중 판매 반영 (연사)</div></div><div class="c"><div class="l">엔비디아 2027 매출 성장률 전망</div><div class="v">70% → 75% YoY</div><div class="d">4분기부터 중국 매출 0 반영에도 상향 (연사)</div></div></div></div>
+</section><section class="box mint"><h2>시장의 시각 vs 연사 설명</h2>
+<table>
+<thead>
+<tr>
+<th>시장이 보는 것</th>
+<th>연사 설명</th>
+<th>남는 확인 사항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>빅테크 현금흐름 적자 = AI capex 둔화 신호</td>
+<td>현금흐름만으로 판단하기 이르다. CSP 매출 가속·수주잔고·토큰 사용량이 실수요를 보여 줌</td>
+<td>분기마다 영업현금흐름과 capex 격차가 좁혀지는지</td>
+</tr>
+<tr>
+<td>AI 투자는 빅테크 몇 곳에 달려 있다</td>
+<td>투자 주체가 비빅테크로 확장 중. 엔비디아 비하이퍼스케일러향 성장 가속</td>
+<td>엔비디아 고객 구성 공시치</td>
+</tr>
+<tr>
+<td>엔비디아 실적 후 주가 하락 = 수요 둔화</td>
+<td>가이던스는 오히려 상향. 주가 하락은 실수요가 아니라 실행력 의문</td>
+<td>루빈 양산 일정, 4분기 마진</td>
+</tr>
+<tr>
+<td>앤트로픽·오픈AI ARR 성장률 둔화</td>
+<td>규모가 커져서 생긴 둔화. 2027년 컴퓨팅 확보가 2배 정도라 모델 성능 업사이드가 미반영</td>
+<td>상장 후 공시 매출</td>
+</tr>
+<tr>
+<td>메모리 원가 상승 = IT 부품 전반 악재</td>
+<td>세트(스마트폰·PC·TV)는 부진, 폴더블과 AI 하드웨어는 예외</td>
+<td>2027년 스마트폰 출하 실제치</td>
+</tr>
+<tr>
+<td>LCD 패널 가격 안정 = 수요 회복</td>
+<td>수요가 아니라 LGD 광저우 매각으로 생산 주도권이 중국에 넘어간 결과</td>
+<td>중국 패널사 가동 조정</td>
+</tr>
+<tr>
+<td>PCB는 경기 민감 부품</td>
+<td>전방이 B2B로 바뀌어 가격 전가력이 생긴 구조적 개선</td>
+<td>중국발 오더컷 우려와 판가 협상 결과</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box info"><h2>자료 안내</h2>
+<ul>
+<li><strong>원자료:</strong> 2026-11-24 Best Analyst 2027 산업전망 — 팀 이너프 방, enough 게시(2026-11-24 14:43, 메시지 21634). 원문 머리말 주최 = 메리츠증권. 세미나 이름은 «IRTV Best Analyst 2027 산업전망 세미나», 발표 제목은 «[전기전자 디스플레이] Conviction».</li>
+<li><strong>연사:</strong> 양승수(메리츠증권 연구위원).</li>
+<li><strong>형식:</strong> 영상 발표를 게시자가 요약한 글. 구성은 한 줄 요약 → 핵심 요약 7항목 → 섹션별 상세 5개 절. 요약글 안의 별표(핵심 주장)·화살표(새 주장·해석)·경고 표시는 작성자가 붙인 것이다.</li>
+<li><strong>작성자 메모와 연사 주장 구분:</strong> 요약글 전체가 작성자가 정리한 «연사 주장»이다. 다만 «새 주장으로 …라고 보며», «…로 해석함» 같은 문장은 작성자의 정리 방식이 들어간 곳이라 (연사)로 옮기되 원문 그대로의 발언은 아니다.</li>
+<li><strong>표시 규칙:</strong> (연사) / (작성자 메모) / (백과) / (뉴스) / <span class="src">(내 계산)</span> / <span class="src">(내 판단)</span>. DART 대조 없음(산업 세미나).</li>
+<li><strong>음성 인식 정정 목록:</strong> 해당 없음(글 자료).</li>
+<li><strong>확보하지 못한 원문:</strong> 핵심 요약에는 삼성전기 MLCC(3.3조 원·4조 원·가동률 95%)와 PCB(B2B 전환·ABF·메모리 기판·SOCAMM·광모듈), «탑다운 우려와 바텀업 개선의 괴리» 항목이 있으나, «섹션별 상세»는 5번째 절(AI 수익화 시차)에서 끝난다. MLCC·PCB 절은 요약글에 없다. 원 영상은 받지 못했다.</li>
+<li><strong>외부 자료:</strong> wowtale 11/19(엔비디아 3Q), Korea Times·TechCrunch 11/18~19(앤트로픽 공모가), 디지털데일리·MTN·한국경제(삼성전기 공급계약). 섹터 백과 <code>전기전자/03_전기전자_MLCC와수동부품</code>, <code>전기전자/04_전기전자_PCB와기판</code>, <code>전기전자/07_전기전자_하우스시각_변경이력</code>, <code>스마트폰/02_스마트폰_수요와출하</code>, <code>디스플레이/02_디스플레이_수요와전방</code>·<code>07_디스플레이_하우스시각_변경이력</code>, <code>IT/08_IT_트래킹캘린더</code>.</li>
+</ul>
+</section><h2>1. 연사 주장 흐름</h2>
+<pre class="mermaid">flowchart LR
+  A[&quot;메모리 가격 추가 상승&quot;] --&gt; B[&quot;세트 내 메모리 원가 비중↑&quot;]
+  B --&gt; C[&quot;중가폰·PC·TV 수요 부진&lt;br/&gt;2027 스마트폰 10억 대 하회&quot;]
+  D[&quot;애플 폴더블 진입&quot;] --&gt; E[&quot;폴더블 패널 800만 → 1,500만 개&quot;]
+  F[&quot;CSP 매출 가속·수주잔고&lt;br/&gt;에이전틱 AI 토큰 급증&quot;] --&gt; G[&quot;AI 실수요 견조&quot;]
+  H[&quot;비빅테크 투자 확장&lt;br/&gt;엔비디아 가이던스 상향&quot;] --&gt; G
+  G --&gt; I[&quot;GPU·ABF·MLCC 리드타임 장기화&quot;]
+  I --&gt; J[&quot;핵심 하드웨어 가격 협상력 유지&quot;]
+  J --&gt; K[&quot;MLCC: AI용이 범용 캐파 잠식&lt;br/&gt;가동률 95% 전후&quot;]
+  J --&gt; L[&quot;PCB: B2B 전환으로 가격 전가력&quot;]
+  K --&gt; M[&quot;추정치 상향 + 리레이팅&quot;]
+  L --&gt; M
+  N[&quot;현금흐름·수익화 시차 우려&quot;] -.해소될 때마다.-&gt; M
+</pre>
+<h3>1-1. 출발점: 탑다운 우려와 바텀업 개선의 괴리 (연사)</h3>
+<ul>
+<li>연사는 탑다운(거시·빅테크 현금흐름) 우려와 바텀업(부품 수주·판가) 개선 사이의 괴리가 이 정도로 벌어진 것은 처음이라고 했다.</li>
+<li>우려가 풀리면 괴리가 좁혀질 것으로 기대했다. 같은 연사의 12/11 리포트 제목도 «탑다운의 우려, 바텀업의 확신»이다(백과).</li>
+</ul>
+<h2>2. 전통 IT 세트: 메모리 원가에 눌린 2027년</h2>
+<h3>2-1. 스마트폰 (연사)</h3>
+<ul>
+<li>주요 IT 세트에서 메모리 원가 비중이 크게 올라 중가 스마트폰 수요가 줄었다.</li>
+<li>원가 상승분을 가격에 넘길 수 있는 프리미엄 시장만 상대적으로 견조하다.</li>
+<li>메모리 가격이 더 오른다고 보기 때문에 2027년에도 세트 부진이 이어지고, 스마트폰 출하량은 8~9년 만에 10억 대를 밑돌 것으로 예상했다.</li>
+</ul>
+<h3>2-2. PC (연사)</h3>
+<ul>
+<li>메모리 가격 상승이 완제품 가격 인상으로 이어져 최종 수요 부진이 계속될 것으로 봤다.</li>
+<li>최근 인텔 실적에서도 수요 부진이 부각됐다고 했다.</li>
+</ul>
+<h3>2-3. TV·LCD·OLED (연사)</h3>
+<ul>
+<li>TV는 메모리 원가 비중이 낮은데도 업체들이 수익성 훼손을 말하고 있다.</li>
+<li>LCD 패널 가격이 안정된 것은 수요가 아니라, LG디스플레이 광저우 공장이 중국 업체에 매각되며 생산 주도권이 중국으로 넘어간 결과라고 설명했다.</li>
+<li><strong>주의:</strong> OLED는 애플 아이패드·맥북 프로 등으로 적용이 넓어졌지만, 가격 부담으로 노트북·태블릿 침투가 기대에 못 미쳐 수요가 TV·모니터에 머물러 있다.</li>
+</ul>
+<h2>3. 폴더블: AI와 무관한 B2C 성장 시장</h2>
+<ul>
+<li>애플의 본격 진입으로 폴더블 시장이 열리고 있다고 봤다(연사).</li>
+<li>애플 폴더블 패널 출하량은 2026년 800만 개에서, 연중 판매가 반영되는 2027년 1,500만 개로 늘 전망이다(연사).</li>
+<li>3분기에 이어 4분기도 애플향 폴더블 출하 본격화로 관련 업체 실적이 양호할 것으로 봤다(연사).</li>
+<li><strong>주의:</strong> 최근 관련 종목 주가는 시장 부진과 이벤트 소멸로 다소 부진하다(연사).</li>
+</ul>
+<div class="chart"><div class="ct">애플 폴더블 패널 출하량 (연사 전망, 만 개)</div><svg viewBox="0 0 760 88" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">2026</text><rect x="170" y="12" width="234.7" height="22" rx="3" fill="#2f6fbf"/><text x="412.7" y="28" font-size="13" fill="#222">800만 개</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">2027E</text><rect x="170" y="48" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="64" font-size="13" fill="#222">1,500만 개</text></svg></div>
+<h2>4. AI 수요: 현금흐름만으로 둔화를 판단하기 이르다</h2>
+<h3>4-1. 우려와 반론 (연사)</h3>
+<ul>
+<li>마이크로소프트를 뺀 주요 빅테크의 현금흐름이 적자로 돌아서면서 capex 축소 우려가 주가에 반영되고 있다.</li>
+<li>반론 근거: CSP 매출 성장 가속, 높은 수주잔고, 에이전틱 AI 확산에 따른 토큰 사용량 급증, 개인형 AI 모델 확대.</li>
+<li>프런티어 모델 간 성능 경쟁이 이어지는 환경 자체가 하드웨어 수요에 좋다. 주식시장에서는 «승자를 맞히는 게임»을 할 필요가 없다고 했다.</li>
+<li>새 주장: AI 투자 주체가 빅테크에서 비빅테크로 넓어지는 국면. 엔비디아 데이터센터 매출에서 비하이퍼스케일러향 성장률이 가속되는 점을 근거로 들었다(작성자가 «새 주장»으로 표시).</li>
+</ul>
+<h3>4-2. 엔비디아 실적 해석 (연사)</h3>
+<ul>
+<li>실적 전에는 중국 수출 제한 확대, 주 정부의 데이터센터 인허가 불확실성으로 2027년 매출 가이던스 하향 우려가 주가를 눌렀다.</li>
+<li>엔비디아는 오히려 2027년 매출 성장률 전망을 70%에서 75% YoY로 올렸고, 4분기부터 중국 매출을 0으로 반영했다고 밝혔다.</li>
+<li>중국 매출 0에도 가이던스를 올린 것은 다른 지역 대기 수요가 훨씬 크다는 뜻이고, 공급망에서 돌던 차세대 루빈 지연설도 공식 부인했다고 전했다.</li>
+<li><strong>주의:</strong> 실적 후 주가 하락은 실수요보다 실행력에 대한 의문이 반영된 것으로 해석했다.</li>
+</ul>
+<h3>4-3. 2027년의 핵심: 투자와 수익화 사이 시차 우려의 해소 (연사)</h3>
+<ul>
+<li>앤트로픽·오픈AI의 ARR 성장률은 상반기보다 둔화했지만, 매출 규모가 워낙 커졌기 때문이다. 절대 매출 규모 확대에 주목하자고 했다.</li>
+<li>두 회사의 컴퓨팅 확보 역량이 2027년에 2026년의 2배 정도로 늘어 새 모델 성능이 전혀 다른 수준으로 나올 수 있으나, 이 업사이드는 시장에 아직 반영되지 않았다고 봤다.</li>
+<li>앤트로픽 상장(요약글 표기 «공모가 상단 85달러»)은 상장 후 주가가 부진하지만, 자금 조달이 새 병목으로 떠오른 상황에서 중장기 투자 재원을 확보해 우려를 일부 덜었다고 평가했다.</li>
+<li>시장 우려에는 공감하지만, 분기 실적에서 영업현금흐름과 capex의 격차가 좁혀지는 것이 확인될 때마다 신뢰가 돌아오며 밸류에이션 리레이팅이 가능하다고 봤다.</li>
+<li>GPU·ABF 기판·MLCC 리드타임이 길어져 하드웨어 공급이 고객사 매출 실현 시점을 정하므로, 핵심 하드웨어 업체의 가격 협상력은 당분간 유지될 가능성이 높다고 했다.</li>
+</ul>
+<h2>5. AI 하드웨어: MLCC와 PCB (요약 항목만 있음)</h2>
+<h3>5-1. MLCC (연사)</h3>
+<ul>
+<li>삼성전기의 2026년 AI용 MLCC 공급계약 공시 합계는 약 3.3조 원으로 연초 컨센서스(1.5~2조 원)를 크게 넘었다.</li>
+<li>2027년 삼성전기 AI용 MLCC 매출을 4조 원 전후로 전망했다.</li>
+<li>AI용 MLCC가 범용 캐파를 잠식하고 업계 가동률이 95% 전후라, 쇼티지와 ASP 프리미엄이 범용 MLCC로 번질 수 있다고 주장했다.</li>
+</ul>
+<div class="chart"><div class="ct">삼성전기 AI용 MLCC 금액 (연사, 조 원)</div><div class="cs">2027 값은 연사가 말한 «4조 원 전후»를 4로 둠</div><svg viewBox="0 0 760 160" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">연초 컨센서스 하단</text><rect x="170" y="12" width="165.0" height="22" rx="3" fill="#2f6fbf"/><text x="343.0" y="28" font-size="13" fill="#222">1.5조 원</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">연초 컨센서스 상단</text><rect x="170" y="48" width="220.0" height="22" rx="3" fill="#2f6fbf"/><text x="398.0" y="64" font-size="13" fill="#222">2조 원</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">2026 공급계약 공시 합계</text><rect x="170" y="84" width="363.0" height="22" rx="3" fill="#2f6fbf"/><text x="541.0" y="100" font-size="13" fill="#222">3.3조 원</text><text x="160" y="136" font-size="13.5" text-anchor="end" fill="#222">2027 AI용 매출 전망</text><rect x="170" y="120" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="136" font-size="13" fill="#222">4조 원</text></svg></div>
+<h3>5-2. PCB (연사)</h3>
+<ul>
+<li>전방 수요가 B2C에서 B2B로 바뀌며 가격 전가력이 생긴 구조적 체질 개선 국면이라고 봤다.</li>
+<li>기회로 ABF 기판, 메모리 기판, SOCAMM, 광모듈 PCB를 제시했다.</li>
+<li>근거 숫자와 업체별 설명은 요약글에 없다(확보하지 못한 원문).</li>
+</ul>
+<h2>6. 주요 질의응답</h2>
+<p>해당 없음. 요약글에 질의응답이 없다.</p>
+<h2>7. 뉴스·백과 대조</h2>
+<h3>7-1. 같은 시각 / 다른 시각 / 새 정보</h3>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th>내용</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>같은 시각</td>
+<td>삼성전기 AI용 MLCC LTA 누적 공시 약 3.3조 원</td>
+<td>iM 11/02 (백과)</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>삼성전기 가동률 70%(2023) → 81%(2024) → 93%(2025) → 95%(2026E)</td>
+<td>신한 05/28 (백과)</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>고용량품이 범용보다 캐파를 3배 소모, 선두 2사(Murata·삼성전기)의 범용 공급 축소로 범용 리드타임 계속 증가, 가격은 범용·유통 → 직납 → LTA 순으로 번짐</td>
+<td>iM 06/19·11/13 (백과)</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>엔비디아 FY28 성장 가이던스 70% → 75% 상향(11/17 3Q 실적)</td>
+<td>IBK 08/27·유진 11/19 (백과)</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>엔비디아 4분기 가이던스는 중국 데이터센터 컴퓨트 매출 0 가정, 3분기 매출 1,158억 달러, 4분기 가이던스 1,300억 달러</td>
+<td>wowtale 11/19 (뉴스)</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>PCB 부족이 FC-BGA → 메모리 기판 → SOCAMM → CCL로 내려가며 판가 인상 근거가 «원가 전가»에서 «수급»으로 바뀜</td>
+<td>iM 10/27 (백과)</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>2027년 스마트폰 시장 -10% 안팎(SK -10%, IBK -10% 이상)</td>
+<td>SK 12/03·IBK 12/09 (백과)</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>애플 폴더블 2027년 1,500만+</td>
+<td>대신 04/08 (백과)</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>애플 폴더블 2027년 전망은 하우스마다 갈림: 키움 «패널 1,200만», IBK «1,000만 이상», 신한 «본격 확대는 2027년 초 이후» → 연사 1,500만 개는 상단 쪽</td>
+<td>백과 디스플레이 07</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>기판사는 소재사와 고객 사이에 낀 «샌드위치», 소재 인상과 판가 전가 사이 시차가 마진 손실 → 연사의 «PCB 가격 전가력»과 결이 다름</td>
+<td>키움 11/27 (백과)</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>연사가 말한 «광저우 공장 매각 → LCD 가격 안정»과 관련해, 백과는 LGD LCD TV 사업 매각 뒤 면적당 판가가 804 → 1,358달러로 뛴 것을 기록(제품 믹스 효과)</td>
+<td>iM 10/22 (백과)</td>
+</tr>
+<tr>
+<td>새 정보</td>
+<td>연초 컨센서스(AI용 MLCC 계약 1.5~2조 원) 대비 비교, 2027년 삼성전기 AI용 MLCC 매출 4조 원 전후</td>
+<td>연사 (백과에 같은 값 없음)</td>
+</tr>
+<tr>
+<td>새 정보</td>
+<td>빅테크 중 마이크로소프트만 현금흐름 흑자 유지, 엔비디아 비하이퍼스케일러향 성장 가속, 앤트로픽·오픈AI 2027년 컴퓨팅 2배</td>
+<td>연사</td>
+</tr>
+<tr>
+<td>새 정보</td>
+<td>보도상 삼성전기 2026년 LTA는 «3.6조 원»(실리콘 캐패시터·인덕터 포함, 한국경제), «3.9조 원»(SBS) 등 집계 범위에 따라 다름</td>
+<td>한국경제·MTN·SBS (뉴스)</td>
+</tr>
+</tbody>
+</table>
+<section class="box warn"><h2>검증실</h2>
+<h3>이 해석이 틀릴 수 있는 곳</h3>
+<ul>
+<li>첫째, 원문은 연사 발언의 받아쓰기가 아니라 게시자의 요약이다. «새 주장으로 …», «…로 해석함» 같은 문장에는 요약자의 정리가 섞였을 수 있고, 숫자의 기준(출하량인지 판매량인지, 회계연도인지 달력 연도인지)도 요약 과정에서 빠졌을 수 있다. 특히 엔비디아 «2027년 매출 성장률 70% → 75%»는 백과에 «FY28 성장 가이던스»로 기록돼 있어 회계연도 FY28(대략 2027년 2월~2028년 1월)일 가능성이 크다(추정, 확인 필요).</li>
+<li>둘째, 핵심 결론의 무게중심인 MLCC·PCB 주장은 요약 항목 3줄뿐이고 근거 절이 없다. «업계 가동률 95% 전후»가 업계 전체인지 삼성전기 기준인지 가를 수 없다. 백과에는 삼성전기 2026E 95%(신한)가 있어 회사 기준 값일 가능성이 있다.</li>
+<li>셋째, «2027년 스마트폰 10억 대 하회»는 백과의 2027년 -10% 전망과 방향은 같지만, 백과 기록상 2023년 바닥이 11.7억 대(일부 집계 11.5억 대)라 10억 대 하회는 2026·2027년 2년 연속 큰 폭 감소를 전제로 한다. 출하 기준이 무엇인지 요약글에 없다.</li>
+</ul>
+<h3>숫자 대조</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>연사(요약글)</th>
+<th>외부 확인</th>
+<th>판정</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>삼성전기 AI용 MLCC 공시 합계</td>
+<td>약 3.3조 원</td>
+<td>누적 공시 약 3.3조 원 (iM 11/02, 백과). 보도는 3.6조 원(실리콘 캐패시터·인덕터 포함, 한국경제)·3.9조 원(SBS)</td>
+<td>MLCC 기준 일치, 범위 넓히면 보도 값이 더 큼</td>
+</tr>
+<tr>
+<td>개별 계약</td>
+<td>없음</td>
+<td>6/30 약 4,500억 원, 7/23 약 2,951억 원, 9/1 약 1조 722억 원, 9/29 약 2,850억 원(MLCC·인덕터) (뉴스)</td>
+<td>참고</td>
+</tr>
+<tr>
+<td>엔비디아 성장률 전망</td>
+<td>70% → 75%</td>
+<td>FY28 +70%(IBK 08/27) → +75%(유진 11/19) (백과)</td>
+<td>일치(회계연도 기준 표기 차이)</td>
+</tr>
+<tr>
+<td>엔비디아 중국 매출</td>
+<td>4분기부터 0 반영</td>
+<td>4분기 가이던스에 중국 데이터센터 컴퓨트 매출 0 가정 (wowtale 11/19)</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>루빈 지연설 공식 부인</td>
+<td>공식 부인</td>
+<td>검색 범위에서 부인 보도 못 찾음. «루빈 초기 양산이 3분기 마진을 소폭 깎았다»는 설명만 확인 (wowtale)</td>
+<td>미확인</td>
+</tr>
+<tr>
+<td>앤트로픽 공모가</td>
+<td>«공모가 상단 85달러»</td>
+<td>공모가 83달러, 희망 범위 70~78달러 상단 초과, 기업가치 약 1.5조 달러 (Korea Times·TechCrunch 11/18~19)</td>
+<td>불일치(요약 오기 또는 다른 기준, 확인 필요)</td>
+</tr>
+<tr>
+<td>삼성전기 가동률</td>
+<td>업계 95% 전후</td>
+<td>삼성전기 2026E 95% (신한 05/28, 백과)</td>
+<td>값 일치, 대상(업계/회사) 불분명</td>
+</tr>
+<tr>
+<td>애플 폴더블 2027</td>
+<td>1,500만 개(패널)</td>
+<td>대신 «1,500만+»(세트 기준 표기), 키움 «패널 1,200만» (백과)</td>
+<td>하우스 상단과 일치</td>
+</tr>
+<tr>
+<td>2027 스마트폰 출하</td>
+<td>10억 대 하회</td>
+<td>백과: 2027년 -10% 안팎(SK·IBK), 대수 절대치 없음</td>
+<td>방향 일치, 값 미확인</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box mint"><h2>핵심 결론</h2>
+<ul>
+<li>연사의 틀은 «탑다운 우려 vs 바텀업 개선»이다: 빅테크 현금흐름과 AI 수익화 시차가 우려지만, CSP 매출·수주잔고·토큰 사용량·비빅테크 투자 확장으로 실수요는 견조하다고 봤다(연사).</li>
+<li>전통 IT 세트는 메모리 원가 탓에 2027년에도 부진하고(스마트폰 10억 대 하회 전망), 폴더블만 애플 진입으로 패널 800만 → 1,500만 개 성장을 예외로 들었다(연사).</li>
+<li>GPU·ABF·MLCC 리드타임이 길어 하드웨어 공급이 고객 매출 시점을 정하므로, 핵심 하드웨어 업체의 가격 협상력이 유지된다는 것이 MLCC·PCB 선호의 연결 고리다(연사).</li>
+<li>삼성전기 AI용 MLCC 공시 약 3.3조 원은 백과(iM)와 같고, 엔비디아 가이던스 상향·중국 0 반영도 보도와 맞는다. 앤트로픽 공모가와 루빈 지연 부인은 외부에서 같은 내용을 확인하지 못했다<span class="src">(내 판단)</span>.</li>
+<li><strong>한 줄:</strong><mark> 연사는 세트는 피하고, 공급 부족이 가격 협상력으로 이어지는 MLCC·PCB를 2027년 AI 하드웨어의 중심으로 골랐다.</mark></li>
+</ul>
+</section><h2>부록 A. 용어 설명집</h2>
+<table>
+<thead>
+<tr>
+<th>용어</th>
+<th>원어</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MLCC</td>
+<td>Multi-Layer Ceramic Capacitor</td>
+<td>적층세라믹커패시터. 전기를 잠깐 저장했다 내보내는 부품. AI 서버 한 대에 대량으로 들어간다</td>
+</tr>
+<tr>
+<td>캐파</td>
+<td>Capacity</td>
+<td>생산 능력</td>
+</tr>
+<tr>
+<td>가동률</td>
+<td>Utilization rate</td>
+<td>설비 중 실제로 돌리는 비율</td>
+</tr>
+<tr>
+<td>ASP</td>
+<td>Average Selling Price</td>
+<td>평균 판매 단가</td>
+</tr>
+<tr>
+<td>쇼티지</td>
+<td>Shortage</td>
+<td>공급 부족</td>
+</tr>
+<tr>
+<td>리드타임</td>
+<td>Lead time</td>
+<td>주문부터 납품까지 걸리는 기간</td>
+</tr>
+<tr>
+<td>PCB</td>
+<td>Printed Circuit Board</td>
+<td>인쇄회로기판</td>
+</tr>
+<tr>
+<td>ABF 기판</td>
+<td>Ajinomoto Build-up Film substrate</td>
+<td>고성능 반도체(CPU·GPU)를 올리는 패키지 기판. FC-BGA라고도 부른다</td>
+</tr>
+<tr>
+<td>메모리 기판</td>
+<td>—</td>
+<td>메모리 칩을 패키징하는 기판(주로 BT 소재)</td>
+</tr>
+<tr>
+<td>SOCAMM</td>
+<td>Small Outline Compression Attached Memory Module</td>
+<td>AI 서버용 저전력 메모리 모듈 규격</td>
+</tr>
+<tr>
+<td>광모듈</td>
+<td>Optical transceiver</td>
+<td>데이터센터에서 전기 신호를 빛으로 바꿔 보내는 장치</td>
+</tr>
+<tr>
+<td>CSP</td>
+<td>Cloud Service Provider</td>
+<td>클라우드 사업자(AWS·마이크로소프트·구글 등)</td>
+</tr>
+<tr>
+<td>하이퍼스케일러</td>
+<td>Hyperscaler</td>
+<td>초대형 데이터센터를 운영하는 빅테크</td>
+</tr>
+<tr>
+<td>capex</td>
+<td>Capital expenditure</td>
+<td>설비투자</td>
+</tr>
+<tr>
+<td>에이전틱 AI</td>
+<td>Agentic AI</td>
+<td>사람 지시 없이 여러 단계 작업을 스스로 수행하는 AI</td>
+</tr>
+<tr>
+<td>토큰</td>
+<td>Token</td>
+<td>AI 모델이 처리하는 글자 단위. 사용량은 추론 수요의 지표</td>
+</tr>
+<tr>
+<td>ARR</td>
+<td>Annual Recurring Revenue</td>
+<td>연환산 반복매출</td>
+</tr>
+<tr>
+<td>프런티어 모델</td>
+<td>Frontier model</td>
+<td>최고 성능 경쟁을 하는 대형 AI 모델</td>
+</tr>
+<tr>
+<td>루빈</td>
+<td>Rubin</td>
+<td>엔비디아 차세대 GPU 플랫폼</td>
+</tr>
+<tr>
+<td>LTA</td>
+<td>Long-Term Agreement</td>
+<td>장기공급계약</td>
+</tr>
+<tr>
+<td>리레이팅</td>
+<td>Re-rating</td>
+<td>같은 이익에 시장이 매기는 배수(PER 등)가 올라가는 것</td>
+</tr>
+<tr>
+<td>탑다운 / 바텀업</td>
+<td>Top-down / Bottom-up</td>
+<td>거시·산업 전체에서 내려오는 시각 / 개별 기업 수주·실적에서 올라오는 시각</td>
+</tr>
+</tbody>
+</table>
+<h2>부록 B. 출처</h2>
+<ul>
+<li>원문: 2026-11-24 Best Analyst 2027 산업전망 (팀 이너프, enough 게시, 메시지 21634, IRTV Best Analyst 2027 산업전망 세미나 요약)</li>
+<li>wowtale «엔비디아 3분기 매출 1,158억 달러, 두 배 성장…4분기 마진은 변수» 2026-11-19 https://wowtale.net/2026/11/19/268295/</li>
+<li>Korea Times «Anthropic prices blockbuster IPO at $83 a share, source says» 2026-11-19 https://www.koreatimes.co.kr/world/20261119/anthropic-prices-blockbuster-ipo-at-83-a-share-source-says</li>
+<li>TechCrunch «Anthropic reportedly prices IPO at $83 a share, above projected range» 2026-11-18 https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/</li>
+<li>디지털데일리 «삼성전기, 글로벌 빅테크와 AI 서버용 MLCC 공급계약…4500억원 규모» https://www.ddaily.co.kr/page/view/2026063009201658058</li>
+<li>디지털데일리 «삼성전기, AI 서버용 MLCC 3000억원 공급 계약» https://www.ddaily.co.kr/page/view/2026072309383156628</li>
+<li>MTN «삼성전기, AI 서버용 MLCC 1조 계약…'점유율 40%' 시장 선두권» https://news.mtn.co.kr/news-detail/2026090115524313116</li>
+<li>MTN «삼성전기, AI 서버용 MLCC 2900억 추가 수주…LTA 올해만 '3.6조'» https://news.mtn.co.kr/news-detail/2026092913212596184</li>
+<li>SBS Biz «삼성전기, AI 서버용 MLCC·인덕터 2천850억원 공급계약» https://biz.sbs.co.kr/amp/article/20000337249</li>
+<li>섹터 백과: <code>산업의 이해/전기전자/03_전기전자_MLCC와수동부품.md</code>, <code>04_전기전자_PCB와기판.md</code>, <code>07_전기전자_하우스시각_변경이력.md</code> · <code>산업의 이해/스마트폰/02_스마트폰_수요와출하.md</code> · <code>산업의 이해/디스플레이/02_디스플레이_수요와전방.md</code>, <code>07_디스플레이_하우스시각_변경이력.md</code> · <code>산업의 이해/IT/08_IT_트래킹캘린더.md</code></li>
+</ul><script type="module">import m from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";m.initialize({startOnLoad:true,theme:"base",themeVariables:{primaryColor:"#eaf2fd",primaryBorderColor:"#2f6fbf",lineColor:"#555",fontFamily:"-apple-system,Apple SD Gothic Neo,sans-serif"}});</script></body></html>
