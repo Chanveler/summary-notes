@@ -1,0 +1,985 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>[신흥에스이씨(배터리)] 261013 탐방 · 미국 EV 라인의 ESS 전환과 중대형 가동률 50% 회복 과제</title><style>
+:root{--ink:#222;--mut:#555;--line:#e3e6ea;--blue:#2f6fbf;--pink:#c2185b;--mint:#e9f7f2;--mintb:#3aa57a;
+--info:#eaf2fd;--infob:#3b7dd8;--warn:#fff4e5;--warnb:#e08a00;--mark:#fff3a3}
+*{box-sizing:border-box}
+body{font-family:-apple-system,"Pretendard","Apple SD Gothic Neo",sans-serif;background:#fff;color:var(--ink);
+max-width:860px;margin:0 auto;padding:36px 20px 80px;line-height:1.75;font-size:16px}
+h1{font-size:28px;line-height:1.35;margin:0 0 20px;letter-spacing:-.3px}
+h2{font-size:22px;color:var(--ink);margin:44px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:18px;color:var(--blue);margin:28px 0 10px}
+p{margin:8px 0}ul,ol{padding-left:22px;margin:8px 0}li{margin:5px 0}li>ul{margin:3px 0}
+strong{font-weight:700}
+li>strong:first-child,p>strong:first-child{color:var(--pink)}
+.src{color:var(--pink);font-weight:600;font-size:.92em}
+mark{background:var(--mark);padding:0 2px;border-radius:2px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#f4f6f8;font-weight:700}tr:nth-child(even) td{background:#fafbfc}
+blockquote{border-left:4px solid var(--infob);background:var(--info);margin:12px 0;padding:8px 14px;border-radius:0 6px 6px 0}
+code{background:#f2f3f5;padding:1px 5px;border-radius:4px;font-size:.9em}
+a{color:var(--blue)}
+.box{border-radius:10px;padding:6px 20px 12px;margin:22px 0;border:1px solid}
+.box>h2{border:0;margin:12px 0 6px;font-size:19px;padding:0}
+.box.mint{background:var(--mint);border-color:#bfe6d6}.box.mint>h2{color:var(--mintb)}
+.box.info{background:var(--info);border-color:#c9dcf7}.box.info>h2{color:var(--infob)}
+.box.warn{background:var(--warn);border-color:#f3d8a8}.box.warn>h2{color:var(--warnb)}
+.box table td{background:#fff}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:22px 0;background:#fbfcfd}
+.kpi .kt{font-weight:700;font-size:17px}.kpi .ks{color:var(--mut);font-size:13.5px;margin-bottom:12px}
+.kpi .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi .c{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .l{font-size:13px;color:var(--mut)}.kpi .v{font-size:26px;font-weight:800;color:var(--blue);line-height:1.3}
+.kpi .d{font-size:12.5px;color:var(--mut)}
+.chart{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:20px 0;background:#fff}
+.chart .ct{font-weight:700}.chart .cs{color:var(--mut);font-size:13px}
+.chart svg{width:100%;height:auto;display:block;margin-top:6px}
+pre.mermaid{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+</style></head><body><h1>신흥에스이씨(243840) 탐방 정리 — 2026-10-13</h1>
+<section class="box mint"><h2>핵심 요약</h2>
+<ul>
+<li><strong>한 줄:</strong><mark> 삼성SDI에 각형 캡(배터리 뚜껑 조립품)을 80% 안팎 점유율로 납품하는 신흥에스이씨가 <mark>미국 공장 EV 라인 4개 중 3개를 ESS용으로 바꾸고, 말레이시아 원형(BBU) 증설로 버틴다</mark>고 설명한 탐방. 투자는 끝물이라 CAPEX는 줄지만, 중대형 가동률이 50%를 넘기 전에는 이익이 크게 늘기 어렵다는 점도 회사가 인정함</mark></li>
+<li><strong>2026 가이던스 <span class="src">(회사)</span>:</strong> 올해 매출 «5천억 초중반~초반», 내년(2027)은 «올해보다 약 2천억 더». 공식 공시 숫자는 아님. 3분기까지 누적 매출 3,663.7억<span class="src">(DART)</span>이라 5,000억을 넘기려면 4Q26에 1,336억 이상 필요<span class="src">(내 계산)</span></li>
+<li><strong>3Q26 (DART, 탐방 뒤 11/16 공시):</strong> 매출 1,111.3억(QoQ -15.5%, YoY +10.9%), 영업이익 6.5억(영업이익률 0.6%), 순손실 449.0억. 순손실의 대부분은 영업 밖 기타손익 -485.2억<span class="src">(내 계산)</span>이며, 누적 외화환산손실 281.6억이 주된 항목<span class="src">(DART)</span>. 원문에는 이 내용이 없음</li>
+<li><strong>헝가리 <span class="src">(회사·DART)</span>:</strong> 회사는 3분기 «헝가리 BMW 물량이 감소»한다고 했고, 실제로 3Q26 헝가리 매출은 347.6억으로 2Q26 570.2억보다 39.0% 줄었음(DART, 내 계산). EV 물량 회복은 2027년 하반기, EV 매출 회복은 2029년쯤으로 봄</li>
+<li><strong>미국 ESS 전환 <span class="src">(회사)</span>:</strong> 원래 스텔란티스 합작 공장용으로 4개 라인을 깔았으나 물량이 취소됨. 3개 라인을 ESS용으로 개조 중: 삼원계 1개 완료, LFP 1개 4Q26 매출 시작, 나머지 1개 2027년 하반기(지연 가능). 개조 비용은 신규 투자의 10~20%</li>
+<li><strong>가동률 <span class="src">(회사·DART)</span>:</strong> 회사는 중대형이 «50%도 안 된다», 2027년 미국 가동률 예상 약 50%라고 함. DART 9M26 각형 가동률은 26.9%, 원형 71.3%</li>
+<li><strong>풀가동 그림 <span class="src">(회사)</span>:</strong> 지금 캐파를 다 돌리면 매출 약 1조. 일시적으로 두 자릿수 마진도 가능하지만 지속 가능한 수준은 «한 자릿수 후반, 8~9%». 3월 IR 노트에는 «풀캐파 매출 약 8,000억»으로 적혀 있어 숫자가 다름</li>
+<li><strong>투자와 현금 <span class="src">(회사·DART)</span>:</strong> 2026년 CAPEX 300억 미만, 2027·28년은 더 줄어듦. 감가상각 약 600억. DART 9M26 유형자산 취득 235.0억, 감가상각비 481.0억(연환산 약 641억, 내 계산). 차입금 4,035.5억, 부채비율 146.7%<span class="src">(내 계산)</span>라 차입 상환이 먼저라고 함</li>
+<li><strong>원형·BBU <span class="src">(회사)</span>:</strong> 데이터센터 BBU 물량 증가로 말레이시아 생산이 늘어 월 8천만 개 → 월 1억 개 증설을 2027년 상반기 중 진행(기존 유휴 설비 이전). DART 9M26 말레이시아 매출 476.7억, 전년 동기 226.8억의 2.1배<span class="src">(내 계산)</span></li>
+<li><strong>주의: 재무적투자자 지분 (회사·외부):</strong> 스틱·세컨웨이브(JKL)가 각각 13.61% 보유. 회사는 «산 가격 대비 많이 떨어져 2배 이상은 올라야» 한다고 함. 보도로는 전환우선주 전환가보다 주가가 약 54% 낮음(2026-11-05 기준)</li>
+</ul>
+<div class="kpi"><div class="kt">신흥에스이씨 탐방 핵심 숫자</div><div class="ks">2026-10-13 탐방 · DART 3분기보고서, 회사 발언</div><div class="g"><div class="c"><div class="l">3Q26 매출</div><div class="v">1,111억</div><div class="d">QoQ -15.5%, 헝가리 매출 -39% (DART·내 계산)</div></div><div class="c"><div class="l">각형 가동률</div><div class="v">26.9%</div><div class="d">9M26 생산능력 대비, 원형은 71.3% (DART)</div></div><div class="c"><div class="l">풀캐파 매출</div><div class="v">약 1조</div><div class="d">지속 마진 8~9%로 봄, 공시 아님 (회사)</div></div><div class="c"><div class="l">시가총액</div><div class="v">1,718억</div><div class="d">12/16 종가 4,455원, 보통주 기준 (네이버 증권)</div></div></div></div>
+</section><section class="box mint"><h2>시장의 시각 vs 회사 설명</h2>
+<table>
+<thead>
+<tr>
+<th>시장이 보는 것</th>
+<th>회사 설명</th>
+<th>남는 확인 사항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>삼성SDI 한 곳에 묶인 부품사</td>
+<td>고객사 내 캡 점유율 80% 이상, 이원화 업체를 썼다가 품질 문제로 오히려 물량이 돌아온 적도 있음</td>
+<td>DART 주요 고객 A사 매출이 9M26 3,554.7억으로 전체의 97.0%<span class="src">(내 계산)</span>. 고객 다변화는 아직 말뿐</td>
+</tr>
+<tr>
+<td>EV 캐즘으로 헝가리가 비어 있음</td>
+<td>BMW 물량은 «확실히 줄었고», 2027년 현대차(포르쉐 등도 추진) 물량으로 메움. EV 회복은 2027 하반기</td>
+<td>3Q26 헝가리 매출 347.6억(-39% QoQ). 현대차 물량 시점</td>
+</tr>
+<tr>
+<td>미국 공장은 놀고 있는 자산</td>
+<td>4개 라인 중 3개를 ESS로 개조, 공간이 남아 SDI 추가 투자에 대응 쉬움</td>
+<td>LFP 2번째 라인 2027 하반기, 삼원계 물량 지속 여부 미정</td>
+</tr>
+<tr>
+<td>ESS 비중이 경쟁사보다 낮음</td>
+<td>ESS(BBU 포함) 비중 올해 약 13% → 2027년 20~25% 기대. 다만 «확정 물량은 아님»</td>
+<td>상신이디피 대비 ESS 비중이 낮다는 지적에 회사도 일부 인정</td>
+</tr>
+<tr>
+<td>감가상각 부담으로 마진이 안 나옴</td>
+<td>상신이디피(7~8%) 대비 낮은 이유는 제품이 아니라 투자 금액·가동률 차이. 가동률이 오르면 마진도 오름</td>
+<td>각형 가동률 26.9%<span class="src">(DART)</span>. 2027년 50% 가정이면 아직 «풀»과 거리</td>
+</tr>
+<tr>
+<td>투자가 끝나면 현금이 남는다</td>
+<td>CAPEX 300억 미만으로 줄고 EBITDA가 CAPEX를 넘음. 차입 상환 → 자사주·배당 순</td>
+<td>9M26 영업현금흐름 223.9억, 3Q26 말 현금 654.9억<span class="src">(DART)</span>. 구체 환원 계획 없음</td>
+</tr>
+<tr>
+<td>FI 물량이 오버행</td>
+<td>PE 두 곳이 각 14~15%, 산 가격보다 «2배 이상» 올라야 팔 것</td>
+<td>주주간 계약 조건 «아예 못 팔거나 그런 건 아님», 세부 미공개</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box info"><h2>자료 안내</h2>
+<ul>
+<li>원자료: 2026-10-13 신흥에스이씨 탐방 — 팀 이너프 자료방, 게시자 장송에 뭉구렌, 2026-10-13 22:48 게시(메시지 20137). 클로바노트 «신흥에쓰이씨» 47:43 녹음의 기계 받아쓰기(약 2.2만 자)</li>
+<li>종류: 원문 머리말 «탐방», 주최 빈칸. 본문에도 증권사 이름이 없고 질문자가 5~6명이라 여러 투자자가 함께 간 탐방으로 보임<span class="src">(추정)</span>. 원문 녹음은 끝 인사(45:43)까지 있어 잘린 곳 없음</li>
+<li>형식: 회사 측 발표(00:41~13:52, 2분기 실적 자료 기준) → 질의응답(13:52~45:43). 답변자(참석자 1)는 IR 담당으로 보이며 이름·직함은 녹음에 없음</li>
+<li>표시 규칙: <span class="src">(회사)</span> = 탐방 발언, <span class="src">(DART)</span> = 공시 확인, <span class="src">(내 계산)</span> = 공시·발언 숫자로 계산, <span class="src">(내 판단)</span> = 해석, (외부) = 보도</li>
+<li>재무 숫자: DART 연결. 2026년 3분기보고서(2026-11-16 제출, 20261116001531), 반기(20260814003368), 1분기(20260515002421), 2025년 사업보고서(20260706000279), 2024년 각 보고서. 분기 보고서의 «3개월» 값을 쓰고, 4분기 = 연간 − 3분기 누적. 탐방(10/13) 시점에는 3분기 실적이 나오기 전이라 회사는 2분기 자료로 설명함</li>
+<li>녹취 품질: 낮음. 고유명사·숫자 오인식이 많고 질문과 답이 섞여 화자 구분이 틀린 곳이 있음(예: 17:49 «LFP ESS용 각형 제품은 EV용과 어떻게 달라요?»는 질문인데 참석자 1로 표시됨)</li>
+<li>음성 인식 정정 목록: «csci» → 신흥에스이씨 / «카키»·«가평»·«각종»·«박형구» → 각형 / «김영구» → 원형은 / «캐버 샘블리» → 캡 어셈블리(Cap Ass'y) / «2700 cid2»·«1700»·«17 00» → 21700 CID / «1865기»·«1860» → 18650 / «nsica»·«NSC» → NS Ass'y / «ms»·«ns가» → MS(점유율) / «캠퍼스»·«캠페스»·«캔텍스»·«케텍스»·«케이팩스»·«캠프사»·«KTX» → CAPEX / «에비타» → EBITDA / «도산 본사» → 오산 본사 / «천지» → 천진 / «충북 서안» → 중국 서안 / «스탈란디스»·«스트라티스»·«샤티스»·«테너티스» → 스텔란티스 / «30개 계열»·«3원 개» → 삼원계 / «LFT»·«lop»·«NFP» → LFP / «bdu»·«bdo»·«BB»·«비디오» → BBU / «리세스»·«이 세스»·«esbs» → ESS / «헝바이»·«한바리»·«헌가» → 헝가리 / «카피»·«카파»·«케파» → 캐파 / «성신»·«상신»·«상심»·«통신» → 상신이디피 / «점선 장밀»·«범천병민» → 범천정밀(DART 경쟁사 명단에 있음) / «정보체»·«전구체» → 전고체 / «엔솔»·«엔서울» → LG에너지솔루션 / «세크메이드» → 세컨웨이브 / «최화봉» = 최대주주 최화봉 회장(DART 일치) / «배상은» → 배당은 / «사원 요구» → 환원 요구 / «마일리지 약 1억 개» → 말레이시아 월 1억 개</li>
+<li>추정 정정(확인 필요): «미국의 상업군 탱크가 리원 아웃으로», «미국은 상하가 들어 있습니다» → 상아프론테크가 미국 세컨드 벤더(이원화)로 들어옴(DART 경쟁사 명단의 상아프론테크로 추정) / «텔리스»·«테리스»·«평니스»·«캡리스» → 탭리스<span class="src">(추정)</span> / «사료 타이»·«46 타이»·«4 6 8» → 46파이 원형 / «전송 광고랑 인바이크» → 전동공구랑 e-바이크<span class="src">(추정)</span> / «코트로» → QoQ로<span class="src">(추정)</span> / «법사 내에 감률» → 고객사 내 점유율<span class="src">(추정)</span> / «레깅이 6개월마다 장가» → 6개월마다 단가 조정(원재료 연동) / «숙박도 일부» → 자사주 소각 일부(2024년 말 → 2025년 말 보통주 360,800주 감소, DART로 정황 일치) / «BA 쪽» → PE 쪽 / «당첨 기준 적자» → 별도 기준 적자<span class="src">(추정)</span> / «이동모랑 리바이스 13%», «로고 관련 물량», «커다리», «클라비스», «보톡스», «옵티마이즈 잃으신 글», «작은 소가 복수», «uv2», «1500억에서 6천억», «5년 때리면 500원», «3600원» = 음성 불명확</li>
+<li>외부 대조: <a href="https://ibtomato.com/View.aspx?no=20070&amp;type=1">IB토마토 2026-11 스틱·JKL 신흥에스이씨 회수 난항</a> / <a href="https://dealsite.co.kr/articles/157444">딜사이트 2026-02 SPE 라인 ESS 전환</a> / <a href="https://www.koreatimes.co.kr/business/companies/20261203/samsung-sdi-ships-1st-us-made-lfp-battery-storage-system">코리아타임스 2026-12-03 삼성SDI 미국산 LFP ESS 첫 출하</a> / <a href="https://www.ess-news.com/2026/12/03/south-korean-battery-maker-ships-first-us-made-lfp-storage-system/">ESS News 2026-12-03</a> / <a href="https://www.ddaily.co.kr/page/view/2025121015523344219">디지털데일리 2025-12-10 삼성SDI LFP 첫 수주</a> / 시세 <a href="https://m.stock.naver.com/domestic/stock/243840">네이버 증권</a>(2026-12-16 종가, 같은 날 조회)</li>
+<li>같은 폴더의 이전 원문 2026-03-30 신흥에스이씨 IR(노션 IR 노트)과 숫자가 다른 곳은 검증실에 적음</li>
+</ul>
+<hr />
+</section><h2>1. 회사 개요</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>내용</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>하는 일</td>
+<td>리튬이온 2차전지 안전 부품. 각형 캡 어셈블리·각형 캔, 원형 CID, 코인셀용 NS Ass'y</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>고객</td>
+<td>삼성SDI(DART 표기 «A사»). 9M26 A사 매출 3,554.7억, 전체의 97.0%</td>
+<td>DART·내 계산</td>
+</tr>
+<tr>
+<td>점유율</td>
+<td>고객사 내 각형 캡 80% 이상, 원형 CID 80~90%</td>
+<td>회사</td>
+</tr>
+<tr>
+<td>생산 거점</td>
+<td>국내 오산(원형)·양산(각형)·울산(미국 법인 제품 생산). 해외 말레이시아(원형)·중국 천진(원형)·중국 서안(각형)·헝가리(각형)·미국 인디애나(각형)</td>
+<td>회사·DART</td>
+</tr>
+<tr>
+<td>상장</td>
+<td>2017-09 코스닥</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>주주</td>
+<td>최화봉 회장 외 특수관계인 보통주 26.5%(DART 표기). 세컨웨이브 유한회사 13.61%, 스틱글로벌혁신성장사모투자합자회사 13.61%(우선주 포함)</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>발행주식</td>
+<td>보통주 38,558,235주 + 우선주 6,693,440주</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>경쟁사</td>
+<td>캡: 범천정밀(헝가리), 미국 세컨드 벤더(상아프론테크로 추정). 캔: 상신이디피·중국 업체. DART 명단은 에스코넥·범천정밀·상아프론테크</td>
+<td>회사·DART</td>
+</tr>
+</tbody>
+</table>
+<p><strong>제품별 매출 (9M26, DART)</strong></p>
+<table>
+<thead>
+<tr>
+<th>제품</th>
+<th style="text-align: right;">9M26 매출</th>
+<th style="text-align: right;">비중</th>
+<th style="text-align: right;">2025년 연간</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>중대형 각형 Cap Ass'y</td>
+<td style="text-align: right;">2,420.5억</td>
+<td style="text-align: right;">66.1%</td>
+<td style="text-align: right;">3,029.0억</td>
+</tr>
+<tr>
+<td>소형 원형 CID</td>
+<td style="text-align: right;">965.2억</td>
+<td style="text-align: right;">26.3%</td>
+<td style="text-align: right;">734.0억</td>
+</tr>
+<tr>
+<td>소형 원형 NS Ass'y</td>
+<td style="text-align: right;">153.2억</td>
+<td style="text-align: right;">4.2%</td>
+<td style="text-align: right;">175.4억</td>
+</tr>
+<tr>
+<td>중대형 각형 CAN</td>
+<td style="text-align: right;">78.5억</td>
+<td style="text-align: right;">2.1%</td>
+<td style="text-align: right;">81.6억</td>
+</tr>
+<tr>
+<td>기타</td>
+<td style="text-align: right;">46.3억</td>
+<td style="text-align: right;">1.3%</td>
+<td style="text-align: right;">62.4억</td>
+</tr>
+<tr>
+<td>합계</td>
+<td style="text-align: right;">3,663.7억</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">4,082.3억</td>
+</tr>
+</tbody>
+</table>
+<div class="chart"><div class="ct">9M26 제품별 매출: 각형 캡 66%, 원형 CID 26%</div><svg viewBox="0 0 760 196" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">각형 Cap Ass&#x27;y</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">2,420억 (66%)</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">원형 CID</text><rect x="170" y="48" width="175.5" height="22" rx="3" fill="#2f6fbf"/><text x="353.5" y="64" font-size="13" fill="#222">965억 (26%)</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">원형 NS Ass&#x27;y</text><rect x="170" y="84" width="27.8" height="22" rx="3" fill="#2f6fbf"/><text x="205.8" y="100" font-size="13" fill="#222">153억 (4%)</text><text x="160" y="136" font-size="13.5" text-anchor="end" fill="#222">각형 CAN</text><rect x="170" y="120" width="14.3" height="22" rx="3" fill="#2f6fbf"/><text x="192.3" y="136" font-size="13" fill="#222">78.5억 (2%)</text><text x="160" y="172" font-size="13.5" text-anchor="end" fill="#222">기타</text><rect x="170" y="156" width="8.4" height="22" rx="3" fill="#2f6fbf"/><text x="186.4" y="172" font-size="13" fill="#222">46.3억 (1%)</text></svg></div>
+<ul>
+<li>회사가 말한 2분기 기준 비중<span class="src">(회사)</span>: 각형 약 70%, 원형 나머지. 용도별로 EV 60%, ESS(BBU 포함) 13%, 다른 용도 13%(음성 불명확), 기타. 9M26 원형 CID 매출은 이미 2025년 연간을 넘었음(DART, 내 계산)</li>
+</ul>
+<pre class="mermaid">flowchart LR
+  M[원재료&lt;br/&gt;알루미늄 등&lt;br/&gt;6개월 단위 단가 조정] --&gt; S[신흥에스이씨&lt;br/&gt;캡 조립·안전 부품&lt;br/&gt;내재화 약 50%]
+  O[외부 협력사&lt;br/&gt;사출품 등 약 50%] --&gt; S
+  S --&gt;|각형 캡| H[헝가리·서안·양산&lt;br/&gt;삼성SDI EV·ESS]
+  S --&gt;|각형 캡| U[미국 인디애나&lt;br/&gt;삼성SDI 합작 공장 ESS]
+  S --&gt;|원형 CID| C[말레이시아·천진·오산&lt;br/&gt;전동공구·BBU]
+  S --&gt;|NS Ass&#x27;y| E[코인셀&lt;br/&gt;무선 이어폰]
+  H --&gt; V[BMW·현대차 등 EV]
+  U --&gt; P[북미 ESS]
+  C --&gt; D[데이터센터 BBU]
+</pre>
+<ul>
+<li>흐름의 뜻<span class="src">(내 판단)</span>: 회사는 셀을 만들지 않고 삼성SDI 각 공장 옆에 캡 라인을 깔아 붙는 구조다. 그래서 고객 공장의 용도(EV → ESS)가 바뀌면 회사 라인도 같이 개조해야 하고, 고객 물량이 줄면 감가상각이 그대로 남는다</li>
+</ul>
+<h2>2. 실적 흐름과 가이던스</h2>
+<div class="chart"><div class="ct">분기 매출과 영업이익률</div><div class="cs">DART 연결. 4Q25 = 연간 − 3분기 누적(내 계산). 1Q25는 영업적자라 표로만 표시. 2026년 연간 매출 5천억 초반이면 4Q26 1,336억 이상(내 계산), 이익 가이던스는 이번 탐방에 없음</div><svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><line x1="60" x2="700" y1="290.0" y2="290.0" stroke="#e3e6ea"/><text x="52" y="294.0" font-size="12" text-anchor="end" fill="#555">0</text><line x1="60" x2="700" y1="222.5" y2="222.5" stroke="#e3e6ea"/><text x="52" y="226.5" font-size="12" text-anchor="end" fill="#555">500</text><line x1="60" x2="700" y1="155.0" y2="155.0" stroke="#e3e6ea"/><text x="52" y="159.0" font-size="12" text-anchor="end" fill="#555">1,000</text><line x1="60" x2="700" y1="87.5" y2="87.5" stroke="#e3e6ea"/><text x="52" y="91.5" font-size="12" text-anchor="end" fill="#555">1,500</text><line x1="60" x2="700" y1="20.0" y2="20.0" stroke="#e3e6ea"/><text x="52" y="24.0" font-size="12" text-anchor="end" fill="#555">2,000</text><text x="708" y="294.0" font-size="12" fill="#c2185b">0%</text><text x="708" y="226.5" font-size="12" fill="#c2185b">2.5%</text><text x="708" y="159.0" font-size="12" fill="#c2185b">5%</text><text x="708" y="91.5" font-size="12" fill="#c2185b">7.5%</text><text x="708" y="24.0" font-size="12" fill="#c2185b">10%</text><rect x="83.5" y="151.4" width="59.7" height="138.6" rx="3" fill="#2f6fbf"/><text x="113.3" y="145.4" font-size="12" text-anchor="middle" fill="#222">1,027</text><text x="113.3" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q25</text><rect x="190.1" y="154.8" width="59.7" height="135.2" rx="3" fill="#2f6fbf"/><text x="220.0" y="148.8" font-size="12" text-anchor="middle" fill="#222">1,002</text><text x="220.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q25</text><rect x="296.8" y="152.5" width="59.7" height="137.5" rx="3" fill="#2f6fbf"/><text x="326.7" y="146.5" font-size="12" text-anchor="middle" fill="#222">1,019</text><text x="326.7" y="308" font-size="12.5" text-anchor="middle" fill="#222">4Q25</text><rect x="403.5" y="123.0" width="59.7" height="167.0" rx="3" fill="#2f6fbf"/><text x="433.3" y="117.0" font-size="12" text-anchor="middle" fill="#222">1,237</text><text x="433.3" y="308" font-size="12.5" text-anchor="middle" fill="#222">1Q26</text><rect x="510.1" y="112.4" width="59.7" height="177.6" rx="3" fill="#2f6fbf"/><text x="540.0" y="106.4" font-size="12" text-anchor="middle" fill="#222">1,316</text><text x="540.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q26</text><rect x="616.8" y="140.0" width="59.7" height="150.0" rx="3" fill="#2f6fbf"/><text x="646.7" y="134.0" font-size="12" text-anchor="middle" fill="#222">1,111</text><text x="646.7" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q26</text><polyline fill="none" stroke="#c2185b" stroke-width="2.5" points="113.3,233.3 220.0,217.1 326.7,146.9 433.3,254.9 540.0,184.7 646.7,273.8"/><circle cx="113.3" cy="233.3" r="4" fill="#c2185b"/><text x="113.3" y="224.3" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">2.1%</text><circle cx="220.0" cy="217.1" r="4" fill="#c2185b"/><text x="220.0" y="208.1" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">2.7%</text><circle cx="326.7" cy="146.9" r="4" fill="#c2185b"/><text x="326.7" y="137.9" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">5.3%</text><circle cx="433.3" cy="254.9" r="4" fill="#c2185b"/><text x="433.3" y="245.9" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">1.3%</text><circle cx="540.0" cy="184.7" r="4" fill="#c2185b"/><text x="540.0" y="175.7" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">3.9%</text><circle cx="646.7" cy="273.8" r="4" fill="#c2185b"/><text x="646.7" y="264.8" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">0.6%</text><rect x="60" y="318" width="12" height="12" fill="#2f6fbf"/><text x="78" y="328" font-size="12.5">매출(억원)</text><line x1="250" x2="270" y1="324" y2="324" stroke="#c2185b" stroke-width="2.5"/><text x="276" y="328" font-size="12.5">영업이익률(%)</text></svg></div>
+<h3>2-1. 분기 실적 (연결, DART)</h3>
+<table>
+<thead>
+<tr>
+<th>분기</th>
+<th style="text-align: right;">매출</th>
+<th style="text-align: right;">QoQ</th>
+<th style="text-align: right;">YoY</th>
+<th style="text-align: right;">매출총이익률</th>
+<th style="text-align: right;">영업이익</th>
+<th style="text-align: right;">영업이익률</th>
+<th style="text-align: right;">순이익</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1Q24</td>
+<td style="text-align: right;">1,479.1억</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">14.2%</td>
+<td style="text-align: right;">102.3억</td>
+<td style="text-align: right;">6.9%</td>
+<td style="text-align: right;">73.4억</td>
+</tr>
+<tr>
+<td>2Q24</td>
+<td style="text-align: right;">1,140.7억</td>
+<td style="text-align: right;">-22.9%</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">15.2%</td>
+<td style="text-align: right;">61.5억</td>
+<td style="text-align: right;">5.4%</td>
+<td style="text-align: right;">78.2억</td>
+</tr>
+<tr>
+<td>3Q24</td>
+<td style="text-align: right;">919.1억</td>
+<td style="text-align: right;">-19.4%</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">11.7%</td>
+<td style="text-align: right;">13.4억</td>
+<td style="text-align: right;">1.5%</td>
+<td style="text-align: right;">-24.8억</td>
+</tr>
+<tr>
+<td>4Q24</td>
+<td style="text-align: right;">789.4억</td>
+<td style="text-align: right;">-14.1%</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">2.5%</td>
+<td style="text-align: right;">-45.5억</td>
+<td style="text-align: right;">-5.8%</td>
+<td style="text-align: right;">92.8억</td>
+</tr>
+<tr>
+<td>1Q25</td>
+<td style="text-align: right;">1,035.0억</td>
+<td style="text-align: right;">+31.1%</td>
+<td style="text-align: right;">-30.0%</td>
+<td style="text-align: right;">5.0%</td>
+<td style="text-align: right;">-42.9억</td>
+<td style="text-align: right;">-4.1%</td>
+<td style="text-align: right;">-48.2억</td>
+</tr>
+<tr>
+<td>2Q25</td>
+<td style="text-align: right;">1,027.0억</td>
+<td style="text-align: right;">-0.8%</td>
+<td style="text-align: right;">-10.0%</td>
+<td style="text-align: right;">10.5%</td>
+<td style="text-align: right;">21.4억</td>
+<td style="text-align: right;">2.1%</td>
+<td style="text-align: right;">-121.8억</td>
+</tr>
+<tr>
+<td>3Q25</td>
+<td style="text-align: right;">1,001.7억</td>
+<td style="text-align: right;">-2.5%</td>
+<td style="text-align: right;">+9.0%</td>
+<td style="text-align: right;">10.7%</td>
+<td style="text-align: right;">27.0억</td>
+<td style="text-align: right;">2.7%</td>
+<td style="text-align: right;">33.3억</td>
+</tr>
+<tr>
+<td>4Q25</td>
+<td style="text-align: right;">1,018.7억</td>
+<td style="text-align: right;">+1.7%</td>
+<td style="text-align: right;">+29.0%</td>
+<td style="text-align: right;">13.4%</td>
+<td style="text-align: right;">53.8억</td>
+<td style="text-align: right;">5.3%</td>
+<td style="text-align: right;">78.6억</td>
+</tr>
+<tr>
+<td>1Q26</td>
+<td style="text-align: right;">1,236.9억</td>
+<td style="text-align: right;">+21.4%</td>
+<td style="text-align: right;">+19.5%</td>
+<td style="text-align: right;">9.7%</td>
+<td style="text-align: right;">15.9억</td>
+<td style="text-align: right;">1.3%</td>
+<td style="text-align: right;">84.9억</td>
+</tr>
+<tr>
+<td>2Q26</td>
+<td style="text-align: right;">1,315.6억</td>
+<td style="text-align: right;">+6.4%</td>
+<td style="text-align: right;">+28.1%</td>
+<td style="text-align: right;">11.1%</td>
+<td style="text-align: right;">52.0억</td>
+<td style="text-align: right;">3.9%</td>
+<td style="text-align: right;">-1.9억</td>
+</tr>
+<tr>
+<td>3Q26</td>
+<td style="text-align: right;">1,111.3억</td>
+<td style="text-align: right;">-15.5%</td>
+<td style="text-align: right;">+10.9%</td>
+<td style="text-align: right;">8.6%</td>
+<td style="text-align: right;">6.5억</td>
+<td style="text-align: right;">0.6%</td>
+<td style="text-align: right;">-449.0억</td>
+</tr>
+<tr>
+<td>4Q26E</td>
+<td style="text-align: right;">1,336억 이상</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>4Q26E는 회사가 말한 «올해 5천억 초반»의 하한 5,000억에서 9M26 누적 3,663.7억을 뺀 값<span class="src">(내 계산)</span>. 회사 수치 아님</li>
+<li>연간<span class="src">(DART)</span>: 2024년 매출 4,328.3억·영업이익 131.7억, 2025년 4,082.3억·59.3억·순손실 58.1억. 9M26 매출 3,663.7억(+19.6%, 내 계산), 영업이익 74.3억</li>
+<li>3Q26 순손실<span class="src">(DART)</span>: 기타비용 491.1억, 기타수익 5.9억. 9M26 누적 외화환산손실(상각후원가 금융자산) 281.6억 중 1H26 몫은 2.9억이라 3분기에만 약 278.6억<span class="src">(내 계산)</span>. 현금흐름표 조정 항목에 손상차손은 없음. 법인세는 76.6억 수익. 원인 설명은 원문·공시 본문에 없음(외화 대여금·채권의 환산으로 추정, 확인 필요)</li>
+<li>회사가 탐방 때 말한 3분기 모습<span class="src">(회사)</span>: BBU 물량과 ESS가 더해지고, 대신 헝가리 BMW 물량이 줄어든다. «미국이랑 비슷한 정도»라는 말이 이어지나 무엇을 비교한 것인지 음성 불명확</li>
+</ul>
+<h3>2-2. 지역별 분기 매출 <span class="src">(DART)</span></h3>
+<table>
+<thead>
+<tr>
+<th>분기</th>
+<th style="text-align: right;">헝가리</th>
+<th style="text-align: right;">국내</th>
+<th style="text-align: right;">중국</th>
+<th style="text-align: right;">말레이시아</th>
+<th style="text-align: right;">미국</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1Q25</td>
+<td style="text-align: right;">468.1억</td>
+<td style="text-align: right;">235.6억</td>
+<td style="text-align: right;">98.5억</td>
+<td style="text-align: right;">36.4억</td>
+<td style="text-align: right;">196.3억</td>
+</tr>
+<tr>
+<td>2Q25</td>
+<td style="text-align: right;">548.6억</td>
+<td style="text-align: right;">215.8억</td>
+<td style="text-align: right;">119.8억</td>
+<td style="text-align: right;">89.2억</td>
+<td style="text-align: right;">53.6억</td>
+</tr>
+<tr>
+<td>3Q25</td>
+<td style="text-align: right;">515.1억</td>
+<td style="text-align: right;">251.1억</td>
+<td style="text-align: right;">136.9억</td>
+<td style="text-align: right;">101.1억</td>
+<td style="text-align: right;">-2.5억</td>
+</tr>
+<tr>
+<td>1Q26</td>
+<td style="text-align: right;">535.1억</td>
+<td style="text-align: right;">249.1억</td>
+<td style="text-align: right;">167.0억</td>
+<td style="text-align: right;">124.1억</td>
+<td style="text-align: right;">161.5억</td>
+</tr>
+<tr>
+<td>2Q26</td>
+<td style="text-align: right;">570.2억</td>
+<td style="text-align: right;">242.5억</td>
+<td style="text-align: right;">162.6억</td>
+<td style="text-align: right;">177.5억</td>
+<td style="text-align: right;">162.8억</td>
+</tr>
+<tr>
+<td>3Q26</td>
+<td style="text-align: right;">347.6억</td>
+<td style="text-align: right;">274.3억</td>
+<td style="text-align: right;">182.9억</td>
+<td style="text-align: right;">175.2억</td>
+<td style="text-align: right;">131.4억</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>1Q25·2Q25는 각 분기보고서의 «전분기·전반기 3개월» 값, 3Q25는 3분기보고서 전분기 값<span class="src">(DART)</span></li>
+<li>회사가 2분기 자료로 한 말(«헝가리가 가장 크고, YoY 성장률은 말레이시아가 가장 크고, 천진도 크게 성장»)은 DART와 맞음: 2Q26 말레이시아 YoY +99.0%, 중국 +35.8%<span class="src">(내 계산)</span></li>
+<li>미국은 2025년 가동이 멈췄다가 2026년부터 ESS 중심으로 재가동(DART 사업 내용). 3Q25 -2.5억은 공시 숫자 그대로</li>
+</ul>
+<div class="chart"><div class="ct">3Q26 지역별 매출</div><svg viewBox="0 0 760 196" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">헝가리</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">348억 (31%)</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">국내</text><rect x="170" y="48" width="347.2" height="22" rx="3" fill="#2f6fbf"/><text x="525.2" y="64" font-size="13" fill="#222">274억 (25%)</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">중국</text><rect x="170" y="84" width="231.5" height="22" rx="3" fill="#2f6fbf"/><text x="409.5" y="100" font-size="13" fill="#222">183억 (16%)</text><text x="160" y="136" font-size="13.5" text-anchor="end" fill="#222">말레이시아</text><rect x="170" y="120" width="221.8" height="22" rx="3" fill="#2f6fbf"/><text x="399.8" y="136" font-size="13" fill="#222">175억 (16%)</text><text x="160" y="172" font-size="13.5" text-anchor="end" fill="#222">미국</text><rect x="170" y="156" width="166.3" height="22" rx="3" fill="#2f6fbf"/><text x="344.3" y="172" font-size="13" fill="#222">131억 (12%)</text></svg></div>
+<h3>2-3. 회사가 말한 올해와 내년</h3>
+<ul>
+<li>올해<span class="src">(회사)</span>: 매출 «5천억 초중반, 초반대». 3월 IR 노트(이전 원문)에는 «2026년 매출 5,000억 초반, 영업이익 250~300억»으로 적혀 있음. 9M26 영업이익은 74.3억<span class="src">(DART)</span>이라 이익 목표와 거리가 큼<span class="src">(내 판단)</span>. 이번 탐방에서 이익 숫자는 나오지 않음</li>
+<li>내년<span class="src">(회사)</span>: «올해보다 약 2천억 정도 매출 볼륨이 더 성장». 질문자는 이어서 «6천억 초반이면»이라고 받았는데, 5천억 초반 + 2천억과 맞지 않음(음성 불명확)</li>
+<li>2027 ESS 비중<span class="src">(회사)</span>: 올해 10~13% → 최대 25%. ESS 쪽은 내년 물량 «가이드»를 받았지만 확정 물량은 아님</li>
+<li>반기 흐름<span class="src">(회사)</span>: 원형은 늘지만 각형 쪽이 줄어 «상반기·하반기가 비슷하거나 줄 수도» 있다는 발언이 있음(음성 불명확)</li>
+</ul>
+<h2>3. 쟁점: 가동률과 이익</h2>
+<h3>3-1. 미국 공장 ESS 전환 (회사·외부)</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>원래 계획</td>
+<td>삼성SDI-스텔란티스 합작 공장용 4개 라인. 계약 물량상 4개 라인이 필요했으나 «물량이 없어서 아예 취소»</td>
+</tr>
+<tr>
+<td>전환</td>
+<td>3개 라인을 ESS용으로. 삼원계 1개 완료, LFP 1개 4Q26 매출 시작, 1개 2027년 하반기(일정 확정 아님)</td>
+</tr>
+<tr>
+<td>남은 1개</td>
+<td>EV 라인으로 유지. 이것도 ESS로 개조한다는 얘기는 있으나, SDI향으로 투자한 라인이라 회사가 마음대로 하기 어려움</td>
+</tr>
+<tr>
+<td>개조 비용</td>
+<td>신규 증설의 10~20%</td>
+</tr>
+<tr>
+<td>2027 가동률</td>
+<td>약 50%. 삼원계 물량이 2027년까지 이어질지 몰라 빠진다는 가정으로 계산</td>
+</tr>
+<tr>
+<td>증설</td>
+<td>기존 캐파도 «반도 못 돌리는» 상황이라 60%를 넘긴 뒤에 고민</td>
+</tr>
+<tr>
+<td>미국 투자액</td>
+<td>4개 라인과 공장 세팅에 «1500억에서 6천억»(음성 불명확). 토지·건물이 설비보다 큼</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>외부: 삼성SDI 합작 1공장은 8GWh × 4개 라인이고 이 중 3개 라인을 ESS용 LFP로 전환 중이라는 업계 발언(딜사이트 2026-02). 합작 공장이 2026년 10월부터 273Ah 각형 LFP 셀을 생산해 12월 미국산 첫 ESS를 출하(코리아타임스·ESS News 2026-12-03). 회사가 말한 «LFP 라인 4Q 매출 시작»과 시점이 맞음</li>
+<li>3Q26 미국 매출 131.4억은 2Q26 162.8억보다 줄었음<span class="src">(DART)</span>. LFP 라인 효과는 4Q26부터 확인 대상<span class="src">(내 판단)</span></li>
+</ul>
+<h3>3-2. LFP ESS 캡은 무엇이 다른가 <span class="src">(회사)</span></h3>
+<ul>
+<li>소재는 같고 크기가 EV용의 2~3배. 크기가 커질수록 평탄도·압력 반응 요구가 커서 처음 세팅할 때 기능 이슈가 생길 수 있음</li>
+<li>수익성: 크기만큼 원가가 늘지 않고, 신제품이라 단가를 더 받음. «ESS라서가 아니라 신제품이라서» 좋아지는 효과가 큼. 대신 설비 투자 부담이 따라붙음</li>
+</ul>
+<h3>3-3. 원형·BBU와 신제품 <span class="src">(회사)</span></h3>
+<ul>
+<li>BBU: 18650 물량을 대응 중이고 2027년부터 21700 BBU 물량도 대응 예정. 말레이시아 월 8천만 개 → 월 1억 개 증설(2027 상반기, 유휴 설비 이전, CAPEX 계획에 포함). 말레이시아 가동률 약 70%</li>
+<li>DART 원형 가동률은 1Q26 59.7% → 1H26 65.3% → 9M26 71.3%로 올라옴(누적 기준)</li>
+<li>탭리스<span class="src">(추정)</span> 형태 제품: SDI 물량이 있어 원형 쪽에서 대응 중</li>
+<li>46파이 원형: 샘플 제출, 채택 여부 대기. 양산 전</li>
+<li>전고체: 기존 고객사 외 다른 곳과도 개발 진행, 양산 단계 아님</li>
+<li>대형 캔: 라인 셋업 중, 최초 수주로 2027년부터 생산. 300mm 이상 대형 캔은 SDI 외 고객 대상으로 개발 중(미완료)</li>
+<li>캔 사업: 설비가 캡과 완전히 달라 캔 설비로 캡을 못 만듦. 가동이 «거의 안 되다시피» 해 손실은 있으나 비중이 작아 전체 영향은 작다고 함. 캔만 따로 손익을 계산하지는 않음. 고객 다변화와 캡·캔 동시 공급을 위해 경영진이 놓지 않으려 함</li>
+</ul>
+<h3>3-4. 마진 구조와 원가 <span class="src">(회사·DART)</span></h3>
+<ul>
+<li>상신이디피 대비 낮은 마진: 제품 차이가 아니라 투자 금액(감가상각)과 가동률 차이라고 설명. 다만 «상신을 세부적으로 알지는 못한다»고 덧붙임</li>
+<li>2024년 2분기와 비교: 질문자가 «24년 2분기 매출 2,600억, GPM 15%»를 들자 회사는 당시 가동률도 50% 수준(미국 제외 시 그보다 조금 높음)이었다고 답함. 이후 미국 투자로 감가상각이 늘고, 다운턴을 예상 못 해 인력 계획을 늘려 둔 상태에서 물량이 안 올라왔으며, 알루미늄 가격이 높았다고 설명</li>
+<li>DART: 1H24 매출 2,619.8억, 2Q24 매출총이익률 15.2%. 질문자가 말한 «2분기 2,600억»은 상반기 누적과 맞음<span class="src">(내 계산)</span></li>
+<li>알루미늄: 6개월마다 단가를 조정하지만 100% 전가는 아님</li>
+<li>내재화: 약 50%. 메인 플레이트·단자·안전 관련 부품(벤트)은 직접, 사출품 등은 외부. 하위 부품도 SDI가 비딩으로 정하며 회사가 따내는 구조. 전부 내재화하면 GPM이 오를 수 있으나 인력·설비 부담을 보면 효용이 크지 않다고 봄</li>
+<li>질문자 정리(«GPM 15%가 나오려면 알루미늄 하락 + 전사 가동률 70~80%»)에 회사가 «그럴 것 같다»고 동의</li>
+</ul>
+<div class="chart"><div class="ct">9M26 생산능력 대비 가동률</div><svg viewBox="0 0 760 88" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">원형(CID·NS)</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">71.3%</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">각형(Cap·CAN)</text><rect x="170" y="48" width="166.0" height="22" rx="3" fill="#2f6fbf"/><text x="344.0" y="64" font-size="13" fill="#222">26.9%</text></svg></div>
+<h3>3-5. 투자·현금·주주환원 <span class="src">(회사·DART)</span></h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>회사 발언</th>
+<th>DART 확인</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CAPEX</td>
+<td>2026년 300억 미만, 2027·28년은 더 줄어듦</td>
+<td>9M26 유형자산 취득 235.0억, 2025년 494.5억</td>
+</tr>
+<tr>
+<td>감가상각</td>
+<td>약 600억</td>
+<td>9M26 감가상각비 481.0억(연환산 약 641억, 내 계산)</td>
+</tr>
+<tr>
+<td>EBITDA vs CAPEX</td>
+<td>EBITDA가 CAPEX보다 높을 것</td>
+<td>9M26 영업이익 74.3억 + 감가상각 481.0억 + 무형자산상각 4.0억 = 약 559억<span class="src">(내 계산)</span> &gt; 취득 235.0억</td>
+</tr>
+<tr>
+<td>차입</td>
+<td>부채비율이 높아 차입금을 먼저 갚을 것</td>
+<td>3Q26 말 차입금 4,035.5억(단기 2,465.0억), 현금 654.9억, 부채총계 4,665.0억, 자본총계 3,178.9억</td>
+</tr>
+<tr>
+<td>이자</td>
+<td>질문에 대한 답이 녹음에 없음(«많이 사 먹지», 음성 불명확)</td>
+<td>9M26 이자비용 148.5억</td>
+</tr>
+<tr>
+<td>배당</td>
+<td>기본적으로 하는 것으로 깔고 감. 작년(2025)은 적자라 안 함</td>
+<td>2025년 배당금 지급 29.9억(전년분), 2026년 9월까지 지급 0</td>
+</tr>
+<tr>
+<td>자사주</td>
+<td>예전에 일부 소각, 분위기가 좋아지면 추가</td>
+<td>보통주 2024년 말 38,919,035주 → 2025년 말 38,558,235주</td>
+</tr>
+<tr>
+<td>2028 계획</td>
+<td>구체 계획 없음</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>헝가리 투자<span class="src">(회사)</span>: «헝가리도 1,700억». 질문자가 미국·헝가리 합쳐 5천억 정도 썼느냐고 묻자 «그 정도는 충분히 쓰고도 더 썼을 것»</li>
+<li>신규 진입 장벽<span class="src">(회사)</span>: 미국 공장 규모의 투자를 작은 업체가 하기 어렵고, 셀 메이커가 물량을 보장해 지정하지 않는 한 새 경쟁자는 어렵다고 봄</li>
+</ul>
+<h3>3-6. 지배구조와 FI (회사·외부)</h3>
+<ul>
+<li>최대주주 최화봉 회장과 가족<span class="src">(회사·DART)</span>. 대표이사는 사위 황만용<span class="src">(DART)</span></li>
+<li>PE 두 곳(세컨웨이브·스틱)이 각 14~15% 보유, 원래 최대주주 두 명 중 한 명이 빠지면서 구주를 산 것<span class="src">(회사)</span>. 주주간 계약은 있으며 «아예 못 팔거나 그런 건 아님». 주주환원 요구는 따로 하지 않음</li>
+<li>매각 여부: «자기들이 산 가격 대비 많이 떨어져 있어 지금 가격의 2배 이상은 올라야»<span class="src">(회사)</span>. 탐방일 종가 6,610원(네이버 증권)</li>
+<li>외부: 스틱·JKL(세컨웨이브)은 2021년 11월 장외매수와 제3자배정 유상증자(전환우선주)로 각 900억을 투자. 각자 보통주 3,898,560주 + 우선주 2,259,040주. 전환우선주는 원금 상환 청구권이 없고, 2026-11-05 종가 5,850원은 전환가보다 약 54% 낮음(IB토마토)</li>
+</ul>
+<h3>3-7. 기타 <span class="src">(회사)</span></h3>
+<ul>
+<li>기술 유출 보도: 퇴사 임원이 재직 때 가진 도면을 다른 회사에서 쓴 건이라 회사가 직접 영향을 받지는 않았다고 함. 이후 문서 보안 시스템 도입</li>
+<li>다른 셀사: 유럽 쪽이 먼저 움직이는데 초기 라인에는 못 들어감. 제품을 계속 제출 중. 북미는 확정 수준이 아님(어느 고객사인지 음성 불명확)</li>
+<li>마무리: 고객사 다변화에 관심이 많고, 미국 ESS 물량 대부분을 회사가 대응하고 있다고 강조. 미국 세컨드 벤더가 1~2개 라인을 세팅했지만 «다른 물량이 워낙 없어» 현재 물량은 회사가 다 가져온다고 함</li>
+</ul>
+<h2>4. 주요 질의응답</h2>
+<table>
+<thead>
+<tr>
+<th>질문</th>
+<th>회사 답</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3분기 실적 흐름은?</td>
+<td>BBU 물량과 ESS가 더해지지만 헝가리 BMW 물량이 감소</td>
+</tr>
+<tr>
+<td>북미 LFP ESS 일정에 문제는?</td>
+<td>4Q 시작분은 지장 없음. 2027년 물량은 상반기 → 하반기로 밀릴 수 있어 아직 미확정</td>
+</tr>
+<tr>
+<td>내년 전망치는?</td>
+<td>올해(5천억 초중반~초반)보다 약 2천억 더</td>
+</tr>
+<tr>
+<td>ESS 비중은?</td>
+<td>올해 10~13% → 최대 25%. 가이드는 받았지만 확정 물량 아님</td>
+</tr>
+<tr>
+<td>EV 쪽은?</td>
+<td>BMW 물량 확실히 감소, 2027년 현대차 물량으로 메움. 회복은 2027 하반기, 분기 흐름은 올해와 비슷</td>
+</tr>
+<tr>
+<td>LFP ESS 캡은 EV용과 뭐가 다른가?</td>
+<td>크기 2~3배, 소재 동일. 신제품이라 단가가 높아 수익성 좋음</td>
+</tr>
+<tr>
+<td>풀가동하면 매출·OPM은?</td>
+<td>매출 약 1조. 일시적으로 두 자릿수, 지속 가능 마진은 8~9%</td>
+</tr>
+<tr>
+<td>SDI가 ESS 30GW 이상 돌리면 풀가동?</td>
+<td>아니다. 2027년 예상 가동률은 약 50%</td>
+</tr>
+<tr>
+<td>2027·28 CAPEX는?</td>
+<td>2026년(300억 미만)보다도 줄 것. 증설 안 하면 대규모 투자 없음</td>
+</tr>
+<tr>
+<td>감가상각은?</td>
+<td>약 600억. 현금흐름은 좋아지는 중</td>
+</tr>
+<tr>
+<td>주주환원 생각은?</td>
+<td>항상 생각하지만 차입 상환이 먼저. 자사주·배당 검토, 구체 계획 없음</td>
+</tr>
+<tr>
+<td>PE 지분 구조와 매각 의향은?</td>
+<td>각 14~15%, 구주 매입. 산 가격 대비 2배 이상 올라야</td>
+</tr>
+<tr>
+<td>캡 경쟁사는?</td>
+<td>헝가리 범천정밀, 미국 세컨드 벤더</td>
+</tr>
+<tr>
+<td>상신이디피 대비 마진이 낮은 이유는?</td>
+<td>투자 금액·감가상각과 가동률 차이. 제품 차이로 보지 않음</td>
+</tr>
+<tr>
+<td>EV 라인을 ESS로 개조하는 비용은?</td>
+<td>신규 증설의 10~20%</td>
+</tr>
+<tr>
+<td>내재화 비율은?</td>
+<td>약 50%. 메인 플레이트·단자·안전 부품은 직접</td>
+</tr>
+<tr>
+<td>캔은 왜 놓지 않나?</td>
+<td>매출처 다각화, 캡과 함께 공급하면 유리. 경영진 뜻</td>
+</tr>
+</tbody>
+</table>
+<h2>5. 밸류에이션</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th style="text-align: right;">값</th>
+<th>기준</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>종가</td>
+<td style="text-align: right;">4,455원</td>
+<td>2026-12-16, 네이버 증권</td>
+</tr>
+<tr>
+<td>탐방일 종가</td>
+<td style="text-align: right;">6,610원</td>
+<td>2026-10-13, 네이버 증권. 탐방 뒤 -32.6%<span class="src">(내 계산)</span></td>
+</tr>
+<tr>
+<td>시가총액(보통주)</td>
+<td style="text-align: right;">1,718억</td>
+<td>네이버 증권</td>
+</tr>
+<tr>
+<td>시가총액(우선주 포함)</td>
+<td style="text-align: right;">약 2,016억</td>
+<td>우선주 6,693,440주를 같은 가격으로 더함<span class="src">(내 계산)</span></td>
+</tr>
+<tr>
+<td>52주 범위</td>
+<td style="text-align: right;">3,425 ~ 12,290원</td>
+<td>네이버 증권</td>
+</tr>
+<tr>
+<td>PER(최근 4분기)</td>
+<td style="text-align: right;">해당 없음(적자)</td>
+<td>4Q25~3Q26 순손실 287.4억(DART, 내 계산), 네이버 EPS -635원</td>
+</tr>
+<tr>
+<td>PBR</td>
+<td style="text-align: right;">0.63배</td>
+<td>네이버 증권(BPS 7,025원)</td>
+</tr>
+<tr>
+<td>추정 PER</td>
+<td style="text-align: right;">없음</td>
+<td>네이버 추정치 N/A(2026-12-16 조회)</td>
+</tr>
+<tr>
+<td>순차입금</td>
+<td style="text-align: right;">약 3,380.6억</td>
+<td>차입금 4,035.5억 − 현금성자산 654.9억(DART, 내 계산)</td>
+</tr>
+<tr>
+<td>EV/EBITDA</td>
+<td style="text-align: right;">참고만</td>
+<td>9M26 EBITDA 약 559억<span class="src">(내 계산)</span>. 연간 숫자가 아님</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>회사가 주가에 대해 한 말: 직접 언급은 없고, PE 매각 가능 가격이 «지금의 2배 이상»이라는 말이 사실상 유일함</li>
+</ul>
+<h2>6. 리스크</h2>
+<ol>
+<li><strong>고객 집중:</strong> 9M26 매출의 97.0%가 삼성SDI 계열(DART, 내 계산). SDI 공장 용도·일정에 회사 라인 가동이 그대로 따라감</li>
+<li><strong>가동률:</strong> 각형 가동률 26.9%<span class="src">(DART)</span>. 2027년 미국 50% 가정도 삼원계 물량 지속 여부와 LFP 2번째 라인 일정에 걸려 있음</li>
+<li><strong>EV 회복 지연:</strong> 헝가리는 BMW 물량이 줄었고 현대차 물량이 대체하는 시점은 2027년. EV 매출 회복은 2029년쯤으로 봄</li>
+<li><strong>재무 부담:</strong> 차입금 4,035.5억, 이자비용 9M26 148.5억. 3Q26처럼 외화 환산 손실이 크게 나면 자본이 줄어 PBR 계산이 흔들림</li>
+<li><strong>FI 물량:</strong> PE 두 곳 합산 27.22%(외부). 회사 말대로 «2배 이상» 오르면 매도 가능성이 커짐</li>
+</ol>
+<section class="box warn"><h2>검증실</h2>
+<h3>이 해석이 틀릴 수 있는 곳</h3>
+<ul>
+<li><strong>가이던스 숫자가 녹음에서 흐릿하다</strong> — «올해 5천억 초중반 초반대», «올해보다 2천억 더», 질문자의 «6천억 초반»이 서로 맞지 않는다. 2027년 매출이 7천억대인지 6천억대인지 녹음으로는 가릴 수 없다. 3월 IR 노트의 «2027~28년 6,000억 → 8,000억»을 함께 보면 6천억대일 가능성이 있으나 확인되지 않았다</li>
+<li><strong>풀캐파 매출이 자료마다 다르다</strong> — 이번 탐방은 «약 1조», 3월 IR 노트는 «약 8,000억». 말레이시아 증설·미국 ESS 전환으로 캐파가 늘었을 수도, 둘 중 하나가 받아쓰기·정리 오류일 수도 있다. 지속 마진 8~9%를 1조에 곱하는 식의 계산은 하지 않았다</li>
+<li><strong>3Q26 순손실을 실적 악화로 읽으면 틀릴 수 있다</strong> — 449억 순손실의 대부분은 외화환산손실 등 영업외 항목이고 손상차손은 없다<span class="src">(DART)</span>. 반대로 영업이익 6.5억은 실제 영업 부진(헝가리 -39%)을 보여 준다. 탐방 때 회사는 이 손실을 언급하지 않았다</li>
+</ul>
+<h3>숫자 대조</h3>
+<table>
+<thead>
+<tr>
+<th>회사 발언</th>
+<th>대조</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>고객사 내 각형 캡 MS 80% 이상</td>
+<td>DART «Cap 부문 원형 1위, 각형 1위», 점유율 수치 없음</td>
+<td>확인 불가(순위만 일치)</td>
+</tr>
+<tr>
+<td>2분기 원형 위주로 매출 크게 성장</td>
+<td>2Q26 원형 CID 매출 별도 분기 숫자 없음. 말레이시아 YoY +99.0%, 중국 +35.8%</td>
+<td>방향 일치</td>
+</tr>
+<tr>
+<td>2분기 각형 약 70%</td>
+<td>9M26 각형 Cap + CAN 68.2%<span class="src">(내 계산)</span></td>
+<td>근사</td>
+</tr>
+<tr>
+<td>3분기 헝가리 BMW 물량 감소</td>
+<td>3Q26 헝가리 매출 347.6억, QoQ -39.0%</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>말레이시아 가동률 약 70%</td>
+<td>DART 원형(오산·말레이시아·천진) 9M26 가동률 71.3%</td>
+<td>근사(사업장 범위 다름)</td>
+</tr>
+<tr>
+<td>중대형 가동률 50% 미만</td>
+<td>DART 각형 9M26 26.9%</td>
+<td>일치(실제는 더 낮음)</td>
+</tr>
+<tr>
+<td>올해 CAPEX 300억 미만</td>
+<td>9M26 유형자산 취득 235.0억</td>
+<td>진행 중, 범위 안</td>
+</tr>
+<tr>
+<td>감가상각 약 600억</td>
+<td>9M26 481.0억, 연환산 약 641억</td>
+<td>근사</td>
+</tr>
+<tr>
+<td>2025년 적자로 배당 안 함</td>
+<td>2025년 순손실 58.1억, 2026년 배당 지급 0</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>자사주 일부 소각</td>
+<td>보통주 2024년 말 → 2025년 말 360,800주 감소</td>
+<td>정황 일치</td>
+</tr>
+<tr>
+<td>오너 최화봉</td>
+<td>DART 최대주주 최화봉</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>PE 두 곳 각 14~15%</td>
+<td>DART 세컨웨이브·스틱 각 13.61%</td>
+<td>근사</td>
+</tr>
+<tr>
+<td>PE 구주 매입</td>
+<td>보도: 장외매수 + 제3자배정 유상증자(전환우선주)</td>
+<td>일부 일치(신주도 있음)</td>
+</tr>
+<tr>
+<td>질문자 «24년 2분기 매출 2,600억»</td>
+<td>DART 1H24 누적 2,619.8억, 2Q24 단독 1,140.7억</td>
+<td>상반기 누적과 일치</td>
+</tr>
+<tr>
+<td>질문자 «24년 2분기 GPM 15%»</td>
+<td>DART 2Q24 매출총이익률 15.2%</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>LFP ESS 라인 4Q 매출 시작</td>
+<td>보도: 합작 공장 10월부터 LFP 셀 생산, 12월 첫 출하</td>
+<td>시점 일치(회사 매출은 4Q26 공시로 확인 필요)</td>
+</tr>
+<tr>
+<td>미국 4개 라인 중 3개 ESS 전환</td>
+<td>보도: 합작 1공장 4개 라인 중 3개 LFP 전환(업계 관계자)</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>3월 IR 노트: 2026 매출 5천억 초반·영업이익 250~300억</td>
+<td>9M26 매출 3,663.7억, 영업이익 74.3억</td>
+<td>매출은 4Q 1,336억 필요, 이익은 크게 미달 가능성<span class="src">(내 판단)</span></td>
+</tr>
+<tr>
+<td>풀캐파 매출 약 1조</td>
+<td>3월 IR 노트 약 8,000억</td>
+<td>불일치</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box mint"><h2>핵심 결론</h2>
+<ul>
+<li><strong>헝가리 EV가 빠지는 속도가 미국 ESS가 채우는 속도보다 빠르다</strong> — 3Q26 헝가리 -222.6억 QoQ, 미국 -31.4억, 말레이시아 -2.3억(DART, 내 계산). ESS LFP 라인은 4Q26부터</li>
+<li><strong>이익은 가동률에 달림</strong> — 각형 가동률 26.9%<span class="src">(DART)</span>, 회사는 2027년 미국 50%를 보고 있고 «60%를 넘어야» 증설을 고민. 지속 마진 8~9%는 가동률이 그 위로 올라간 뒤의 숫자<span class="src">(회사)</span></li>
+<li><strong>대규모 투자는 마무리 단계<span class="src">(회사)</span></strong> — CAPEX 300억 미만, 감가상각 600억대라 EBITDA로 차입을 줄이는 구간. 다만 차입 4,035.5억이 커서 주주환원은 뒤로 밀림</li>
+<li><strong>원형 BBU가 일부를 받쳐 줌</strong> — 원형 CID 9M26 매출이 이미 2025년 연간을 넘었고 말레이시아 증설이 2027 상반기</li>
+<li><strong>한 줄:</strong><mark> 미국 공장을 ESS로 돌리는 전환은 시작됐지만 숫자로 찍히는 건 4Q26부터이고, 그 사이 헝가리 EV 공백과 3Q26 외화 손실이 먼저 드러난 상태</mark></li>
+</ul>
+<p><em>본 노트는 팀 이너프 자료방에 공유된 탐방 녹음의 기계 받아쓰기와 공시·외부 자료를 바탕으로 한 개인 기록이며 투자 권유가 아님. 녹취 품질이 낮아 숫자 일부는 음성 불명확.</em></p>
+</section><h2>부록 A. 용어 설명집</h2>
+<table>
+<thead>
+<tr>
+<th>약어·용어</th>
+<th>원어</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>각형 캡 어셈블리</td>
+<td>Prismatic Cap Ass'y</td>
+<td>각형 배터리 윗면 뚜껑. 단자와 안전 벤트(압력이 오르면 터져 폭발을 막는 장치)가 붙은 조립품</td>
+</tr>
+<tr>
+<td>각형 캔</td>
+<td>Prismatic CAN</td>
+<td>각형 배터리의 알루미늄 몸통 케이스</td>
+</tr>
+<tr>
+<td>CID</td>
+<td>Current Interrupt Device</td>
+<td>원형 전지 안의 전류 차단 안전 부품</td>
+</tr>
+<tr>
+<td>NS Ass'y</td>
+<td>—</td>
+<td>무선 이어폰용 코인셀 캡 부품</td>
+</tr>
+<tr>
+<td>18650·21700·46파이</td>
+<td>—</td>
+<td>원형 전지 규격(지름·길이 mm). 46파이는 지름 46mm</td>
+</tr>
+<tr>
+<td>탭리스</td>
+<td>Tabless</td>
+<td>전극에서 전기를 빼내는 탭을 없앤 원형 전지 구조</td>
+</tr>
+<tr>
+<td>BBU</td>
+<td>Battery Backup Unit</td>
+<td>데이터센터 서버용 비상 배터리</td>
+</tr>
+<tr>
+<td>ESS</td>
+<td>Energy Storage System</td>
+<td>전력 저장 장치</td>
+</tr>
+<tr>
+<td>LFP</td>
+<td>Lithium Iron Phosphate</td>
+<td>리튬인산철 배터리. 삼원계보다 싸고 안정적, ESS에 많이 씀</td>
+</tr>
+<tr>
+<td>삼원계</td>
+<td>NCM·NCA</td>
+<td>니켈·코발트·망간(알루미늄) 양극재 배터리</td>
+</tr>
+<tr>
+<td>캐파</td>
+<td>Capacity</td>
+<td>생산능력</td>
+</tr>
+<tr>
+<td>CAPEX</td>
+<td>Capital Expenditure</td>
+<td>설비 투자</td>
+</tr>
+<tr>
+<td>EBITDA</td>
+<td>Earnings Before Interest, Taxes, Depreciation and Amortization</td>
+<td>영업이익에 감가상각비를 더한 현금성 이익</td>
+</tr>
+<tr>
+<td>GPM·OPM</td>
+<td>Gross·Operating Profit Margin</td>
+<td>매출총이익률·영업이익률</td>
+</tr>
+<tr>
+<td>MS</td>
+<td>Market Share</td>
+<td>점유율. 여기서는 고객사 안 납품 비중</td>
+</tr>
+<tr>
+<td>이원화·세컨드 벤더</td>
+<td>Second Vendor</td>
+<td>같은 부품을 두 번째로 공급하는 업체</td>
+</tr>
+<tr>
+<td>FI·PE</td>
+<td>Financial Investor·Private Equity</td>
+<td>재무적투자자·사모펀드</td>
+</tr>
+<tr>
+<td>전환우선주</td>
+<td>CPS</td>
+<td>보통주로 바꿀 수 있는 우선주</td>
+</tr>
+<tr>
+<td>외화환산손실</td>
+<td>—</td>
+<td>외화 자산·부채를 기말 환율로 다시 계산해 생긴 장부상 손실</td>
+</tr>
+<tr>
+<td>PER·PBR</td>
+<td>Price to Earnings·Book-value Ratio</td>
+<td>주가수익비율·주가순자산비율</td>
+</tr>
+</tbody>
+</table>
+<h2>부록 B. 출처</h2>
+<ul>
+<li>원문: 2026-10-13 신흥에스이씨 탐방 (팀 이너프 자료방, 메시지 20137, 게시자 장송에 뭉구렌, 클로바노트 47:43)</li>
+<li>비교 원문: 2026-03-30 신흥에스이씨 IR (노션 IR 노트)</li>
+<li>DART: 2026년 3분기보고서(20261116001531), 반기보고서(20260814003368), 1분기보고서(20260515002421), 2025년 사업보고서(20260706000279), 2025년 각 분기보고서(20250515001869·20250814004016·20251114001362), 2024년 사업보고서(20250317000923)·각 분기보고서(20240514000915·20240814003377·20241114001238)</li>
+<li>보도: IB토마토 2026-11(스틱·JKL 회수 난항), 딜사이트 2026-02(SPE 라인 전환), 코리아타임스 2026-12-03, ESS News 2026-12-03, 디지털데일리 2025-12-10</li>
+<li>시세: 네이버 증권(2026-10-13·2026-12-16 종가, 2026-12-16 조회)</li>
+</ul><script type="module">import m from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";m.initialize({startOnLoad:true,theme:"base",themeVariables:{primaryColor:"#eaf2fd",primaryBorderColor:"#2f6fbf",lineColor:"#555",fontFamily:"-apple-system,Apple SD Gothic Neo,sans-serif"}});</script></body></html>
