@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; script-src &#x27;none&#x27;; style-src &#x27;unsafe-inline&#x27; https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src &#x27;none&#x27;; img-src &#x27;none&#x27;; media-src &#x27;none&#x27;; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>비트코인, 수모와 조롱의 구간</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&amp;family=Noto+Sans+KR:wght@300;400;500&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<style>
+/* Trusted report design. Model content never supplies CSS or class names. */
+:root {
+  --bg:#f7f5f1; --surface:#ffffff; --surface2:#f0ede8;
+  --border:#e0dbd2; --accent:#9a6f2e; --accent2:#2e7a8f;
+  --green:#067a52; --red:#b91c1c; --amber:#b45309; --purple:#6d28d9;
+  --text-primary:#1e1a14; --text-secondary:#6b6258;
+  --text-muted:#aaa09a; --faint:#c4bdb4;
+  --serif:'Noto Serif KR',serif; --sans:'Noto Sans KR',sans-serif; --mono:'JetBrains Mono',monospace;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{background:var(--bg);color:var(--text-primary);font-family:var(--sans);font-weight:300;font-size:18px;line-height:1.9;overflow-x:hidden}
+/* Legacy report emphasis uses Noto Sans KR Medium (500), not Bold (700). */
+strong,b{font-weight:500}
+.brandbar{border-bottom:1px solid var(--border);background:var(--bg)}
+.brandbar-inner{max-width:920px;margin:0 auto;padding:.85rem 2rem;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand-name{font-size:16px;font-weight:500;color:var(--text-primary);letter-spacing:.01em}
+.brand-link{font-family:var(--mono);font-size:14px;color:var(--accent2);text-decoration:none;border-bottom:1px solid transparent}
+.brand-link:hover{border-bottom-color:var(--accent2)}
+.hero{max-width:920px;margin:0 auto;padding:4rem 2rem 2.8rem;border-bottom:1px solid var(--border);background:linear-gradient(180deg,#ede9e2 0%,var(--bg) 100%)}
+.hero-eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.14em;color:var(--accent);text-transform:uppercase;margin-bottom:1rem}
+.hero-title{font-family:var(--serif);font-size:clamp(calc(1.6rem + 1px),calc(4.5vw + 1px),calc(2.6rem + 1px));font-weight:700;line-height:1.3;margin-bottom:1rem;word-break:keep-all;overflow-wrap:break-word;text-wrap:balance}
+.hero-title strong{color:var(--accent);font-weight:700}
+.hero-sub{font-size:17px;color:var(--text-secondary);max-width:560px;line-height:1.85;word-break:keep-all;overflow-wrap:break-word}
+.hero-link{display:inline-block;margin-top:.8rem;font-size:14px;font-family:var(--mono);color:var(--accent2);text-decoration:none;border-bottom:1px solid var(--accent2);padding-bottom:1px;opacity:.8}
+.hero-link:hover{opacity:1}
+main{max-width:920px;margin:0 auto;padding:0 2rem 6rem}
+/* Always visible: documents remain usable offline and with scripting disabled. */
+.section{padding:3.2rem 0 0;opacity:1}
+.sec-header{display:flex;align-items:center;gap:10px;margin-bottom:1.5rem;padding-bottom:.8rem;border-bottom:1px solid var(--border)}
+.sec-num{font-family:var(--mono);font-size:14px;color:var(--faint)}
+.sec-badge{display:inline-block;font-size:14px;font-weight:500;padding:3px 9px;border-radius:4px;font-family:var(--mono)}
+.sec-title{font-family:var(--serif);font-size:21px;font-weight:700;color:var(--text-primary);word-break:keep-all;overflow-wrap:break-word}
+.sec-ts{margin-left:auto;flex:0 0 auto;font-family:var(--mono);font-size:14px;color:var(--accent2);text-decoration:none;border:1px solid var(--border);border-radius:5px;padding:2px 8px;white-space:nowrap}
+.sec-ts:hover{border-color:var(--accent2)}
+.badge-accent{background:rgba(154,111,46,.12);color:var(--accent)}
+.badge-teal{background:rgba(46,122,143,.12);color:var(--accent2)}
+.badge-green{background:rgba(6,122,82,.12);color:var(--green)}
+.badge-red{background:rgba(185,28,28,.12);color:var(--red)}
+.badge-amber{background:rgba(180,83,9,.12);color:var(--amber)}
+.badge-purple{background:rgba(109,40,217,.12);color:var(--purple)}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:1.3rem 1.4rem;margin-bottom:10px}
+.card.hl{border-left:3px solid var(--accent2);border-radius:0 10px 10px 0;background:rgba(46,122,143,.03)}
+.card.good{border-left:3px solid var(--green);border-radius:0 10px 10px 0;background:rgba(6,122,82,.03)}
+.card.bad{border-left:3px solid var(--red);border-radius:0 10px 10px 0;background:rgba(185,28,28,.03)}
+.card.note{border-left:3px solid var(--amber);border-radius:0 10px 10px 0;background:rgba(180,83,9,.03)}
+.card.bq{border-top:3px solid var(--accent);border-radius:0 0 10px 10px;background:rgba(154,111,46,.03)}
+.card-title{font-size:17px;font-weight:500;color:var(--text-primary);margin-bottom:.5rem;display:flex;align-items:flex-start;gap:7px;flex-wrap:wrap;overflow-wrap:break-word}
+.card-body{font-size:16.5px;color:var(--text-secondary);line-height:1.82;word-break:keep-all;overflow-wrap:break-word}
+.card-body strong{color:var(--text-primary);font-weight:500}
+.blockquote{font-family:var(--serif);font-size:20px;font-weight:700;color:var(--text-primary);line-height:1.5;margin-bottom:.5rem;word-break:keep-all;overflow-wrap:break-word}
+.ex{margin-top:.9rem;background:var(--surface2);border-radius:7px;padding:.9rem 1rem}
+.ex p{font-size:16px;color:var(--text-secondary);line-height:1.75;word-break:keep-all;overflow-wrap:break-word}
+.badge{display:inline-block;font-size:14px;font-weight:500;padding:2px 8px;border-radius:4px;margin-right:5px;font-family:var(--mono)}
+/* Original optional charts, with exact bar geometry and always-visible values. */
+.viz{margin:1rem 0 .4rem;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:1.2rem 1.3rem}
+.viz-title{font-family:var(--mono);font-size:13.5px;letter-spacing:.08em;color:var(--text-muted);text-transform:uppercase;margin-bottom:1rem}
+.bar-row{display:flex;align-items:center;gap:10px;margin-bottom:.65rem}
+.bar-row:last-child{margin-bottom:0}
+.bar-label{flex:0 0 120px;font-size:15.5px;color:var(--text-secondary);text-align:right;word-break:keep-all;overflow-wrap:break-word;line-height:1.35}
+.bar-track{flex:1;min-width:0;background:var(--surface2);border-radius:5px;height:24px;overflow:hidden}
+.bar-fill{height:100%;border-radius:5px;background:linear-gradient(90deg,var(--accent2),var(--accent))}
+.bar-value{flex:0 0 160px;font-family:var(--mono);font-size:14.5px;font-weight:600;color:var(--text-primary);text-align:right;word-break:keep-all;overflow-wrap:break-word}
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.stat-box{background:var(--surface2);border-radius:8px;padding:1rem .8rem;text-align:center}
+.stat-num{font-family:var(--serif);font-size:calc(1.75rem + 1px);font-weight:700;color:var(--accent);line-height:1.1;overflow-wrap:anywhere}
+.stat-cap{font-size:14.5px;color:var(--text-secondary);margin-top:5px;line-height:1.5;word-break:keep-all;overflow-wrap:break-word}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.flow-step{flex:1 1 0;min-width:74px;background:var(--surface2);border:1px solid var(--border);border-radius:8px;padding:.7rem .5rem;text-align:center;font-size:15px;color:var(--text-primary);word-break:keep-all;overflow-wrap:break-word;line-height:1.4}
+.flow-step .s{display:block;font-family:var(--mono);font-size:12.5px;color:var(--text-muted);margin-bottom:2px}
+.flow-arrow{color:var(--accent);font-size:17px;flex:0 0 auto}
+.briefing{padding-top:2.6rem}
+.briefing-inner{background:rgba(154,111,46,.045);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:0 10px 10px 0;padding:1.4rem 1.5rem}
+.briefing-label{font-family:var(--mono);font-size:14px;font-weight:500;letter-spacing:.12em;color:var(--accent);text-transform:uppercase;margin-bottom:1rem}
+.briefing-list{list-style:none}
+.briefing-list li{position:relative;padding-left:1.4rem;margin-bottom:.75rem;font-size:17px;line-height:1.78;color:var(--text-secondary);word-break:keep-all;overflow-wrap:break-word}
+.briefing-list li:last-child{margin-bottom:0}
+.briefing-list li::before{content:"▶";position:absolute;left:0;top:.12rem;color:var(--accent);font-size:12px}
+.briefing-list li strong{color:var(--text-primary);font-weight:500}
+.analysis-notice{font-size:16px;color:var(--text-secondary);margin-bottom:1rem;word-break:keep-all;overflow-wrap:break-word}
+footer{border-top:1px solid var(--border);padding:2rem;text-align:center;font-size:13px;color:var(--text-secondary);font-family:var(--mono)}
+footer a{color:var(--accent2)}
+@media(max-width:600px){
+  .hero,main{padding-left:1rem;padding-right:1rem}
+  .brandbar-inner{padding-left:1rem;padding-right:1rem}
+  .brand-link{font-size:12.5px}
+  .hero-title{font-size:calc(1.5rem + 1px)}
+  .sec-title{font-size:19px}
+  .sec-header{flex-wrap:wrap}
+  .card{padding:1rem 1.1rem}
+  .bar-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:6px 10px;margin-bottom:1rem}
+  .bar-label{grid-column:1;grid-row:1;font-size:14.5px;text-align:left}
+  .bar-value{grid-column:2;grid-row:1}
+  .bar-track{grid-column:1/-1;grid-row:2;width:100%}
+  .flow{flex-direction:column;align-items:stretch}
+  .flow-step{flex-basis:auto;min-width:0;width:100%}
+  .flow-arrow{align-self:center;transform:rotate(90deg);line-height:1}
+}
+@media print{
+  html,body{overflow:visible}
+  .hero{padding-top:2rem}
+  main{padding-bottom:2rem}
+  .card,.briefing-inner,.viz{break-inside:avoid}
+  .sec-header{break-after:avoid}
+}
+
+</style>
+</head>
+<body>
+<div class="brandbar"><div class="brandbar-inner">
+<span class="brand-name">오태민의 지혜의족보</span>
+<a class="brand-link" href="https://www.youtube.com/@wisdom_of_bitcoin" target="_blank" rel="noopener noreferrer">youtube.com/@wisdom_of_bitcoin</a>
+</div></div>
+<header class="hero">
+<div class="hero-eyebrow">영상 내용 정리 · 2026-12-16</div>
+<h1 class="hero-title">비트코인, 수모와 조롱의 구간</h1>
+<p class="hero-sub">AI가 암호를 다 푼다는 공포를 <strong>물리적 병목(전력·케이블·케이블선)과 미시경제학</strong>으로 반박하고, 하락장의 «수모 구간»을 견디라는 메시지</p>
+<a class="hero-link" href="https://www.youtube.com/watch?v=2e1tgXQx1tw" target="_blank" rel="noopener noreferrer">▶ 원본 영상 보기</a>
+</header>
+<main>
+<section class="briefing" id="briefing"><div class="briefing-inner">
+<h2 class="briefing-label">핵심 브리핑</h2>
+<ul class="briefing-list">
+<li>1년여 전 30만·25만 달러까지 거론되던 비트코인이 20만 달러(한국 돈 2억 원)에도 못 미치고 «존폐 위기» 분위기로 바뀌었다는 진단. AI가 모든 수학 문제를 풀어 암호가 무력해질 수 있다는 공포가 새 악재로 더해졌다고 설명.</li>
+<li>모든 암호가 풀리면 비트코인은 존재할 수 없다고 인정하면서도, 그것이 한순간인지 점진적인지, 그 연산에 드는 에너지가 공짜인지를 나눠 봐야 한다는 입장 제시. 비트코인은 «에너지 게임»이라 이더리움과 다르다고 강조.</li>
+<li>해저케이블을 까는 특수선이 전 세계 몇 척뿐이고 새로 짓는 데 1년에서 몇 년이 걸린다는 지인의 이야기를 근거로, AI를 실제로 움직이는 전력·데이터센터·케이블·배가 모두 부족한 상태라는 판단. AI가 곧 세상을 집어삼킬 것 같다는 공포는 이런 물리적 병목을 보지 않은 «비경제학적 과장»이라는 주장.</li>
+<li>많은 사람이 AI를 비생산적인 일에 쓰면서 연산과 전력을 잡아먹으면 생산적으로 쓰려는 사람이 더 비싼 값을 내게 되고, 결국 모두가 같은 고품질 AI를 평등하게 쓰는 시대는 지속되지 않는다는 전망. 한쪽 생산성이 급증한 뒤에는 과잉 투자(예: 다른 용도로 못 쓰는 케이블선)가 무너지며 몇 년 안에 경제 위기가 오곤 했다는 역사 해석도 제시.</li>
+<li>비트코인의 본질은 암호도, 블록체인도, 탈중앙도 아니며 이는 모두 «이상»에 가깝다는 주장. 똑똑한 사람들이 놓친 비트코인이 살아남은 이유는 비트코인 자체가 아니라 지정학·회색 금융 같은 주변 세계를 봐야 설명된다는 입장이나, 구체적인 설명은 다음 영상으로 미룸.</li>
+<li>지금은 «바보 구간»이라 수모를 견뎌야 하는 때이며, 자신도 12년간 네다섯 번 겪었다고 언급. 비트코인이 과거 패턴대로 가고 있어 내년은 2023년과 비슷할 것으로 예측하되 «틀릴 수 있다»고 스스로 유보했고, 가격 목표는 제시하지 않음.</li>
+</ul></div></section>
+<section class="section" id="s1">
+<div class="sec-header">
+<span class="sec-num">01</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">1년 만에 뒤바뀐 분위기</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=2e1tgXQx1tw&amp;t=36" target="_blank" rel="noopener noreferrer">▶ 0:36</a>
+</div>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>30만 달러 기대에서 존폐 위기로</h3>
+<div class="card-body">지난해 분위기가 좋을 때 많은 사람이 <strong>30만 달러, 최소 25만 달러</strong>를 점쳤지만 비트코인은 20만 달러도, 한국 돈 2억 원도 채 가지 못했습니다. 불과 1년 조금 넘는 사이에 한없이 오를 것 같던 비트코인이 이제 <strong>없어지는 것 아니냐</strong>는 분위기로 바뀌었다고 했습니다.</div>
+</article>
+<article class="card bad">
+<h3 class="card-title"><span class="badge badge-red">리스크·반론</span>새로 더해진 악재: AI 암호 공포</h3>
+<div class="card-body">AI가 빠르게 발전하면서 <strong>모든 수학 문제가 무용지물이 될 것</strong>이고, 매듭을 아무리 여러 번 묶어도 결국 풀리는 것 아니냐는 불안이 투자자들에게 있다고 짚었습니다.</div>
+</article>
+</section>
+<section class="section" id="s2">
+<div class="sec-header">
+<span class="sec-num">02</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">암호 공포에 대한 세 갈래 메시지</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=2e1tgXQx1tw&amp;t=78" target="_blank" rel="noopener noreferrer">▶ 1:18</a>
+</div>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>모든 암호가 풀리면 비트코인은 없다, 그러나</h3>
+<div class="card-body">화자는 모든 암호가 풀리면 <strong>비트코인은 존재할 수 없다</strong>고 먼저 인정했습니다. 비트코인은 암호화폐이기 때문입니다. AI가 언젠가 모든 암호를 풀 수 있을 것이라는 점도 받아들였습니다.</div>
+</article>
+<article class="card note">
+<h3 class="card-title"><span class="badge badge-amber">조건·주의</span>물어야 할 두 가지 질문</h3>
+<div class="card-body">그 일이 <strong>한순간에 일어나느냐, 점차적으로 일어나느냐</strong>, 그리고 모든 암호를 푸는 데 드는 비용이 <strong>공짜이냐</strong>를 따로 봐야 한다고 했습니다. 비용에는 AI 사용료뿐 아니라 엄청난 연산에 드는 <strong>에너지</strong>가 포함됩니다.</div>
+</article>
+<article class="card">
+<h3 class="card-title">지난 2주간의 세 메시지</h3>
+<div class="card-body">화자는 최근 2주 동안 이 사태에 대해 내 온 메시지를 세 갈래로 정리했습니다. ① 모든 암호가 풀리면 비트코인이 존재하느냐는 직관적 질문, ② AI 공포가 <strong>비경제학적인 과장</strong>이라는 관점, ③ AI 시대에 2·30대가 어떤 공부를 해야 AI에 종속되지 않고 AI를 부리는 사람으로 남을 수 있느냐는 질문입니다.</div>
+</article>
+</section>
+<section class="section" id="s3">
+<div class="sec-header">
+<span class="sec-num">03</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">해저케이블 특수선 이야기</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=2e1tgXQx1tw&amp;t=162" target="_blank" rel="noopener noreferrer">▶ 2:42</a>
+</div>
+<article class="card">
+<h3 class="card-title"><span class="badge badge-amber">비유·예시</span>비트코인을 놓친 똑똑한 지인</h3>
+<div class="ex"><p>화자가 좋아하는 한 지인은 사회적 지위도 높고 매우 똑똑하지만 «블록체인은 좋은데 비트코인은 별로»라며 비트코인을 놓쳤고, 그 뒤 화자와 다소 소원해졌다고 합니다. 10년 전 관심을 가졌다면 <strong>한국에서 손꼽히는 부자</strong>가 됐을 것이라고 했습니다.</p></div>
+</article>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>진짜 병목은 케이블이 아니라 배</h3>
+<div class="card-body">최근 연락이 닿은 그 지인은 배에 관심이 많았습니다. 데이터센터와 전력회사 사이에 엄청난 해저 선로가 필요하고 한국도 동해·남해를 둘러 깔아야 하는데, 정작 병목은 케이블이 아니라 <strong>케이블을 바다에 까는 특수선</strong>이라는 것입니다. 이런 배는 <strong>몇 척밖에 없고</strong>, 새로 짓는 데 <strong>짧게는 1년, 길게는 몇 년</strong>이 걸리며 주문이 밀리면 더 늘어납니다.</div>
+</article>
+<article class="card good">
+<h3 class="card-title"><span class="badge badge-green">긍정 논거</span>AI를 움직이는 물리 설비가 모두 부족</h3>
+<div class="card-body">이 대화를 계기로 화자는 AI를 쓸 때 느끼는 것과 그 밑바닥에서 일어나는 일이 크게 다르다는 것을 확인했다고 했습니다. AI가 곧 지구를 집어삼킬 것 같지만 <strong>전력·데이터센터·케이블·케이블선까지 부족한 상태</strong>라는 것입니다. 배 한 척이 케이블을 못 깔면 아무리 좋은 AI도 데이터센터에서 사용자의 컴퓨터까지 오지 못한다고 했습니다.</div>
+</article>
+<article class="card note">
+<h3 class="card-title"><span class="badge badge-amber">조건·주의</span>똑똑한 사람들이 왜 비트코인을 놓쳤나</h3>
+<div class="card-body">남들이 안 보는 병목은 잘 보는 사람이 남들이 보는 비트코인은 못 본 것이 화자의 화두라고 했습니다. 노벨 경제학상 수상자들도 비트코인을 비판해 왔고, 며칠 전에도 한 수상자가 비트코인이 <strong>0원이 된다</strong>고 말했다고 언급했습니다.</div>
+</article>
+</section>
+<section class="section" id="s4">
+<div class="sec-header">
+<span class="sec-num">04</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">AI 공포는 비경제학적 과장</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=2e1tgXQx1tw&amp;t=345" target="_blank" rel="noopener noreferrer">▶ 5:45</a>
+</div>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>비트코인은 에너지 게임</h3>
+<div class="card-body">화자가 공포에 «워워» 하는 이유는 비트코인이 적어도 <strong>에너지 게임</strong>이기 때문이라고 했습니다. 이더리움은 그렇지 않다고 구분했습니다.</div>
+</article>
+<article class="card">
+<h3 class="card-title">미시경제학과 게임 이론으로 봐야</h3>
+<div class="card-body">거시경제학은 가설이 여럿이고 정치적 파당까지 갈리는 엔지니어링에 가깝지만, <strong>미시경제학은 엄밀하고 게임 이론과 이어져 있다</strong>고 설명했습니다. 사람들이 이 기본 원리를 모르다 보니 한쪽의 과장된 이야기를 무비판적으로 받아들인다는 것이 화자의 진단입니다.</div>
+</article>
+<article class="card bad">
+<h3 class="card-title"><span class="badge badge-red">리스크·반론</span>AI가 비생산적인 일에 쓰이면</h3>
+<div class="card-body">AI를 쓰는 사람 가운데 생산적인 일에 쓰는 사람은 많지 않고, 한 번 보고 말 콘텐츠를 만드는 등 <strong>비생산적인 사용이 데이터와 전력을 잡아먹는다</strong>고 했습니다. 그러면 생산적으로 쓰려는 사람이 방해를 받고, <strong>더 비싼 돈을 낼 테니 따로 쓰게 해 달라</strong>는 수요가 생깁니다.</div>
+</article>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>모두가 같은 AI를 쓰는 시대는 지속되지 않는다</h3>
+<div class="card-body">이렇게 AI 가격이 오르면 누구나 평등하게 고품질 AI를 쓰는 시대는 <strong>지속되지 않는다</strong>고 봤습니다. 많은 사람이 쓸수록 부하가 넘쳐 결국 <strong>AI가 차별화</strong>될 수밖에 없으니, 모두가 최첨단 AI를 쓰며 모두가 똑같아지는 일은 벌어지기 어렵다는 것입니다. 화자는 이것이 경제학적이라고 했습니다.</div>
+</article>
+<article class="card">
+<h3 class="card-title"><span class="badge badge-amber">비유·예시</span>꿈이 이뤄지면 꿈이 좌절된다</h3>
+<div class="ex"><p>AI 개발자들은 «모두를 위해서»라는 멋진 말로 자신을 치장하지만, 본인의 꿈이 달성되는 바로 그 순간 꿈이 좌절된다고 했습니다. 화자 자신도 꿈을 이뤘는데 행복이 아니라 고통이 왔다고 덧붙였습니다. 청중에게는 <strong>곳곳에 있는 병목을 직접 찾아보라</strong>고 권했습니다.</p></div>
+</article>
+</section>
+<section class="section" id="s5">
+<div class="sec-header">
+<span class="sec-num">05</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">생산성 급증 뒤에 오는 위기</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=2e1tgXQx1tw&amp;t=881" target="_blank" rel="noopener noreferrer">▶ 14:41</a>
+</div>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>몇 년 안에 큰 경제 위기가 왔다</h3>
+<div class="card-body">경제학에서 한쪽 생산성이 급격히 오른 일이 여러 번 있었고, 그 뒤 <strong>몇 년 안에 크게 경제 위기가 왔다</strong>고 했습니다. 급류가 계곡 사이를 흐르듯 파괴적이 되어 필요한 사회 기능을 일찍 무너뜨리거나 별것 아닌 것을 과대평가하게 만든다는 설명입니다.</div>
+</article>
+<article class="card bad">
+<h3 class="card-title"><span class="badge badge-red">리스크·반론</span>케이블선의 예</h3>
+<div class="card-body">AI 시대라며 전력망·데이터센터·반도체뿐 아니라 케이블선까지 대거 건조했는데, 다 깔고 나면 이 배들은 <strong>여객선이나 유조선으로 바꿀 수 없어</strong> 다른 용도로 쓸 수 없습니다. 그때 투자했던 사람들이 도산하게 되고, 한쪽 생산성이 크게 오르면 <strong>반드시 사회 전체가 대가를 치르는 날</strong>이 온다고 했습니다.</div>
+</article>
+</section>
+<section class="section" id="s6">
+<div class="sec-header">
+<span class="sec-num">06</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">비트코인의 본질은 암호가 아니다</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=2e1tgXQx1tw&amp;t=937" target="_blank" rel="noopener noreferrer">▶ 15:37</a>
+</div>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>암호도 탈중앙도 이데아</h3>
+<div class="card-body">비트코인은 암호화폐이지만 <strong>암호가 본질이 아니라</strong>고 했습니다. 처음 공부할 때 배우는 탈중앙도 이상이자 이데아이고, 암호도 마찬가지이며, 본질은 따로 있다는 주장입니다.</div>
+</article>
+<article class="card">
+<h3 class="card-title">비트코인만 들여다보면 결론이 틀린다</h3>
+<div class="card-body">비트코인만 돋보기로 들여다보면 대부분 «쓸모없고 0원이 된다»는 결론이 나온다고 했습니다. 화자가 지정학과 회색 금융을 공부한 이유는, 비트코인이 살아남은 <strong>주변 세계</strong>를 봐야 그 이유가 보이기 때문이라고 설명했습니다. 그러면 비트코인은 암호 현상도, 블록체인 현상도, 탈중앙 그 자체도 아니라고 <strong>질문을 바꾸게 된다</strong>고 했습니다.</div>
+</article>
+<article class="card note">
+<h3 class="card-title"><span class="badge badge-amber">조건·주의</span>구체적인 답은 다음 영상으로</h3>
+<div class="card-body">그 «다른 이유»가 무엇인지는 영상이 길어진다며 이번에는 설명하지 않았습니다.</div>
+</article>
+</section>
+<section class="section" id="s7">
+<div class="sec-header">
+<span class="sec-num">07</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">수모와 조롱의 구간을 견디는 법</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=2e1tgXQx1tw&amp;t=569" target="_blank" rel="noopener noreferrer">▶ 9:29</a>
+</div>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>주변의 «끝났다»는 말을 메타적으로 듣는다</h3>
+<div class="card-body">화자는 주변에서 «끝났다, 망했다»는 말을 많이 듣는데, 그 말을 들으면서 <strong>저 사람이 저 정도로 말할 정도면 진짜 끝까지 왔구나</strong>라고 관찰한다고 했습니다. 12년 동안 경험한 것이라고 했습니다.</div>
+</article>
+<article class="card">
+<h3 class="card-title"><span class="badge badge-amber">비유·예시</span>바보 구간의 수모는 내 문제</h3>
+<div class="ex"><p>인생이 안 좋을 때는 사람들이 실제로는 나에게 관심이 없는데도 모두가 나를 조롱하는 것 같아 화가 나고 낙심하지만, 그것은 <strong>본인이 본인에게 수모스러운 것</strong>이라고 했습니다. 동기·동창들이 조롱하려고 도시락 싸 들고 다니는 것도 아니라는 비유입니다.</p></div>
+</article>
+<article class="card bad">
+<h3 class="card-title"><span class="badge badge-red">리스크·반론</span>가족 돈까지 끌어온 투자자에게</h3>
+<div class="card-body">가족 돈을 끌어다 1억 5천에 팔자는 말에 «2억 간다», 1억 1천에 팔자는 말에 «기다려»라고 했다가 면목이 없어진 경험을 화자도 다 겪었다고 했습니다. 비트코인을 한 지난 12년 동안 <strong>고개를 못 들 정도의 때를 네다섯 번</strong> 겪었다고 했습니다.</div>
+</article>
+<article class="card note">
+<h3 class="card-title"><span class="badge badge-amber">조건·주의</span>내년은 2023년과 비슷, 그러나 틀릴 수 있다</h3>
+<div class="card-body">언제까지 이어지느냐는 질문에는 맞힐 수 있으면 좋겠다고 하면서, 비트코인이 패턴대로 가고 있어 <strong>내년은 2023년과 개념이 비슷할 것</strong>이라고 예측했습니다. 다만 <strong>틀릴 수 있고</strong>, 1월 1일이 된다고 싹 바뀌지는 않는다고 스스로 유보했습니다. 가격 목표는 제시하지 않았습니다.</div>
+</article>
+</section>
+<section class="section" id="s8">
+<div class="sec-header">
+<span class="sec-num">08</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">채널 운영 변화 안내</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=2e1tgXQx1tw&amp;t=488" target="_blank" rel="noopener noreferrer">▶ 8:08</a>
+</div>
+<article class="card">
+<h3 class="card-title">기존 영상 비공개, 앞으로는 정제된 영상</h3>
+<div class="card-body">직원들이 마이크 잡음이 들어가고 아마추어 티가 난다며 올리지 말아 달라고 해 <strong>많은 영상을 비공개로 돌렸다</strong>고 했습니다. 앞으로는 직원들이 AI를 활용해 더 다듬은 영상과 다른 목소리로 「지혜의족보」 채널에서 찾아뵙겠다고 했고, 이번이 <strong>아마추어로 직접 올리는 마지막 영상</strong>이라고 했습니다.</div>
+</article>
+<article class="card note">
+<h3 class="card-title"><span class="badge badge-amber">조건·주의</span>화자의 이해관계</h3>
+<div class="card-body">화자는 비트코인 옹호자이자 저가 보유자임을 스스로 인정했고(«너는 싸게 샀다 이거지라는 고까운 마음이 들 수 있다, 맞다»), 회사를 운영하며 큰 프로젝트를 진행 중이라고 밝혔습니다. <strong>«AI 공포는 과장»이라는 결론이 보유 포지션과 같은 방향</strong>이라는 점은 감안해 들어야 합니다.</div>
+</article>
+</section>
+</main>
+<footer>출처: <a href="https://www.youtube.com/watch?v=2e1tgXQx1tw" target="_blank" rel="noopener noreferrer">오태민의 지혜의족보 · 원본 유튜브 영상</a> · 자동 자막 기준 정리이며 수치는 영상 발언 그대로입니다.</footer>
+</body>
+</html>
