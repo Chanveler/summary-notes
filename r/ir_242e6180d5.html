@@ -1,0 +1,847 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>[이랜텍(전기전자)] 261103 탐방 · 체리향 EV 배터리팩 11월 첫 출하와 4분기 모바일 감산 변수</title><style>
+:root{--ink:#222;--mut:#555;--line:#e3e6ea;--blue:#2f6fbf;--pink:#c2185b;--mint:#e9f7f2;--mintb:#3aa57a;
+--info:#eaf2fd;--infob:#3b7dd8;--warn:#fff4e5;--warnb:#e08a00;--mark:#fff3a3}
+*{box-sizing:border-box}
+body{font-family:-apple-system,"Pretendard","Apple SD Gothic Neo",sans-serif;background:#fff;color:var(--ink);
+max-width:860px;margin:0 auto;padding:36px 20px 80px;line-height:1.75;font-size:16px}
+h1{font-size:28px;line-height:1.35;margin:0 0 20px;letter-spacing:-.3px}
+h2{font-size:22px;color:var(--ink);margin:44px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:18px;color:var(--blue);margin:28px 0 10px}
+p{margin:8px 0}ul,ol{padding-left:22px;margin:8px 0}li{margin:5px 0}li>ul{margin:3px 0}
+strong{font-weight:700}
+li>strong:first-child,p>strong:first-child{color:var(--pink)}
+.src{color:var(--pink);font-weight:600;font-size:.92em}
+mark{background:var(--mark);padding:0 2px;border-radius:2px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#f4f6f8;font-weight:700}tr:nth-child(even) td{background:#fafbfc}
+blockquote{border-left:4px solid var(--infob);background:var(--info);margin:12px 0;padding:8px 14px;border-radius:0 6px 6px 0}
+code{background:#f2f3f5;padding:1px 5px;border-radius:4px;font-size:.9em}
+a{color:var(--blue)}
+.box{border-radius:10px;padding:6px 20px 12px;margin:22px 0;border:1px solid}
+.box>h2{border:0;margin:12px 0 6px;font-size:19px;padding:0}
+.box.mint{background:var(--mint);border-color:#bfe6d6}.box.mint>h2{color:var(--mintb)}
+.box.info{background:var(--info);border-color:#c9dcf7}.box.info>h2{color:var(--infob)}
+.box.warn{background:var(--warn);border-color:#f3d8a8}.box.warn>h2{color:var(--warnb)}
+.box table td{background:#fff}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:22px 0;background:#fbfcfd}
+.kpi .kt{font-weight:700;font-size:17px}.kpi .ks{color:var(--mut);font-size:13.5px;margin-bottom:12px}
+.kpi .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi .c{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .l{font-size:13px;color:var(--mut)}.kpi .v{font-size:26px;font-weight:800;color:var(--blue);line-height:1.3}
+.kpi .d{font-size:12.5px;color:var(--mut)}
+.chart{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:20px 0;background:#fff}
+.chart .ct{font-weight:700}.chart .cs{color:var(--mut);font-size:13px}
+.chart svg{width:100%;height:auto;display:block;margin-top:6px}
+pre.mermaid{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+</style></head><body><h1>이랜텍(054210) 탐방 정리 — 2026-11-03</h1>
+<section class="box mint"><h2>핵심 요약</h2>
+<ul>
+<li><strong>한 줄:</strong><mark> 휴대폰 케이스·배터리팩(삼성), 전자담배 기기(KT&amp;G)를 만드는 이랜텍을 투자자 여럿이 찾아간 미팅. 회사는 <mark>용인 공장 EV 배터리팩 라인이 11월 첫 출하(최종 고객 체리 스페인 공장)</mark>, LG에너지솔루션향 ESS BMS는 2027년 북미로 늘어난다고 설명했다. 반면 올해 잘 나오던 모바일이 4분기 삼성 감산으로 꺾여 2027년 1분기까지 부진할 수 있다고 함</mark></li>
+<li><strong>3Q26 (DART, 미팅 뒤 11/13 공시):</strong> 연결 매출 2,662억(QoQ +24.7%, YoY +18.0%), 영업이익 90.5억(영업이익률 3.4%), 순손실 83.1억. 매출총이익률 10.4%로 1Q26 14.1%에서 두 분기 연속 하락. 금융비용 173.4억 중 외환차손·외화환산손실이 130.5억<span class="src">(내 계산)</span></li>
+<li><strong>2026 연간 <span class="src">(회사)</span>:</strong> 매출 «8천억대», 영업이익률 5% 안팎(투자자가 제시한 숫자에 동의). 3분기 누적은 매출 7,150억, 영업이익 336.9억(4.7%)<span class="src">(DART)</span>. 8천억이면 4분기 매출 850억 이상이면 되는 셈이라 발언이 보수적이거나 모바일 급감을 깔고 있음<span class="src">(내 판단)</span></li>
+<li><strong>전자담배 <span class="src">(회사·DART)</span>:</strong> KT&amp;G 디바이스 3종(글로벌 메인 모델, 러시아향 «듀얼», 국내 «에이블»), 올해 «2천억 플러스 알파». 3분기 누적 1,792억<span class="src">(DART)</span>. 2분기 매출 감소는 고객사가 물량을 3분기로 넘긴 탓이라고 함(2Q26 465억 → 3Q26 710억, DART·내 계산). 이익률은 «10% 안팎», 모델별 차이 있음</li>
+<li><strong>모바일 <span class="src">(회사·DART)</span>:</strong> 케이스는 상반기 1,700억(DART 1,725억), 연간 3천억 예상, 휴대폰 배터리팩은 1,300~1,400억 예상에서 «천억 이상»으로 낮춰 보는 중. 4분기는 메모리값 상승에 따른 삼성 감산으로 «갑자기» 나빠졌다고 함</li>
+<li><strong>EV 배터리팩 (회사·외부):</strong> 용인 공장 B동에 라인, LG엔솔 셀을 사급으로 받아 사출·회로·조립까지 완제품 팩 공급. 셀 빼고 연 500~600억, 라인 능력은 600~800억(음성 불명확). 2026-12-07 지디넷코리아도 양산 시작을 보도</li>
+<li><strong>ESS BMS <span class="src">(회사)</span>:</strong> LG엔솔 원통형 셀용 BMS를 베트남 호치민 법인에서 생산해 유럽·호주에 공급, 북미가 2027년부터 늘 것으로 봄. 영업 쪽 숫자로 연 800~900억(음성 불명확), 마진은 «괜찮은 편». 실적에는 EV보다 BMS가 먼저 잡힐 것이라고 함</li>
+<li><strong>2027 (회사, 공시 아님):</strong> 모바일이 제자리라면 EV·ESS BMS가 1,000~1,500억 더해질 수 있다는 투자자 질문에 «그 정도 예상», 다만 모바일이 변수</li>
+<li><strong>주의: 고객 집중 <span class="src">(DART)</span>:</strong> 3분기 누적 매출의 58% 내외가 삼성전자·삼성SDI, 26% 내외가 KT&amp;G. 전자담배는 KT&amp;G 외 고객을 «선호하지 않는다»고 함(과거 법적 분쟁 사례 언급)</li>
+<li><strong>주가 (네이버 증권):</strong> 미팅일 11/03 종가 5,600원, 12/16 종가 6,230원, 보통주 시가총액 1,576억. PER(최근 4분기 순이익) 4.8배, PBR 0.52배<span class="src">(내 계산)</span>. 52주 최고 14,490원. 주주환원은 «투자할 게 많아서» 계획 없다는 취지</li>
+</ul>
+<div class="kpi"><div class="kt">이랜텍 탐방 핵심 숫자</div><div class="ks">2026-11-03 탐방 · DART 3분기보고서, 회사 발언</div><div class="g"><div class="c"><div class="l">3Q26 매출</div><div class="v">2,662억</div><div class="d">YoY +18.0%, 영업이익률 3.4%, 순손실 83억 (DART)</div></div><div class="c"><div class="l">2026 매출 목표</div><div class="v">8천억대</div><div class="d">영업이익률 5% 안팎, 3Q 누적 7,150억 (회사·DART)</div></div><div class="c"><div class="l">EV 배터리팩</div><div class="v">연 500~600억</div><div class="d">셀 제외, 11월 첫 출하, 최종 고객 체리 (회사)</div></div><div class="c"><div class="l">시가총액</div><div class="v">1,576억</div><div class="d">12/16 종가 6,230원, PER 4.8배 (네이버 증권·내 계산)</div></div></div></div>
+</section><section class="box mint"><h2>시장의 시각 vs 회사 설명</h2>
+<table>
+<thead>
+<tr>
+<th>시장이 보는 것</th>
+<th>회사 설명</th>
+<th>남는 확인 사항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>삼성 휴대폰 부품사, 업황 따라 출렁임</td>
+<td>올해 3분기까지 모바일이 좋았으나 4분기 감산으로 «변수», 1Q27까지 이 추이</td>
+<td>4Q26 케이스·배터리팩 매출이 얼마나 줄었는지(4분기보고서)</td>
+</tr>
+<tr>
+<td>전자담배는 KT&amp;G 한 곳에 묶인 사업</td>
+<td>KT&amp;G 디바이스 절반 이상 점유, 개발비는 청구해서 받고 특허는 KT&amp;G 귀속. 다른 담배회사는 선호하지 않음</td>
+<td>신규 해외 시장(향지) 추가 여부. 회사도 «특별히 들은 것 없다»</td>
+</tr>
+<tr>
+<td>전자담배 마진이 박하다</td>
+<td>이익률 10% 안팎, 혹은 «싱글 후반». 많이 팔리는 글로벌 모델이 수익성 좋음</td>
+<td>회사 전체 매출총이익률은 3Q26 10.4%로 하락<span class="src">(DART)</span></td>
+</tr>
+<tr>
+<td>EV 신사업은 아직 숫자가 없다</td>
+<td>11월 첫 출하, 셀 빼고 연 500~600억. 이익률은 «돌려봐야 안다»</td>
+<td>4Q26·1Q27에 «기타 제품 배터리팩» 매출로 잡히는지</td>
+</tr>
+<tr>
+<td>ESS 성장 수혜는 셀 업체 몫</td>
+<td>LG엔솔 원통형 셀 BMS 공급, 북미 2027년 시작, 현지 생산도 검토</td>
+<td>ESS BMS 매출이 공시 제품 표에서 따로 보이지 않음</td>
+</tr>
+<tr>
+<td>3분기 순손실은 환율 탓</td>
+<td>달러 매입·매출로 일부 상쇄, 인도 법인은 노출. 3분기 영향은 «아직 따져보지 않았다»</td>
+<td>금융비용 173억 중 외환 관련 130억(DART·내 계산)이 반복되는지</td>
+</tr>
+<tr>
+<td>투자가 많고 주주환원이 없다</td>
+<td>최근 3~4년 투자 누적 1,800억대, 가장 큰 몫은 용인 공장 900~1,000억</td>
+<td>3Q26 누적 신규 취득 344억<span class="src">(DART)</span>, 차입금 부담</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box info"><h2>자료 안내</h2>
+<ul>
+<li>원자료: 2026-11-03 이랜텍 탐방 — 팀 이너프 자료방, 게시자 장송에 뭉구렌, 2026-11-05 10:39 게시(메시지 22178). 클로바노트 「이랜텍」 59:52 기계 받아쓰기, 첨부 사진(회사 자료로 보임)은 원문에 없음</li>
+<li>종류: 원문 머리말 «탐방», 주최 빈칸, 본문에도 증권사 이름 없음. DART 기업설명회(IR) 개최 공시도 2026-08-21, 11-23 건뿐이라 11-03 행사와 맞는 공시 없음 → <code>탐방</code>(주최 없음). 진행일은 클로바노트 녹음 시각 기준</li>
+<li>형식: 회사가 준비한 자료(«장기 리뷰 자료», 용인 공장 사진)를 넘기며 투자자 질문에 답하는 문답형. 화자는 9명으로 표기. 회사 측 주 답변자는 «참석자 1»(이름·직함 없음). «참석자 6»도 일부 숫자를 읽어 주지만 투자자인지 회사 측인지 불분명</li>
+<li>표시 규칙: <span class="src">(회사)</span> = 미팅 발언, <span class="src">(DART)</span> = 공시 확인, <span class="src">(내 계산)</span> = 공시·발언 숫자로 계산, <span class="src">(내 판단)</span> = 해석, (외부) = 보도·리포트</li>
+<li>재무 숫자: DART 연결. 2026년 3분기보고서(2026-11-13 제출, 20261113000433), 반기보고서 기재정정(2026-10-07, 20261007000338, XBRL 태깅 오류로 손익 정정), 1분기보고서(20260515000124), 2025년 사업보고서(20260316001438)와 2025년 분기·반기보고서. 반기·3분기는 누적에서 빼 분기값을 구함. 2Q26 매출은 정정 반기보고서 «수익» 2,135.4억</li>
+<li>미팅 시점: 미팅(11/03)은 3분기보고서 제출(11/13)보다 앞섬. 회사 발언 중 «올해» 숫자는 3분기 실적 공개 전 발언</li>
+<li>녹취 품질: 여러 명이 겹쳐 말해 문장 끊김이 많음. 숫자는 «5 600», «80~900», «6 70 70 800»처럼 끊겨 들림</li>
+<li>음성 인식 정정 목록:</li>
+<li>실리성 → 수익성 / 도열 → 듀얼 / 경매 대비 → 전년 대비 / 메탄 성분 → 메탈 부분</li>
+<li>KPX·케팩스·캐팩스·팩스 → CAPEX(설비투자)</li>
+<li>엔소·앤솔·맨솔·엘사·l사 → LG에너지솔루션 / DMS → BMS(배터리 관리 시스템)</li>
+<li>바르셀로라 → 바르셀로나 / 동미 → 북미 / 인민표 → 인민폐(위안화) / 청고 → 청구 / 주정 환원 → 주주 환원 / 모발이 → 모바일</li>
+<li>1500에서 2천 원 → 1,500~2,000억(전자담배 연간 «일반적 수준»)</li>
+<li>추정 정정(확인 필요):</li>
+<li>«헤인 모델 피원», «스피원» → 글로벌 메인 모델 이름(«피원»으로 들림, 정확한 모델명 미확인)</li>
+<li>«광기에 1700억» → «상반기에 1,700억»(DART 상반기 케이스 1,725억과 맞음)</li>
+<li>«130 400 정도 예상» → 휴대폰 배터리팩 연 1,300~1,400억 예상(뒤에 «원래 예상은 1400»)</li>
+<li>«근로·글로 거» → BAT 글로(glo) 관련 모델로 추정</li>
+<li>«itm·아이템» → 아이티엠반도체로 추정(카트리지 주 공급사, 베트남 생산)</li>
+<li>«라이패·알아p» → 인도 합작법인 이름(4개사 이니셜 조합, «RF텍·인탑스» 언급). 정확한 법인명 미확인</li>
+<li>«연설에서 셀 공급» → LG엔솔에서 셀 공급 / «사급벌» → 사급(고객이 셀을 대 주는 방식)</li>
+<li>«MPP 투라» → 혼다 교체형 배터리 팩(MPP) / «THV» → PHEV(플러그인 하이브리드)로 추정</li>
+<li>«80~900» → ESS BMS 연 800~900억으로 추정 / «5 600» → 500~600억</li>
+<li>«프로미스» → ESS BMS 유럽 쪽 프로젝트·고객명(미확인)</li>
+<li>«2017억으로 2200억이네요», «6천억이 있는데» → 음성 불명확(2025년 전자담배 DART 2,049억)</li>
+<li>«64k» → 미확인</li>
+<li>외부 자료: 네이버 증권 시세(2026-12-16 조회), <a href="https://zdnet.co.kr/view?no=20261207191624">지디넷코리아 2026-12-07 이랜텍 EV 배터리팩 양산 보도</a>, <a href="https://www.hankyung.com/article/2025061687331">한국경제 2025-06-16 LG엔솔·체리 46시리즈 공급</a>, <a href="https://stock.pstatic.net/stock-research/company/74/20260810_company_721069000.pdf">한국IR협의회 2026-08-10 이랜텍 리포트(PDF)</a></li>
+</ul>
+</section><h2>1. 회사 개요</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>내용</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>사업</td>
+<td>휴대폰 케이스·배터리팩·충전기(삼성전자·삼성SDI), 궐련형 전자담배 기기·액상 카트리지(KT&amp;G), 전동공구·노트북·청소기 배터리팩, ESS BMS, EV 배터리팩(신규)</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>영업부문</td>
+<td>단일 부문(부문 정보 미공시), 제품별 매출만 공시</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>생산 거점</td>
+<td>본사(카트리지·EV팩), 말레이시아(전자담배 최종 조립), 베트남 하노이(케이스), 베트남 호치민(회로물·ESS BMS), 베트남 에너지(중소형 팩), 인도(케이스·충전기·폰 배터리팩), 인도 EPI(모빌리티 팩)</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>주요 고객 비중</td>
+<td>삼성전자·삼성SDI 58% 내외, KT&amp;G 26% 내외(3Q26 누적)</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>전자담배 제조 구조</td>
+<td>4개 법인이 엮임. 호치민·하노이 법인이 회로, 하노이 케이스 법인이 기구, 말레이시아가 최종 조립. 신모델에 추가 투자는 최종 조립 라인 정도</td>
+<td>회사</td>
+</tr>
+<tr>
+<td>인도 진출</td>
+<td>2010년 전후 4개사가 25%씩 합작, 2014~15년 이랜텍이 나머지 지분 인수</td>
+<td>회사</td>
+</tr>
+<tr>
+<td>자동화</td>
+<td>하노이 «다크 팩토리»(관제실만 두는 무인 공장) 거의 마무리</td>
+<td>회사</td>
+</tr>
+</tbody>
+</table>
+<p><strong>3Q26 누적 제품별 매출 (DART, 억원)</strong></p>
+<table>
+<thead>
+<tr>
+<th>제품</th>
+<th>3Q26 누적</th>
+<th>비중</th>
+<th>2025 연간</th>
+<th>3Q26 분기<span class="src">(내 계산)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>휴대폰용 케이스</td>
+<td>2,674</td>
+<td>37.4%</td>
+<td>2,979</td>
+<td>949</td>
+</tr>
+<tr>
+<td>전자담배</td>
+<td>1,792</td>
+<td>25.1%</td>
+<td>2,049</td>
+<td>710</td>
+</tr>
+<tr>
+<td>휴대폰용 배터리팩</td>
+<td>1,137</td>
+<td>15.9%</td>
+<td>723</td>
+<td>426</td>
+</tr>
+<tr>
+<td>전자담배 카트리지</td>
+<td>134</td>
+<td>1.9%</td>
+<td>185</td>
+<td>85</td>
+</tr>
+<tr>
+<td>충전기</td>
+<td>127</td>
+<td>1.8%</td>
+<td>134</td>
+<td>68</td>
+</tr>
+<tr>
+<td>전동공구 배터리팩</td>
+<td>87</td>
+<td>1.2%</td>
+<td>149</td>
+<td>28</td>
+</tr>
+<tr>
+<td>기타 배터리팩·사출물·기타</td>
+<td>1,198</td>
+<td>16.8%</td>
+<td>1,313</td>
+<td>396</td>
+</tr>
+<tr>
+<td>합계</td>
+<td>7,150</td>
+<td>100%</td>
+<td>7,532</td>
+<td>2,662</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>휴대폰 배터리팩 등 일부는 고객이 대는 셀 금액을 뺀 순액으로 매출 인식<span class="src">(DART)</span>. EV 팩도 셀을 사급으로 받으면 같은 방식일 가능성<span class="src">(내 판단)</span></li>
+<li>ESS BMS는 제품 표에 따로 없음. «ESS Battery Pack» 줄은 3Q26 누적 1.8억뿐이라 LG엔솔향 BMS는 «기타»에 들어간 것으로 추정(내 판단, 확인 필요)</li>
+</ul>
+<div class="chart"><div class="ct">3Q26 누적 제품별 매출 (DART)</div><svg viewBox="0 0 760 268" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">휴대폰 케이스</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">2,674억 (37%)</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">전자담배</text><rect x="170" y="48" width="294.9" height="22" rx="3" fill="#2f6fbf"/><text x="472.9" y="64" font-size="13" fill="#222">1,792억 (25%)</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">휴대폰 배터리팩</text><rect x="170" y="84" width="187.1" height="22" rx="3" fill="#2f6fbf"/><text x="365.1" y="100" font-size="13" fill="#222">1,137억 (16%)</text><text x="160" y="136" font-size="13.5" text-anchor="end" fill="#222">카트리지</text><rect x="170" y="120" width="22.0" height="22" rx="3" fill="#2f6fbf"/><text x="200.0" y="136" font-size="13" fill="#222">134억 (2%)</text><text x="160" y="172" font-size="13.5" text-anchor="end" fill="#222">충전기</text><rect x="170" y="156" width="20.9" height="22" rx="3" fill="#2f6fbf"/><text x="198.9" y="172" font-size="13" fill="#222">127억 (2%)</text><text x="160" y="208" font-size="13.5" text-anchor="end" fill="#222">전동공구 팩</text><rect x="170" y="192" width="14.3" height="22" rx="3" fill="#2f6fbf"/><text x="192.3" y="208" font-size="13" fill="#222">87억 (1%)</text><text x="160" y="244" font-size="13.5" text-anchor="end" fill="#222">기타</text><rect x="170" y="228" width="197.1" height="22" rx="3" fill="#2f6fbf"/><text x="375.1" y="244" font-size="13" fill="#222">1,198억 (17%)</text></svg></div>
+<pre class="mermaid">flowchart LR
+  A[삼성SDI 셀] --&gt; B[인도 법인: 폰 배터리팩]
+  C[LG엔솔 셀] --&gt; D[용인 본사: EV 배터리팩]
+  B --&gt; E[삼성전자 휴대폰]
+  F[하노이·인도: 케이스] --&gt; E
+  G[호치민: 회로물] --&gt; H[말레이시아: 전자담배 조립]
+  H --&gt; I[KT&amp;G 국내·해외]
+  J[호치민: ESS BMS] --&gt; K[LG엔솔 ESS 유럽·호주·북미]
+  D --&gt; L[체리 스페인 공장]
+</pre>
+<h2>2. 실적 흐름과 가이던스</h2>
+<div class="chart"><div class="ct">분기 매출과 영업이익률 (연결, DART)</div><div class="cs">4Q26E는 넣지 않음. 회사 «8천억대»로는 4분기 매출이 850억~1,850억 범위라 한 점으로 정하기 어려움</div><svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><line x1="60" x2="700" y1="290.0" y2="290.0" stroke="#e3e6ea"/><text x="52" y="294.0" font-size="12" text-anchor="end" fill="#555">0</text><line x1="60" x2="700" y1="222.5" y2="222.5" stroke="#e3e6ea"/><text x="52" y="226.5" font-size="12" text-anchor="end" fill="#555">1,250</text><line x1="60" x2="700" y1="155.0" y2="155.0" stroke="#e3e6ea"/><text x="52" y="159.0" font-size="12" text-anchor="end" fill="#555">2,500</text><line x1="60" x2="700" y1="87.5" y2="87.5" stroke="#e3e6ea"/><text x="52" y="91.5" font-size="12" text-anchor="end" fill="#555">3,750</text><line x1="60" x2="700" y1="20.0" y2="20.0" stroke="#e3e6ea"/><text x="52" y="24.0" font-size="12" text-anchor="end" fill="#555">5,000</text><text x="708" y="294.0" font-size="12" fill="#c2185b">-0.5%</text><text x="708" y="226.5" font-size="12" fill="#c2185b">4.6%</text><text x="708" y="159.0" font-size="12" fill="#c2185b">9.8%</text><text x="708" y="91.5" font-size="12" fill="#c2185b">14.9%</text><text x="708" y="24.0" font-size="12" fill="#c2185b">20%</text><rect x="80.1" y="224.6" width="51.2" height="65.4" rx="3" fill="#2f6fbf"/><text x="105.7" y="218.6" font-size="12" text-anchor="middle" fill="#222">1,211</text><text x="105.7" y="308" font-size="12.5" text-anchor="middle" fill="#222">1Q25</text><rect x="171.5" y="206.5" width="51.2" height="83.5" rx="3" fill="#2f6fbf"/><text x="197.1" y="200.5" font-size="12" text-anchor="middle" fill="#222">1,546</text><text x="197.1" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q25</text><rect x="263.0" y="168.2" width="51.2" height="121.8" rx="3" fill="#2f6fbf"/><text x="288.6" y="162.2" font-size="12" text-anchor="middle" fill="#222">2,256</text><text x="288.6" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q25</text><rect x="354.4" y="154.0" width="51.2" height="136.0" rx="3" fill="#2f6fbf"/><text x="380.0" y="148.0" font-size="12" text-anchor="middle" fill="#222">2,519</text><text x="380.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">4Q25</text><rect x="445.8" y="163.0" width="51.2" height="127.0" rx="3" fill="#2f6fbf"/><text x="471.4" y="157.0" font-size="12" text-anchor="middle" fill="#222">2,352</text><text x="471.4" y="308" font-size="12.5" text-anchor="middle" fill="#222">1Q26</text><rect x="537.3" y="174.7" width="51.2" height="115.3" rx="3" fill="#2f6fbf"/><text x="562.9" y="168.7" font-size="12" text-anchor="middle" fill="#222">2,135</text><text x="562.9" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q26</text><rect x="628.7" y="146.2" width="51.2" height="143.8" rx="3" fill="#2f6fbf"/><text x="654.3" y="140.2" font-size="12" text-anchor="middle" fill="#222">2,662</text><text x="654.3" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q26</text><polyline fill="none" stroke="#c2185b" stroke-width="2.5" points="105.7,290.0 197.1,220.2 288.6,193.9 380.0,174.1 471.4,184.6 562.9,240.0 654.3,238.6"/><circle cx="105.7" cy="290.0" r="4" fill="#c2185b"/><text x="105.7" y="281.0" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">-0.5%</text><circle cx="197.1" cy="220.2" r="4" fill="#c2185b"/><text x="197.1" y="211.2" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">4.8%</text><circle cx="288.6" cy="193.9" r="4" fill="#c2185b"/><text x="288.6" y="184.9" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">6.8%</text><circle cx="380.0" cy="174.1" r="4" fill="#c2185b"/><text x="380.0" y="165.1" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">8.3%</text><circle cx="471.4" cy="184.6" r="4" fill="#c2185b"/><text x="471.4" y="175.6" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">7.5%</text><circle cx="562.9" cy="240.0" r="4" fill="#c2185b"/><text x="562.9" y="231.0" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">3.3%</text><circle cx="654.3" cy="238.6" r="4" fill="#c2185b"/><text x="654.3" y="229.6" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">3.4%</text><rect x="60" y="318" width="12" height="12" fill="#2f6fbf"/><text x="78" y="328" font-size="12.5">매출(억원)</text><line x1="250" x2="270" y1="324" y2="324" stroke="#c2185b" stroke-width="2.5"/><text x="276" y="328" font-size="12.5">영업이익률(%)</text></svg></div>
+<h3>2-1. 분기 실적 (연결, DART)</h3>
+<table>
+<thead>
+<tr>
+<th>분기</th>
+<th>매출(억)</th>
+<th>QoQ</th>
+<th>YoY</th>
+<th>매출총이익률</th>
+<th>영업이익(억)</th>
+<th>영업이익률</th>
+<th>순이익(억)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1Q25</td>
+<td>1,211.2</td>
+<td>+4.9%</td>
+<td>-25.9%</td>
+<td>10.5%</td>
+<td>-6.0</td>
+<td>-0.5%</td>
+<td>-58.1</td>
+</tr>
+<tr>
+<td>2Q25</td>
+<td>1,545.6</td>
+<td>+27.6%</td>
+<td>+15.5%</td>
+<td>13.4%</td>
+<td>74.8</td>
+<td>4.8%</td>
+<td>-18.9</td>
+</tr>
+<tr>
+<td>3Q25</td>
+<td>2,255.5</td>
+<td>+45.9%</td>
+<td>+57.5%</td>
+<td>12.7%</td>
+<td>153.9</td>
+<td>6.8%</td>
+<td>114.6</td>
+</tr>
+<tr>
+<td>4Q25</td>
+<td>2,519.3</td>
+<td>+11.7%</td>
+<td>+118.1%</td>
+<td>15.3%</td>
+<td>208.9</td>
+<td>8.3%</td>
+<td>228.8</td>
+</tr>
+<tr>
+<td>1Q26</td>
+<td>2,351.9</td>
+<td>-6.6%</td>
+<td>+94.2%</td>
+<td>14.1%</td>
+<td>175.3</td>
+<td>7.5%</td>
+<td>148.8</td>
+</tr>
+<tr>
+<td>2Q26</td>
+<td>2,135.4</td>
+<td>-9.2%</td>
+<td>+38.2%</td>
+<td>11.6%</td>
+<td>71.1</td>
+<td>3.3%</td>
+<td>32.3</td>
+</tr>
+<tr>
+<td>3Q26</td>
+<td>2,662.3</td>
+<td>+24.7%</td>
+<td>+18.0%</td>
+<td>10.4%</td>
+<td>90.5</td>
+<td>3.4%</td>
+<td>-83.1</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>4Q25 = 2025 연간 − 3분기 누적<span class="src">(내 계산)</span>. 순이익은 지배주주 귀속(비지배 0)</li>
+<li>3Q26 순손실: 영업이익 90.5억에도 금융비용 173.4억(외환차손 82.2억, 외화환산손실 48.3억, 이자비용 28.0억, 파생상품평가손실 13.9억)으로 세전 -49.1억<span class="src">(DART)</span></li>
+</ul>
+<h3>2-2. 2026 연간 가이던스 <span class="src">(회사)</span></h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>회사 발언</th>
+<th>3Q26 누적<span class="src">(DART)</span></th>
+<th>4분기에 남은 몫<span class="src">(내 계산)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>전사 매출</td>
+<td>«8천억대»</td>
+<td>7,150억</td>
+<td>850억 이상</td>
+</tr>
+<tr>
+<td>전사 영업이익률</td>
+<td>5% 안팎(투자자 제시에 동의)</td>
+<td>4.7%</td>
+<td>8천억 × 5% = 400억이면 4분기 63억</td>
+</tr>
+<tr>
+<td>전자담배</td>
+<td>«2천억 플러스 알파», 2025년보다 증가</td>
+<td>1,792억</td>
+<td>208억 이상(2,000억 기준)</td>
+</tr>
+<tr>
+<td>휴대폰 케이스</td>
+<td>3천억 예상, 4분기 영향은 봐야</td>
+<td>2,674억</td>
+<td>326억</td>
+</tr>
+<tr>
+<td>휴대폰 배터리팩</td>
+<td>원래 1,400억, «천억 이상»으로 조정 고민</td>
+<td>1,137억</td>
+<td>이미 1천억 넘음</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>전자담배 4분기 몫 208억은 4Q25 879억, 3Q26 710억<span class="src">(내 계산)</span>보다 크게 낮다. «2천억 플러스 알파»는 하한으로 읽는 게 맞아 보임<span class="src">(내 판단)</span></li>
+</ul>
+<h3>2-3. 2분기 부진과 3분기 회복 <span class="src">(회사·DART)</span></h3>
+<ul>
+<li>회사: 2분기 감소는 KT&amp;G가 상반기 목표 물량을 채웠다며 2분기 후반 물량을 3분기로 넘긴 탓. 3~4분기에 물량이 «깔리고 있다»</li>
+<li>DART 전자담배 분기 매출<span class="src">(내 계산)</span>: 1Q26 617억 → 2Q26 465억 → 3Q26 710억. 발언과 방향이 맞음</li>
+<li>다만 3Q26 매출이 +24.7% 늘어도 매출총이익률은 11.6% → 10.4%로 낮아짐. 회사는 이 미팅에서 원가 쪽 설명을 따로 하지 않음</li>
+</ul>
+<h2>3. 사업별 쟁점</h2>
+<h3>3-1. 전자담배 (KT&amp;G)</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>회사 설명</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>모델</td>
+<td>글로벌 메인 모델(KT&amp;G·PMI 통해 해외), 러시아향 «듀얼», 국내 «에이블» 3종 + 하이브리드용 액상 카트리지</td>
+</tr>
+<tr>
+<td>카트리지</td>
+<td>아이티엠<span class="src">(추정)</span>이 주 공급사(베트남 생산), 이랜텍은 국내에서 세컨드 벤더로 20~30%</td>
+</tr>
+<tr>
+<td>모델 수명</td>
+<td>약 2년, 단가는 모델별로 다름(듀얼이 높은 편)</td>
+</tr>
+<tr>
+<td>수익성</td>
+<td>10% 안팎, 모델 믹스로 «싱글 후반»일 수도. 글로벌 메인 모델이 좋고 듀얼은 낮음</td>
+</tr>
+<tr>
+<td>가격 인하(CR)</td>
+<td>거의 없음. 배터리 등 재료 단가 따라 오르내림</td>
+</tr>
+<tr>
+<td>계약</td>
+<td>초기에는 공급 계약 있었으나 지금은 포캐스트에 맞춰 분기~반기 단위 주문</td>
+</tr>
+<tr>
+<td>점유율</td>
+<td>KT&amp;G 디바이스의 절반 이상. 경쟁 3사는 이랜텍·아이티엠·파트론, 아이티엠 매출은 대부분 카트리지</td>
+</tr>
+<tr>
+<td>국내·수출</td>
+<td>몇 년 전 따져 보니 국내 비중 10% 미만. 에이블이 내년 해외에 추가되면 국내 모델 비중 변화 가능</td>
+</tr>
+<tr>
+<td>개발비·특허</td>
+<td>개발비는 청구해 받고 특허는 KT&amp;G 귀속. 최소 물량 보증은 «옛날엔 있었는데 지금은 모르겠다»</td>
+</tr>
+<tr>
+<td>다른 담배회사</td>
+<td>현재 다른 ODM 문의 없음. 다른 회사와 사업한 «사례»(법적 분쟁) 때문에 선호하지 않음. 글로<span class="src">(추정)</span> 모델 요청을 검토했으나 구조가 좋지 않아 안 함</td>
+</tr>
+<tr>
+<td>시장</td>
+<td>연간 1,500~2,000억이 «일반적 수준», 더 크려면 신규 국가 추가가 필요. 우크라이나 등 전쟁 지역 공급 차질 언급</td>
+</tr>
+</tbody>
+</table>
+<h3>3-2. 모바일 (삼성): 4분기 감산</h3>
+<ul>
+<li>회사: 올해 케이스·배터리팩이 좋았으나 4분기 들어 삼성 감산. 메모리 등 부품값이 오르자 세트 가격을 올렸고 물량이 줄었다는 투자자 설명에 동의</li>
+<li>배터리팩 증가 이유: 삼성SDI가 셀 인증을 받은 모델이 «물리적으로» 늘었기 때문. 경쟁 구도는 «과거에도 비슷»</li>
+<li>케이스: A 시리즈가 주력, 플래그십 메탈 가공은 재료 빼고 임가공만 매출로 잡혀 규모가 작음</li>
+<li>충전기: 2023~24년 삼성 충전기가 박스에서 빠지며 줄었다가 AS용 모델, 다이소 충전기가 더해져 회복(DART 충전기 2024년 9억 → 2025년 134억)</li>
+<li>회사는 삼성 베트남 공장 유휴 인력 30~40% 정리 목적이라는 «소문»도 전함(회사가 소문이라고 못 박음, 확인 안 됨)</li>
+</ul>
+<h3>3-3. EV 배터리팩 (용인 공장)</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>회사 설명</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>출하</td>
+<td>11월(미팅 달) 첫 출하. 외부: 2026-12-07 지디넷코리아가 양산 보도</td>
+</tr>
+<tr>
+<td>범위</td>
+<td>셀만 받아 사출·회로·조립까지 완제품 팩. 차에 그대로 들어가는 크기</td>
+</tr>
+<tr>
+<td>고객</td>
+<td>LG엔솔 경유, 최종 고객 체리 스페인 바르셀로나 공장(유럽 모델). 외부: LG엔솔·체리 46시리즈 원통형 셀 약 8GWh 계약(2025-06 보도)</td>
+</tr>
+<tr>
+<td>매출 규모</td>
+<td>1개 모델, 셀 빼고 연 500~600억. 라인 능력 기준은 600~800억(음성 불명확)</td>
+</tr>
+<tr>
+<td>이익률</td>
+<td>«해봐야 안다». 자동차 품질 기준을 맞춘 경험 자체는 긍정적이라고 함</td>
+</tr>
+<tr>
+<td>공장</td>
+<td>A동 카트리지 라인, B동 한 층 체리 라인, 한 층 EV 샘플 라인. 이 공간에서 더 늘리긴 어렵고 추가 모델은 현지 생산 검토</td>
+</tr>
+<tr>
+<td>투자</td>
+<td>최근 3~4년 누적 1,800억대 중 공장 900~1,000억이 가장 큼, 다음이 EV 라인(라인당 «몇 백억»). AMR(자율이동로봇)까지 넣은 자동화</td>
+</tr>
+<tr>
+<td>한국 생산 이유</td>
+<td>처음 하는 사업이라 기술진이 있는 한국에서 먼저 안정화</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>DART: 3Q26 말 유형자산 2,963억, 3분기 누적 신규 취득 344억, 건설중인자산 기말 353억(기간 중 취득 258억, 본계정 대체·환율 등 기타 증감 -339억)</li>
+</ul>
+<h3>3-4. ESS BMS (LG엔솔)</h3>
+<ul>
+<li>회사: 원통형 셀용 BMS를 호치민 법인에서 생산, 유럽·호주가 주력이고 북미는 «조금씩 시작». 2027년 안에 북미가 본격화, 상반기도 가능</li>
+<li>규모: «영업에서 하는 얘기» 연 800~900억(음성 불명확), 마진은 회로 사업에서 «괜찮은 편»</li>
+<li>증설은 북미 현지 생산을 먼저 검토(유럽보다 가능성 높음)</li>
+<li>삼성SDI ESS는 접촉은 있으나 «가능성 없다». BMS를 공급할 수 있는 업체가 많지 않다고 함</li>
+<li>과거 LG전자 가정용 ESS는 2024년 말 종료(DART ESS 배터리팩 2023년 314억 → 2024년 98억 → 2025년 2억과 맞음)</li>
+</ul>
+<h3>3-5. 기타 신사업</h3>
+<ul>
+<li>인도 혼다 교체형 배터리(MPP): 2027년 말~2028년 초 종료 예상. 이후 일본 완성차 하이브리드·PHEV 팩으로 잇는 방안 개발 중, 중간 공백 가능</li>
+<li>로봇 배터리: 기존 셀 타입으로 샘플 대응, 2026~27년 샘플 단계. 매출 연결 가능성은 «떨어져 있다». 로봇에는 전고체가 유리하다는 의견이 많다고 함</li>
+</ul>
+<h3>3-6. 환율</h3>
+<ul>
+<li>회사: 달러 거래 비중이 커서 달러 강세가 플러스였음. 매입·매출 모두 달러라 일부 자연 헤지, 인도 법인은 노출. 러시아향 일부 전자담배 모델은 위안화 결제. 3분기 환율 영향은 «아직 따져보지 않았다»</li>
+<li>DART 3Q26: 외환차손 82.2억, 외화환산손실 48.3억, 외환차익 37.7억, 외화환산이익 -17.5억 → 외환 관련 순손실 110.3억<span class="src">(내 계산)</span></li>
+</ul>
+<div class="chart"><div class="ct">3Q26 금융비용 구성 (DART)</div><svg viewBox="0 0 760 196" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">외환차손</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">82.2억 (47%)</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">외화환산손실</text><rect x="170" y="48" width="258.5" height="22" rx="3" fill="#2f6fbf"/><text x="436.5" y="64" font-size="13" fill="#222">48.3억 (28%)</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">이자비용</text><rect x="170" y="84" width="149.9" height="22" rx="3" fill="#2f6fbf"/><text x="327.9" y="100" font-size="13" fill="#222">28억 (16%)</text><text x="160" y="136" font-size="13.5" text-anchor="end" fill="#222">파생상품평가손실</text><rect x="170" y="120" width="74.4" height="22" rx="3" fill="#2f6fbf"/><text x="252.4" y="136" font-size="13" fill="#222">13.9억 (8%)</text><text x="160" y="172" font-size="13.5" text-anchor="end" fill="#222">기타</text><rect x="170" y="156" width="5.4" height="22" rx="3" fill="#2f6fbf"/><text x="183.4" y="172" font-size="13" fill="#222">1억 (1%)</text></svg></div>
+<h2>4. 주요 질의응답</h2>
+<table>
+<thead>
+<tr>
+<th>질문</th>
+<th>회사 답</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>전자담배 수익성은?</td>
+<td>10% 안팎, 모델별 격차. 믹스하면 올해까지 그 정도, 혹은 싱글 후반</td>
+</tr>
+<tr>
+<td>2분기 실적이 1분기보다 빠진 이유</td>
+<td>고객사가 상반기 목표 물량을 채워 2분기 후반 물량을 3분기로 넘김</td>
+</tr>
+<tr>
+<td>KT&amp;G 내 점유율</td>
+<td>디바이스 기준 절반 이상, 3사 중 가장 큼</td>
+</tr>
+<tr>
+<td>내년 모바일</td>
+<td>지금 부진이 1Q27까지 이어질 것</td>
+</tr>
+<tr>
+<td>EV 팩 이익률</td>
+<td>처음 하는 사업이라 돌려봐야 판단</td>
+</tr>
+<tr>
+<td>체리가 LG엔솔 셀을 쓰는 이유</td>
+<td>싸서가 아니라 인지도 있는 셀을 쓰려는 분위기(셀 이슈 이후)</td>
+</tr>
+<tr>
+<td>테슬라 참여 가능성</td>
+<td>테슬라 얘기는 못 들음</td>
+</tr>
+<tr>
+<td>2022년 최고 매출을 넘을 수 있나</td>
+<td>모바일만 아니었으면 가능성 있음</td>
+</tr>
+<tr>
+<td>2027년 EV·BMS 추가 매출 1,000~1,500억?</td>
+<td>그 정도 예상, 모바일이 변수. BMS가 먼저 실적에 잡힘</td>
+</tr>
+<tr>
+<td>주주환원</td>
+<td>투자할 것이 많아서(계획 언급 없음)</td>
+</tr>
+<tr>
+<td>자동화 효과</td>
+<td>인건비 경쟁력이 줄어드는 것을 메우려는 것</td>
+</tr>
+<tr>
+<td>ESS·EV 단가 협상 주기</td>
+<td>삼성처럼 분기마다는 아님</td>
+</tr>
+<tr>
+<td>주가 하락에 대한 경영진 언급</td>
+<td>상황은 다들 인지, 특별한 언급은 없다는 취지</td>
+</tr>
+</tbody>
+</table>
+<h2>5. 밸류에이션</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>값</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>종가</td>
+<td>6,230원(2026-12-16), 미팅일 11/03 5,600원, 3분기보고서 뒤 11/17 4,945원</td>
+<td>네이버 증권</td>
+</tr>
+<tr>
+<td>52주 범위</td>
+<td>4,400~14,490원</td>
+<td>네이버 증권</td>
+</tr>
+<tr>
+<td>보통주 시가총액</td>
+<td>1,576억(보통주 25,291,210주 × 6,230원)</td>
+<td>DART·내 계산(네이버 시총 1,576억과 일치)</td>
+</tr>
+<tr>
+<td>PER(최근 4분기)</td>
+<td>4.8배(순이익 326.8억 = 4Q25~3Q26 합)</td>
+<td>내 계산</td>
+</tr>
+<tr>
+<td>PER(네이버)</td>
+<td>5.55배(EPS 1,123원)</td>
+<td>네이버 증권</td>
+</tr>
+<tr>
+<td>PBR</td>
+<td>0.52배(3Q26 말 자본총계 3,053억 기준) / 네이버 0.59배</td>
+<td>내 계산·네이버 증권</td>
+</tr>
+<tr>
+<td>컨센서스</td>
+<td>네이버 추정 PER 없음(N/A, 12/16 조회)</td>
+<td>네이버 증권</td>
+</tr>
+<tr>
+<td>외부 전망</td>
+<td>2026F 매출 8,750억, 영업이익 541억(한국IR협의회 2026-08-10 리포트, 검색 요약으로 확인, 원문 표 대조 못 함)</td>
+<td>외부</td>
+</tr>
+<tr>
+<td>배당</td>
+<td>주당 100원, 배당수익률 1.62%</td>
+<td>네이버 증권</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>PER 차이: 내 계산은 보통주 시총만 썼고, DART 발행주식에는 우선주 3,818,251주가 따로 있음. 네이버 EPS 기준과 분모가 다를 수 있음</li>
+<li>회사가 주가에 대해 한 말: «최근에 너무 떨어져서», 경영진도 상황은 인지하고 있다는 정도.</li>
+</ul>
+<h2>6. 리스크</h2>
+<ol>
+<li><strong>모바일 4분기 급감:</strong> 매출의 절반 가까이(케이스 37.4% + 폰 배터리팩 15.9%)가 삼성 휴대폰. 회사도 1Q27까지 부진을 예상</li>
+<li><strong>고객 집중:</strong> 삼성 58%, KT&amp;G 26%<span class="src">(DART)</span>. 전자담배는 다른 고객을 받지 않는 구조라 KT&amp;G 물량·가격에 그대로 묶임</li>
+<li><strong>EV 팩 수익성 미확인:</strong> 한 모델·한 고객(체리 유럽), 이익률은 «돌려봐야». 추가 모델은 현지 공장이 필요해 또 투자가 들 수 있음</li>
+<li><strong>환율·차입:</strong> 3Q26 외환 관련 순손실 110억<span class="src">(내 계산)</span>, 이자비용 분기 28억. 단기차입금 1,686억(DART 3Q26 말)</li>
+<li><strong>마진 하락 추세:</strong> 매출총이익률 15.3%(4Q25) → 10.4%(3Q26). 미팅에서 원인 설명 없음</li>
+</ol>
+<section class="box warn"><h2>검증실</h2>
+<h3>틀릴 수 있는 곳</h3>
+<ol>
+<li><strong>«8천억대» 해석:</strong> 3분기 누적이 7,150억이라 8천억대는 4분기 850억~1,850억을 뜻한다. 회사가 3분기 실적 확정 전(11/03)에 보수적으로 말한 것일 수도, 4분기 모바일 급감을 실제로 예상한 것일 수도 있다. 이 노트는 어느 쪽인지 정하지 않았다</li>
+<li><strong>ESS BMS 매출 규모:</strong> «80~900»을 연 800~900억으로 읽었다. 3Q26 누적 매출 7,150억에 견주면 큰 숫자이고, 공시 제품 표에는 ESS BMS 줄이 따로 없다. «80~90억»일 가능성도 배제하지 못함(음성 불명확)</li>
+<li><strong>화자 구분:</strong> 숫자 일부(«작년에 2천억 정도 했어요», «라인 하나가 300억~400억»)는 참석자 6이 말했는데, 이 사람이 회사 측인지 투자자인지 녹음만으로 알 수 없다. 이 노트는 참석자 1만 회사 발언으로 표시했다</li>
+</ol>
+<h3>숫자 대조</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>회사 발언</th>
+<th>DART·외부</th>
+<th>판정</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2025 전자담배 매출</td>
+<td>«2017억으로 2200억», «2천억 정도»</td>
+<td>2,049억(2025 사업보고서)</td>
+<td>대략 일치, 정확한 숫자는 음성 불명확</td>
+</tr>
+<tr>
+<td>2025 케이스 매출</td>
+<td>3천억 정도</td>
+<td>2,979억</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>2026 상반기 케이스</td>
+<td>1,700억</td>
+<td>1,725억(정정 반기보고서)</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>폰 배터리팩</td>
+<td>«700억», 연 1,300~1,400억 예상</td>
+<td>상반기 711억, 3Q 누적 1,137억</td>
+<td>상반기 수치와 일치</td>
+</tr>
+<tr>
+<td>폰 배터리팩 과거 최대</td>
+<td>«많을 때 1,400억»</td>
+<td>2023년 1,456억</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>과거 최고 매출</td>
+<td>«22년 9천억~1조 좀 안 되게»(투자자)</td>
+<td>2023년 7,512억(2025 3분기보고서 비교 수치, 중단영업 차감)</td>
+<td>2022년 수치는 미확인. 재작성 기준 차이 가능</td>
+</tr>
+<tr>
+<td>LG전자 가정용 ESS</td>
+<td>2024년 말 종료</td>
+<td>ESS 팩 2023년 314억 → 2024년 98억 → 2025년 2억</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>투자 누적</td>
+<td>1,800억대</td>
+<td>3Q26 누적 취득 344억, 유형자산 2,963억</td>
+<td>누적 기간 대조 못 함</td>
+</tr>
+<tr>
+<td>EV 첫 출하</td>
+<td>11월</td>
+<td>지디넷코리아 12/07 양산 보도</td>
+<td>대체로 일치</td>
+</tr>
+<tr>
+<td>체리 공장</td>
+<td>스페인 바르셀로나</td>
+<td>한국경제 2025-06-16, LG엔솔 셀 체리 바르셀로나 공장 공급</td>
+<td>일치</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box mint"><h2>핵심 결론</h2>
+<ul>
+<li>2026년 3분기까지 실적은 모바일과 전자담배가 받쳤으나, 미팅 시점에 회사는 모바일 4분기 감산을 가장 큰 변수로 꼽았다<span class="src">(회사)</span></li>
+<li>3Q26은 매출이 늘었는데 매출총이익률 10.4%, 영업이익률 3.4%로 낮고, 환손실로 순손실이 났다<span class="src">(DART)</span>. 1Q26 영업이익률 7.5%에서 크게 내려왔다</li>
+<li>새 숫자는 EV 팩(셀 제외 연 500~600억)과 ESS BMS(연 800~900억, 음성 불명확)다. 둘 다 LG엔솔 경유이고 이익률은 아직 공개되지 않았다<span class="src">(회사)</span></li>
+<li>전자담배는 KT&amp;G 단일 고객, 연 2천억 수준이 «일반적»이라는 회사 설명대로라면 성장보다 유지 사업에 가깝다<span class="src">(내 판단)</span></li>
+<li>주가는 PER 4.8배, PBR 0.52배<span class="src">(내 계산)</span>로 낮지만 3Q26 이후 4분기 모바일 실적을 확인하기 전이다</li>
+<li><strong>한 줄:</strong><mark> 모바일이 꺾이는 4분기에 EV 팩·ESS BMS가 처음 매출로 들어오는 국면이며, 2027년 숫자는 두 신사업 이익률과 모바일 회복 시점에 달렸다</mark></li>
+</ul>
+</section><h2>부록 A. 용어 설명집</h2>
+<table>
+<thead>
+<tr>
+<th>약어·용어</th>
+<th>원어</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BMS</td>
+<td>Battery Management System</td>
+<td>배터리 셀의 전압·온도를 감시하고 충방전을 제어하는 회로</td>
+</tr>
+<tr>
+<td>ESS</td>
+<td>Energy Storage System</td>
+<td>전력을 저장했다가 쓰는 대형 배터리 설비</td>
+</tr>
+<tr>
+<td>EV</td>
+<td>Electric Vehicle</td>
+<td>전기차</td>
+</tr>
+<tr>
+<td>PHEV</td>
+<td>Plug-in Hybrid Electric Vehicle</td>
+<td>외부 충전이 되는 하이브리드차</td>
+</tr>
+<tr>
+<td>MPP</td>
+<td>Mobile Power Pack</td>
+<td>혼다의 교체형 배터리 팩</td>
+</tr>
+<tr>
+<td>사급(유상사급)</td>
+<td>—</td>
+<td>고객이 원재료(셀)를 공급하고 부품사가 가공해 납품. 셀 값은 매출에서 빼고 순액으로 잡음</td>
+</tr>
+<tr>
+<td>ODM</td>
+<td>Original Design Manufacturing</td>
+<td>제조사가 설계까지 맡아 고객 브랜드로 생산</td>
+</tr>
+<tr>
+<td>CR</td>
+<td>Cost Reduction</td>
+<td>고객사의 정기 납품가 인하 요구</td>
+</tr>
+<tr>
+<td>PO</td>
+<td>Purchase Order</td>
+<td>발주서. 이랜텍은 수주잔고 없이 PO 단납기로 생산</td>
+</tr>
+<tr>
+<td>CAPEX</td>
+<td>Capital Expenditure</td>
+<td>설비투자</td>
+</tr>
+<tr>
+<td>AMR</td>
+<td>Autonomous Mobile Robot</td>
+<td>공장 안에서 자재를 나르는 자율이동로봇</td>
+</tr>
+<tr>
+<td>다크 팩토리</td>
+<td>Dark Factory</td>
+<td>사람 없이 관제실만으로 돌리는 무인 공장</td>
+</tr>
+<tr>
+<td>46시리즈</td>
+<td>—</td>
+<td>지름 46mm 원통형 배터리 셀(LG엔솔)</td>
+</tr>
+<tr>
+<td>매출총이익률</td>
+<td>Gross Margin</td>
+<td>(매출 − 매출원가) ÷ 매출</td>
+</tr>
+</tbody>
+</table>
+<h2>부록 B. 출처</h2>
+<ul>
+<li>원문: 2026-11-03 이랜텍 탐방 (클로바노트 59:52, 팀 이너프 자료방 2026-11-05 게시)</li>
+<li>DART 이랜텍(corp_code 00206659): 2026년 3분기보고서 20261113000433 / 반기보고서 기재정정 20261007000338 / 1분기보고서 20260515000124 / 2025년 사업보고서 20260316001438 / 2025년 3분기보고서 20251114000265 / 2025년 반기·1분기보고서(20250814002474, 20250515001137) / 2024년 사업보고서 20250327001006 및 분기·반기보고서</li>
+<li>네이버 증권 이랜텍(054210) 시세·투자지표, 2026-12-16 조회</li>
+<li><a href="https://zdnet.co.kr/view?no=20261207191624">지디넷코리아, 2026-12-07, 이랜텍 EV 배터리팩 양산</a></li>
+<li><a href="https://www.hankyung.com/article/2025061687331">한국경제, 2025-06-16, LG엔솔 체리에 46시리즈 공급</a></li>
+<li><a href="https://ceoscoredaily.com/page/view/2025061616264211375">CEO스코어데일리, 2025-06-16, 체리자동차와 46시리즈 공급계약</a></li>
+<li><a href="https://stock.pstatic.net/stock-research/company/74/20260810_company_721069000.pdf">한국IR협의회, 2026-08-10, 이랜텍 기업 리포트(PDF)</a></li>
+</ul><script type="module">import m from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";m.initialize({startOnLoad:true,theme:"base",themeVariables:{primaryColor:"#eaf2fd",primaryBorderColor:"#2f6fbf",lineColor:"#555",fontFamily:"-apple-system,Apple SD Gothic Neo,sans-serif"}});</script></body></html>
