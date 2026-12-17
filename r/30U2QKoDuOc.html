@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;none&#x27;; script-src &#x27;none&#x27;; style-src &#x27;unsafe-inline&#x27; https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src &#x27;none&#x27;; img-src &#x27;none&#x27;; media-src &#x27;none&#x27;; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>이제 좀 올라주라 - 코리아 디스카운트 2편</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&amp;family=Noto+Sans+KR:wght@300;400;500&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<style>
+/* Trusted report design. Model content never supplies CSS or class names. */
+:root {
+  --bg:#f7f5f1; --surface:#ffffff; --surface2:#f0ede8;
+  --border:#e0dbd2; --accent:#9a6f2e; --accent2:#2e7a8f;
+  --green:#067a52; --red:#b91c1c; --amber:#b45309; --purple:#6d28d9;
+  --text-primary:#1e1a14; --text-secondary:#6b6258;
+  --text-muted:#aaa09a; --faint:#c4bdb4;
+  --serif:'Noto Serif KR',serif; --sans:'Noto Sans KR',sans-serif; --mono:'JetBrains Mono',monospace;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{background:var(--bg);color:var(--text-primary);font-family:var(--sans);font-weight:300;font-size:18px;line-height:1.9;overflow-x:hidden}
+/* Legacy report emphasis uses Noto Sans KR Medium (500), not Bold (700). */
+strong,b{font-weight:500}
+.brandbar{border-bottom:1px solid var(--border);background:var(--bg)}
+.brandbar-inner{max-width:920px;margin:0 auto;padding:.85rem 2rem;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand-name{font-size:16px;font-weight:500;color:var(--text-primary);letter-spacing:.01em}
+.brand-link{font-family:var(--mono);font-size:14px;color:var(--accent2);text-decoration:none;border-bottom:1px solid transparent}
+.brand-link:hover{border-bottom-color:var(--accent2)}
+.hero{max-width:920px;margin:0 auto;padding:4rem 2rem 2.8rem;border-bottom:1px solid var(--border);background:linear-gradient(180deg,#ede9e2 0%,var(--bg) 100%)}
+.hero-eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.14em;color:var(--accent);text-transform:uppercase;margin-bottom:1rem}
+.hero-title{font-family:var(--serif);font-size:clamp(calc(1.6rem + 1px),calc(4.5vw + 1px),calc(2.6rem + 1px));font-weight:700;line-height:1.3;margin-bottom:1rem;word-break:keep-all;overflow-wrap:break-word;text-wrap:balance}
+.hero-title strong{color:var(--accent);font-weight:700}
+.hero-sub{font-size:17px;color:var(--text-secondary);max-width:560px;line-height:1.85;word-break:keep-all;overflow-wrap:break-word}
+.hero-link{display:inline-block;margin-top:.8rem;font-size:14px;font-family:var(--mono);color:var(--accent2);text-decoration:none;border-bottom:1px solid var(--accent2);padding-bottom:1px;opacity:.8}
+.hero-link:hover{opacity:1}
+main{max-width:920px;margin:0 auto;padding:0 2rem 6rem}
+/* Always visible: documents remain usable offline and with scripting disabled. */
+.section{padding:3.2rem 0 0;opacity:1}
+.sec-header{display:flex;align-items:center;gap:10px;margin-bottom:1.5rem;padding-bottom:.8rem;border-bottom:1px solid var(--border)}
+.sec-num{font-family:var(--mono);font-size:14px;color:var(--faint)}
+.sec-badge{display:inline-block;font-size:14px;font-weight:500;padding:3px 9px;border-radius:4px;font-family:var(--mono)}
+.sec-title{font-family:var(--serif);font-size:21px;font-weight:700;color:var(--text-primary);word-break:keep-all;overflow-wrap:break-word}
+.sec-ts{margin-left:auto;flex:0 0 auto;font-family:var(--mono);font-size:14px;color:var(--accent2);text-decoration:none;border:1px solid var(--border);border-radius:5px;padding:2px 8px;white-space:nowrap}
+.sec-ts:hover{border-color:var(--accent2)}
+.badge-accent{background:rgba(154,111,46,.12);color:var(--accent)}
+.badge-teal{background:rgba(46,122,143,.12);color:var(--accent2)}
+.badge-green{background:rgba(6,122,82,.12);color:var(--green)}
+.badge-red{background:rgba(185,28,28,.12);color:var(--red)}
+.badge-amber{background:rgba(180,83,9,.12);color:var(--amber)}
+.badge-purple{background:rgba(109,40,217,.12);color:var(--purple)}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:1.3rem 1.4rem;margin-bottom:10px}
+.card.hl{border-left:3px solid var(--accent2);border-radius:0 10px 10px 0;background:rgba(46,122,143,.03)}
+.card.good{border-left:3px solid var(--green);border-radius:0 10px 10px 0;background:rgba(6,122,82,.03)}
+.card.bad{border-left:3px solid var(--red);border-radius:0 10px 10px 0;background:rgba(185,28,28,.03)}
+.card.note{border-left:3px solid var(--amber);border-radius:0 10px 10px 0;background:rgba(180,83,9,.03)}
+.card.bq{border-top:3px solid var(--accent);border-radius:0 0 10px 10px;background:rgba(154,111,46,.03)}
+.card-title{font-size:17px;font-weight:500;color:var(--text-primary);margin-bottom:.5rem;display:flex;align-items:flex-start;gap:7px;flex-wrap:wrap;overflow-wrap:break-word}
+.card-body{font-size:16.5px;color:var(--text-secondary);line-height:1.82;word-break:keep-all;overflow-wrap:break-word}
+.card-body strong{color:var(--text-primary);font-weight:500}
+.blockquote{font-family:var(--serif);font-size:20px;font-weight:700;color:var(--text-primary);line-height:1.5;margin-bottom:.5rem;word-break:keep-all;overflow-wrap:break-word}
+.ex{margin-top:.9rem;background:var(--surface2);border-radius:7px;padding:.9rem 1rem}
+.ex p{font-size:16px;color:var(--text-secondary);line-height:1.75;word-break:keep-all;overflow-wrap:break-word}
+.badge{display:inline-block;font-size:14px;font-weight:500;padding:2px 8px;border-radius:4px;margin-right:5px;font-family:var(--mono)}
+/* Original optional charts, with exact bar geometry and always-visible values. */
+.viz{margin:1rem 0 .4rem;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:1.2rem 1.3rem}
+.viz-title{font-family:var(--mono);font-size:13.5px;letter-spacing:.08em;color:var(--text-muted);text-transform:uppercase;margin-bottom:1rem}
+.bar-row{display:flex;align-items:center;gap:10px;margin-bottom:.65rem}
+.bar-row:last-child{margin-bottom:0}
+.bar-label{flex:0 0 120px;font-size:15.5px;color:var(--text-secondary);text-align:right;word-break:keep-all;overflow-wrap:break-word;line-height:1.35}
+.bar-track{flex:1;min-width:0;background:var(--surface2);border-radius:5px;height:24px;overflow:hidden}
+.bar-fill{height:100%;border-radius:5px;background:linear-gradient(90deg,var(--accent2),var(--accent))}
+.bar-value{flex:0 0 160px;font-family:var(--mono);font-size:14.5px;font-weight:600;color:var(--text-primary);text-align:right;word-break:keep-all;overflow-wrap:break-word}
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.stat-box{background:var(--surface2);border-radius:8px;padding:1rem .8rem;text-align:center}
+.stat-num{font-family:var(--serif);font-size:calc(1.75rem + 1px);font-weight:700;color:var(--accent);line-height:1.1;overflow-wrap:anywhere}
+.stat-cap{font-size:14.5px;color:var(--text-secondary);margin-top:5px;line-height:1.5;word-break:keep-all;overflow-wrap:break-word}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.flow-step{flex:1 1 0;min-width:74px;background:var(--surface2);border:1px solid var(--border);border-radius:8px;padding:.7rem .5rem;text-align:center;font-size:15px;color:var(--text-primary);word-break:keep-all;overflow-wrap:break-word;line-height:1.4}
+.flow-step .s{display:block;font-family:var(--mono);font-size:12.5px;color:var(--text-muted);margin-bottom:2px}
+.flow-arrow{color:var(--accent);font-size:17px;flex:0 0 auto}
+.briefing{padding-top:2.6rem}
+.briefing-inner{background:rgba(154,111,46,.045);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:0 10px 10px 0;padding:1.4rem 1.5rem}
+.briefing-label{font-family:var(--mono);font-size:14px;font-weight:500;letter-spacing:.12em;color:var(--accent);text-transform:uppercase;margin-bottom:1rem}
+.briefing-list{list-style:none}
+.briefing-list li{position:relative;padding-left:1.4rem;margin-bottom:.75rem;font-size:17px;line-height:1.78;color:var(--text-secondary);word-break:keep-all;overflow-wrap:break-word}
+.briefing-list li:last-child{margin-bottom:0}
+.briefing-list li::before{content:"▶";position:absolute;left:0;top:.12rem;color:var(--accent);font-size:12px}
+.briefing-list li strong{color:var(--text-primary);font-weight:500}
+.analysis-notice{font-size:16px;color:var(--text-secondary);margin-bottom:1rem;word-break:keep-all;overflow-wrap:break-word}
+footer{border-top:1px solid var(--border);padding:2rem;text-align:center;font-size:13px;color:var(--text-secondary);font-family:var(--mono)}
+footer a{color:var(--accent2)}
+@media(max-width:600px){
+  .hero,main{padding-left:1rem;padding-right:1rem}
+  .brandbar-inner{padding-left:1rem;padding-right:1rem}
+  .brand-link{font-size:12.5px}
+  .hero-title{font-size:calc(1.5rem + 1px)}
+  .sec-title{font-size:19px}
+  .sec-header{flex-wrap:wrap}
+  .card{padding:1rem 1.1rem}
+  .bar-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:6px 10px;margin-bottom:1rem}
+  .bar-label{grid-column:1;grid-row:1;font-size:14.5px;text-align:left}
+  .bar-value{grid-column:2;grid-row:1}
+  .bar-track{grid-column:1/-1;grid-row:2;width:100%}
+  .flow{flex-direction:column;align-items:stretch}
+  .flow-step{flex-basis:auto;min-width:0;width:100%}
+  .flow-arrow{align-self:center;transform:rotate(90deg);line-height:1}
+}
+@media print{
+  html,body{overflow:visible}
+  .hero{padding-top:2rem}
+  main{padding-bottom:2rem}
+  .card,.briefing-inner,.viz{break-inside:avoid}
+  .sec-header{break-after:avoid}
+}
+
+</style>
+</head>
+<body>
+<div class="brandbar"><div class="brandbar-inner">
+<span class="brand-name">엉드루</span>
+<a class="brand-link" href="https://www.youtube.com/@%EC%97%89%EB%93%9C%EB%A3%A8" target="_blank" rel="noopener noreferrer">youtube.com/@엉드루</a>
+</div></div>
+<header class="hero">
+<div class="hero-eyebrow">영상 내용 정리 · 2026-12-15</div>
+<h1 class="hero-title">이제 좀 올라주라 - 코리아 디스카운트 2편</h1>
+<p class="hero-sub">현금이 시총보다 많은 A사를 예로, 상속세 개정·의무공개매수·대전환 위원회가 <strong>«아무 거래도 없는 해에도 내 한 주가 제대로 대접받는가»</strong>를 바꿀 수 있는지 짚은 해설</p>
+<a class="hero-link" href="https://www.youtube.com/watch?v=30U2QKoDuOc" target="_blank" rel="noopener noreferrer">▶ 원본 영상 보기</a>
+</header>
+<main>
+<section class="briefing" id="briefing"><div class="briefing-inner">
+<h2 class="briefing-label">핵심 브리핑</h2>
+<ul class="briefing-list">
+<li>순현금 4,500억 원에 시가총액 2,040억 원인 A사(실명 비공개)를 예로, 회사 돈 500억 원으로 땅을 사면 장부상 «현금과 시총의 차이»는 줄지만 주주에게는 «그 돈을 왜 우리에게 안 줬나»가 첫 질문이라는 문제 제기. 3분기 보고서 기준 순현금은 약 4,331억 원, 최근 네 분기 순이익은 698억 원에서 553억 원으로 줄었다고 갱신.</li>
+<li>경영진의 «불황 대비» 논리에는 동의하되 «얼마를 모으면 충분한가»를 물어야 한다는 주장. 9개월 영업현금 약 587억 원에서 설비투자를 뺀 약 330억 원이 남았고, 연 10% 기회비용이면 10년 뒤 500억 원은 지금 약 193억 원 가치라 «언제 돌려받느냐»가 주가에 반영된다고 설명.</li>
+<li>12월 2일 통과한 상속·증여세 개정으로 일정 조건에서 최대주주 주식을 주당 순자산의 80% 아래로 평가하지 않게 돼, 승계를 앞둔 대주주가 주가를 낮게 둘 이점이 줄어든다고 설명. 다만 8,000원 같은 하한은 세금 계산용일 뿐 누가 그 값에 사 주는 것은 아니고, 업종 PBR 상위 절반 등 예외와 2028년 적용 시점이 있어 A사 해당 여부는 단정하기 어렵다고 유보.</li>
+<li>한국철강은 주식교환 반대주주 매수가격을 9,700원에서 공개매수가와 같은 13,000원으로 올렸고, 다올투자증권은 최대주주 등 5명만 주당 13,007원에 지분을 넘겨 일반주주는 팔 길이 없다는 대비 제시. 의무공개매수는 «주인이 바뀌는 날 남은 주주에게 한 번은 선택권을 주자»는 논의라고 설명.</li>
+<li>같은 500억 원을 배당하면 지분 1% 주주는 세전 5억 원을 받고, 자사주를 사서 소각하면 지분율이 약 1.32%로 올라 주당 순현금이 약 18% 늘어난다는 계산 제시. 메리츠처럼 «그 돈으로 우리 주식을 사는 것보다 더 버느냐»를 투자 기준으로 삼아야 한다는 주장(메리츠 주주환원율 51%→53%→약 62%).</li>
+<li>거래를 앞둔 회사(합병·분할상장·매각)는 마감일이 있어 먼저 달라지지만, 현금만 쌓아 둔 A사는 «업황을 보고 결정» 답변만 반복하며 몇 년 더 제자리일 수 있다는 «절반만 풀리는» 시나리오에 가장 무게. 내년에는 경영권 거래 공시의 일반주주 매도 조건과 A사가 남겨 둔 돈의 사용 내역 두 서류를 보겠다고 정리했으며, 특정 종목 매수·매도 권유는 아니라고 밝힘.</li>
+</ul></div></section>
+<section class="section" id="s1">
+<div class="sec-header">
+<span class="sec-num">01</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">500억 원짜리 땅 질문</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=30U2QKoDuOc&amp;t=0" target="_blank" rel="noopener noreferrer">▶ 0:00</a>
+</div>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>현금이 시총보다 2,460억 원 많은 회사</h3>
+<div class="card-body">1편의 A사는 <strong>순현금 4,500억 원, 시가총액 2,040억 원</strong>입니다. 회사 돈 500억 원으로 땅을 사면 주가가 그대로일 때 두 숫자의 차이는 500억 원 줄어듭니다. 그러나 왜 샀는지, 무엇으로 얼마를 벌지 설명하지 않았다면 주주의 첫 질문은 <strong>«그럴 거면 그 돈을 우리한테 주지 그랬어요»</strong>일 것이라고 했습니다.</div>
+</article>
+<article class="card note">
+<h3 class="card-title"><span class="badge badge-amber">조건·주의</span>제일 먼저 달라질 회사와 달라졌으면 하는 회사는 다르다</h3>
+<div class="card-body">1편 이후 6주 사이 상속·증여세 주식 평가 방식이 바뀌었고 자본시장 대전환 위원회가 출범했습니다. 화자는 회사가 팔리는 날에는 내 주식도 팔 길이 열릴 수 있지만, <strong>A사가 내년에도 팔 생각이 없다면 그해에도 내 한 주의 가치가 달라질 수 있느냐</strong>를 이번 편의 질문으로 삼았습니다.</div>
+</article>
+</section>
+<section class="section" id="s2">
+<div class="sec-header">
+<span class="sec-num">02</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">숫자 갱신: 금고는 오히려 줄었다</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=30U2QKoDuOc&amp;t=86" target="_blank" rel="noopener noreferrer">▶ 1:26</a>
+</div>
+<div class="viz"><div class="viz-title">A사 3분기 보고서 반영</div><div class="stat-grid"><div class="stat-box"><div class="stat-num">4,331억</div><div class="stat-cap">9월 말 순현금(6월 말 4,500억)</div></div><div class="stat-box"><div class="stat-num">553억</div><div class="stat-cap">최근 4분기 순이익(직전 698억)</div></div><div class="stat-box"><div class="stat-num">108억</div><div class="stat-cap">3분기 순이익(작년 253억)</div></div></div></div>
+<article class="card">
+<h3 class="card-title">회사 통장과 내 통장 사이의 밸브</h3>
+<div class="card-body">주식 1,000주를 샀다고 회사 계좌에서 내 몫을 인출할 수는 없어, 1편에서 회사와 주주 사이에 <strong>밸브</strong>를 그렸습니다. 당시 최근 네 분기 698억 원을 벌어 50억 원을 배당해 <strong>100원을 벌면 7원 정도</strong>를 나눈 셈이었습니다.</div>
+</article>
+<article class="card bad">
+<h3 class="card-title"><span class="badge badge-red">리스크·반론</span>경영진이라면 할 말</h3>
+<div class="card-body">3분기에 작년 절반도 못 벌었는데 지금 다 나눠 줬다가 불황이 오면 어쩌냐는 논리가 가능합니다. 실제로 9월까지 설비 등 유형자산 투자는 <strong>257억 원</strong>으로 작년 같은 기간 180억 원보다 늘었습니다.</div>
+</article>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>그래도 남는 현금은 있다</h3>
+<div class="card-body">같은 9개월 영업으로 들어온 현금은 <strong>약 587억 원</strong>, 설비 투자를 빼면 <strong>약 330억 원</strong>입니다. 다른 지출도 있어 전부 나눌 돈은 아니지만, 주주는 <strong>«얼마나 어려워질 때를 대비한 것이고, 얼마를 모으면 충분합니까»</strong>라고 물을 수 있다고 했습니다. 3,000억 원일 때도, 5,000억 원일 때도 같은 답을 들을 수 있기 때문입니다.</div>
+</article>
+<article class="card">
+<h3 class="card-title"><span class="badge badge-amber">비유·예시</span>기다리는 시간의 값</h3>
+<div class="ex"><p>연 10%를 벌 수 있다고 가정하면 10년 뒤 500억 원은 <strong>지금 약 193억 원</strong>이면 만들 수 있습니다. 그래서 주주에게는 금고에 얼마가 있느냐만큼 <strong>그 돈이 언제 내 몫으로 돌아오느냐</strong>가 중요하다는 설명입니다.</p></div>
+</article>
+</section>
+<section class="section" id="s3">
+<div class="sec-header">
+<span class="sec-num">03</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">대주주의 계산서: 배당과 상속세</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=30U2QKoDuOc&amp;t=253" target="_blank" rel="noopener noreferrer">▶ 4:13</a>
+</div>
+<article class="card">
+<h3 class="card-title">대주주가 배당을 싫어한다는 말은 반쪽</h3>
+<div class="card-body">A사 최대주주와 특수관계인 지분은 <strong>62.95%</strong>라 100억 원을 배당하면 세전 약 63억 원이 이쪽으로 갑니다. 배당을 가장 많이 받는 쪽도 대주주라 «대주주는 배당을 싫어한다»는 말로는 다 설명되지 않는다고 했습니다.</div>
+</article>
+<article class="card bad">
+<h3 class="card-title"><span class="badge badge-red">리스크·반론</span>승계가 가까워지면 계산이 달라진다</h3>
+<div class="card-body">상장 주식은 상속·증여일 앞뒤 두 달씩 <strong>넉 달 종가 평균</strong>으로 평가합니다. 100만 주를 넘길 때 평균 주가가 3,000원이면 30억 원, 7,000원이면 70억 원이라 <strong>평가액이 40억 원 차이</strong>가 납니다. 배당을 늘려 주가가 오르면 넘길 때 세금이 늘 수 있다는 것입니다.</div>
+</article>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>12월 2일 개정안: 순자산 80% 하한</h3>
+<div class="card-body">주당 순자산이 1만 원이고 할증이 없다고 가정하면, 새 규정이 적용되는 최대주주 주식은 평균 주가가 8,000원에 못 미칠 때 이익과 재산으로 다시 평가하고 <strong>하한은 주당 8,000원</strong>입니다. 하한에 걸리면 평균 주가가 3,000원이든 7,000원이든 100만 주는 <strong>80억 원</strong>으로 봅니다. 주가를 낮게 둘 이점이 줄어드는 셈입니다.</div>
+</article>
+<article class="card note">
+<h3 class="card-title"><span class="badge badge-amber">조건·주의</span>8,000원은 세금 계산용 숫자</h3>
+<div class="card-body">3,000원에 사 놓고 기다린다고 <strong>누가 8,000원에 사 주지는 않습니다</strong>. 순현금 4,500억 원에 80%를 곱할 수도 없습니다. 순자산에는 공장·땅·외상 채무까지 들어가고 세법 평가는 장부와 다를 수 있습니다. 최근 6개 반기 중 3번 이상 업종 PBR 상위 절반, 기업가치 제고 노력, 경영난, 조세회피 목적 없음 입증 등 <strong>예외</strong>가 있고, 시행령을 봐야 하며 적용은 <strong>2028년 1월 1일 이후</strong> 상속·증여분부터라 A사 해당 여부는 단정하기 어렵다고 했습니다. 주가가 낮다는 사실만으로 일부러 눌렀다고 볼 수도 없다고 덧붙였습니다.</div>
+</article>
+</section>
+<section class="section" id="s4">
+<div class="sec-header">
+<span class="sec-num">04</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">일반 주주의 표는 얼마나 무거운가</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=30U2QKoDuOc&amp;t=433" target="_blank" rel="noopener noreferrer">▶ 7:13</a>
+</div>
+<article class="card bad">
+<h3 class="card-title"><span class="badge badge-red">리스크·반론</span>B사: 주주 제안 배당은 두 해 모두 부결</h3>
+<div class="card-body">1편의 B사 주주들은 작년 주당 700원, 올해 1,200원 배당을 요구했지만 두 해 모두 <strong>이사회가 제안한 200원</strong>이 통과됐습니다.</div>
+</article>
+<article class="card">
+<h3 class="card-title"><span class="badge badge-amber">비유·예시</span>A사 주총의 사라진 1,200만 주</h3>
+<div class="ex"><p>올해 3월 A사 주총에서 <strong>집중투표제 배제</strong> 정관 변경안은 찬성 약 87%, 상근감사 선임안은 찬성 약 65%로 통과됐습니다. 의결권 있는 주식 수가 정관 변경 때 약 2,000만 주, 감사 선임 때 약 798만 주였는데, 감사를 뽑을 때는 <strong>큰 주주가 쓸 수 있는 표에 제한(3% 룰)</strong>이 걸려 집계 대상부터 달라지기 때문입니다. 안건이 달라 찬성률 차이가 전부 이 규칙 때문은 아니지만 <strong>내 천 표의 무게가 달라진 것은 분명</strong>하다고 했습니다.</p></div>
+</article>
+<article class="card note">
+<h3 class="card-title"><span class="badge badge-amber">조건·주의</span>배당 결의에는 제한이 없다</h3>
+<div class="card-body">평소 배당안은 보통결의라 이런 제한이 없어, 최대주주 측이 한 방향으로 표를 던지면 나머지가 다 모여도 이기기 어렵습니다. 다만 올해 8월부터 <strong>물적분할 자회사 상장 때 모회사 주주 동의</strong>를 확인하고, 이때 큰 주주 표를 3%로 제한하는 기준이 생겼습니다.</div>
+</article>
+</section>
+<section class="section" id="s5">
+<div class="sec-header">
+<span class="sec-num">05</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">한국철강과 다올투자증권: 가격표가 있는 경우와 없는 경우</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=30U2QKoDuOc&amp;t=528" target="_blank" rel="noopener noreferrer">▶ 8:48</a>
+</div>
+<article class="card good">
+<h3 class="card-title"><span class="badge badge-green">긍정 논거</span>한국철강: 매수가격이 13,000원으로 올라감</h3>
+<div class="card-body">키스코홀딩스의 한국철강 공개매수가는 주당 <strong>13,000원</strong>이었지만, 이후 주식교환 반대주주 매수청구 가격은 처음에 <strong>9,700원</strong>이었습니다. 공개매수가 끝난 이틀 뒤 한국철강 특별위원회가 외부 회계법인 수익가치 범위 아래쪽도 11,000원이 넘는다며 인상을 권고했고, <strong>11월 27일 이사회가 13,000원으로 올렸습니다</strong>. 1,000주면 330만 원 차이입니다. 위원회 첫 회의(12월 3일)보다 <strong>회사 안에서 먼저 바뀐 변화</strong>라는 점을 눈여겨봤다고 했습니다.</div>
+</article>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>12월 9일 개정 자본시장법</h3>
+<div class="card-body">적용 대상 합병과 주식교환에서는 시장가격·자산가치·미래 수익을 종합해 <strong>공정가격</strong>을 정하고 <strong>이사회 판단 근거를 밝혀야</strong> 합니다. 다음에는 «우리 값은 보수적으로, 상대 회사 미래 이익은 왜 낙관적으로 잡았느냐, 같은 기준이면 몇 주를 더 받느냐»고 물을 수 있다고 했습니다.</div>
+</article>
+<article class="card bad">
+<h3 class="card-title"><span class="badge badge-red">리스크·반론</span>다올투자증권: 일반 주주에겐 가격표가 없음</h3>
+<div class="card-body">유진투자증권이 주주 <strong>다섯 명</strong>에게서 주식을 사 보통주 의결권 약 53.5%를 갖게 되는 계약으로, 최대주주 계약가는 주당 <strong>13,007원</strong>입니다. 다섯 명에 들지 않으면 이 계약으로 팔 수 있는 주식은 <strong>한 주도 없습니다</strong>. 경영권에 웃돈을 낼 수는 있어도 <strong>주인이 바뀌는 날 남은 사람에게 한 번은 선택권을 줘야 한다</strong>는 것이 의무공개매수 논의의 출발점이라고 설명했습니다.</div>
+</article>
+<article class="card">
+<h3 class="card-title"><span class="badge badge-amber">비유·예시</span>100주 회사 예시</h3>
+<div class="ex"><p>10주를 가진 주주가 있고 새 주인이 51주를 사려 할 때, 몇 사람에게서 51주를 먼저 사면 일반 주주는 <strong>0주</strong>를 팝니다. 모든 주주가 같은 조건으로 신청하게 하면 100주가 다 들어와도 각자 신청량의 절반가량, 즉 <strong>10주 중 5주 정도</strong>를 팝니다. 인수자는 똑같이 51주를 삽니다. 다만 경영권을 넘기는 쪽이 자기 주식 절반만 팔 수 있으면 거래가 성사될지도 따져야 하고, <strong>구체적인 비율과 방식은 아직 정해지지 않았다</strong>고 했습니다.</p></div>
+</article>
+<article class="card note">
+<h3 class="card-title"><span class="badge badge-amber">조건·주의</span>제도가 겨냥하는 다섯 부류</h3>
+<div class="card-body">거래소가 공표한 <strong>저PBR 기업 151곳</strong>, 낮은 가격에 지분을 물려주는 회사, 계열사 합병·주식교환 회사, 핵심 사업을 떼어 따로 상장하는 회사, 그리고 <strong>회사를 파는 회사</strong>입니다. A사가 내년에도 아무 거래를 안 하면 이 중 어디에도 해당하지 않을 수 있습니다.</div>
+</article>
+</section>
+<section class="section" id="s6">
+<div class="sec-header">
+<span class="sec-num">06</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">메리츠 방식: 그 돈으로 우리 주식을 사는 것보다 더 버나</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=30U2QKoDuOc&amp;t=743" target="_blank" rel="noopener noreferrer">▶ 12:23</a>
+</div>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>대주주 지분이 줄어드는 것을 받아들인 사례</h3>
+<div class="card-body">김용범 위원장은 <strong>대주주 한 주와 일반 주주 한 주의 가치가 같다</strong>는 원칙을 강조했습니다. 메리츠는 2022년 11월 따로 상장돼 있던 화재와 증권을 지주회사가 100% 갖기로 하고 두 회사 주주에게 지주 주식을 새로 발행해 줬습니다. 조정호 회장 개인 지분율은 <strong>약 76%에서 약 48%</strong>로 내려왔습니다.</div>
+</article>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>남는 돈을 쓰는 기준</h3>
+<div class="card-body">보험·증권에 돈을 더 넣었을 때의 수익과, 지금 가격에 <strong>자사주를 사서 없애는 것</strong>, <strong>현금으로 돌려주는 것</strong>을 한 자리에 놓고 비교합니다. 사업 계획서에 «이거 하면 돈 됩니까»에 더해 <strong>«그 돈으로 우리 주식을 사는 것보다 더 법니까»</strong>를 묻는 방식이라고 했습니다. 메리츠 주주환원율은 2023년 51%, 2024년 53%, 2025년 약 62%였습니다.</div>
+</article>
+<div class="viz"><div class="viz-title">A사 500억 원, 지분 1% 주주 기준</div><div class="stat-grid"><div class="stat-box"><div class="stat-num">세전 5억</div><div class="stat-cap">500억 원 현금 배당 시 내 계좌</div></div><div class="stat-box"><div class="stat-num">1%→1.32%</div><div class="stat-cap">같은 돈으로 자사주 약 4분의 1 매입·소각 시 지분율</div></div><div class="stat-box"><div class="stat-num">45억→53억</div><div class="stat-cap">내 몫 순현금(주당 순현금 약 +18%)</div></div></div></div>
+<article class="card bad">
+<h3 class="card-title"><span class="badge badge-red">리스크·반론</span>자사주 소각의 한계</h3>
+<div class="card-body">최대주주가 한 주도 팔지 않으면 지분율이 약 63%에서 <strong>83% 넘게</strong> 올라가고, 그러려면 나머지 주식 세 주 중 두 주꼴로 사야 합니다. 그동안 주가가 그대로일지, 다 사고 나면 거래가 잘 될지 의문이고, 내 몫 순현금이 53억 원이 돼도 <strong>내 통장에 들어온 돈은 0원</strong>이라고 짚었습니다.</div>
+</article>
+<article class="card note">
+<h3 class="card-title"><span class="badge badge-amber">조건·주의</span>땅을 사는 안도 들어 볼 수 있다</h3>
+<div class="card-body">공장을 지으면 납품처가 정해졌는지, 땅값 말고 기계에 얼마가 더 드는지, 그 돈을 다 넣어도 <strong>자사주 소각보다 한 주가 더 많이 버는지</strong>에 설득력 있는 답이 나오면 땅을 사는 쪽에 손을 들 수 있다고 했습니다.</div>
+</article>
+</section>
+<section class="section" id="s7">
+<div class="sec-header">
+<span class="sec-num">07</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">대전환 위원회의 아홉 명</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=30U2QKoDuOc&amp;t=915" target="_blank" rel="noopener noreferrer">▶ 15:15</a>
+</div>
+<article class="card">
+<h3 class="card-title">표를 모아 본 사람들</h3>
+<div class="card-body"><strong>얼라인파트너스 이창환 대표</strong>는 지분 1% 안팎으로 2022년 SM엔터테인먼트 주총에서 추천 감사를 선임시켰고, 그해 SM은 창업자 개인회사 라이크기획과의 계약을 끝냈습니다. 하버드 경영대학원 교재로도 만들어졌습니다. <strong>트러스톤자산운용 이성원 대표</strong>는 10년 넘게 주주 활동을 해 왔고, 올해 3월 태광산업 감사위원 후보 선임안은 찬성 49.8%로 아깝게 부결됐습니다.</div>
+</article>
+<article class="card">
+<h3 class="card-title">제도를 연구한 사람들</h3>
+<div class="card-body"><strong>김주영 한누리 대표변호사</strong>(주주 보호 모범정관, «자본시장 발전을 저해하는 판례 13선»), <strong>송옥렬 서울대 교수</strong>(이사의 주주 충실의무 상법 개정 찬성 진술), <strong>김우진 서울대 교수</strong>(물적분할 후 자회사 상장 비판, 자사주 소각 의무화 찬성), <strong>이준서 동국대 교수</strong>(공매도 금지의 주가 하락 방어 효과 분석)입니다.</div>
+</article>
+<article class="card">
+<h3 class="card-title">회사 안에서 주주와 소통한 사람들</h3>
+<div class="card-body">주주환원율 50% 이상 목표를 내건 <strong>신한금융 장정운 부사장</strong>, <strong>포스코홀딩스 한영아 IR실장</strong>입니다.</div>
+</article>
+<article class="card note">
+<h3 class="card-title"><span class="badge badge-amber">조건·주의</span>위원회가 할 수 있는 것과 없는 것</h3>
+<div class="card-body">논의 결과는 위원장이 대통령에게 직접 보고하고, 금융위가 12월 11일 행정예고한 훈령안대로라면 <strong>2028년 말까지</strong> 대통령 자문기구로 과제를 제안·점검합니다. 그러나 위원회가 <strong>A사에 배당을 얼마 하라고 지시할 수는 없습니다</strong>.</div>
+</article>
+</section>
+<section class="section" id="s8">
+<div class="sec-header">
+<span class="sec-num">08</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">일반 주주가 기대할 세 가지 변화와 한 장의 표</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=30U2QKoDuOc&amp;t=1205" target="_blank" rel="noopener noreferrer">▶ 20:05</a>
+</div>
+<div class="viz"><div class="viz-title">일반 주주 입장의 기대 변화</div><div class="flow"><div class="flow-step"><span class="s">01</span>경영권이 넘어갈 때 <strong>나도 팔 기회</strong></div><span class="flow-arrow">→</span><div class="flow-step"><span class="s">02</span>지배주주와 이해가 얽힌 거래에서 <strong>나머지 주주 뜻 따로 확인</strong></div><span class="flow-arrow">→</span><div class="flow-step"><span class="s">03</span>현금 많은 저평가 회사의 <strong>자본 배분 표 공개</strong></div></div></div>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>보고 싶은 표의 구성</h3>
+<div class="card-body">첫 줄에 <strong>불황 대비로 남겨 둘 돈과 그 계산 이유</strong>, 둘째 줄에 나머지 돈을 <strong>어디에 얼마 투자하고 언제부터 얼마를 더 벌지</strong>, 마지막 줄에 <strong>얼마 이하면 자사주를 사고 어떤 경우 현금으로 돌려줄지</strong>를 적는 표입니다.</div>
+</article>
+<article class="card good">
+<h3 class="card-title"><span class="badge badge-green">긍정 논거</span>가장 보고 싶은 칸: 작년 숫자 옆 올해 실적</h3>
+<div class="card-body">예를 들어 납품 계약이 잡히면 공장을 짓겠다고 500억 원을 남겼는데 계약이 무산됐다면, 다른 투자처의 새 계산을 보여 주거나 <strong>주주에게 돌려주는 안을 다시 이사회에 올려야</strong> 합니다. 작년에 한 말을 올해 주총에서 이어 물을 수 있게 된다는 것입니다. 위원회 논의도 이해관계 위원의 회피 여부와 부처별 수용 내용이 공개되면 좋겠다고 했습니다.</div>
+</article>
+</section>
+<section class="section" id="s9">
+<div class="sec-header">
+<span class="sec-num">09</span>
+<span class="sec-badge badge-teal">영상 내용</span>
+<h2 class="sec-title">2027년 12월의 세 가지 시나리오</h2>
+<a class="sec-ts" href="https://www.youtube.com/watch?v=30U2QKoDuOc&amp;t=1291" target="_blank" rel="noopener noreferrer">▶ 21:31</a>
+</div>
+<article class="card good">
+<h3 class="card-title"><span class="badge badge-green">긍정 논거</span>잘 풀린 경우: 땅을 사도 납득되는 자료</h3>
+<div class="card-body">A사가 공장 부지를 사겠다며 <strong>주문을 못 받는 물량, 땅값과 기계값을 합친 투자비, 이익이 나기 시작하는 시점, 계약이 늦어질 때 돈의 처리 방법</strong>을 주주에게 보냅니다. 배당이 그대로여도 화자는 <strong>작년보다 비싸게 살 이유</strong>가 생긴다고 했습니다.</div>
+</article>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>절반만 풀리는 경우 (화자가 가장 무게를 둠)</h3>
+<div class="card-body">합병을 앞둔 회사는 날짜와 가격을 내야 하고, 분할 자회사 상장에는 모회사 주주 동의가 필요합니다. 그러나 A사 사장에게 «얼마면 충분합니까»라고 물으면 «내년 업황을 보고», 내년에는 «내후년 업황을 보고»라고 답할 수 있습니다. <strong>합병에는 날짜가 있지만 현금을 들고 있는 데는 마감일이 없어</strong>, 거래를 앞둔 회사부터 조건이 나아지고 A사는 <strong>몇 년 더 제자리</strong>일 수 있다고 봤습니다.</div>
+</article>
+<article class="card bad">
+<h3 class="card-title"><span class="badge badge-red">리스크·반론</span>잘 안 풀리는 경우: 일회성 배당</h3>
+<div class="card-body">배당을 크게 늘려 주가가 뜨지만 이듬해 원래대로 돌아가는 경우입니다. 다음 해에도 <strong>무엇을 기준으로 줄지</strong>를 묻지 않은 것을 그때 깨닫게 됩니다. 반대로 1편의 C사처럼 3년간 투자하고 남은 현금 943억 원에 배당은 약 31억 원인 회사가 배당을 늘리느라 수익성 좋은 설비까지 포기하면 몇 년 뒤 나눌 이익이 줄고, 한 번 실망한 시장은 <strong>다음 약속을 더 싸게 쳐 준다</strong>고 했습니다.</div>
+</article>
+<article class="card note">
+<h3 class="card-title"><span class="badge badge-amber">조건·주의</span>내년에 볼 서류 두 장</h3>
+<div class="card-body">① 다올 같은 경영권 거래 공시에서 <strong>대주주가 받는 가격 옆에 내 주식을 얼마에 몇 주까지 팔 수 있는지</strong> 적혀 있는가. ② A사 결산 자료에 <strong>작년에 쓰겠다고 남긴 돈이 어디로 갔고, 계획이 바뀌었다면 어떻게 하기로 했는지</strong> 적혀 있는가.</div>
+</article>
+<article class="card hl">
+<h3 class="card-title"><span class="badge badge-teal">핵심 논점</span>화자가 말하는 코리아 디스카운트 해소</h3>
+<div class="card-body">500억 원짜리 땅은 장부에서 현금이 땅으로 바뀐 것일 뿐입니다. 화자가 기대하는 해소는 <strong>금고에 같은 돈이 남아 있어도 주주들이 그 돈의 가치를 더 높게 인정해 주는 것</strong>이고, 이사회가 «땅을 사는 게 지금 우리 주식을 사는 것보다 얼마나 나은가»에 숫자로 답하고 주주의 말이 설득력 있으면 계획까지 바꾸는 회사라면 금고 속 돈에 더 높은 값을 쳐 주겠다고 했습니다. 특정 종목 매수·매도 권유가 아니라고 밝혔습니다.</div>
+</article>
+</section>
+</main>
+<footer>출처: <a href="https://www.youtube.com/watch?v=30U2QKoDuOc" target="_blank" rel="noopener noreferrer">엉드루 · 원본 유튜브 영상</a> · 자동 자막 기준 정리이며 수치는 영상 발언 그대로입니다.</footer>
+</body>
+</html>
