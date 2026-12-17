@@ -1,0 +1,532 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>[ISC(반도체)] 261116 콥데이(유안타증권) · 서버 CPU 소켓과 자동화로 내년 매출 30% 이상 목표</title><style>
+:root{--ink:#222;--mut:#555;--line:#e3e6ea;--blue:#2f6fbf;--pink:#c2185b;--mint:#e9f7f2;--mintb:#3aa57a;
+--info:#eaf2fd;--infob:#3b7dd8;--warn:#fff4e5;--warnb:#e08a00;--mark:#fff3a3}
+*{box-sizing:border-box}
+body{font-family:-apple-system,"Pretendard","Apple SD Gothic Neo",sans-serif;background:#fff;color:var(--ink);
+max-width:860px;margin:0 auto;padding:36px 20px 80px;line-height:1.75;font-size:16px}
+h1{font-size:28px;line-height:1.35;margin:0 0 20px;letter-spacing:-.3px}
+h2{font-size:22px;color:var(--ink);margin:44px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:18px;color:var(--blue);margin:28px 0 10px}
+p{margin:8px 0}ul,ol{padding-left:22px;margin:8px 0}li{margin:5px 0}li>ul{margin:3px 0}
+strong{font-weight:700}
+li>strong:first-child,p>strong:first-child{color:var(--pink)}
+.src{color:var(--pink);font-weight:600;font-size:.92em}
+mark{background:var(--mark);padding:0 2px;border-radius:2px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#f4f6f8;font-weight:700}tr:nth-child(even) td{background:#fafbfc}
+blockquote{border-left:4px solid var(--infob);background:var(--info);margin:12px 0;padding:8px 14px;border-radius:0 6px 6px 0}
+code{background:#f2f3f5;padding:1px 5px;border-radius:4px;font-size:.9em}
+a{color:var(--blue)}
+.box{border-radius:10px;padding:6px 20px 12px;margin:22px 0;border:1px solid}
+.box>h2{border:0;margin:12px 0 6px;font-size:19px;padding:0}
+.box.mint{background:var(--mint);border-color:#bfe6d6}.box.mint>h2{color:var(--mintb)}
+.box.info{background:var(--info);border-color:#c9dcf7}.box.info>h2{color:var(--infob)}
+.box.warn{background:var(--warn);border-color:#f3d8a8}.box.warn>h2{color:var(--warnb)}
+.box table td{background:#fff}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:22px 0;background:#fbfcfd}
+.kpi .kt{font-weight:700;font-size:17px}.kpi .ks{color:var(--mut);font-size:13.5px;margin-bottom:12px}
+.kpi .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi .c{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .l{font-size:13px;color:var(--mut)}.kpi .v{font-size:26px;font-weight:800;color:var(--blue);line-height:1.3}
+.kpi .d{font-size:12.5px;color:var(--mut)}
+.chart{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:20px 0;background:#fff}
+.chart .ct{font-weight:700}.chart .cs{color:var(--mut);font-size:13px}
+.chart svg{width:100%;height:auto;display:block;margin-top:6px}
+pre.mermaid{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+</style></head><body><h1>ISC(095340) 콥데이(유안타증권) 정리 — 2026-11-16</h1>
+<section class="box mint"><h2>핵심 요약</h2>
+<ul>
+<li><strong>한 줄:</strong><mark> 반도체 테스트 소켓 업체 ISC는 11/9 유안타 콥데이에서 <mark>3Q26 매출 미스는 수요가 아니라 공장(캐파·검사 병목) 문제</mark>라고 설명하고, 2027년 매출 30% 이상 성장·영업이익률 30~35%를 목표로 제시했다(경영계획 확정 전)</mark></li>
+<li><strong>3Q26 <span class="src">(DART)</span>:</strong> 연결 매출 717.7억(YoY +11.2%, QoQ -1.6%), 영업이익 218.4억, 영업이익률 30.4%. 순이익 148.8억(QoQ -23.3%)</li>
+<li><strong>3분기 미스 <span class="src">(회사)</span>:</strong> 기대치보다 약 110억 낮았던 매출은 캐파 제한과 검사 병목 탓이고, 밀린 매출은 2026년 10월 매출로 반영됐다는 설명</li>
+<li><strong>4Q26·연간 <span class="src">(회사·DART)</span>:</strong> 4분기 매출 가이던스 중간값 920억<span class="src">(회사)</span>. 10/27 공정공시 2026년 매출 3,050억(3,000~3,100억)·영업이익 1,000억(950~1,050억)에서 3분기 누적을 빼면 4분기 매출 920.2억·영업이익 332.2억이 남는다(DART, 내 계산)</li>
+<li><strong>서버 CPU 소켓 <span class="src">(회사)</span>:</strong> 주요 고객사 안 점유율 100%, 북미 A사 70%. 2027년 4분기~2028년 1분기 글로벌 점유율 90% 이상 전망. 2Q26부터 서버용 CPU 수요가 급증했다는 설명</li>
+<li><strong>가격·계약 <span class="src">(회사)</span>:</strong> 메모리 소켓 2026년 상·하반기 각 20% 인상, 비메모리 상반기 30~50% 인상. 장기공급계약(LTA) 6곳 체결·2곳 협의 중, 2027년 매출의 절반가량이 LTA</li>
+<li><strong>캐파·자동화 <span class="src">(회사)</span>:</strong> 2026년 200만 개(가동률 100%) → 2029년 최대 500만 개(가동률 80%). 2026~2027년 CAPEX 1,000억, 베트남 2공장 2027년 4~6월 가동. 자동화율 45% → 80% 이상, 인건비 감소만으로 3Q27 영업이익률 7%p 이상 개선 기대(진행 속도는 계획의 약 60%)</li>
+<li><strong>주의: 회계 변수 <span class="src">(회사)</span>:</strong> 2027년 IFRS 변경으로 환차손익이 영업손익에 들어간다. 수출 비중 90% 이상이라 환율에 따른 영업이익 변동이 커진다</li>
+<li><strong>작성자 메모:</strong> 2027년 성장의 약 70%가 물량. «수요보다 캐파가 실적을 결정하는 구간»의 대표 사례로 ISC를 들었다. 소켓 원재료·기판 납기·장비 반입까지 공급망이 모두 부족하고, 회사도 지금 수요가 실제 필요한 규모인지 «보수적 시각을 병행»한다고 전함</li>
+<li><strong>주가 (네이버 증권):</strong> 발간일 종가 137,000원 → 12/17 121,800원(-11.1%, 내 계산). 시가총액 2조 5,818억, PER(최근 4분기) 33.8배, 컨센서스 PER 31.8배</li>
+</ul>
+<div class="kpi"><div class="kt">ISC 콥데이 핵심 숫자</div><div class="ks">2026-11-16 콥데이(유안타증권) · 유안타증권 리포트, DART 3분기보고서</div><div class="g"><div class="c"><div class="l">4Q26 매출 가이던스</div><div class="v">920억</div><div class="d">중간값, 3Q26 717.7억 대비 +28% (회사·내 계산)</div></div><div class="c"><div class="l">2027 매출 성장</div><div class="v">30% 이상</div><div class="d">영업이익률 30~35% 목표, 경영계획 확정 전 (회사)</div></div><div class="c"><div class="l">서버 CPU 소켓</div><div class="v">100% / 70%</div><div class="d">주요 고객사 안 점유율 / 북미 A사 점유율 (회사)</div></div><div class="c"><div class="l">소켓 캐파</div><div class="v">200만→500만 개</div><div class="d">2026년 → 2029년 최대, CAPEX 1,000억 (회사)</div></div></div></div>
+</section><section class="box mint"><h2>시장의 시각 vs 회사 설명</h2>
+<table>
+<thead>
+<tr>
+<th>시장이 보는 것</th>
+<th>회사 설명</th>
+<th>남는 확인 사항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3Q26 매출 미스 = 수요 둔화 신호</td>
+<td>캐파 제한·검사 병목으로 약 110억 이연, 10월 매출로 반영</td>
+<td>4Q26 실제 매출이 920억 안팎인지</td>
+</tr>
+<tr>
+<td>AI 소켓은 GPU 의존</td>
+<td>2Q26부터 서버 CPU 수요 급증, GPU와 함께 데이터센터 매출 견인</td>
+<td>CPU 소켓 점유율 90% 전망의 근거(고객 수)</td>
+</tr>
+<tr>
+<td>판가는 일회성</td>
+<td>메모리 상·하반기 각 20%, 비메모리 30~50% 인상</td>
+<td>스펙 변화 없는 소켓의 인상 폭(현재 10~20%, 작성자 체크 포인트)</td>
+</tr>
+<tr>
+<td>수주 변동성이 크다</td>
+<td>LTA 6곳 체결·2곳 협의, 2027년 매출 절반가량</td>
+<td>LTA 물량 미달 시 조건(12/9 콥데이에서 현금 페널티로 설명)</td>
+</tr>
+<tr>
+<td>증설은 이익률을 깎는다</td>
+<td>자동화로 인건비 감소, 3Q27 영업이익률 7%p 이상 개선 기대</td>
+<td>자동화 진행률이 계획의 약 60% — 안정화 2026년 말 약속 이행 여부</td>
+</tr>
+<tr>
+<td>환율 하락은 영업외 문제</td>
+<td>2027년부터 환차손익이 영업손익에 반영</td>
+<td>2027년 가이던스에 환율 가정 반영 여부</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box info"><h2>자료 안내</h2>
+<ul>
+<li>원자료: 2026-11-16 소부장 기업 Corporate Day 중간 리뷰 — 유안타증권 반도체 SPOT 리포트 «소부장, 캐파의 시간 — Corporate Day 중간 점검: 1주차 4개사 리뷰와 남은 10개사 관전 포인트»(2026-11-16 발간, PDF 32쪽, 원문 31,042자). 팀 이너프 자료방 메시지 20499, 2026-11-16 23:56 게시(재만)</li>
+<li><strong>작성자:</strong> 유안타증권 리서치센터 반도체 백길현 애널리스트(USCPA), RA 임석민. 마지막 쪽 컴플라이언스 문구 «(작성자: 백길현)»로 확인. 리포트 투자의견 표기: Not Rated(2026-11-16)</li>
+<li>형식: 유안타증권 콥데이·그룹컨콜 14개사 중간 리뷰(글 리포트). 이 회사는 <strong>1주차 미팅 완료 — 2026-11-09(월) 13:30 콥데이</strong>. 녹음·질의응답 원문 없음 — 한 리포트를 회사마다 나눠 정리한 노트 가운데 하나</li>
+<li><strong>표시 규칙:</strong> «회사:»·<span class="src">(회사)</span> = 리포트가 «각 사 Corporate Day 코멘트»로 옮긴 회사 발언(애널리스트가 요약한 간접 인용). «작성자 메모:»·(작성자) = 백길현 애널리스트의 해석·점검 포인트. (컨센) = 리포트가 인용한 에프앤가이드 컨센서스. <span class="src">(DART)</span> = 공시 확인, <span class="src">(내 계산)</span>, <span class="src">(내 판단)</span>, (외부) = 시세·보도</li>
+<li>재무 숫자: DART 연결 2026년 3분기보고서(20261116000017, 2026-11-16 제출), 반기·1분기보고서, 2025년 사업보고서·분기보고서. 분기 값은 누적 차감(4Q25 = 연간 − 3분기 누적)</li>
+<li>음성 인식 정정 목록: 해당 없음(PDF 문서). 다만 PDF 글자 추출이라 실적·밸류에이션 표의 숫자 순서가 뒤섞여 있어, DART 값과 합계로 맞춰 읽었고 맞출 수 없는 칸은 옮기지 않음</li>
+<li>시세: 네이버 증권(2026-11-16·2026-12-17 종가, 2026-12-18 조회)</li>
+<li>외부 대조: 같은 폴더 2026-12-09 ISC 콥데이 정리(IBK투자증권 콥데이 녹음) — 4주 뒤 회사 발언과 견줌(검증실)</li>
+</ul>
+<hr />
+</section><h2>1. 회사 개요</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>내용</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>하는 일</td>
+<td>반도체 후공정 테스트 소켓(실리콘 러버 소켓 등). 칩을 검사장비에 연결하는 소모성 부품</td>
+<td>리포트 «테스트 소켓», 내 판단</td>
+</tr>
+<tr>
+<td>주요 수요</td>
+<td>서버 CPU·GPU 등 AI 데이터센터 칩, HBM4E·SOCAMM2 메모리</td>
+<td>회사</td>
+</tr>
+<tr>
+<td>신제품</td>
+<td>대형 칩렛용 모듈형 소켓 WiDER-Max, 4Q26부터 초도 양산 공급</td>
+<td>회사</td>
+</tr>
+<tr>
+<td>수출 비중</td>
+<td>90% 이상</td>
+<td>회사</td>
+</tr>
+<tr>
+<td>생산</td>
+<td>국내 + 베트남(2공장 2027년 4~6월 가동 예정)</td>
+<td>회사</td>
+</tr>
+</tbody>
+</table>
+<pre class="mermaid">flowchart LR
+  R[원재료·기판&lt;br/&gt;공급 부족] --&gt; I[ISC&lt;br/&gt;소켓 제조·검사&lt;br/&gt;자동화 45%→80%]
+  I --&gt;|서버 CPU 소켓&lt;br/&gt;점유율 100%·70%| C[북미 CPU·GPU 고객]
+  I --&gt;|HBM4E·SOCAMM2 소켓| M[메모리 고객]
+  I --&gt;|WiDER-Max&lt;br/&gt;대형 칩렛용| A[ASIC·TPU 양산 프로젝트]
+</pre>
+<h2>2. 실적 흐름과 가이던스</h2>
+<div class="chart"><div class="ct">분기 매출과 영업이익률</div><div class="cs">DART 연결. 4Q26E는 리포트 인용 컨센서스(매출 927억, 영업이익 308억). 회사 가이던스 중간값은 매출 920억</div><svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><line x1="60" x2="700" y1="290.0" y2="290.0" stroke="#e3e6ea"/><text x="52" y="294.0" font-size="12" text-anchor="end" fill="#555">0</text><line x1="60" x2="700" y1="222.5" y2="222.5" stroke="#e3e6ea"/><text x="52" y="226.5" font-size="12" text-anchor="end" fill="#555">500</text><line x1="60" x2="700" y1="155.0" y2="155.0" stroke="#e3e6ea"/><text x="52" y="159.0" font-size="12" text-anchor="end" fill="#555">1,000</text><line x1="60" x2="700" y1="87.5" y2="87.5" stroke="#e3e6ea"/><text x="52" y="91.5" font-size="12" text-anchor="end" fill="#555">1,500</text><line x1="60" x2="700" y1="20.0" y2="20.0" stroke="#e3e6ea"/><text x="52" y="24.0" font-size="12" text-anchor="end" fill="#555">2,000</text><text x="708" y="294.0" font-size="12" fill="#c2185b">0%</text><text x="708" y="226.5" font-size="12" fill="#c2185b">12.5%</text><text x="708" y="159.0" font-size="12" fill="#c2185b">25%</text><text x="708" y="91.5" font-size="12" fill="#c2185b">37.5%</text><text x="708" y="24.0" font-size="12" fill="#c2185b">50%</text><rect x="77.6" y="247.2" width="44.8" height="42.8" rx="3" fill="#2f6fbf"/><text x="100.0" y="241.2" font-size="12" text-anchor="middle" fill="#222">317</text><text x="100.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">1Q25</text><rect x="157.6" y="220.3" width="44.8" height="69.7" rx="3" fill="#2f6fbf"/><text x="180.0" y="214.3" font-size="12" text-anchor="middle" fill="#222">517</text><text x="180.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q25</text><rect x="237.6" y="202.9" width="44.8" height="87.1" rx="3" fill="#2f6fbf"/><text x="260.0" y="196.9" font-size="12" text-anchor="middle" fill="#222">645</text><text x="260.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q25</text><rect x="317.6" y="192.4" width="44.8" height="97.6" rx="3" fill="#2f6fbf"/><text x="340.0" y="186.4" font-size="12" text-anchor="middle" fill="#222">723</text><text x="340.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">4Q25</text><rect x="397.6" y="197.8" width="44.8" height="92.2" rx="3" fill="#2f6fbf"/><text x="420.0" y="191.8" font-size="12" text-anchor="middle" fill="#222">683</text><text x="420.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">1Q26</text><rect x="477.6" y="191.5" width="44.8" height="98.5" rx="3" fill="#2f6fbf"/><text x="500.0" y="185.5" font-size="12" text-anchor="middle" fill="#222">729</text><text x="500.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q26</text><rect x="557.6" y="193.1" width="44.8" height="96.9" rx="3" fill="#2f6fbf"/><text x="580.0" y="187.1" font-size="12" text-anchor="middle" fill="#222">718</text><text x="580.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q26</text><rect x="637.6" y="164.9" width="44.8" height="125.1" rx="3" fill="#a9c6ec"/><text x="660.0" y="158.9" font-size="12" text-anchor="middle" fill="#222">927</text><text x="660.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">4Q26E</text><polyline fill="none" stroke="#c2185b" stroke-width="2.5" points="100.0,170.7 180.0,146.9 260.0,144.2 340.0,126.4 420.0,103.2 500.0,132.3 580.0,125.8 660.0,110.7"/><circle cx="100.0" cy="170.7" r="4" fill="#c2185b"/><text x="100.0" y="161.7" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">22.1%</text><circle cx="180.0" cy="146.9" r="4" fill="#c2185b"/><text x="180.0" y="137.9" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">26.5%</text><circle cx="260.0" cy="144.2" r="4" fill="#c2185b"/><text x="260.0" y="135.2" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">27%</text><circle cx="340.0" cy="126.4" r="4" fill="#c2185b"/><text x="340.0" y="117.4" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">30.3%</text><circle cx="420.0" cy="103.2" r="4" fill="#c2185b"/><text x="420.0" y="94.2" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">34.6%</text><circle cx="500.0" cy="132.3" r="4" fill="#c2185b"/><text x="500.0" y="123.3" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">29.2%</text><circle cx="580.0" cy="125.8" r="4" fill="#c2185b"/><text x="580.0" y="116.8" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">30.4%</text><circle cx="660.0" cy="110.7" r="4" fill="#c2185b"/><text x="660.0" y="101.7" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">33.2%</text><rect x="60" y="318" width="12" height="12" fill="#2f6fbf"/><text x="78" y="328" font-size="12.5">매출(억원)</text><line x1="250" x2="270" y1="324" y2="324" stroke="#c2185b" stroke-width="2.5"/><text x="276" y="328" font-size="12.5">영업이익률(%)</text></svg></div>
+<h3>2-1. 분기 실적 (연결, DART)</h3>
+<table>
+<thead>
+<tr>
+<th>분기</th>
+<th style="text-align: right;">매출</th>
+<th style="text-align: right;">QoQ</th>
+<th style="text-align: right;">YoY</th>
+<th style="text-align: right;">영업이익</th>
+<th style="text-align: right;">영업이익률</th>
+<th style="text-align: right;">순이익</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1Q25</td>
+<td style="text-align: right;">316.8억</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">69.9억</td>
+<td style="text-align: right;">22.1%</td>
+<td style="text-align: right;">68.3억</td>
+</tr>
+<tr>
+<td>2Q25</td>
+<td style="text-align: right;">516.6억</td>
+<td style="text-align: right;">+63.1%</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">137.1억</td>
+<td style="text-align: right;">26.5%</td>
+<td style="text-align: right;">115.5억</td>
+</tr>
+<tr>
+<td>3Q25</td>
+<td style="text-align: right;">645.2억</td>
+<td style="text-align: right;">+24.9%</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">174.2억</td>
+<td style="text-align: right;">27.0%</td>
+<td style="text-align: right;">162.2억</td>
+</tr>
+<tr>
+<td>4Q25</td>
+<td style="text-align: right;">723.3억</td>
+<td style="text-align: right;">+12.1%</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">219.3억</td>
+<td style="text-align: right;">30.3%</td>
+<td style="text-align: right;">217.4억</td>
+</tr>
+<tr>
+<td>1Q26</td>
+<td style="text-align: right;">682.7억</td>
+<td style="text-align: right;">-5.6%</td>
+<td style="text-align: right;">+115.5%</td>
+<td style="text-align: right;">236.2억</td>
+<td style="text-align: right;">34.6%</td>
+<td style="text-align: right;">206.0억</td>
+</tr>
+<tr>
+<td>2Q26</td>
+<td style="text-align: right;">729.3억</td>
+<td style="text-align: right;">+6.8%</td>
+<td style="text-align: right;">+41.2%</td>
+<td style="text-align: right;">213.2억</td>
+<td style="text-align: right;">29.2%</td>
+<td style="text-align: right;">193.9억</td>
+</tr>
+<tr>
+<td>3Q26</td>
+<td style="text-align: right;">717.7억</td>
+<td style="text-align: right;">-1.6%</td>
+<td style="text-align: right;">+11.2%</td>
+<td style="text-align: right;">218.4억</td>
+<td style="text-align: right;">30.4%</td>
+<td style="text-align: right;">148.8억</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>리포트 표(3Q25 645·174, 2Q26 729·213, 3Q26 718·218)는 DART와 일치</li>
+<li>3Q26 순이익 감소: 영업이익은 늘었는데 순이익이 줄어든 것은 영업외 손익과 법인세 영향(2026-12-09 ISC 콥데이 정리에서 금융손익 +27.9억 → -13.1억, 법인세율 18% → 27%로 정리)</li>
+</ul>
+<h3>2-2. 회사 전망 정리</h3>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th>2026</th>
+<th>2027</th>
+<th>성장 동력</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>매출</td>
+<td>3,000억 이상(공정공시 3,050억)</td>
+<td>30% 이상 성장</td>
+<td>서버 CPU 소켓, WiDER-Max</td>
+</tr>
+<tr>
+<td>영업이익</td>
+<td>1,000억 돌파(공정공시 1,000억)</td>
+<td>영업이익률 30~35%</td>
+<td>증설과 자동화</td>
+</tr>
+<tr>
+<td>컨센서스(리포트)</td>
+<td>매출 3,109억·영업이익 1,013억</td>
+<td>매출 4,082억·영업이익 1,456억(35.7%)</td>
+<td>2028E 4,981억·1,838억</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>참고 계산(회사 수치 아님):</strong> 2026년 3,050억 × 1.3 = 약 3,965억. 컨센서스 2027E 4,082억은 «30% 이상»의 위쪽</li>
+</ul>
+<h2>3. 캐파·자동화·가격</h2>
+<h3>3-1. 증설 <span class="src">(회사)</span></h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>현재</th>
+<th>계획</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>소켓 생산능력</td>
+<td>2026년 200만 개(가동률 100%)</td>
+<td>2029년 최대 500만 개(가동률 80%)</td>
+</tr>
+<tr>
+<td>투자</td>
+<td>-</td>
+<td>2026~2027년 CAPEX 1,000억</td>
+</tr>
+<tr>
+<td>거점</td>
+<td>-</td>
+<td>베트남 2공장 2027년 4~6월 가동</td>
+</tr>
+<tr>
+<td>자동화율</td>
+<td>45%</td>
+<td>80% 이상</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>자동화 효과<span class="src">(회사)</span>: 인건비 감소만으로 2027년 3분기 영업이익률 7%p 이상 개선 기대. 진행 속도는 계획의 약 60%, 안정화는 2026년 말</li>
+<li>작성자 메모: 증설 완료 시점이 2027년 상·하반기 기울기를 결정. 4사 공통으로 «수요가 캐파를 앞서는 구간»</li>
+</ul>
+<h3>3-2. 가격과 장기 계약 <span class="src">(회사)</span></h3>
+<div class="chart"><div class="ct">2026년 소켓 판가 인상 폭(회사, 상단값 기준)</div><svg viewBox="0 0 760 160" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">비메모리 상반기</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">50%</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">메모리 상반기</text><rect x="170" y="48" width="176.0" height="22" rx="3" fill="#2f6fbf"/><text x="354.0" y="64" font-size="13" fill="#222">20%</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">메모리 하반기</text><rect x="170" y="84" width="176.0" height="22" rx="3" fill="#2f6fbf"/><text x="354.0" y="100" font-size="13" fill="#222">20%</text><text x="160" y="136" font-size="13.5" text-anchor="end" fill="#222">스펙 변화 없는 소켓(현재)</text><rect x="170" y="120" width="176.0" height="22" rx="3" fill="#2f6fbf"/><text x="354.0" y="136" font-size="13" fill="#222">20%</text></svg></div>
+<ul>
+<li>비메모리 상반기 인상은 30~50%, 스펙 변화 없는 소켓은 현재 10~20% — 그래프는 상단값</li>
+<li>LTA 6곳 체결, 2곳 협의 중. 2027년 매출의 절반가량이 LTA에서 나올 것</li>
+<li>작성자 메모: 남은 체크 포인트는 «스펙 변화가 없는 소켓의 인상 폭»</li>
+</ul>
+<h2>4. 주요 질의응답</h2>
+<p>리포트 형식이라 질의응답 없음. 리포트가 «미팅 내용»으로 옮긴 회사 설명은 위 절에 모두 반영.</p>
+<h2>5. 밸류에이션</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th style="text-align: right;">값</th>
+<th>기준</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>리포트 발간일 종가</td>
+<td style="text-align: right;">137,000원</td>
+<td>2026-11-16 (네이버 증권)</td>
+</tr>
+<tr>
+<td>최근 종가</td>
+<td style="text-align: right;">121,800원</td>
+<td>2026-12-17, 발간일 대비 -11.1% <span class="src">(내 계산)</span></td>
+</tr>
+<tr>
+<td>시가총액</td>
+<td style="text-align: right;">2조 5,818억</td>
+<td>2026-12-17 (네이버 증권)</td>
+</tr>
+<tr>
+<td>PER(최근 4분기)</td>
+<td style="text-align: right;">33.84배</td>
+<td>EPS 3,599원 (네이버 증권)</td>
+</tr>
+<tr>
+<td>컨센서스 PER</td>
+<td style="text-align: right;">31.81배</td>
+<td>추정 EPS 3,829원 (네이버 증권, 2026-12-18 조회)</td>
+</tr>
+<tr>
+<td>PBR</td>
+<td style="text-align: right;">4.36배</td>
+<td>BPS 27,950원 (네이버 증권)</td>
+</tr>
+<tr>
+<td>리포트 12MF 배수</td>
+<td style="text-align: right;">P/E 27.1배 · P/B 4.5배 · EV/EBITDA 17.7배</td>
+<td>유안타 리포트 인용 컨센서스 기준(발간일)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>리포트 인용 컨센서스 2026E 순이익 855억, 2027E 1,228억. 12/17 시가총액 기준 2027E PER 약 21.0배<span class="src">(내 계산)</span></li>
+<li>회사가 주가에 대해 한 말: 리포트에 없음</li>
+</ul>
+<h2>6. 리스크</h2>
+<ul>
+<li><strong>캐파 실행:</strong> 3분기처럼 검사·출하 공정이 수주를 못 따라가면 매출이 또 밀린다. 자동화 진행이 계획의 약 60%</li>
+<li><strong>환율·회계:</strong> 2027년부터 환차손익이 영업손익에 들어가 수출 90% 이상인 회사의 영업이익 변동성이 커진다</li>
+<li><strong>수요의 실체:</strong> 회사 스스로 공급망 전반 부족 속에 지금 수요가 실제 필요한 규모인지 보수적으로 본다고 함(이중 발주 가능성, 내 판단)</li>
+<li><strong>고객 집중:</strong> 서버 CPU 소켓은 소수 북미 고객 의존. 점유율 100%·70%는 뒤집히면 크게 빠질 수 있는 숫자</li>
+</ul>
+<section class="box warn"><h2>검증실</h2>
+<h3>이 해석이 틀릴 수 있는 곳</h3>
+<ul>
+<li><strong>«3분기 미스 = 공급 문제»는 회사 설명이다.</strong> 10월 이연 매출이 4분기에 들어가도 4분기 920억은 이연분 110억을 빼면 약 810억으로, 3분기(717.7억) 대비 실질 증가폭은 약 13%다<span class="src">(내 계산)</span>. 이연 효과를 성장으로 읽으면 과대평가</li>
+<li><strong>2027년 «30% 이상»은 경영계획 확정 전 숫자다.</strong> 4주 뒤 IBK 콥데이(12/9)에서는 «+30~40%, 4,000억 이상»으로 범위가 올라갔고, 동시에 2027년 영업이익은 환율 반영으로 «톤다운» 예정이라고 했다 — 매출 목표와 이익률 목표가 따로 움직일 수 있다</li>
+<li><strong>LTA 숫자는 시점마다 다르다.</strong> 11/9 «6곳 체결·2곳 협의» → 12/9 «LTA 총 9건». 건수는 늘었지만 «2027년 매출의 절반»이라는 비중은 같아 건당 규모가 작을 수 있다<span class="src">(내 판단)</span></li>
+</ul>
+<h3>숫자 대조</h3>
+<table>
+<thead>
+<tr>
+<th>리포트·회사 발언</th>
+<th>공시·외부</th>
+<th>판정</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3Q26 매출 718억, 영업이익률 30.4%</td>
+<td>717.7억, 30.4%<span class="src">(DART)</span></td>
+<td>일치</td>
+</tr>
+<tr>
+<td>2026 매출 3,000억 이상, 영업이익 1,000억 돌파</td>
+<td>공정공시 3,050억·1,000억(범위 3,000~3,100·950~1,050, 2026-10-27)</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>4Q26 매출 가이던스 중간값 920억</td>
+<td>공정공시 − 3분기 누적 = 920.2억<span class="src">(내 계산)</span>, 12/9 콥데이 «870~970억»</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>4Q26 영업이익</td>
+<td>공정공시 기준 332.2억<span class="src">(내 계산)</span>, 컨센서스 308억(리포트)</td>
+<td>컨센서스가 가이던스보다 낮음</td>
+</tr>
+<tr>
+<td>LTA 6곳 체결·2곳 협의</td>
+<td>12/9 콥데이 «LTA 총 9건»</td>
+<td>늘어남</td>
+</tr>
+<tr>
+<td>3Q26 순이익 149억</td>
+<td>148.8억<span class="src">(DART)</span></td>
+<td>일치</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box mint"><h2>핵심 결론</h2>
+<ul>
+<li><strong>3분기 미스는 공장 문제라는 게 회사 설명</strong> — 공정공시 가이던스(3,050억·1,000억)를 유지했고, 산술상 4분기 920억·332억이 필요하다</li>
+<li><strong>2027년은 물량 70%·가격 30%의 성장</strong> — 서버 CPU 소켓 점유율, WiDER-Max, HBM4E·SOCAMM2 소켓이 물량을, 판가 인상과 LTA가 가격을 받친다</li>
+<li><strong>이익률의 변수는 자동화와 환율</strong> — 자동화로 7%p 개선을 말하지만, 2027년부터 환차손익이 영업이익에 들어간다</li>
+<li><strong>주가는 발간 뒤 더 빠졌다</strong> — 137,000원 → 121,800원, 52주 최고 298,000원 대비 절반 아래</li>
+<li><strong>한 줄:</strong><mark> ISC는 «수요보다 캐파가 실적을 정하는 구간»의 대표 사례이고, 4Q26 920억과 베트남 2공장 가동(2027년 4~6월)이 그 말의 첫 확인 지점</mark></li>
+</ul>
+<p><em>본 노트는 유안타증권 리포트(백길현)와 공시·외부 자료를 바탕으로 한 개인 기록이며 투자 권유가 아님.</em></p>
+</section><h2>부록 A. 용어 설명집</h2>
+<table>
+<thead>
+<tr>
+<th>약어·용어</th>
+<th>원어</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>테스트 소켓</td>
+<td>Test Socket</td>
+<td>칩을 검사장비 보드에 끼워 전기 신호를 잇는 소모성 부품</td>
+</tr>
+<tr>
+<td>WiDER-Max</td>
+<td>-</td>
+<td>ISC의 대형 칩렛용 모듈형 소켓</td>
+</tr>
+<tr>
+<td>LTA</td>
+<td>Long-Term Agreement</td>
+<td>장기공급계약</td>
+</tr>
+<tr>
+<td>SOCAMM2</td>
+<td>Small Outline Compression Attached Memory Module 2</td>
+<td>서버용 저전력 D램 모듈 규격</td>
+</tr>
+<tr>
+<td>HBM4E</td>
+<td>High Bandwidth Memory 4E</td>
+<td>6세대 이후 고대역폭 메모리</td>
+</tr>
+<tr>
+<td>CAPEX</td>
+<td>Capital Expenditure</td>
+<td>설비투자</td>
+</tr>
+<tr>
+<td>IFRS</td>
+<td>International Financial Reporting Standards</td>
+<td>국제회계기준</td>
+</tr>
+<tr>
+<td>소부장</td>
+<td>소재·부품·장비</td>
+<td>반도체 공장에 들어가는 소재·부품·장비 업체를 묶어 부르는 말</td>
+</tr>
+<tr>
+<td>콥데이</td>
+<td>Corporate Day</td>
+<td>증권사가 기관투자자와 상장사 IR 담당자를 연결하는 미팅 행사</td>
+</tr>
+<tr>
+<td>그룹컨콜</td>
+<td>Group Conference Call</td>
+<td>여러 투자자가 함께 듣는 회사 전화 회의</td>
+</tr>
+<tr>
+<td>캐파</td>
+<td>Capacity</td>
+<td>생산능력</td>
+</tr>
+<tr>
+<td>OPM</td>
+<td>Operating Profit Margin</td>
+<td>영업이익률</td>
+</tr>
+<tr>
+<td>컨센서스</td>
+<td>Consensus</td>
+<td>증권사 추정치 평균(여기선 에프앤가이드)</td>
+</tr>
+<tr>
+<td>12MF</td>
+<td>12 Months Forward</td>
+<td>앞으로 12개월 추정 이익 기준 배수</td>
+</tr>
+<tr>
+<td>P/E·P/B</td>
+<td>Price to Earnings·Book</td>
+<td>주가수익비율·주가순자산비율</td>
+</tr>
+<tr>
+<td>EV/EBITDA</td>
+<td>Enterprise Value / EBITDA</td>
+<td>기업가치를 감가상각 전 영업이익으로 나눈 배수</td>
+</tr>
+<tr>
+<td>S사·H사</td>
+<td>-</td>
+<td>리포트의 익명 표기. 국내 메모리 고객(삼성전자·SK하이닉스로 추정, 내 판단)</td>
+</tr>
+</tbody>
+</table>
+<h2>부록 B. 출처</h2>
+<ul>
+<li>원문: 2026-11-16 소부장 기업 Corporate Day 중간 리뷰 (유안타증권 반도체 백길현, 2026-11-16, 팀 이너프 자료방 메시지 20499)</li>
+<li>DART: 2026년 3분기보고서(20261116000017), 2026년 반기·1분기보고서, 2025년 사업·분기보고서(재무제표 API 누적 값으로 분기 산출), 연결재무제표기준영업실적등에대한전망(공정공시, 20261027900053)</li>
+<li>시세: <a href="https://m.stock.naver.com/domestic/stock/095340/total">네이버 증권</a> (2026-11-16·12-17 종가, 2026-12-18 조회)</li>
+</ul><script type="module">import m from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";m.initialize({startOnLoad:true,theme:"base",themeVariables:{primaryColor:"#eaf2fd",primaryBorderColor:"#2f6fbf",lineColor:"#555",fontFamily:"-apple-system,Apple SD Gothic Neo,sans-serif"}});</script></body></html>
