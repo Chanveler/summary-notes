@@ -1,0 +1,1184 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>[반도체] 세미나 · AI에 쓴 돈은 어디에 남을까, 빅테크 현금과 2028년 메모리 이익</title><style>
+:root{--ink:#222;--mut:#555;--line:#e3e6ea;--blue:#2f6fbf;--pink:#c2185b;--mint:#e9f7f2;--mintb:#3aa57a;
+--info:#eaf2fd;--infob:#3b7dd8;--warn:#fff4e5;--warnb:#e08a00;--mark:#fff3a3}
+*{box-sizing:border-box}
+body{font-family:-apple-system,"Pretendard","Apple SD Gothic Neo",sans-serif;background:#fff;color:var(--ink);
+max-width:860px;margin:0 auto;padding:36px 20px 80px;line-height:1.75;font-size:16px}
+h1{font-size:28px;line-height:1.35;margin:0 0 20px;letter-spacing:-.3px}
+h2{font-size:22px;color:var(--ink);margin:44px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:18px;color:var(--blue);margin:28px 0 10px}
+p{margin:8px 0}ul,ol{padding-left:22px;margin:8px 0}li{margin:5px 0}li>ul{margin:3px 0}
+strong{font-weight:700}
+li>strong:first-child,p>strong:first-child{color:var(--pink)}
+.src{color:var(--pink);font-weight:600;font-size:.92em}
+mark{background:var(--mark);padding:0 2px;border-radius:2px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#f4f6f8;font-weight:700}tr:nth-child(even) td{background:#fafbfc}
+blockquote{border-left:4px solid var(--infob);background:var(--info);margin:12px 0;padding:8px 14px;border-radius:0 6px 6px 0}
+code{background:#f2f3f5;padding:1px 5px;border-radius:4px;font-size:.9em}
+a{color:var(--blue)}
+.box{border-radius:10px;padding:6px 20px 12px;margin:22px 0;border:1px solid}
+.box>h2{border:0;margin:12px 0 6px;font-size:19px;padding:0}
+.box.mint{background:var(--mint);border-color:#bfe6d6}.box.mint>h2{color:var(--mintb)}
+.box.info{background:var(--info);border-color:#c9dcf7}.box.info>h2{color:var(--infob)}
+.box.warn{background:var(--warn);border-color:#f3d8a8}.box.warn>h2{color:var(--warnb)}
+.box table td{background:#fff}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:22px 0;background:#fbfcfd}
+.kpi .kt{font-weight:700;font-size:17px}.kpi .ks{color:var(--mut);font-size:13.5px;margin-bottom:12px}
+.kpi .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi .c{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .l{font-size:13px;color:var(--mut)}.kpi .v{font-size:26px;font-weight:800;color:var(--blue);line-height:1.3}
+.kpi .d{font-size:12.5px;color:var(--mut)}
+.chart{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:20px 0;background:#fff}
+.chart .ct{font-weight:700}.chart .cs{color:var(--mut);font-size:13px}
+.chart svg{width:100%;height:auto;display:block;margin-top:6px}
+pre.mermaid{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+</style></head><body><h1>AI에 쓴 돈은 어디에 남을까 — 하이퍼스케일러 섹터스터디 정리 — 2026-12-18</h1>
+<blockquote>
+<p>원자료는 팀 이너프 섹터스터디 «하이퍼스케일러» 노션 페이지의 발표 대본(브리핑 대본 약 8천 자)과 첨부 발표 자료(HTML 20쪽)다. 대본은 발표자가 읽을 말, 발표 자료는 화면 숫자다. 이 정리는 둘을 옮기고, 섹터 백과(<code>산업의 이해/반도체</code>)와 최근 보도로 대조만 했다. 표시: (연사) = 대본 발언 / (자료) = 발표 자료 화면 / (백과) = 섹터 백과에 쌓인 증권사 리포트 값 / (뉴스) = 외부 보도 / (계산) = 내 계산.</p>
+</blockquote>
+<section class="box mint"><h2>핵심 요약</h2>
+<ul>
+<li><strong>한 줄:</strong><mark> 연사는 <mark>«AI가 더 똑똑해졌다는 뉴스 다음에 나올 숫자», 즉 미국 빅테크는 투자하고 남은 현금, 한국 메모리는 2028년 이익</mark>을 보자고 했다(연사).</mark></li>
+<li><strong>출발 질문 (자료):</strong> 미국 10년물이 내린 같은 구간인데 2023년(−110bp)엔 QQQ +13.8%, 2026년(−47bp)엔 −17.1%. 2023년엔 물가 둔화와 이익 회복이 겹쳤고, 2026년엔 연준이 정책금리를 4.00~4.25%로 올렸다.</li>
+<li><strong>누가 돈을 내나 (자료):</strong> 앤트로픽 3Q26 매출이 전분기보다 54억 달러 늘 때 연산·인프라 비용도 43억 달러 늘어 매출 대비 비중 48.1% → 58.2%. 일을 많이 맡겨도 이익은 같은 속도로 늘지 않는다.</li>
+<li><strong>스페이스X (자료):</strong> 3Q26 초지능(SI) 부문 매출 75.6억 달러, 영업이익 4.31억 달러(이익률 약 5.7%). 그록·커서·X 광고·클라우드가 섞여 그록 단독 실적은 분리 불가.</li>
+<li><strong>고객 쏠림 (자료, 미래에셋 추정):</strong> MS·오라클·AWS·구글 클라우드 4사 수주잔고 2조 4,800억 달러 중 오픈AI·앤트로픽 몫 9,950억 달러(약 40.1%). 네 곳을 나눠 사도 실제로 돈을 낼 고객이 겹친다.</li>
+<li><strong>현금 (자료):</strong> 최근 12개월 영업현금 대비 설비투자는 MS 69%, 오라클 184%, 아마존 128%. 5사 합산 FCF는 1년 전 1,938억 → 182억 달러(−91%).</li>
+<li><strong>다음 고객 (연사):</strong> 사무실 다음 후보는 자율주행. 다만 25달러 × 주 100만 회도 연간 13억 달러로 알파벳 매출의 약 0.28%. 테슬라는 FSD 이용료(차주)와 로보택시 운임(승객)을 나눠 봐야 한다.</li>
+<li><strong>국내 메모리 (자료):</strong> 삼성 HBM 2027년 출하 +94.3%(iM증권)는 웨이퍼 투입 +36.8%(하나증권)로는 모자라 장당 출하 용량도 약 42% 늘어야 성립 → 연사는 «낙관적인 경우»로 봤다.</li>
+<li><strong>2028년 (자료, 미래에셋):</strong> 삼성 569.2 → 511.3조, SK하이닉스 420.9 → 376.2조 원, 합산 약 103조 원 감소. SK하이닉스 2028년 영업이익 전망은 BNK 34.6조 ~ NH 523.1조 원으로 15배 차이.</li>
+<li><strong>주의:</strong> 2028년 PER(삼성 2.78배·SK 2.70배)은 미래에셋 EPS 한 곳 기준이고, 이익 30% 하향 계산은 비교용 가정이다. 연사 스스로 «4배가 적정하다는 얘기는 아니다»라고 했다.</li>
+</ul>
+<div class="kpi"><div class="kt">하이퍼스케일러 섹터스터디 핵심 숫자</div><div class="ks">2026-12-18 섹터스터디 · 발표 대본 + 발표 자료 20쪽</div><div class="g"><div class="c"><div class="l">두 AI 랩의 수주잔고 몫</div><div class="v">40.1%</div><div class="d">클라우드 4사 잔고 2조 4,800억 달러 중 오픈AI·앤트로픽 (미래에셋 추정)</div></div><div class="c"><div class="l">오라클 투자 비율</div><div class="v">184%</div><div class="d">영업으로 100달러 벌 때 184달러를 설비에 씀, 최근 12개월 (자료)</div></div><div class="c"><div class="l">앤트로픽 연산비 비중</div><div class="v">58.2%</div><div class="d">3Q26 매출 대비 연산·인프라 비용, 2Q 48.1%에서 상승 (자료)</div></div><div class="c"><div class="l">2028년 양사 영업이익 감소</div><div class="v">약 103조 원</div><div class="d">삼성·SK 합산 990.1 → 887.5조 원 (미래에셋 전망)</div></div></div></div>
+</section><section class="box mint"><h2>시장의 시각 vs 연사 설명</h2>
+<table>
+<thead>
+<tr>
+<th>시장이 보는 것</th>
+<th>연사 설명</th>
+<th>남는 확인 사항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>금리가 내리면 기술주가 오른다</td>
+<td>2026년엔 장기금리가 내려도 연준은 다음 해 금리가 더 높을 수 있다고 봤고, 기업은 서버에 더 쓰겠다고 했다. 앞으로 벌 돈에 대한 확신이 같이 약해졌다</td>
+<td>5사 중 3곳 이상 12개월 FCF가 두 분기 연속 개선되는지</td>
+</tr>
+<tr>
+<td>AI 사용량이 늘면 AI 회사 이익도 는다</td>
+<td>지시는 한 번인데 서버는 여러 번 돈다. 앤트로픽은 늘어난 매출 54억 달러 중 43억 달러가 연산비로 나갔다</td>
+<td>같은 일을 더 싸게 처리하는지(연산비 비중 58.2%가 내려가는지)</td>
+</tr>
+<tr>
+<td>앤트로픽 상장 +47%면 아마존·구글 호재</td>
+<td>늘어난 지분 가치는 아마존 시총의 약 2.9%, 구글 약 2.1%. 본업 평가가 더 내려가면 주가는 빠진다</td>
+<td>AWS 이익과 아마존 현금 적자 축소</td>
+</tr>
+<tr>
+<td>클라우드 4사를 나눠 사면 분산된다</td>
+<td>수주잔고의 약 40%가 같은 두 고객</td>
+<td>두 고객의 신규 예약 속도</td>
+</tr>
+<tr>
+<td>투자액이 줄면 현금이 남는다</td>
+<td>빌린 서버의 임차료가 따로 나간다. 아마존 미개시 리스 1,649억 달러 중 2027년 몫 약 124억 달러</td>
+<td>임차료를 내고도 현금이 늘었는지</td>
+</tr>
+<tr>
+<td>로보택시가 잘되면 삼성·하이닉스 수혜</td>
+<td>차 안 판단은 차에서, 학습·시험은 데이터센터에서. 서버를 더 사야 메모리 주문으로 이어진다</td>
+<td>새 서버 메모리 총량(칩 수 × 칩당 HBM)</td>
+</tr>
+<tr>
+<td>HBM이 잘 팔리면 이익도 는다</td>
+<td>범용 D램·낸드 가격이 내려가면 HBM 증가분을 상쇄. 삼성 D램 출하 +16.7%, 단가 −16.1%면 달러 매출 약 −2%</td>
+<td>같은 증권사의 다음 분기 가격·출하 가정 수정 방향</td>
+</tr>
+<tr>
+<td>2028년 PER 3배면 싸다</td>
+<td>이익 전망이 30% 깎이면 약 4배. 배수 차이보다 이익이 얼마나 깎일지가 중요</td>
+<td>2028년 EPS 하향이 멈추는지</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box info"><h2>자료 안내</h2>
+<ul>
+<li><strong>원자료:</strong> 2026-12-18 AI에 쓴 돈은 어디에 남을까 하이퍼스케일러 섹터스터디 — 팀 이너프 방, enough 게시(2026-12-18 09:39, 메시지 25267), 노션 공개 페이지 «섹터스터디 : 하이퍼스케일러».</li>
+<li><strong>작성자:</strong> 팀 이너프 섹터스터디 발표자(이름 표기 없음). 대본은 1인칭(«저는 …보겠습니다»)이라 판단·순위는 발표자 의견이고, 숫자 상당수는 증권사(미래에셋·iM·하나·BNK·키움·NH·UBS)와 기업 공시를 인용했다.</li>
+<li><strong>원문 확보:</strong> 보관된 원문 노트는 1,005자(노션 앞부분)만 잡혀 있었다. 이번 정리에선 노션 API(<code>loadPageChunk</code>)로 대본 전문(블록 70개, 약 8,000자)을, 첨부 <code>하이퍼스케일러_20261218_섹터스터디_20p.html</code>(2.17MiB)을 받아 화면 글자(약 5만 자)를 뽑았다. 원문 노트는 고치지 않았다.</li>
+<li><strong>확보하지 못한 원문:</strong> 첨부 영상 <code>하이퍼스케일러_섹터스터디_영상_261218_v1.mp4</code>(27.5MiB)는 받지 않았다(받아쓰기 없음). 발표 자료의 계산기·슬라이더(관심 가격대, 이익 하향 폭 등)는 기본값 글자만 남고 그래프 값 일부는 화면 그림이라 뽑히지 않았다.</li>
+<li><strong>형식:</strong> 대본 = 시작 → 프론티어 랩 → 스페이스X → 빅테크 투자 → 현금과 주가 → 다음 성장 동력(자율주행) → 테슬라 → 국내 반도체 → 2028년 → 마무리 → 예상 질문 5개. 발표 자료 20쪽이 같은 순서.</li>
+<li><strong>표시 규칙:</strong> (연사) = 대본 / (자료) = 발표 자료 화면(그 안의 증권사 출처는 함께 표기) / (백과) / (뉴스) / (계산). DART 대조 없음(산업 세미나). 음성 인식 정정은 해당 없음(글 자료).</li>
+<li><strong>기준일:</strong> 미국 주가 비교는 2026-12-15 종가, 국내 주가·PER은 2026-12-16 종가, 기업 실적은 2026년 3분기(오라클은 11월 종료 분기).</li>
+<li><strong>외부 자료:</strong> <a href="https://insight.factset.com/hyperscalers-tap-external-financing-as-ai-capex-outruns-cash-flow">FactSet — Hyperscalers Tap External Financing</a> · <a href="https://press.spglobal.com/2026-08-27-AI-Infrastructure-Investment-To-Exceed-1-3-Trillion-By-2027,-S-P-Global-Ratings-Says">S&amp;P Global Ratings 2026-08-27</a> · <a href="https://www.vistashares.com/hyperscaler-capex-explained/">VistaShares — Hyperscaler Capex</a> · <a href="https://en.money.it/oracle-q2-earnings-preview-backlog-cash-burn-options">money.it — Oracle USD 664 billion backlog</a> · <a href="https://www.marketscreener.com/news/oracle-expects-to-turn-cash-flow-positive-in-second-half-of-fiscal-2028-ce785cd3d888f02c">MarketScreener — Oracle cash flow positive plan</a> · <a href="https://n.news.naver.com/article/015/0005349023">한국경제 — KB, SK하이닉스 LTA</a>. 섹터 백과 <code>00_반도체_index</code>, <code>02_메모리_DRAM_HBM</code>, <code>06_반도체팹리스</code>, <code>11_반도체_하우스시각_변경이력</code>, <code>밸류/반도체_밸류</code>.</li>
+</ul>
+</section><h2>1. 연사 주장 흐름</h2>
+<pre class="mermaid">flowchart LR
+  A[&quot;장기금리 하락&lt;br/&gt;그런데 QQQ −17.1%&quot;] --&gt; B[&quot;질문 바꾸기:&lt;br/&gt;서버 산 돈은 누가 내나&quot;]
+  B --&gt; C[&quot;기업 고객&lt;br/&gt;(쇼핑몰 개발팀·고객센터)&quot;]
+  C --&gt; D[&quot;AI 랩&lt;br/&gt;앤트로픽·오픈AI·그록&quot;]
+  D --&gt;|&quot;서버 사용료&quot;| E[&quot;클라우드 4사&lt;br/&gt;수주잔고 40%가 두 랩&quot;]
+  E --&gt;|&quot;설비투자·리스&quot;| F[&quot;현금 회수 지연&lt;br/&gt;5사 FCF −91%&quot;]
+  F --&gt; G[&quot;다음 유료 고객?&lt;br/&gt;로보택시 승객&quot;]
+  E --&gt;|&quot;새 서버 메모리&quot;| H[&quot;HBM 주문&lt;br/&gt;삼성 +94.3%는 낙관&quot;]
+  H --&gt; I[&quot;2028년 이익&lt;br/&gt;양사 약 −103조 원&quot;]
+</pre>
+<ul>
+<li>대본이 처음에 적어 둔 흐름: 누가 AI 사용료를 내나? → 빅테크가 서버에 쓴 돈은 언제 돌아오나? → 다음 고객은 로보택시 승객일까? → 한국 반도체 회사는 2028년에도 이익을 지킬 수 있나?(연사)</li>
+<li>발표 중 막히면 돌아올 문장: «여기서 제가 보고 싶은 건 누가 돈을 내고, 그중 얼마가 남느냐입니다.»(연사)</li>
+</ul>
+<h2>2. 같은 금리 하락, 다른 주가</h2>
+<h3>2-1. 두 구간 비교 (자료)</h3>
+<table>
+<thead>
+<tr>
+<th>구간</th>
+<th>미국 10년물</th>
+<th style="text-align: right;">QQQ</th>
+<th>연준 연말 정책금리 전망</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2023/10/19~12/29</td>
+<td>4.98% → 3.88% (−110bp)</td>
+<td style="text-align: right;">+13.8%</td>
+<td>당해 5.4% → 이듬해 4.6% (낮아지는 경로)</td>
+</tr>
+<tr>
+<td>2026/10/05~12/15</td>
+<td>5.31% → 4.84% (−47bp)</td>
+<td style="text-align: right;">−17.1%</td>
+<td>당해 4.1% → 이듬해 4.6% (높아지는 경로)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>두 번 모두 다음 해 정책금리 전망 중앙값은 4.6%로 같았지만 방향이 반대였다(자료).</li>
+<li>2023년: 아마존이 비용을 줄여 3분기 영업이익 25억 → 112억 달러, MS는 애저 등 매출 +29% 중 AI 기여 약 3%p를 처음 숫자로 보였다. 11/14 10월 CPI 보합으로 5사가 모두 올랐다(자료).</li>
+<li>2026년: 11/5 AI 반도체 매도(QQQ −6.5%), 11/20 투자 회수 우려(−5.7%, 구간 저점), 11/23 엔비디아 CEO 복귀로 +7.0%, 12/9 연준이 정책금리를 4.00~4.25%로 인상(자료).</li>
+</ul>
+<h3>2-2. 2026년 구간 종목별 (자료)</h3>
+<table>
+<thead>
+<tr>
+<th>종목</th>
+<th style="text-align: right;">10/05~12/15</th>
+<th>짚은 사건</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MSFT</td>
+<td style="text-align: right;">−19.6%</td>
+<td>애저 등 +48%에도 외부 서버 공급 지연, 12/9 코파일럿 경쟁력 우려 −4.0%</td>
+</tr>
+<tr>
+<td>GOOGL</td>
+<td style="text-align: right;">−24.2%</td>
+<td>10/29 클라우드 +103%에도 검색 매출이 예상보다 15억 달러 작고 FCF가 56억 달러 부족해 −12.6%</td>
+</tr>
+<tr>
+<td>META</td>
+<td style="text-align: right;">−11.3%</td>
+<td>광고 단가 +14%에도 분기 FCF −21.2억 달러</td>
+</tr>
+<tr>
+<td>AMZN</td>
+<td style="text-align: right;">−0.2%</td>
+<td>AWS 영업이익 178억 달러와 12개월 FCF −424억 달러가 공존, 구간 낙폭 최소</td>
+</tr>
+<tr>
+<td>ORCL</td>
+<td style="text-align: right;">−24.0%</td>
+<td>분기 FCF −244억 달러, 12/15 현금 부담 축소 계획 공개로 +9.9%</td>
+</tr>
+<tr>
+<td>QQQ</td>
+<td style="text-align: right;">−17.1%</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3>2-3. 메타만 오른 이유 (연사·자료)</h3>
+<ul>
+<li>11/23 종가부터 12/15까지 미국 5사 중 메타만 +10.1%(QQQ −3.8%)(자료). 연사는 «약 10%»로 말했다.</li>
+<li>메타는 AI가 광고를 더 정확히 보여주면 기존 광고주에게 돈을 더 받을 수 있고, AI 비서 «뮤즈»가 쇼핑까지 연결할 거라는 기대가 붙었다(연사).</li>
+<li>상승은 세 거래일(11/25 아마존과 쇼핑 연동 논의 보도 +3.4%, 12/7 뮤즈 EU 출시 +4.0%, 12/11 JP모건 추천 +5.9%)에 몰렸다. 이 세 날을 빼면 −3.3%(자료).</li>
+<li>2023년 아마존은 북미 사업이 4억 달러 적자에서 43억 달러 흑자로 바뀐 게 먼저 확인됐다. 메타는 뮤즈가 광고 수익·현금으로 이어지는지가 남았다(자료).</li>
+<li>연사: «최근 주가가 강한 이유와 앞으로 이익이 더 늘어날 근거는 나눠서 보겠습니다.»</li>
+</ul>
+<h2>3. 누가 AI 사용료를 내나</h2>
+<h3>3-1. 질문하던 사람이 일을 맡기기 시작했다 (연사)</h3>
+<ul>
+<li>프론티어 랩 = 가장 앞선 AI 모델을 직접 개발하는 회사. 연사는 모델이 얼마나 똑똑한지보다 고객이 어떤 일에 돈을 더 내는지를 봤다.</li>
+<li>쇼핑몰 결제 오류 예: 예전엔 «왜 오류가 났냐»고 물었고, 지금은 «찾고, 고치고, 테스트까지» 맡긴다. 지시는 한 번인데 서버는 여러 번 돈다(클로드, 코덱스).</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th>앤트로픽 (클로드)</th>
+<th>오픈AI (챗GPT·코덱스)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>맡기는 일 (자료)</td>
+<td>오류 수정·테스트</td>
+<td>주문 내역 확인·환불 규정 검토</td>
+</tr>
+<tr>
+<td>더 내는 돈 (자료)</td>
+<td>1~9월 매출 증가분 307억 달러 중 242억 달러(약 79%)가 사용량 과금</td>
+<td>계정 추가 또는 쓴 만큼 과금. 정액제 안에서 더 쓰면 비용만 증가 가능</td>
+</tr>
+<tr>
+<td>확인된 수요 (자료)</td>
+<td>연 10만 달러 이상 고객 950곳 초과 → 1만 1,900곳 초과(1년)</td>
+<td>기업용 출력 중 에이전트 비중 38% → 76%(2026년 5월 말 → 11월 말, 토큰 기준)</td>
+</tr>
+<tr>
+<td>투자 방법 (자료)</td>
+<td>나스닥 ANT 상장(11/19, 공모가 83달러)</td>
+<td>비상장</td>
+</tr>
+</tbody>
+</table>
+<h3>3-2. 일을 많이 맡겨도 이익은 같이 늘지 않는다 (자료)</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th style="text-align: right;">2Q26</th>
+<th style="text-align: right;">3Q26</th>
+<th style="text-align: right;">변화</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>앤트로픽 매출</td>
+<td style="text-align: right;">115.55억 달러</td>
+<td style="text-align: right;">169.56억 달러</td>
+<td style="text-align: right;">+46.7%</td>
+</tr>
+<tr>
+<td>연산·인프라 비용</td>
+<td style="text-align: right;">55.58억 달러</td>
+<td style="text-align: right;">98.63억 달러</td>
+<td style="text-align: right;">+77.5%</td>
+</tr>
+<tr>
+<td>매출 대비 비중</td>
+<td style="text-align: right;">48.1%</td>
+<td style="text-align: right;">58.2%</td>
+<td style="text-align: right;">+10.1%p</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>3분기 단기로 비싸게 빌린 연산 비용만 50억 달러(장기 계약 물량 부족)(자료).</li>
+<li>단가가 20% 내리면(100원 → 80원) 100건이 125건이 돼야 매출이 같다. 120건이면 매출 −4%(자료, 가정 예시).</li>
+<li>연사: «제가 다음 실적에서 볼 건 같은 일을 더 싸게 처리할 수 있느냐입니다.»</li>
+<li>주의(자료): 오픈AI가 AWS에서 기업 고객을 하나 더 얻어도 모든 연산이 AWS로 옮겨가지는 않는다. 기존 애저 물량 이전과 전체 사용량 증가를 구분.</li>
+</ul>
+<h3>3-3. 스페이스X가 그록과 서버를 함께 파는 이유 (연사·자료)</h3>
+<ul>
+<li>2026년 2월 2일 스페이스X가 그록을 만든 xAI를 완전 자회사로 편입, 8월 14일 코딩 도구 커서 인수 완료(자료).</li>
+<li>돈을 받는 길 세 가지: 개발팀이 커서를 쓰면 도구 사용료, 쇼핑몰이 그록을 연결하면 모델 사용료, 다른 회사가 서버를 빌리면 임대료(연사).</li>
+<li>연사가 흥미롭다고 본 것은 세 번째: 고객이 그록 대신 다른 모델을 골라도 서버를 여기서 빌리면 돈을 번다. 반대로 서버가 비어도 장비값(감가상각)은 계속 비용(연사).</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>3Q26 SI(초지능) 부문 (자료)</th>
+<th style="text-align: right;">값</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>매출</td>
+<td style="text-align: right;">75.6억 달러 (그룹 매출의 약 52%)</td>
+</tr>
+<tr>
+<td>영업이익</td>
+<td style="text-align: right;">4.31억 달러 (이익률 약 5.7%)</td>
+</tr>
+<tr>
+<td>연구개발비</td>
+<td style="text-align: right;">31.83억 달러</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>SI 부문엔 그록·커서 구독, X 광고, 데이터·클라우드가 합쳐져 그록만의 실적은 분리할 수 없다(자료).</li>
+<li>다음 실적에서 볼 것: 커서 인수 효과와 기존 고객 증가를 나누고, 서버를 더 빌려줄수록 이익률이 오르는지(연사).</li>
+</ul>
+<h2>4. 쇼핑몰이 낸 100원은 어디로 가나</h2>
+<h3>4-1. 매출을 더하면 수요가 부풀려진다 (연사)</h3>
+<ul>
+<li>쇼핑몰이 AI 회사에 100원, AI 회사가 그중 40원을 아마존에 서버 사용료로 내면 두 회사 매출 합은 140원이지만 쇼핑몰 지갑에서 나온 건 100원(설명용 숫자).</li>
+<li>그래서 산업 전체 수요는 마지막에 돈을 낸 고객까지 내려가서 봐야 한다.</li>
+</ul>
+<h3>4-2. 업체별 «돈이 들어오는 과정»과 조건 (자료)</h3>
+<table>
+<thead>
+<tr>
+<th>회사</th>
+<th>돈을 내는 쪽</th>
+<th>3Q26 숫자</th>
+<th>매수 근거가 강해질 때 (자료 판단)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>메타</td>
+<td>광고주</td>
+<td>광고 노출 +10%, 단가 +14%, 분기 FCF −21.2억 달러</td>
+<td>단가 두 자릿수 상승 유지 + 리스 원금까지 뺀 현금 흑자</td>
+</tr>
+<tr>
+<td>MS</td>
+<td>구독 기업·애저 이용 기업</td>
+<td>애저 등 +48%, 다음 분기 49~50% 전망, 분기 FCF 186억 달러</td>
+<td>애저 50% 이상 + 클라우드 매출총이익률 약 65% 유지</td>
+</tr>
+<tr>
+<td>알파벳</td>
+<td>검색 광고주·클라우드 고객</td>
+<td>클라우드 +103%, 검색 634억 달러(예상 649억), 분기 FCF −91억 달러</td>
+<td>검색이 기대를 넘고 투자 후 현금 개선, 클라우드 이익률 36.2% 유지</td>
+</tr>
+<tr>
+<td>아마존</td>
+<td>서버 빌리는 외부 기업</td>
+<td>AWS +39%, AWS 이익률 38.7%, 12개월 FCF −424억 달러</td>
+<td>AWS 30%대 후반 성장 + 12개월 FCF 적자 연속 축소</td>
+</tr>
+<tr>
+<td>오라클</td>
+<td>장기 예약하는 AI 회사</td>
+<td>클라우드 인프라 +146%, 분기 FCF −244억 달러, 다음 반기 −50억 달러 전망</td>
+<td>선납 없이도 가동 서버에서 현금이 남을 때. FCF 흑자 전환 목표는 2027년 12월~2028년 5월</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>오라클은 고객 선납 400억 + 고객 제공 장비 450억 + 공급사 금융 250억 = 1,100억 달러로 초기 현금 부담을 늦출 계획. 이 돈이 이익은 아니다(자료).</li>
+<li>알파벳 클라우드 계약 잔고 5,610억 달러 중 55% 이상을 24개월 내 매출로 인식할 계획(자료).</li>
+</ul>
+<h3>4-3. 앤트로픽이 47% 올랐는데 왜 아마존·구글은 내렸나 (연사·자료)</h3>
+<table>
+<thead>
+<tr>
+<th>11/23 → 12/15</th>
+<th style="text-align: right;">아마존</th>
+<th style="text-align: right;">알파벳</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>앤트로픽 지분율<span class="src">(추정)</span></td>
+<td style="text-align: right;">14.49%</td>
+<td style="text-align: right;">13.28%</td>
+</tr>
+<tr>
+<td>12/15 환산 가치</td>
+<td style="text-align: right;">2,502억 달러</td>
+<td style="text-align: right;">2,294억 달러</td>
+</tr>
+<tr>
+<td>시총 대비 지분가치</td>
+<td style="text-align: right;">9.22%</td>
+<td style="text-align: right;">7.15%</td>
+</tr>
+<tr>
+<td>지분가치 증가액</td>
+<td style="text-align: right;">+805억 달러</td>
+<td style="text-align: right;">+738억 달러</td>
+</tr>
+<tr>
+<td>시작일 시총 대비 증가</td>
+<td style="text-align: right;">+2.92%</td>
+<td style="text-align: right;">+2.14%</td>
+</tr>
+<tr>
+<td>실제 주가</td>
+<td style="text-align: right;">−1.8%</td>
+<td style="text-align: right;">−6.9%(A주)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>연사: 아마존을 100원짜리 회사로 보면 앤트로픽 지분 전체가 약 9원, 이번에 늘어난 가치는 약 3원(구글 약 2원). 본업 평가가 그보다 더 내려가면 주가는 빠진다.</li>
+<li>같은 기간 QQQ −3.8%. 아마존은 QQQ보다 2.0%p 선방, 알파벳은 3.1%p 약세(자료).</li>
+<li>오픈AI 공개 지분: MS 약 24%, 소프트뱅크 약 13%(누적 투자 646억 달러), 아마존은 우선주 500억 달러(지분율 미확인)(자료).</li>
+</ul>
+<h3>4-4. 수주잔고의 40%가 두 고객 (자료, 미래에셋 추정)</h3>
+<div class="chart"><div class="ct">클라우드 4사 수주잔고 중 오픈AI·앤트로픽 비중(%)</div><div class="cs">2026년 3분기, 미래에셋증권 추정. 구글은 오픈AI 몫 미공개라 최소값</div><svg viewBox="0 0 760 160" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">마이크로소프트</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">48%</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">오라클</text><rect x="170" y="48" width="412.5" height="22" rx="3" fill="#2f6fbf"/><text x="590.5" y="64" font-size="13" fill="#222">45%</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">AWS</text><rect x="170" y="84" width="394.2" height="22" rx="3" fill="#2f6fbf"/><text x="572.2" y="100" font-size="13" fill="#222">43%</text><text x="160" y="136" font-size="13.5" text-anchor="end" fill="#222">구글 클라우드(최소)</text><rect x="170" y="120" width="201.7" height="22" rx="3" fill="#2f6fbf"/><text x="379.7" y="136" font-size="13" fill="#222">22%</text></svg></div>
+<table>
+<thead>
+<tr>
+<th>회사</th>
+<th style="text-align: right;">전체 잔고</th>
+<th style="text-align: right;">오픈AI</th>
+<th style="text-align: right;">앤트로픽</th>
+<th style="text-align: right;">두 고객 비중</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>마이크로소프트</td>
+<td style="text-align: right;">6,770억 달러</td>
+<td style="text-align: right;">2,810억</td>
+<td style="text-align: right;">450억</td>
+<td style="text-align: right;">48%</td>
+</tr>
+<tr>
+<td>오라클</td>
+<td style="text-align: right;">6,640억 달러</td>
+<td style="text-align: right;">3,000억</td>
+<td style="text-align: right;">별도 추정 없음</td>
+<td style="text-align: right;">45%</td>
+</tr>
+<tr>
+<td>AWS</td>
+<td style="text-align: right;">5,780억 달러</td>
+<td style="text-align: right;">1,380억</td>
+<td style="text-align: right;">1,100억</td>
+<td style="text-align: right;">43%</td>
+</tr>
+<tr>
+<td>구글 클라우드</td>
+<td style="text-align: right;">5,610억 달러</td>
+<td style="text-align: right;">미공개</td>
+<td style="text-align: right;">1,210억</td>
+<td style="text-align: right;">최소 22%</td>
+</tr>
+<tr>
+<td>합계</td>
+<td style="text-align: right;">2조 4,800억 달러</td>
+<td style="text-align: right;">7,190억</td>
+<td style="text-align: right;">2,760억</td>
+<td style="text-align: right;">약 40.1%</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>연사: «미국 쪽에서 오늘 하나만 기억하신다면 저는 40%를 꼽겠습니다.» 이미 받은 매출이 아니라 앞으로 이행할 계약 기준.</li>
+<li>오라클은 오픈AI 한 곳 비중이 크고, AWS는 두 고객이 나눠 써 한쪽 둔화를 다른 쪽이 일부 보완(자료).</li>
+<li>확인된 장기 계약(자료): 오픈AI → AWS 8년 1,000억 달러 추가·트레이니엄 약 2GW / 앤트로픽 → AWS 2026.05~2036.04 최소 1,100억 달러 / 앤트로픽 → 구글 2026.04~2033.07 약 1,213억 달러 이상 / 앤트로픽 → MS 2026.11~2033.06 472억~492억 달러.</li>
+</ul>
+<h3>4-5. 오픈AI 매출이 멈추면 (연사·자료)</h3>
+<ul>
+<li>오픈AI 연환산 매출은 9월·11월 말 모두 약 500억 달러라는 보도(로이터, WSJ 인용). 두 시점만으로 성장 정체를 확정할 수는 없다(연사).</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>가정(지수)</th>
+<th style="text-align: right;">계획</th>
+<th style="text-align: right;">매출 20% 미달</th>
+<th style="text-align: right;">비용도 조정 가능</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>매출</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">80</td>
+</tr>
+<tr>
+<td>약정 비용</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">40</td>
+</tr>
+<tr>
+<td>기타 변동비(매출의 30%)</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">24</td>
+</tr>
+<tr>
+<td>차감 후 잔액</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">6 (−70%)</td>
+<td style="text-align: right;">16 (−20%)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>계약 유연성에 따른 단순 예시이며 오픈AI의 실제 비용 구조는 아니다(자료).</li>
+<li>순서: 기업 고객이 더 싼 모델 선택 → 오픈AI 사용료 증가 둔화 → AWS 추가 예약 지연 → 장비 업체 증설 주문 조정(자료). 처음엔 AI 회사 수익성이, 그다음엔 서버 회사 추가 주문이 흔들린다(연사).</li>
+</ul>
+<h2>5. 서버에 쓴 돈은 언제 돌아오나</h2>
+<h3>5-1. 영업으로 번 돈 대비 설비투자 (자료, 최근 12개월)</h3>
+<div class="chart"><div class="ct">영업현금 100달러당 설비투자(달러), 최근 12개월</div><div class="cs">100을 넘으면 영업으로 번 돈만으로 투자를 감당하지 못함. 오라클 11월, 그 외 9월 종료 12개월</div><svg viewBox="0 0 760 196" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">MSFT</text><rect x="170" y="12" width="165.0" height="22" rx="3" fill="#2f6fbf"/><text x="343.0" y="28" font-size="13" fill="#222">69달러</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">META</text><rect x="170" y="48" width="186.5" height="22" rx="3" fill="#2f6fbf"/><text x="364.5" y="64" font-size="13" fill="#222">78달러</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">GOOGL</text><rect x="170" y="84" width="212.8" height="22" rx="3" fill="#2f6fbf"/><text x="390.8" y="100" font-size="13" fill="#222">89달러</text><text x="160" y="136" font-size="13.5" text-anchor="end" fill="#222">AMZN</text><rect x="170" y="120" width="306.1" height="22" rx="3" fill="#2f6fbf"/><text x="484.1" y="136" font-size="13" fill="#222">128달러</text><text x="160" y="172" font-size="13.5" text-anchor="end" fill="#222">ORCL</text><rect x="170" y="156" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="172" font-size="13" fill="#222">184달러</text></svg></div>
+<table>
+<thead>
+<tr>
+<th>십억 달러</th>
+<th style="text-align: right;">영업현금</th>
+<th style="text-align: right;">설비투자</th>
+<th style="text-align: right;">남은 현금</th>
+<th style="text-align: right;">투자 비율</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MSFT</td>
+<td style="text-align: right;">195.9</td>
+<td style="text-align: right;">135.9</td>
+<td style="text-align: right;">+60.0</td>
+<td style="text-align: right;">69%</td>
+</tr>
+<tr>
+<td>GOOGL</td>
+<td style="text-align: right;">179.6</td>
+<td style="text-align: right;">159.8</td>
+<td style="text-align: right;">+19.7</td>
+<td style="text-align: right;">89%</td>
+</tr>
+<tr>
+<td>META</td>
+<td style="text-align: right;">133.1</td>
+<td style="text-align: right;">104.4</td>
+<td style="text-align: right;">+28.6</td>
+<td style="text-align: right;">78%</td>
+</tr>
+<tr>
+<td>AMZN</td>
+<td style="text-align: right;">168.3</td>
+<td style="text-align: right;">215.2</td>
+<td style="text-align: right;">−46.9</td>
+<td style="text-align: right;">128%</td>
+</tr>
+<tr>
+<td>ORCL</td>
+<td style="text-align: right;">51.3</td>
+<td style="text-align: right;">94.5</td>
+<td style="text-align: right;">−43.2</td>
+<td style="text-align: right;">184%</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>12개월 FCF 5개 시점 추이(1년 전 → 최근, 십억 달러): MSFT 78.0 → 60.0, GOOGL 73.6 → 19.7, META 44.8 → 28.6, AMZN 10.6 → −46.9, ORCL −13.2 → −43.2. 5사 모두 직전보다 악화(자료).</li>
+<li>5사 합산 FCF 1,938억 → 1,210억 → 182억 달러, 1년 새 −91%(자료).</li>
+<li>아마존 −469억(표, 장비 취득액 차감) vs −424억 달러(회사 발표, 자산 매각대금 등 차감) 차이 45억 달러(자료).</li>
+</ul>
+<h3>5-2. GPU 대여료 (자료)</h3>
+<table>
+<thead>
+<tr>
+<th>B300 한 장 시간당</th>
+<th style="text-align: right;">11/30</th>
+<th style="text-align: right;">12/16</th>
+<th style="text-align: right;">변화</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>즉시 사용(Ornn)</td>
+<td style="text-align: right;">10.81달러</td>
+<td style="text-align: right;">10.18달러</td>
+<td style="text-align: right;">−5.8%</td>
+</tr>
+<tr>
+<td>미국 1년 약정(Compute Desk)</td>
+<td style="text-align: right;">7.34달러</td>
+<td style="text-align: right;">8.07달러</td>
+<td style="text-align: right;">+9.9%</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>예약한 서버가 들어오면 급하게 빌리던 물량부터 줄어 단기 대여료가 떨어질 수 있다. 연사는 장기 계약 가격과 가동률까지 같이 떨어지고 새 장비 주문이 밀리는지를 보겠다고 했다(연사).</li>
+</ul>
+<h3>5-3. 2027년에는 빌린 서버 대금도 나간다 (연사·자료)</h3>
+<ul>
+<li>시작 전 리스 약정(2026년 9월 말): MS 3,646억 달러(2027~2034 회계연도에 걸쳐 시작), 아마존 1,649억 달러(2027년 지급 예정 약 124억 달러)(자료).</li>
+<li>아마존은 12/4 만기 2030년 전환사채 130억 달러 발행(표면금리 0.75%, 연 이자 약 9,750만 달러)(자료).</li>
+<li>운영리스료는 영업현금에 반영되므로 같은 금액을 다시 빼면 두 번 잡는 것(자료).</li>
+<li>연사: 투자액이 줄었다는 뉴스가 나오면 임차료까지 내고 현금이 더 남았는지도 같이 본다.</li>
+</ul>
+<h3>5-4. 지금 주가가 요구하는 현금 (자료, 리버스 DCF)</h3>
+<ul>
+<li>리버스 DCF = 지금 가격에 산 사람이 원하는 수익을 얻으려면 회사가 앞으로 얼마의 현금을 남겨야 하는지 거꾸로 계산(연사).</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>기업</th>
+<th style="text-align: right;">12/16 주가</th>
+<th style="text-align: right;">기본 FCF율 가정</th>
+<th style="text-align: right;">과거 FCF율 중앙 / 최고</th>
+<th>자료의 판단</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MSFT</td>
+<td style="text-align: right;">422.29달러</td>
+<td style="text-align: right;">28%</td>
+<td style="text-align: right;">28.4 / 33.0%</td>
+<td>과거 중앙값 회복 필요</td>
+</tr>
+<tr>
+<td>GOOGL</td>
+<td style="text-align: right;">266.00달러</td>
+<td style="text-align: right;">21%</td>
+<td style="text-align: right;">21.0 / 26.1%</td>
+<td>검색이 버티고 재고 부담이 풀리면 근접</td>
+</tr>
+<tr>
+<td>META</td>
+<td style="text-align: right;">677.91달러</td>
+<td style="text-align: right;">25%</td>
+<td style="text-align: right;">28.8 / 34.7%</td>
+<td>광고 이익을 지키면 가능</td>
+</tr>
+<tr>
+<td>AMZN</td>
+<td style="text-align: right;">250.29달러</td>
+<td style="text-align: right;">8%</td>
+<td style="text-align: right;">0.9 / 8.0%</td>
+<td>과거 최고를 넘어야 함</td>
+</tr>
+<tr>
+<td>ORCL</td>
+<td style="text-align: right;">112.42달러</td>
+<td style="text-align: right;">11%</td>
+<td style="text-align: right;">13.7 / 23.4%</td>
+<td>범위 안이지만 적자 출발점이 깊음</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>연사: 클라우드 중에선 오픈AI·앤트로픽이 모두 쓰는 AWS를 먼저 본다. 다만 아마존 주식은 AWS 이익이 늘면서 아마존 전체 현금 적자가 두 분기 연속 줄어드는지 보고 산다.</li>
+</ul>
+<h2>6. 다음에 AI에 돈을 낼 사람: 로보택시 승객</h2>
+<h3>6-1. 왜 자율주행인가 (연사)</h3>
+<ul>
+<li>연사 판단: AI가 대답을 잘한다는 사실만으로 주가가 오르던 첫 국면은 지났다. 다음은 사람들이 이미 돈을 내는 큰 시장에서 AI가 일을 직접 해내는 단계이고, 그 후보가 자율주행.</li>
+<li>택시엔 이미 돈을 낸다. 안전하고 편하고 값이 맞으면 새 소비 습관을 가르칠 필요가 없다. 문제는 운전자가 없어도 차량값·보험료·정비비·빈 차 이동 비용은 남는다는 것.</li>
+<li>25달러 × 주 100만 회 × 52주 = 연간 총운임 13억 달러, 알파벳 매출의 약 0.28%. 그래서 도시 숫자보다 «두 번째 도시에서도 한 대가 하루에 몇 번 손님을 태우고 얼마를 남기는지»를 본다.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>사업자 (자료)</th>
+<th>확인된 단계</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>알파벳 · 웨이모</td>
+<td>2월 주 40만 회 이상 운행, 미국 15개 도시, 누적 무인 주행 3억 마일, 2월 투자 후 기업가치 1,260억 달러</td>
+</tr>
+<tr>
+<td>아마존 · 죽스</td>
+<td>라스베이거스 유료화 시작, 12개 도시 활동(시험 운행 포함)</td>
+</tr>
+<tr>
+<td>테슬라 · 사이버캡</td>
+<td>9월 3일 오스틴 운행 시작</td>
+</tr>
+</tbody>
+</table>
+<h3>6-2. 테슬라: FSD 이용료와 로보택시 운임 (연사·자료)</h3>
+<ul>
+<li>차주가 출퇴근에 운전 보조를 쓰면 FSD 이용료, 공항에서 사이버캡을 부르면 승객으로서 운임. 같은 테슬라라도 돈을 내는 사람과 이유가 다르다(연사).</li>
+<li>감독형 FSD는 운전자가 계속 도로를 보고 필요하면 개입해야 한다(연사).</li>
+<li>3Q26 활성 FSD 174만 건(전년 대비 +67%, 일시불+월 구독 합산, 무료 체험 제외). 여기에 월 요금을 곱하면 구독 매출이 부풀려진다(연사·자료).</li>
+<li>분기 말 전체 로보택시 무감독 누적 주행 약 200만 마일. 유료 손님 수는 알 수 없다(연사).</li>
+<li>그록은 이동 중 할 일을 돕고 테슬라는 이동을 제공한다 → 그록 유료 구독료를 테슬라 매출에 더하면 안 된다. 12/7 테슬라는 스페이스X와의 기업결합 논의 종료를 공시(연사·자료).</li>
+<li>재평가 신호 두 가지: 기존 차주의 FSD 결제 유지, 오스틴 밖으로 무인 운행이 퍼질 때 차량 한 대당 유료 운행 증가. 지역만 넓고 빈 차 시간·보험료가 더 빨리 늘면 기대를 낮춘다(연사).</li>
+</ul>
+<h2>7. 국내 반도체: 승객이 늘면 HBM도 더 팔리나</h2>
+<h3>7-1. 중간 단계를 빼먹지 말 것 (연사)</h3>
+<ul>
+<li>도로에서의 순간 판단은 차 안에서 한다. 주행 영상 학습과 사고 상황 반복 시험은 데이터센터에서 한다. 이 일이 늘어 서버를 더 사야 국내 메모리 주문으로 이어진다.</li>
+<li>이미 설치된 서버를 싸게 빌렸다는 소식과 다음 서버를 덜 사겠다는 소식은 다르다(자료).</li>
+</ul>
+<h3>7-2. 자체 칩이 GPU를 대체하면 (연사·자료)</h3>
+<ul>
+<li>엔비디아 B300 한 개 HBM 288GB, AWS 트레이니엄3 한 개 144GB. B300 20개가 빠지면 트레이니엄3 40개가 들어와야 메모리 총량이 같다(성능 비교 아님)(연사).</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>가상 발주 (자료)</th>
+<th style="text-align: right;">B300</th>
+<th style="text-align: right;">트레이니엄3</th>
+<th style="text-align: right;">HBM 총량</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>기준</td>
+<td style="text-align: right;">100개</td>
+<td style="text-align: right;">0개</td>
+<td style="text-align: right;">28,800GB</td>
+</tr>
+<tr>
+<td>대체만 진행</td>
+<td style="text-align: right;">80개</td>
+<td style="text-align: right;">20개</td>
+<td style="text-align: right;">25,920GB (−10%)</td>
+</tr>
+<tr>
+<td>추가 고객 확보</td>
+<td style="text-align: right;">80개</td>
+<td style="text-align: right;">60개</td>
+<td style="text-align: right;">31,680GB (+10%)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>트레이니엄3 HBM은 SK하이닉스가 주력으로 알려졌고 마이크론도 거론. 삼성 납품 여부는 미확인. 구글 TPU는 삼성·SK 약 50%씩(2026년 업계 추정)(자료).</li>
+<li>세계 HBM 수요 비중(트렌드포스, 2026 → 2027): 엔비디아 55% → 42%, 구글 22% → 31%, AWS 8% → 7%(자료).</li>
+<li>SK하이닉스는 2027~2028년 전체 생산능력의 절반 이상에 장기계약 확보(가격은 합의 범위 안에서 변동)(자료).</li>
+</ul>
+<h3>7-3. 삼성 HBM 출하 +94.3%를 검산 (연사·자료)</h3>
+<ul>
+<li>가동률 100% = 공장을 돌린 시간 기준. 출하량 = 완제품이 얼마나 나갔나. 새 장비나 D램 라인 전환으로 시간을 늘리지 않고도 생산은 늘 수 있다(연사·자료).</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>항목 (자료)</th>
+<th style="text-align: right;">값</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026년 출하 추정 (iM증권)</td>
+<td style="text-align: right;">122.72억 Gb</td>
+</tr>
+<tr>
+<td>투입만 +36.8% 늘었을 때 (장당 출하 고정)</td>
+<td style="text-align: right;">167.88억 Gb</td>
+</tr>
+<tr>
+<td>2027년 출하 전망 (iM증권)</td>
+<td style="text-align: right;">238.41억 Gb (+94.3%)</td>
+</tr>
+<tr>
+<td>그래도 모자라는 양</td>
+<td style="text-align: right;">70.53억 Gb</td>
+</tr>
+<tr>
+<td>필요한 장당 출하 용량 증가</td>
+<td style="text-align: right;">약 42% (1.368 × 1.420 ≈ 1.943)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>월 웨이퍼 생산능력은 하나증권(19만 → 26만 장, +36.8%), 연간 출하량은 iM증권. 하나증권 자체 출하 전망은 20억 GB(160억 Gb)로 iM(238.41억 Gb)보다 약 49% 적다(자료).</li>
+<li>연사: «서로 다른 증권사 전망을 대조한 계산이라 저는 이걸 낙관적인 경우로 봅니다.»</li>
+<li>2027년 HBM 매출 전망(iM): 삼성 893.6억, SK 800.1억 달러. Gb당 매출 삼성 3.75, SK 3.34달러(+12.4%). 대략의 이익률(삼성 약 68%, SK 약 72%)을 대면 HBM 영업이익 삼성 약 608억, SK 약 576억 달러. 삼성 이익률이 64.5% 아래면 역전(자료, 도표 판독 근사).</li>
+</ul>
+<h2>8. 2028년에 얼마가 남을까</h2>
+<h3>8-1. 미래에셋 기준: 양사 약 103조 원 감소 (연사·자료)</h3>
+<table>
+<thead>
+<tr>
+<th>조 원 (미래에셋)</th>
+<th style="text-align: right;">2027E</th>
+<th style="text-align: right;">2028E</th>
+<th style="text-align: right;">변화</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>삼성전자 전사 영업이익</td>
+<td style="text-align: right;">569.2</td>
+<td style="text-align: right;">511.3</td>
+<td style="text-align: right;">−10.2%</td>
+</tr>
+<tr>
+<td>삼성 반도체 부문</td>
+<td style="text-align: right;">561</td>
+<td style="text-align: right;">486</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td>SK하이닉스 영업이익</td>
+<td style="text-align: right;">420.9</td>
+<td style="text-align: right;">376.2</td>
+<td style="text-align: right;">−10.6%</td>
+</tr>
+<tr>
+<td>합산</td>
+<td style="text-align: right;">990.1</td>
+<td style="text-align: right;">887.5</td>
+<td style="text-align: right;">약 −103조</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>삼성: 매출 +1.1%인데 영업이익률 57.1% → 50.7%. SK: 매출 −5.8%, 영업이익률 78.5% → 74.5%, D램 출하 용량 증가율 21.6% → 9.7% 전제(자료).</li>
+<li>연사: «국내 반도체에서 2027년에 잘 번다는 얘기보다 그다음 해에도 얼마나 지킬 수 있느냐가 훨씬 궁금했습니다.»</li>
+</ul>
+<h3>8-2. 증권사마다 결론이 다르다 (자료)</h3>
+<div class="chart"><div class="ct">SK하이닉스 2028년 영업이익 전망(조 원), 증권사별</div><div class="cs">BNK·키움·NH는 11/24 보도 기준, 미래에셋은 12/1 주가 기준 표. 추정 시점이 다름</div><svg viewBox="0 0 760 160" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">BNK투자증권</text><rect x="170" y="12" width="29.1" height="22" rx="3" fill="#2f6fbf"/><text x="207.1" y="28" font-size="13" fill="#222">34.6조 원</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">키움증권</text><rect x="170" y="48" width="194.8" height="22" rx="3" fill="#2f6fbf"/><text x="372.8" y="64" font-size="13" fill="#222">232조 원</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">미래에셋증권</text><rect x="170" y="84" width="316.4" height="22" rx="3" fill="#2f6fbf"/><text x="494.4" y="100" font-size="13" fill="#222">376조 원</text><text x="160" y="136" font-size="13.5" text-anchor="end" fill="#222">NH투자증권</text><rect x="170" y="120" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="136" font-size="13" fill="#222">523조 원</text></svg></div>
+<table>
+<thead>
+<tr>
+<th>조 원</th>
+<th>삼성전자 27 → 28년</th>
+<th>SK하이닉스 27 → 28년</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BNK투자증권</td>
+<td>438.6 → 122.2 (−72%)</td>
+<td>313.7 → 34.6 (−89%)</td>
+</tr>
+<tr>
+<td>키움증권</td>
+<td>540.6 → 300.5 (−44%)</td>
+<td>383.2 → 231.6 (−40%)</td>
+</tr>
+<tr>
+<td>미래에셋증권</td>
+<td>569.2 → 511.3 (−10%)</td>
+<td>420.9 → 376.2 (−11%)</td>
+</tr>
+<tr>
+<td>NH투자증권</td>
+<td>571.0 → 590.9 (+3%)</td>
+<td>483.7 → 523.1 (+8%)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>BNK: 후발 업체까지 증설해 공급이 빠르게 늘 가능성, 고정비가 큰 공장은 단가가 내리면 이익이 더 빨리 준다. NH: AI 추론·에이전트 확산이 범용 메모리 수요를 늘린다. 12/17 하나증권 삼성 전사 영업이익 전망은 616.2 → 740.7조 원(자료).</li>
+<li>연사: 같은 시점의 시장 평균은 아니다. 증설한 공장에서 반도체가 쏟아질 때 AI가 그 물량을 얼마나 사줄지에 따라 가격 전망이 갈린다.</li>
+</ul>
+<h3>8-3. 물량이 늘어도 매출이 줄 수 있다 (연사·자료)</h3>
+<ul>
+<li>삼성(미래에셋 가정): 2028년 D램 출하 +16.7%, 평균 판매단가 −16.1% → 달러 매출 약 −2%. 단가 하락이 14.3% 이내여야 물량으로 메운다(자료).</li>
+<li>SK: D램 출하 +9.7%면 단가가 약 8.8% 내릴 때 매출 제자리(자료).</li>
+</ul>
+<h3>8-4. 이익 전망을 30% 낮추면 (연사·자료)</h3>
+<table>
+<thead>
+<tr>
+<th>12/16 종가 기준</th>
+<th style="text-align: right;">종가</th>
+<th style="text-align: right;">2028년 예상 EPS</th>
+<th style="text-align: right;">예상 PER</th>
+<th style="text-align: right;">PER 4배가 되는 EPS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>삼성전자</td>
+<td style="text-align: right;">174,000원</td>
+<td style="text-align: right;">62,533원</td>
+<td style="text-align: right;">2.78배</td>
+<td style="text-align: right;">43,500원 (−30.4%)</td>
+</tr>
+<tr>
+<td>SK하이닉스</td>
+<td style="text-align: right;">1,176,000원</td>
+<td style="text-align: right;">435,755원</td>
+<td style="text-align: right;">2.70배</td>
+<td style="text-align: right;">294,000원 (−32.5%)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>30% 하향 시 삼성 약 2.8 → 4배, SK 약 2.7 → 3.9배(연사).</li>
+<li>연사: «4배가 적정하다는 얘기는 아닙니다. 지금 두 종목의 배수 차이보다 앞으로 이익이 얼마나 깎일지가 훨씬 더 중요하다는 뜻입니다.»</li>
+<li>최근 주가(자료): 3Q 발표일 종가 → 12/16 SK 148만 7천 → 117만 6천 원(−20.9%, 코스피 −16.2%), 삼성 23만 2천 → 17만 4천 원(−25.0%, 코스피 −15.1%). 11/25 동반 급락(SK −11.05%, 삼성 −9.87%).</li>
+</ul>
+<h2>9. 마무리와 예상 질문</h2>
+<h3>9-1. 마무리 (연사)</h3>
+<ul>
+<li>장기금리가 내려도 주가가 빠진 건 앞으로 벌 돈에 대한 확신까지 같이 약해질 수 있기 때문.</li>
+<li>미국: 오픈AI·앤트로픽이 유료 고객을 늘릴 때 AWS에도 현금이 남는지. 스페이스X는 초지능 부문 이익률. 자율주행은 테슬라 FSD 구독 유지와 로보택시 한 대가 남기는 이익.</li>
+<li>국내: 두 종목 예상 PER 차이가 작아 장기계약 이행을 확인할 수 있는 SK하이닉스를 먼저 본다. 삼성의 HBM 납품량·수익성이 함께 좋아지고 2028년 이익 전망이 더 빨리 돌아서면 순위를 바꾼다.</li>
+<li>자료의 반대 조건: 장기금리가 내려도 기업 고객 사용량이 둔화하고 장비 인도가 밀리면 클라우드와 메모리 모두 보수적으로 본다.</li>
+</ul>
+<h3>9-2. 예상 질문과 답 (연사)</h3>
+<table>
+<thead>
+<tr>
+<th>질문</th>
+<th>연사 답</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>그록이 잘되면 테슬라를 사면 되나?</td>
+<td>그록 구독 매출은 스페이스X 쪽. 테슬라는 차를 더 팔거나 로보택시 재이용 승객이 늘어야 수혜</td>
+</tr>
+<tr>
+<td>FSD 174만 건이면 무인 로보택시도 그만큼 늘 수 있나?</td>
+<td>일시불+월 구독을 합친 운전 보조 지표. 무인 운송은 도시별 허가·실제 영업 차량·유료 운행 실적을 따로 봐야</td>
+</tr>
+<tr>
+<td>왜 아마존을 좋게 보면서 매수는 기다리나?</td>
+<td>두 고객이 모두 AWS를 쓰는 건 장점. 다만 먼저 쓴 돈을 회수하는 속도까지 주가가 요구</td>
+</tr>
+<tr>
+<td>HBM이 잘 팔리는데 왜 이익이 줄어드나?</td>
+<td>범용 D램·낸드도 판다. 공급이 빠르게 늘면 다른 제품 가격이 내려가 HBM 증가분을 상쇄</td>
+</tr>
+<tr>
+<td>2028년 숫자가 이렇게 다른데 뭘 믿나?</td>
+<td>한 숫자를 맞히기보다 같은 증권사가 다음 분기에 가격·출하 가정을 어느 방향으로 바꾸는지 본다. 계약 단가와 실제 납품까지 같은 방향이면 판단을 바꾼다</td>
+</tr>
+</tbody>
+</table>
+<h2>10. 뉴스·백과와 견주면</h2>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th>내용</th>
+<th>근거</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>같은 시각</td>
+<td>쟁점은 «언제 꺾이나»가 아니라 «2H27~2028 조정이 얼마나 깊고 무엇이 받쳐주나»</td>
+<td>(백과) 00_반도체_index 결론</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>美 5대 하이퍼스케일러 합산 분기 FCF 3Q26 −349억 달러, 2009년 이후 첫 적자</td>
+<td>(백과) 06, 유안타 2026-11-11</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>S&amp;P는 6대 하이퍼스케일러 잉여영업현금흐름이 2026·2027년 모두 마이너스, 회복은 2029년으로 전망</td>
+<td>(뉴스) S&amp;P Global Ratings 2026-08-27</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>오픈AI 매출 정체를 약한 고리로 보는 해석(하우스마다 갈림)</td>
+<td>(백과) 06, 대신·한화 2026-12-04</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>칩 수요의 상한은 서버 임대료, 단기 임대가 → 인도 일정 → 토큰 지출 순으로 확인</td>
+<td>(백과) 06, SK증권 2026-11-23</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>SK하이닉스 2027~2028년 생산능력 50% 이상 장기계약</td>
+<td>(백과) 02 LTA 표 · (뉴스) 한국경제, KB증권</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>오라클 수주잔고 6,640억 달러, FCF 흑자 전환 목표 FY28 하반기</td>
+<td>(뉴스) money.it, MarketScreener</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>알파벳 3Q26 FCF −91억 달러</td>
+<td>(뉴스) VistaShares</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>백과의 2027E CapEx/영업현금(키움 08-11)은 알파벳 1.1·메타 1.2·MS 1.0·아마존 1.1배로, 발표의 최근 12개월 비율(MS 69%·GOOGL 89%)보다 높다. 기간(전망 vs 실적)이 달라 방향은 같다</td>
+<td>(백과) 06 CSP CapEx 표</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>백과에선 하우스 다수가 «LTA가 가격 하단을 묶어 2028 조정을 완충»한다는 쪽(DS 기본 시나리오 2028 D램 ASP −25%). 발표는 같은 LTA를 인정하면서도 BNK(SK −89%)~NH(+8%) 폭을 보여 «하향이 멈추는지»를 우선으로 둔다</td>
+<td>(백과) 02 다운사이클 가정·11 Q10</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>백과(밸류)의 유진·하나는 앤트로픽 상장을 «장기 사이클 우려 완화» 이벤트로 봤다. 발표는 상장 후 +47%에도 아마존·구글 주가가 내린 점을 들어 지분 가치보다 본업 현금을 본다</td>
+<td>(백과) 밸류/반도체_밸류</td>
+</tr>
+<tr>
+<td>새 정보</td>
+<td>클라우드 4사 수주잔고 중 오픈AI·앤트로픽 40.1%(미래에셋)</td>
+<td>(자료)</td>
+</tr>
+<tr>
+<td>새 정보</td>
+<td>앤트로픽 상장 후 수치: 3Q 연산비 비중 58.2%, 단기 연산비 50억 달러, 사용량 과금 79%</td>
+<td>(자료)</td>
+</tr>
+<tr>
+<td>새 정보</td>
+<td>스페이스X SI 부문 3Q26 매출 75.6억·영업이익 4.31억 달러</td>
+<td>(자료)</td>
+</tr>
+<tr>
+<td>새 정보</td>
+<td>아마존 미개시 리스 1,649억 달러(2027년 약 124억), MS 3,646억 달러</td>
+<td>(자료)</td>
+</tr>
+<tr>
+<td>새 정보</td>
+<td>세계 HBM 수요 중 구글 22% → 31%, 엔비디아 55% → 42%(트렌드포스) — 백과에 같은 값 없음</td>
+<td>(자료)</td>
+</tr>
+<tr>
+<td>새 정보</td>
+<td>하이닉스 2028년 영업이익 BNK 34.6조 ~ NH 523.1조 원 폭</td>
+<td>(자료)</td>
+</tr>
+</tbody>
+</table>
+<section class="box warn"><h2>검증실</h2>
+<h3>이 해석이 틀릴 수 있는 곳</h3>
+<ul>
+<li><strong>첫째, 삼성 +94.3% 검산은 서로 다른 두 증권사 숫자를 이어 붙인 계산이다.</strong> 하나증권의 월 생산능력(+36.8%)과 iM증권의 연간 출하량을 곱했고, 자료 스스로 «실제 웨이퍼 투입 전망과 다르다»고 적었다. 연말 증설분의 반영 시점, 재고 출하, 적층 수 변화가 빠져 있어 «42%가 필요하다»는 결론은 가정에 크게 기댄다.</li>
+<li><strong>둘째, 2028년 PER과 30% 하향은 미래에셋 EPS 한 곳 기준이다.</strong> 증권사별 SK 2028년 영업이익이 15배 차이라, 다른 기준을 쓰면 «현재 2.7~2.8배»라는 출발점 자체가 달라진다.</li>
+<li><strong>셋째, HBM 이익률(삼성 약 68%, SK 약 72%)은 도표 판독값이다.</strong> 자료도 «소수점 단위 정밀도는 없다», «삼성 판매단가 12.4% 높은데 영업비용은 28.4% 더 높아야 한다는 전제가 가장 약하다»고 적었다. 삼성 608억 vs SK 576억 달러 비교는 이 판독에 걸려 있다.</li>
+<li>(추가) 메타 +10.1%의 원인을 뮤즈 기대로 본 해석은 세 거래일 뉴스에 기댄다. 자료도 «각 뉴스의 순수한 주가 효과는 분리하기 어렵다»고 했다.</li>
+</ul>
+<h3>숫자 대조</h3>
+<ul>
+<li><strong>대본 ↔ 발표 자료:</strong> QQQ «14% 가까이 / 17% 빠졌다» = +13.8% / −17.1%, 메타 «약 10%» = +10.1%, 스페이스X «영업이익 4억 3천만 달러, 100달러 팔아 약 6달러» = 4.31억 달러 / 5.7%, BNK «약 35조» = 34.6조, 삼성 «약 2.8배 → 4배», SK «약 2.7배 → 3.9배» = 2.78 / 2.70배에 30% 하향(계산 3.97 / 3.86배). 모두 일치.</li>
+<li><strong>자료 안의 산식 재계산(계산):</strong> 앤트로픽 매출 +54.01억·비용 +43.05억 달러, 비중 58.2% 일치 / 수주잔고 오픈AI 281+300+138 = 719, 앤트로픽 45+110+121 = 276, 전체 677+664+578+561 = 2,480, 비중 40.1% 일치 / 투자비율 MS 135.9÷195.9 = 69.4%, ORCL 94.5÷51.3 = 184.2%, AMZN 127.9% 일치 / 5사 FCF 합 193.8 → 121.0 → 18.2(십억 달러), −90.6% ≈ −91% / 지분가치 아마존 19.36억 주 × (129.22 − 87.64) = 805억 달러 일치 / 122.72 × 1.368 = 167.88, 238.41 ÷ 122.72 = 1.943 일치 / 미래에셋 합산 990.1 − 887.5 = 102.6조(«약 103조») / 1.167 × 0.839 = 0.979(«약 −2%») / 25 × 100만 × 52 = 13억 달러 일치.</li>
+<li><strong>자료 안 작은 불일치:</strong> 아마존 리버스 DCF 기본 FCF율 8%와 과거 최고 8.0%가 같은 값인데, 대본은 «과거 최고 수준보다 높은 현금 마진이 필요»라고 했다. 반올림 차이로 보이며 «최고 수준과 같거나 약간 높은» 정도다.</li>
+<li><strong>자료 ↔ 외부:</strong> 오라클 수주잔고 6,640억 달러와 FCF 흑자 전환 FY28 하반기는 보도와 같다. 알파벳 3Q26 FCF −91억 달러도 보도와 같다. SK하이닉스 장기계약 «2027~28 생산능력 50% 이상»은 백과 02와 KB증권 보도와 같다.</li>
+<li><strong>자료 ↔ 백과, 기준이 달라 직접 비교 불가:</strong> 백과의 5대 하이퍼스케일러 «3Q26 분기 FCF −349억 달러»(유안타)와 자료의 «5사 최근 12개월 FCF +182억 달러»는 기간(분기 vs 12개월)과 대상(5대 구성)이 다르다. 둘 다 악화 방향은 같다.</li>
+<li><strong>외부에서 같은 값을 찾지 못한 것:</strong> 스페이스X SI 부문 숫자, 앤트로픽 2Q·3Q 연산비, Ornn·Compute Desk B300 대여료, 트렌드포스 HBM 고객 비중은 발표 자료 인용만 확인했다.</li>
+</ul>
+</section><section class="box mint"><h2>핵심 결론</h2>
+<ul>
+<li>연사는 2026년 가을 «금리가 내려도 기술주가 빠진» 이유를 앞으로 벌 돈에 대한 확신 약화로 보고, 질문을 «서버 산 돈을 누가 내주나»로 바꿨다.</li>
+<li>미국에선 AI 사용이 늘어도 연산비가 같이 늘고(앤트로픽 58.2%), 클라우드 4사 잔고의 약 40%가 두 고객에 몰려 있으며, 5사 FCF는 1년 새 −91%. 그래서 볼 숫자는 «투자하고 남은 현금»이고, AWS를 먼저 보되 아마존 현금 적자가 두 분기 연속 줄 때 산다고 했다.</li>
+<li>사무실 다음 유료 고객 후보는 로보택시 승객이지만, 지금 규모로는 모회사 매출에 작고 «두 번째 도시의 대당 이익»이 확인돼야 한다.</li>
+<li>국내 메모리는 로보택시·자체 칩이 늘어도 «새 서버 메모리 총량»이 커져야 수혜이고, 삼성 +94.3% 출하는 낙관적 경우, 2028년 양사 이익은 미래에셋 기준 약 103조 원 감소다. 이익 하향이 멈추는지가 PER보다 중요하다.</li>
+<li><strong>한 줄:</strong><mark> 연사는 AI 뉴스 다음에 나올 숫자로 «미국은 투자 후 남은 현금, 한국은 2028년 이익»을 꼽고, 국내는 장기계약 이행을 확인할 수 있는 SK하이닉스를 먼저 본다고 했다.</mark></li>
+</ul>
+</section><h2>부록 A. 용어 설명집</h2>
+<table>
+<thead>
+<tr>
+<th>용어</th>
+<th>원어</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>하이퍼스케일러</td>
+<td>Hyperscaler</td>
+<td>데이터센터를 대규모로 짓고 서버를 빌려주는 빅테크(MS·구글·아마존·메타·오라클)</td>
+</tr>
+<tr>
+<td>프론티어 랩</td>
+<td>Frontier lab</td>
+<td>가장 앞선 AI 모델을 직접 개발하는 회사(앤트로픽·오픈AI·xAI)</td>
+</tr>
+<tr>
+<td>수주잔고</td>
+<td>Backlog, RPO</td>
+<td>계약했지만 아직 매출로 잡지 않은 금액</td>
+</tr>
+<tr>
+<td>FCF</td>
+<td>Free Cash Flow</td>
+<td>잉여현금흐름. 영업현금 − 설비투자</td>
+</tr>
+<tr>
+<td>연환산 매출</td>
+<td>Annualized revenue run-rate</td>
+<td>그 시점의 매출 속도를 1년으로 환산한 값</td>
+</tr>
+<tr>
+<td>리버스 DCF</td>
+<td>Reverse DCF</td>
+<td>지금 주가를 정당화하려면 앞으로 얼마의 현금이 필요한지 거꾸로 계산</td>
+</tr>
+<tr>
+<td>미개시 리스</td>
+<td>Leases not yet commenced</td>
+<td>계약했지만 아직 시작하지 않은 임차 약정</td>
+</tr>
+<tr>
+<td>에이전트</td>
+<td>AI agent</td>
+<td>질문에 답하는 데서 그치지 않고 여러 단계의 일을 스스로 수행하는 AI</td>
+</tr>
+<tr>
+<td>토큰</td>
+<td>Token</td>
+<td>AI가 처리하는 글의 단위</td>
+</tr>
+<tr>
+<td>GPU</td>
+<td>Graphics Processing Unit</td>
+<td>AI 연산에 쓰는 엔비디아 등의 범용 가속기</td>
+</tr>
+<tr>
+<td>자체 칩·ASIC</td>
+<td>Application-Specific IC</td>
+<td>특정 작업 전용으로 직접 설계한 칩(트레이니엄, TPU)</td>
+</tr>
+<tr>
+<td>HBM</td>
+<td>High Bandwidth Memory</td>
+<td>D램을 여러 층 쌓은 고속 메모리, AI 칩 옆에 붙음</td>
+</tr>
+<tr>
+<td>Gb / GB</td>
+<td>Gigabit / Gigabyte</td>
+<td>1GB = 8Gb. 메모리 출하 용량 단위</td>
+</tr>
+<tr>
+<td>수율</td>
+<td>Yield</td>
+<td>만든 칩 중 합격품 비율</td>
+</tr>
+<tr>
+<td>IDM</td>
+<td>Integrated Device Manufacturer</td>
+<td>설계와 제조를 함께 하는 반도체 회사(삼성전자·SK하이닉스)</td>
+</tr>
+<tr>
+<td>LTA</td>
+<td>Long-Term Agreement</td>
+<td>장기공급계약</td>
+</tr>
+<tr>
+<td>FSD</td>
+<td>Full Self-Driving</td>
+<td>테슬라 운전 보조 소프트웨어(현재 감독형)</td>
+</tr>
+<tr>
+<td>SI 부문</td>
+<td>Superintelligence segment</td>
+<td>스페이스X 초지능 사업 부문(그록·커서·X·클라우드)</td>
+</tr>
+<tr>
+<td>QQQ</td>
+<td>Invesco QQQ</td>
+<td>나스닥100 추종 ETF</td>
+</tr>
+<tr>
+<td>bp</td>
+<td>basis point</td>
+<td>0.01%p. 100bp = 1%p</td>
+</tr>
+</tbody>
+</table>
+<h2>부록 B. 출처</h2>
+<ul>
+<li>원문 노트: 2026-12-18 AI에 쓴 돈은 어디에 남을까 하이퍼스케일러 섹터스터디</li>
+<li>노션 공개 페이지: https://dapper-timbale-1a8.notion.site/43a9d9ec0de0802e9cd4c798c1259790 (대본 블록, 첨부 <code>하이퍼스케일러_20261218_섹터스터디_20p.html</code>)</li>
+<li>발표 자료가 인용한 출처(자료 화면 표기): 미래에셋증권(2027 산업전망 10·46·52쪽), iM증권 2026-11-04 «Stress Test» 48쪽, 하나증권(도표 37, 12/17 삼성), UBS 7월, 연합인포맥스 11/24(BNK·키움·NH), 트렌드포스, KB증권, 한국투자증권, LS증권, 각 사 3Q 실적·10-Q·투자설명서, 로이터·WSJ 보도, Ornn·Compute Desk 대여료 지수, 밸리AI.</li>
+<li>외부 대조: FactSet, S&amp;P Global Ratings 2026-08-27, VistaShares, money.it, MarketScreener, 한국경제(KB증권 SK하이닉스) — 링크는 자료 안내.</li>
+<li>섹터 백과: <code>산업의 이해/반도체/00_반도체_index</code>, <code>02_메모리_DRAM_HBM</code>, <code>06_반도체팹리스</code>, <code>11_반도체_하우스시각_변경이력</code>, <code>밸류/반도체_밸류</code>.</li>
+</ul><script type="module">import m from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";m.initialize({startOnLoad:true,theme:"base",themeVariables:{primaryColor:"#eaf2fd",primaryBorderColor:"#2f6fbf",lineColor:"#555",fontFamily:"-apple-system,Apple SD Gothic Neo,sans-serif"}});</script></body></html>
