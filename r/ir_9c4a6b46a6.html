@@ -1,0 +1,871 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>[삼성SDI(배터리)] 261108 실적발표 · BBU용 원형 LFP 셀 공개와 미국 ESS 수주 60GWh</title><style>
+:root{--ink:#222;--mut:#555;--line:#e3e6ea;--blue:#2f6fbf;--pink:#c2185b;--mint:#e9f7f2;--mintb:#3aa57a;
+--info:#eaf2fd;--infob:#3b7dd8;--warn:#fff4e5;--warnb:#e08a00;--mark:#fff3a3}
+*{box-sizing:border-box}
+body{font-family:-apple-system,"Pretendard","Apple SD Gothic Neo",sans-serif;background:#fff;color:var(--ink);
+max-width:860px;margin:0 auto;padding:36px 20px 80px;line-height:1.75;font-size:16px}
+h1{font-size:28px;line-height:1.35;margin:0 0 20px;letter-spacing:-.3px}
+h2{font-size:22px;color:var(--ink);margin:44px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:18px;color:var(--blue);margin:28px 0 10px}
+p{margin:8px 0}ul,ol{padding-left:22px;margin:8px 0}li{margin:5px 0}li>ul{margin:3px 0}
+strong{font-weight:700}
+li>strong:first-child,p>strong:first-child{color:var(--pink)}
+.src{color:var(--pink);font-weight:600;font-size:.92em}
+mark{background:var(--mark);padding:0 2px;border-radius:2px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#f4f6f8;font-weight:700}tr:nth-child(even) td{background:#fafbfc}
+blockquote{border-left:4px solid var(--infob);background:var(--info);margin:12px 0;padding:8px 14px;border-radius:0 6px 6px 0}
+code{background:#f2f3f5;padding:1px 5px;border-radius:4px;font-size:.9em}
+a{color:var(--blue)}
+.box{border-radius:10px;padding:6px 20px 12px;margin:22px 0;border:1px solid}
+.box>h2{border:0;margin:12px 0 6px;font-size:19px;padding:0}
+.box.mint{background:var(--mint);border-color:#bfe6d6}.box.mint>h2{color:var(--mintb)}
+.box.info{background:var(--info);border-color:#c9dcf7}.box.info>h2{color:var(--infob)}
+.box.warn{background:var(--warn);border-color:#f3d8a8}.box.warn>h2{color:var(--warnb)}
+.box table td{background:#fff}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:22px 0;background:#fbfcfd}
+.kpi .kt{font-weight:700;font-size:17px}.kpi .ks{color:var(--mut);font-size:13.5px;margin-bottom:12px}
+.kpi .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi .c{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .l{font-size:13px;color:var(--mut)}.kpi .v{font-size:26px;font-weight:800;color:var(--blue);line-height:1.3}
+.kpi .d{font-size:12.5px;color:var(--mut)}
+.chart{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:20px 0;background:#fff}
+.chart .ct{font-weight:700}.chart .cs{color:var(--mut);font-size:13px}
+.chart svg{width:100%;height:auto;display:block;margin-top:6px}
+pre.mermaid{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+</style></head><body><h1>삼성SDI(006400) 실적발표 자료 정리 — 2026-11-08</h1>
+<section class="box mint"><h2>핵심 요약</h2>
+<ul>
+<li><strong>한 줄:</strong><mark> 원문은 회사 방문 기록이 아니라 3Q26 실적발표 자료의 «3분기 경영 Highlights» 슬라이드 한 장(5쪽) 사진과 게시자 enough의 한 줄 메모다. 메모가 짚은 것은 슬라이드 속 <mark>BBU용 원형 LFP 셀 공개</mark>이고, «상신이디피 25년 11월 탐방 때만 해도 BBU 기대감은 없었다»는 회고다</mark></li>
+<li><strong>슬라이드 세 축 <span class="src">(회사)</span>:</strong> ① 현지 생산·공급망으로 미국 ESS 리더십 제고(2026년 누적 60GWh 이상 수주, 시너지셀즈 단독 거점, Non-PFE 공급망) ② LFP 사업 본격화(미국 SPE LFP ESS 셀 10월 양산, 전기차용 LFP 프로젝트 수주, BBU용 원형 LFP 셀 공개) ③ 차세대 기술·신규 응용처(휴머노이드용 전고체 샘플, 우주항공·휴머노이드 원형 거래선, 고방열 EMC)</li>
+<li><strong>북미 ESS 수요 (회사 전망):</strong> 2026년 130GWh 이상 → 2030년 190GWh 이상 → 2035년 240GWh 이상(SDI Marketing 전망). 2026→2035 연평균 약 7.0%, 2026→2030은 약 9.9%<span class="src">(내 계산)</span></li>
+<li><strong>3Q26 <span class="src">(DART)</span>:</strong> 매출액 및 기타수익 4조 6,856억(QoQ +20.9%, YoY +52.6%), 영업이익 4,078억(영업이익률 8.7%), 순이익 6,480억. 1Q26까지 영업손실, 2Q26부터 흑자</li>
+<li><strong>주의: AMPC 포함 이익 (DART·내 계산):</strong> 3Q26 영업이익 중 AMPC(미국 생산세액공제) 1,225억. 빼면 2,853억. 회사는 고객 보상금도 개선 요인으로 들었으나 금액 미공개</li>
+<li><strong>BBU (회사, 컨콜):</strong> BBU 시장 2030년까지 연평균 약 30% 성장. 서버 랙 밖에 따로 두는 «사이드카» 구조가 퍼지며 18650보다 큰 21700 채용 증가. 탭리스 21700과 LFP 셀로 제품을 넓히고 기존 CSP 외 새 고객 확보 중</li>
+<li><strong>작성자 메모 대조 (외부):</strong> 상신이디피(원형 캔 공급사)의 원통형 캔 매출은 2Q25 220억 → 2Q26 350억(+59%)으로 늘었고, 증권사는 원인으로 데이터센터 BBU·전동공구·전기자전거를 꼽음(유진투자증권 2026-08-19). 메모의 «1년 사이 바뀐 기대»와 같은 방향</li>
+<li><strong>ESS 실행 일정 (회사, 컨콜):</strong> SPE LFP 라인 10월 초 양산, 10월 중순 셀 출하, 12월 SBB 완제품 인도 시작. 2027년 상반기 NCA 2개 라인 LFP 전환(수주 완료), 시너지셀즈는 2028년 하반기~2029년 초 양산</li>
+<li><strong>주가 (DART·내 계산):</strong> 2026-11-25 종가 418,000원 기준 시가총액 약 32.5조, PER(최근 4분기 지배순이익) 약 55배, PBR 1.42배. 11/6(게시 직전 거래일) 종가는 확인 못 함</li>
+</ul>
+<div class="kpi"><div class="kt">삼성SDI 실적발표 자료 핵심 숫자</div><div class="ks">2026-11-08 실적발표 슬라이드 · 3Q26 경영 Highlights, DART 3분기보고서</div><div class="g"><div class="c"><div class="l">미국 ESS 수주</div><div class="v">60GWh+</div><div class="d">2026년 10월까지 누적, SPE·울산 2028년까지 풀가동 (회사)</div></div><div class="c"><div class="l">3Q26 영업이익</div><div class="v">4,078억</div><div class="d">영업이익률 8.7%, AMPC 1,225억 포함 (DART)</div></div><div class="c"><div class="l">북미 ESS 수요</div><div class="v">130→240GWh</div><div class="d">2026→2035 회사 마케팅 전망, 연 약 7% (회사·내 계산)</div></div><div class="c"><div class="l">BBU 시장 성장</div><div class="v">연 30%</div><div class="d">2030년까지 연평균 전망, 21700·LFP로 대응 (회사)</div></div></div></div>
+</section><section class="box mint"><h2>시장의 시각 vs 회사 설명</h2>
+<table>
+<thead>
+<tr>
+<th>시장이 보는 것</th>
+<th>회사 설명</th>
+<th>남는 확인 사항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BBU는 작은 틈새 사업</td>
+<td>2030년까지 시장 연 30% 성장, 사이드카 구조로 21700 채용 증가. BBU를 중장기 성장 축으로 육성</td>
+<td>BBU 매출 규모·비중은 공시·발표 어디에도 없음</td>
+</tr>
+<tr>
+<td>원형 배터리는 EV 부진으로 정체</td>
+<td>원형은 BBU·우주항공·휴머노이드로 응용처 확대, 2028년 원형 사업 안 신규 응용 비중 10% 이상</td>
+<td>신규 응용처 고객명 비공개. 2027년 물량 증가 속도</td>
+</tr>
+<tr>
+<td>LFP는 중국 독무대, 한국 업체는 늦었다</td>
+<td>10월 미국 SPE 각형 LFP 양산, 유럽 EV용 LFP 프로젝트 확보, BBU용 원형 LFP 셀 첫 공개</td>
+<td>미국 LFP 수율·원가. 원형 LFP의 실제 수주 여부</td>
+</tr>
+<tr>
+<td>미국 ESS 수주는 일회성 붐</td>
+<td>북미 ESS 수요가 2035년 240GWh 이상까지 늘고, 계약은 대형·장기화</td>
+<td>수주 60GWh의 단가·고객·기간 미공개</td>
+</tr>
+<tr>
+<td>3분기 흑자는 보조금·보상금 덕분</td>
+<td>BBU·EV 볼륨 모델·원형 고출력 판매 증가에 고객 보상금이 더해짐</td>
+<td>AMPC 1,225억 제외 시 2,853억. 보상금 금액 미공개</td>
+</tr>
+<tr>
+<td>중국산 소재 규제(PFE)에 걸린다</td>
+<td>국내 업체와 LFP 양극재 장기 공급 계약 등 Non-PFE 공급망 구축</td>
+<td>양극재 외 전구체·전해질 등 전 공정의 비중국화 수준</td>
+</tr>
+<tr>
+<td>2030년 AMPC가 줄면 수익성이 꺾인다</td>
+<td>2030년 이후 물량을 AMPC 축소분 반영 가격으로 협의 중, 원가 절감 병행</td>
+<td>축소분이 실제 계약 가격에 얼마나 넘어가는지</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box info"><h2>자료 안내</h2>
+<ul>
+<li>원자료: 텔레그램 «팀 이너프 자료방» 게시글 1건(메시지 22463, 2026-11-08 16:41, 게시자 enough). 첨부 사진 1장(<code>22463.jpg</code>) + 게시자 메모 한 줄 → 2026-11-08 삼성SDI 탐방. 원문 분량 672자(대부분 사진 OCR)</li>
+<li>종류 판단: 원문 머리말은 «탐방»이지만 사진은 삼성SDI 3Q26 실적발표 자료의 «2. 2026년 3분기 Review — 3분기 경영 Highlights»(5쪽)다. 메모의 «탐방»은 상신이디피의 2025년 11월 탐방을 가리킴. 삼성SDI 방문 기록이 아니어서 이 노트는 <strong>종류를 «실적발표»로 고쳐</strong> 정리함<span class="src">(내 판단)</span>. 실적발표·컨퍼런스콜은 2026-10-29<span class="src">(회사)</span></li>
+<li>형식: 슬라이드 한 장(세 칸 + 북미 ESS 수요 막대그래프 + 제품 사진). 질의응답 없음 → 같은 날 컨퍼런스콜 전문(디일렉)으로 «주요 질의응답»을 채움</li>
+<li>작성자 메모와 회사 발언의 구분: «작성자 메모:» = enough의 한 줄(«상신이디피 25.11월 탐방때만 하더라도 BBU에 대한 기대감은 없었던 것 같음»). 슬라이드 속 BBU 항목과 제품 사진을 잇는 분홍 점선 상자·화살표는 회사 원본 디자인과 달라 게시자가 표시한 것으로 보임<span class="src">(내 판단)</span></li>
+<li>표시 규칙: <span class="src">(회사)</span> = 슬라이드·컨콜 발언, <span class="src">(DART)</span> = 공시 확인, <span class="src">(내 계산)</span> = 공시·슬라이드 숫자로 계산, <span class="src">(내 판단)</span> = 해석, (외부) = 보도·증권사</li>
+<li>재무 숫자: DART 연결. 2026년 3분기보고서(2026-11-16 제출, 20261116002248), 반기(20260814003578), 1분기(20260515002408), 2025년 사업보고서(20260310002954), 2025년 1분기·반기·3분기보고서(20250430000991·20250814003107·20251114002598). fnlttSinglAcntAll(CFS) 누적값에서 분기를 차감</li>
+<li>매출 기준: 3분기보고서부터 AMPC를 «매출액 및 기타수익»에 넣어 표시. 이전 분기는 «매출액 + 기타영업수익»으로 맞춤(내 계산, 3Q25 재작성 숫자 30,714억과 일치)</li>
+<li>녹취 품질: 해당 없음(사진 OCR). 음성 인식 정정 목록: 해당 없음</li>
+<li>OCR 정정(원본 사진 직접 대조): «솟 SPE» → <strong>美 SPE</strong> / «실» → <strong>셀</strong> / «LP 사업» → <strong>LFP 사업</strong> / «리어실 제고» → <strong>리더십 제고</strong> / «신고응용처» → <strong>신규 응용처</strong> / «'26년 (TD)» → <strong>'26년 (YTD)</strong> / «Enetgy» → <strong>Energy</strong> / «셈풀» → <strong>샘플</strong> / «GVW» → <strong>구 GM JV</strong>(시너지셀즈 주석) / «Dala Centre Word ASE» → <strong>Data Centre World Asia</strong> / «Yoregn Enitity» → <strong>Foreign Entity</strong>(Prohibited Foreign Entity) / «RS2 장영실상» → <strong>IR52 장영실상</strong> / «볶미 ESS 수요» → <strong>북미 ESS 수요</strong> / «Eehiid the Meter» → <strong>Behind the Meter</strong> / «CI거n FIM 출 응 (Front ol the Meter)» → <strong>FTM (Front of the Meter)</strong> / «PoNet Kack» → <strong>Power Rack (Side-car)</strong> / «soliastack» → <strong>SolidStack</strong>(전고체 제품 사진 표기). 페이지 번호 5</li>
+<li>외부 대조: <a href="https://www.thelec.kr/news/articleView.html?idxno=64513">디일렉 3Q26 컨퍼런스콜 전문</a> / <a href="https://www.thelec.kr/news/articleView.html?idxno=62894">디일렉 2026-09 DCWA 원통형 LFP 공개</a> / <a href="https://ket.kr/news/article.html?no=40141">경제타임스 상신이디피 실적(유진투자증권 2026-08-19)</a> / <a href="https://www.newstomato.com/readnews.aspx?no=1318440">뉴스토마토 3분기 흑자전환</a> / <a href="https://www.electimes.com/news/articleView.html?idxno=374093">전기신문 K배터리 3분기</a></li>
+<li>같은 회사 자료: 2026-11-05 삼성SDI 26Q3 실적발표(버틀러)(같은 발표의 버틀러 요약), 2026-11-24 삼성SDI 콥데이 정리(3Q26 DART 숫자·AMPC 분해·주가를 먼저 정리, 이 노트의 숫자와 대조함), 2026-09-03 삼성SDI IR</li>
+<li>작성자 메모가 가리키는 자료: 상신이디피 2025년 11월 탐방 원문은 보관함에 없음. 같은 회사 자료는 2026-09-11 상신이디피 IR(음성 90분)뿐이고 «BBU»라는 말은 그 전사본에서 찾지 못함</li>
+</ul>
+<hr />
+</section><h2>1. 회사 개요</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>내용</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>하는 일</td>
+<td>2차전지(EV용 각형·원형, ESS, 소형 원형·파우치)의 에너지솔루션 부문과 반도체·디스플레이 소재의 전자재료 부문</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>3Q26 부문 매출</td>
+<td>배터리 4조 4,099억(94%), 전자재료 2,757억(6%)</td>
+<td>회사·내 계산</td>
+</tr>
+<tr>
+<td>3Q26 부문 영업이익</td>
+<td>배터리 3,619억(8.2%), 전자재료 459억(16.6%)</td>
+<td>회사·내 계산</td>
+</tr>
+<tr>
+<td>미국 거점</td>
+<td>SPE(StarPlus Energy, 스텔란티스 합작, 각형 NCA→LFP 전환), 시너지셀즈(인디애나, 구 GM 합작. 2026-08 GM 지분 전량 인수로 북미 첫 단독 거점)</td>
+<td>회사·외부</td>
+</tr>
+<tr>
+<td>국내·유럽 거점</td>
+<td>울산(ESS), 헝가리(EV)</td>
+<td>회사</td>
+</tr>
+<tr>
+<td>3Q26 설비투자</td>
+<td>9,264억(분기)</td>
+<td>회사(컨콜)</td>
+</tr>
+<tr>
+<td>3Q26 말 재무</td>
+<td>자산 41조 5,068억, 부채 16조 5,816억, 부채비율 67%(2Q26 78%)</td>
+<td>회사(컨콜)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>슬라이드 세 칸의 구성 <span class="src">(회사)</span></strong></p>
+<table>
+<thead>
+<tr>
+<th>칸</th>
+<th>제목</th>
+<th>항목</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>현지 생산·공급체계 강화를 통한 美 ESS 리더십 제고</td>
+<td>'26년(YTD) 60+GWh 수주 확보 / Synergy Cells 단독 거점 마련(구 GM JV) / Non-PFE 요건 충족 위한 SCM 구축 / 북미 ESS 수요 그래프</td>
+</tr>
+<tr>
+<td>2</td>
+<td>각형/원형 배터리 제품 경쟁력 기반 LFP 사업 본격화</td>
+<td>美 SPE LFP ESS 셀 양산 개시(10월) / 전기차용 LFP PJTs 수주 성과 가시화 / BBU용 원형 LFP 셀 공개(DCWA, 9월). 사진: SBB 2.0, LFP 셀, Power Rack(Side-car), 21700 LFP 원형 셀</td>
+</tr>
+<tr>
+<td>3</td>
+<td>미래 시장 선점을 위한 차세대 기술 및 신규 응용처 확보</td>
+<td>전고체 배터리 휴머노이드용 샘플 출하 / 원형 배터리 응용처 확대(우주항공·휴머노이드 신규 거래선) / 고방열 EMC 기술 리더십(IR52 장영실상). 사진: SolidStack, 21700 셀, 휴머노이드, EMC</td>
+</tr>
+</tbody>
+</table>
+<pre class="mermaid">flowchart LR
+  M[소재&lt;br/&gt;LFP 양극재 장기계약&lt;br/&gt;Non-PFE 공급망] --&gt; S[삼성SDI&lt;br/&gt;배터리 94%&lt;br/&gt;전자재료 6%]
+  K[부품&lt;br/&gt;원형 캔·각형 캔&lt;br/&gt;상신이디피 등] --&gt; S
+  S --&gt; E1[ESS 각형 LFP·NCA&lt;br/&gt;미국 SPE·울산&lt;br/&gt;시너지셀즈 2028~]
+  S --&gt; E2[원형 21700&lt;br/&gt;탭리스·LFP]
+  S --&gt; E3[EV 각형&lt;br/&gt;헝가리·미국]
+  S --&gt; E4[전고체·EMC&lt;br/&gt;신규 응용·소재]
+  E1 --&gt; C1[미국 전력망&lt;br/&gt;데이터센터 UPS&lt;br/&gt;SBB 2.0]
+  E2 --&gt; C2[AI 서버 BBU&lt;br/&gt;사이드카 랙&lt;br/&gt;우주항공·휴머노이드]
+  E3 --&gt; C3[유럽 볼륨 모델&lt;br/&gt;LFP·미드니켈]
+  E4 --&gt; C4[휴머노이드 샘플&lt;br/&gt;D램·모바일 AP]
+</pre>
+<ul>
+<li>흐름의 뜻<span class="src">(내 판단)</span>: 슬라이드의 두 축은 «미국 ESS(각형)»와 «AI 데이터센터(원형 BBU)»다. 둘 다 데이터센터 전력 수요에 걸려 있고, 원형 셀 물량이 늘면 원형 캔 같은 부품 공급사로 수요가 번진다. 작성자 메모가 상신이디피를 떠올린 연결고리가 여기다</li>
+</ul>
+<h2>2. 실적 흐름과 가이던스</h2>
+<div class="chart"><div class="ct">분기 매출(AMPC 포함)과 매출총이익률</div><div class="cs">DART 연결, AMPC 포함 기준(내 계산). 영업이익률은 1Q26까지 음수라 그래프 대신 아래 표. 4Q26 숫자 가이던스 없음</div><svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><line x1="60" x2="700" y1="290.0" y2="290.0" stroke="#e3e6ea"/><text x="52" y="294.0" font-size="12" text-anchor="end" fill="#555">0</text><line x1="60" x2="700" y1="222.5" y2="222.5" stroke="#e3e6ea"/><text x="52" y="226.5" font-size="12" text-anchor="end" fill="#555">25,000</text><line x1="60" x2="700" y1="155.0" y2="155.0" stroke="#e3e6ea"/><text x="52" y="159.0" font-size="12" text-anchor="end" fill="#555">50,000</text><line x1="60" x2="700" y1="87.5" y2="87.5" stroke="#e3e6ea"/><text x="52" y="91.5" font-size="12" text-anchor="end" fill="#555">75,000</text><line x1="60" x2="700" y1="20.0" y2="20.0" stroke="#e3e6ea"/><text x="52" y="24.0" font-size="12" text-anchor="end" fill="#555">100,000</text><text x="708" y="294.0" font-size="12" fill="#c2185b">0%</text><text x="708" y="226.5" font-size="12" fill="#c2185b">12.5%</text><text x="708" y="159.0" font-size="12" fill="#c2185b">25%</text><text x="708" y="91.5" font-size="12" fill="#c2185b">37.5%</text><text x="708" y="24.0" font-size="12" fill="#c2185b">50%</text><rect x="80.1" y="201.3" width="51.2" height="88.7" rx="3" fill="#2f6fbf"/><text x="105.7" y="195.3" font-size="12" text-anchor="middle" fill="#222">32,862</text><text x="105.7" y="308" font-size="12.5" text-anchor="middle" fill="#222">1Q25</text><rect x="171.5" y="202.4" width="51.2" height="87.6" rx="3" fill="#2f6fbf"/><text x="197.1" y="196.4" font-size="12" text-anchor="middle" fill="#222">32,458</text><text x="197.1" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q25</text><rect x="263.0" y="207.1" width="51.2" height="82.9" rx="3" fill="#2f6fbf"/><text x="288.6" y="201.1" font-size="12" text-anchor="middle" fill="#222">30,714</text><text x="288.6" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q25</text><rect x="354.4" y="183.7" width="51.2" height="106.3" rx="3" fill="#2f6fbf"/><text x="380.0" y="177.7" font-size="12" text-anchor="middle" fill="#222">39,386</text><text x="380.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">4Q25</text><rect x="445.8" y="191.3" width="51.2" height="98.7" rx="3" fill="#2f6fbf"/><text x="471.4" y="185.3" font-size="12" text-anchor="middle" fill="#222">36,569</text><text x="471.4" y="308" font-size="12.5" text-anchor="middle" fill="#222">1Q26</text><rect x="537.3" y="185.3" width="51.2" height="104.7" rx="3" fill="#2f6fbf"/><text x="562.9" y="179.3" font-size="12" text-anchor="middle" fill="#222">38,765</text><text x="562.9" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q26</text><rect x="628.7" y="163.5" width="51.2" height="126.5" rx="3" fill="#2f6fbf"/><text x="654.3" y="157.5" font-size="12" text-anchor="middle" fill="#222">46,856</text><text x="654.3" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q26</text><polyline fill="none" stroke="#c2185b" stroke-width="2.5" points="105.7,238.7 197.1,232.2 288.6,257.1 380.0,168.0 471.4,191.7 562.9,144.2 654.3,131.8"/><circle cx="105.7" cy="238.7" r="4" fill="#c2185b"/><text x="105.7" y="229.7" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">9.5%</text><circle cx="197.1" cy="232.2" r="4" fill="#c2185b"/><text x="197.1" y="223.2" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">10.7%</text><circle cx="288.6" cy="257.1" r="4" fill="#c2185b"/><text x="288.6" y="248.1" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">6.1%</text><circle cx="380.0" cy="168.0" r="4" fill="#c2185b"/><text x="380.0" y="159.0" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">22.6%</text><circle cx="471.4" cy="191.7" r="4" fill="#c2185b"/><text x="471.4" y="182.7" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">18.2%</text><circle cx="562.9" cy="144.2" r="4" fill="#c2185b"/><text x="562.9" y="135.2" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">27%</text><circle cx="654.3" cy="131.8" r="4" fill="#c2185b"/><text x="654.3" y="122.8" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">29.3%</text><rect x="60" y="318" width="12" height="12" fill="#2f6fbf"/><text x="78" y="328" font-size="12.5">매출액 및 기타수익(억원)</text><line x1="250" x2="270" y1="324" y2="324" stroke="#c2185b" stroke-width="2.5"/><text x="276" y="328" font-size="12.5">매출총이익률(%)</text></svg></div>
+<h3>2-1. 분기 실적 (연결, DART)</h3>
+<table>
+<thead>
+<tr>
+<th>분기</th>
+<th style="text-align: right;">매출액 및 기타수익</th>
+<th style="text-align: right;">QoQ</th>
+<th style="text-align: right;">YoY</th>
+<th style="text-align: right;">매출총이익률</th>
+<th style="text-align: right;">영업이익</th>
+<th style="text-align: right;">영업이익률</th>
+<th style="text-align: right;">순이익</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1Q25</td>
+<td style="text-align: right;">32,862억</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">9.5%</td>
+<td style="text-align: right;">-4,341억</td>
+<td style="text-align: right;">-13.2%</td>
+<td style="text-align: right;">-2,160억</td>
+</tr>
+<tr>
+<td>2Q25</td>
+<td style="text-align: right;">32,458억</td>
+<td style="text-align: right;">-1.2%</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">10.7%</td>
+<td style="text-align: right;">-3,978억</td>
+<td style="text-align: right;">-12.3%</td>
+<td style="text-align: right;">-1,667억</td>
+</tr>
+<tr>
+<td>3Q25</td>
+<td style="text-align: right;">30,714억</td>
+<td style="text-align: right;">-5.4%</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">6.1%</td>
+<td style="text-align: right;">-5,913억</td>
+<td style="text-align: right;">-19.3%</td>
+<td style="text-align: right;">57억</td>
+</tr>
+<tr>
+<td>4Q25</td>
+<td style="text-align: right;">39,386억</td>
+<td style="text-align: right;">+28.2%</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">22.6%</td>
+<td style="text-align: right;">-2,992억</td>
+<td style="text-align: right;">-7.6%</td>
+<td style="text-align: right;">-2,079억</td>
+</tr>
+<tr>
+<td>1Q26</td>
+<td style="text-align: right;">36,569억</td>
+<td style="text-align: right;">-7.2%</td>
+<td style="text-align: right;">+11.3%</td>
+<td style="text-align: right;">18.2%</td>
+<td style="text-align: right;">-1,556억</td>
+<td style="text-align: right;">-4.3%</td>
+<td style="text-align: right;">561억</td>
+</tr>
+<tr>
+<td>2Q26</td>
+<td style="text-align: right;">38,765억</td>
+<td style="text-align: right;">+6.0%</td>
+<td style="text-align: right;">+19.4%</td>
+<td style="text-align: right;">27.0%</td>
+<td style="text-align: right;">2,038억</td>
+<td style="text-align: right;">5.3%</td>
+<td style="text-align: right;">4,716억</td>
+</tr>
+<tr>
+<td>3Q26</td>
+<td style="text-align: right;">46,856억</td>
+<td style="text-align: right;">+20.9%</td>
+<td style="text-align: right;">+52.6%</td>
+<td style="text-align: right;">29.3%</td>
+<td style="text-align: right;">4,078억</td>
+<td style="text-align: right;">8.7%</td>
+<td style="text-align: right;">6,480억</td>
+</tr>
+<tr>
+<td>4Q26</td>
+<td style="text-align: right;">숫자 가이던스 없음(«ESS·소형 성장으로 전사 흑자 기조», 회사)</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>분기 = 누적에서 직전 누적을 뺀 값<span class="src">(내 계산)</span>. 4Q25 = 2025 연간(재작성 13조 5,419억) − 3Q25 누적(재작성 9조 6,033억). 순이익은 계속·중단영업 합계, 3Q25의 57억에는 편광필름 매각 관련 중단영업이익 2,686억 포함<span class="src">(DART)</span></li>
+<li>3Q26 누적: 매출액 및 기타수익 12조 2,189억(YoY +27.2%), 영업이익 4,560억, 순이익 1조 1,757억(DART, 내 계산)</li>
+<li>3Q26 순이익: 실적발표(10/29) 때는 3,422억, 3분기보고서에서 법인세 회계처리로 6,480억(DART 정정 2026-11-16). 원문 슬라이드에는 순이익 숫자가 없음</li>
+<li>연간(DART, 원래 표시 기준): 2024년 매출 16조 5,922억·영업이익 3,633억, 2025년 13조 2,667억·영업손실 1조 7,224억</li>
+</ul>
+<h3>2-2. 3Q26 영업이익의 구성 (DART·회사·내 계산)</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th style="text-align: right;">금액</th>
+<th>비고</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>배터리 영업이익</td>
+<td style="text-align: right;">3,619억</td>
+<td>매출 4조 4,099억, 영업이익률 8.2%</td>
+</tr>
+<tr>
+<td>전자재료 영업이익</td>
+<td style="text-align: right;">459억</td>
+<td>매출 2,757억, 영업이익률 16.6%</td>
+</tr>
+<tr>
+<td>전사 영업이익</td>
+<td style="text-align: right;">4,078억</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>그중 AMPC</td>
+<td style="text-align: right;">1,225억</td>
+<td>잠정실적 공시 주석</td>
+</tr>
+<tr>
+<td>AMPC 제외 영업이익</td>
+<td style="text-align: right;">2,853억</td>
+<td>AMPC 뺀 매출 대비 6.3%</td>
+</tr>
+</tbody>
+</table>
+<div class="chart"><div class="ct">3Q26 영업이익 4,078억: AMPC와 그 밖</div><svg viewBox="0 0 760 88" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">AMPC 제외 영업이익</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">2,853억 (70%)</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">AMPC</text><rect x="170" y="48" width="188.9" height="22" rx="3" fill="#2f6fbf"/><text x="366.9" y="64" font-size="13" fill="#222">1,225억 (30%)</text></svg></div>
+<ul>
+<li>회사가 든 개선 요인(회사, 컨콜): AI 데이터센터 BBU 판매 «크게 증가», EV 볼륨 모델 신규 각형 판매, 고출력·고용량 원통형 판매 증가, 고객 보상금 반영. 슬라이드에 BBU가 «LFP 사업» 칸에 들어간 이유와 맞물림</li>
+</ul>
+<h2>3. BBU와 원형 LFP 셀 — 작성자 메모의 초점</h2>
+<h3>3-1. 슬라이드가 보여 준 것 <span class="src">(회사)</span></h3>
+<ul>
+<li>«BBU용 원형 LFP 셀 공개 (DCWA, 9월)» — 2026년 9월 29일 싱가포르 «Data Centre World Asia 2026»에서 처음 공개(외부: 디일렉). 같은 전시에 고출력·고용량 21700 원통형, UPS용 배터리, SBB 2.0용 각형 LFP도 나옴</li>
+<li>사진 구성: 컨테이너형 SBB 2.0 → 각형 LFP 셀, 그리고 Power Rack(Side-car) → 21700 규격의 LFP 원형 셀. 데이터센터 안에서 ESS(각형)와 BBU(원형)를 함께 파는 그림</li>
+<li>작성자 메모: «상신이디피 25.11월 탐방때만 하더라도 BBU에 대한 기대감은 없었던 것 같음». 게시자는 이 항목에 분홍 점선 상자와 화살표를 친 것으로 보임<span class="src">(내 판단)</span></li>
+</ul>
+<h3>3-2. 컨퍼런스콜에서 덧붙인 설명 <span class="src">(회사)</span></h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>시장</td>
+<td>AI 데이터센터 투자와 서버당 전력 증가로 BBU 시장 2030년까지 연평균 약 30% 성장</td>
+</tr>
+<tr>
+<td>구조 변화</td>
+<td>서버 랙 안에 넣던 BBU를 별도 랙(사이드카)으로 빼 더 큰 용량으로 구성 → 18650보다 용량 큰 21700 채용 증가</td>
+</tr>
+<tr>
+<td>제품</td>
+<td>출력을 강화한 탭리스(Tabless) 21700, 초기 수요가 생기는 LFP 셀</td>
+</tr>
+<tr>
+<td>고객</td>
+<td>기존 글로벌 CSP 고객 물량 확대 + 신규 고객 추가 확보</td>
+</tr>
+<tr>
+<td>위상</td>
+<td>«BBU 사업을 중장기 성장 축 하나로 육성»</td>
+</tr>
+<tr>
+<td>4분기</td>
+<td>소형 사업은 미주 EV용 원형 판매 재개, 신규 스마트폰 파우치 초도 공급으로 수익성 개선 지속</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>9월 메모 대조(2026-09-03 삼성SDI IR, 2026-11-24 삼성SDI 콥데이 정리에 정리): 회사 BBU 매출 성장 예상이 연초 +20% → 9월 약 +70%, 시장 +30%로 적혀 있었음. 3Q26 컨콜에서는 회사 BBU 성장률 숫자가 없음</li>
+</ul>
+<h3>3-3. 부품 공급망으로 번지는 신호 (외부·작성자 메모)</h3>
+<table>
+<thead>
+<tr>
+<th>시점</th>
+<th>내용</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2025-11</td>
+<td>상신이디피 탐방 때 BBU 기대감 «없었던 것 같음»</td>
+<td>작성자 메모</td>
+</tr>
+<tr>
+<td>2Q26</td>
+<td>상신이디피 원통형 캔 매출 350억(2Q25 220억, +59%). 원인으로 데이터센터 BBU·전동공구·전기자전거</td>
+<td>유진투자증권 2026-08-19(경제타임스 보도)</td>
+</tr>
+<tr>
+<td>2Q26</td>
+<td>같은 보고서: 데이터센터 BBU가 18650에서 고출력 2170(21700) 타입으로 바뀌며 판가 상승</td>
+<td>유진투자증권(보도 요약)</td>
+</tr>
+<tr>
+<td>2026-09</td>
+<td>삼성SDI BBU용 원형 LFP 셀 첫 공개</td>
+<td>회사·디일렉</td>
+</tr>
+<tr>
+<td>2026-10</td>
+<td>삼성SDI 컨콜 «사이드카 구조로 21700 채용 증가»</td>
+<td>회사</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>뜻<span class="src">(내 판단)</span>: 작성자 메모의 요지는 «1년 만에 BBU가 원형 밸류체인의 기대 요인으로 바뀌었다»는 것이고, 상신이디피 원통형 캔 매출 숫자(외부)와 삼성SDI 발표<span class="src">(회사)</span>가 같은 방향을 가리킨다. 다만 상신이디피 원통형 캔 중 BBU 몫, 삼성SDI 의존도는 이 자료들로 나눌 수 없다</li>
+<li>주의: 상신이디피 2025년 11월 탐방 원문은 보관함에 없어 «기대감이 없었다»는 메모를 직접 확인할 수 없다</li>
+</ul>
+<h2>4. 미국 ESS: 수요 전망과 수주</h2>
+<h3>4-1. 북미 ESS 수요 (회사, SDI Marketing 전망)</h3>
+<div class="chart"><div class="ct">북미 ESS 수요 전망(GWh 이상)</div><svg viewBox="0 0 760 124" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">2026년</text><rect x="170" y="12" width="238.3" height="22" rx="3" fill="#2f6fbf"/><text x="416.3" y="28" font-size="13" fill="#222">130GWh</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">2030년</text><rect x="170" y="48" width="348.3" height="22" rx="3" fill="#2f6fbf"/><text x="526.3" y="64" font-size="13" fill="#222">190GWh</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">2035년</text><rect x="170" y="84" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="100" font-size="13" fill="#222">240GWh</text></svg></div>
+<table>
+<thead>
+<tr>
+<th>연도</th>
+<th style="text-align: right;">수요</th>
+<th style="text-align: right;">기간 연평균<span class="src">(내 계산)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026</td>
+<td style="text-align: right;">130GWh 이상</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>2030</td>
+<td style="text-align: right;">190GWh 이상</td>
+<td style="text-align: right;">2026→2030 약 9.9%</td>
+</tr>
+<tr>
+<td>2035</td>
+<td style="text-align: right;">240GWh 이상</td>
+<td style="text-align: right;">2030→2035 약 4.8%, 2026→2035 약 7.0%</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>막대는 BTM(Behind the Meter, 수용가 쪽)과 FTM(Front of the Meter, 전력망 쪽)으로 나뉘며, 그림상 대부분이 FTM이다. 두 부분의 숫자는 슬라이드에 없음</li>
+<li>회사 컨콜: ESS 수요 동인은 신재생 확대, 노후 전력망 교체, AI 데이터센터 전력 수요. 계약 규모·기간이 대형·장기화</li>
+<li>뜻<span class="src">(내 판단)</span>: 성장률은 2030년 뒤로 갈수록 낮아지는 전망이다. 회사가 «수주 기간의 장기화»를 강조하는 것과 같은 맥락으로, 지금의 대형 장기 계약이 2030년대 물량을 미리 묶는 구조다</li>
+</ul>
+<h3>4-2. 수주와 생산 일정 (회사, 컨콜)</h3>
+<table>
+<thead>
+<tr>
+<th>시점</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026년 10월까지</td>
+<td>미국 전력용 중심 60GWh 이상 수주. SPE·울산 라인 2028년까지 풀가동 물량 확보</td>
+</tr>
+<tr>
+<td>2026년 연말 목표</td>
+<td>10월 누계를 웃도는 추가 수주(2029년 이후 SPE·울산 물량, 시너지셀즈 물량)</td>
+</tr>
+<tr>
+<td>2026-10</td>
+<td>SPE ESS용 고용량 각형 LFP 셀 양산 시작, 10월 중순 셀 출하</td>
+</tr>
+<tr>
+<td>2026-12</td>
+<td>SBB 완제품 고객 인도 시작 예정</td>
+</tr>
+<tr>
+<td>2027 상반기</td>
+<td>NCA 2개 라인 LFP 전환·단계 가동, 수주 완료</td>
+</tr>
+<tr>
+<td>2028 하반기~2029 초</td>
+<td>시너지셀즈 ESS용 LFP 차세대 제품 양산(투자 진행에 따라 변동 가능)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>뜻<span class="src">(내 판단)</span>: 60GWh는 여러 해 공급분 합계라 2026년 북미 수요 130GWh와 같은 해 기준으로 비교할 수 없다</li>
+<li>이후 공개된 사례(외부): 2026-11-16 미국 주피터파워와 ESS용 LFP 16GWh 공급 계약 보도(디일렉·더밸류뉴스). 이 게시 뒤의 일이라 슬라이드 60GWh와 별개로 봐야 함<span class="src">(내 판단)</span></li>
+</ul>
+<h3>4-3. Non-PFE 공급망 <span class="src">(회사)</span></h3>
+<ul>
+<li>슬라이드: «Non-PFE 요건 충족 위한 SCM 구축». PFE(Prohibited Foreign Entity, 금지 외국 기관)는 미국 세액공제에서 중국 등 우려국 기업의 관여를 제한하는 요건</li>
+<li>컨콜: 국내 주요 업체와 LFP 양극재 장기 공급 계약 등으로 비PFE 공급망을 계속 구축. AMPC를 받으려면 이 요건을 맞춰야 해 ESS 이익과 직결됨<span class="src">(내 판단)</span></li>
+<li>3Q26 영업이익의 30%(1,225억 / 4,078억)가 AMPC<span class="src">(내 계산)</span></li>
+</ul>
+<h2>5. LFP 사업과 차세대 기술 <span class="src">(회사)</span></h2>
+<h3>5-1. LFP 본격화</h3>
+<ul>
+<li>ESS: 미국 SPE 각형 LFP 10월 양산(4-2 참고)</li>
+<li>EV: 유럽에서 전기차용 LFP 프로젝트 확보. 3분기에 주요 고객의 차세대 LFP·미드니켈 프로젝트 수주, 하이니켈 각형·46파이 신규 프로젝트 논의 중</li>
+<li>BBU: 원형 LFP 셀 공개(3장 참고)</li>
+<li>뜻<span class="src">(내 판단)</span>: 하이니켈 중심이던 회사가 ESS·EV·BBU 세 곳 모두에서 LFP를 내놓았다는 점이 슬라이드 두 번째 칸의 메시지다</li>
+</ul>
+<h3>5-2. 차세대 기술·신규 응용처</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>슬라이드</th>
+<th>컨콜 설명</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>전고체 배터리</td>
+<td>휴머노이드용 샘플 출하</td>
+<td>2026-09부터 셀·팩 샘플 공급, 복수 고객 평가 중. 2027년 하반기 상용화 목표. 양극재·고체 전해질 공급망 준비</td>
+</tr>
+<tr>
+<td>원형 배터리 신규 응용</td>
+<td>우주항공·휴머노이드 신규 거래선 확보</td>
+<td>고출력·장수명 원통형으로 글로벌 선도 업체 확보. 2027년부터 물량 증가, 2028년 원형 사업 안 매출 비중 10% 이상</td>
+</tr>
+<tr>
+<td>고방열 EMC</td>
+<td>기술 리더십, IR52 장영실상</td>
+<td>업계 최초 양산, D램·모바일 AP용 공급. 대면적 패키징·유리기판 재료, EUV 패터닝 소재 개발</td>
+</tr>
+</tbody>
+</table>
+<h2>6. 주요 질의응답</h2>
+<p>원문 사진에는 질의응답이 없다. 같은 실적발표의 컨퍼런스콜(2026-10-29, 디일렉 전문)에서 슬라이드 항목과 이어지는 답을 옮겼다.</p>
+<table>
+<thead>
+<tr>
+<th>질문</th>
+<th>회사 답</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4분기 사업별 손익은?</td>
+<td>ESS·소형 성장으로 전사 흑자 기조. ESS는 SPE LFP 양산과 NCA 물량 확대로 전분기 대비 큰 폭 성장, AMPC 수혜도 증가. EV는 기존 프로젝트 물량 감소가 부담</td>
+</tr>
+<tr>
+<td>미국 LFP 양산은 계획대로인가?</td>
+<td>10월 초 양산, 10월 중순 셀 출하, 12월 SBB 인도 시작. 2027년 상반기 2개 라인 추가 가동, 수주 완료</td>
+</tr>
+<tr>
+<td>ESS 추가 수주는?</td>
+<td>10월까지 60GWh 이상. SPE·울산 2028년까지 풀가동. 연말까지 10월 누계를 웃도는 추가 수주 목표</td>
+</tr>
+<tr>
+<td>유럽 EV 체감은?</td>
+<td>고유가·보조금으로 볼륨 모델 판매 급증, 4분기 큰 폭 성장. 차세대 LFP·미드니켈 프로젝트 확보</td>
+</tr>
+<tr>
+<td>BBU 시장과 제품 확대는?</td>
+<td>2030년까지 연 약 30% 성장. 사이드카 구조로 21700 채용 증가. 탭리스 21700·LFP 셀로 신규 고객 확보</td>
+</tr>
+<tr>
+<td>시너지셀즈 활용은?</td>
+<td>EV용 공장을 ESS용 LFP 고용량 차세대 제품으로 전환 설계 중. 2028년 하반기~2029년 초 양산</td>
+</tr>
+<tr>
+<td>AMPC 축소 대응은?</td>
+<td>2030년 이후 물량을 AMPC 축소분 반영 가격으로 협의, 고용량 셀·에너지밀도 향상으로 원가 절감</td>
+</tr>
+<tr>
+<td>휴머노이드·우주항공 기여 시점은?</td>
+<td>2027년부터 점진 증가, 2028년 원형 사업 안 매출 비중 10% 이상</td>
+</tr>
+<tr>
+<td>삼성디스플레이 지분 매각 대금 용도는?</td>
+<td>시너지셀즈·헝가리·국내 시설 투자, 일부는 3분기 차입금 상환</td>
+</tr>
+<tr>
+<td>전고체 내년 상용화 가능한가?</td>
+<td>2027년 하반기 목표, 9월부터 샘플 공급·평가 중</td>
+</tr>
+</tbody>
+</table>
+<h2>7. 밸류에이션</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th style="text-align: right;">값</th>
+<th>기준</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>종가(보통주)</td>
+<td style="text-align: right;">418,000원</td>
+<td>2026-11-25, DART 주식소각결정 공시(20261126800186)에 적힌 값</td>
+</tr>
+<tr>
+<td>11/6 종가(게시 직전 거래일)</td>
+<td style="text-align: right;">미확인</td>
+<td>조회 못 함</td>
+</tr>
+<tr>
+<td>시가총액</td>
+<td style="text-align: right;">약 32.5조</td>
+<td>소각 뒤 보통주 77,254,139주·우선주 1,439,496주 × 11/25 종가(내 계산, 콥데이 정리와 같은 방법)</td>
+</tr>
+<tr>
+<td>PER(최근 4분기)</td>
+<td style="text-align: right;">약 55배</td>
+<td>4Q25~3Q26 지배순이익 5,902억(-3,243 / -281 / 3,422 / 6,004억, DART, 내 계산)</td>
+</tr>
+<tr>
+<td>PBR</td>
+<td style="text-align: right;">1.42배</td>
+<td>3Q26 말 지배기업 자본 22조 9,155억(DART, 내 계산)</td>
+</tr>
+<tr>
+<td>추정 PER<span class="src">(컨센서스)</span></td>
+<td style="text-align: right;">미확인</td>
+<td>증권사 컨센서스 조회 못 함</td>
+</tr>
+<tr>
+<td>현금성자산</td>
+<td style="text-align: right;">2조 3,573억</td>
+<td>3Q26 말<span class="src">(DART)</span></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>외부 참고: 시세 페이지 기록상 2026-11-04 종가 545,000원, 연중 최고 688,000원(2026-05-29)(2026-11-24 삼성SDI 콥데이 정리에서 확인한 값). 11/25 418,000원은 11/4보다 23% 낮음<span class="src">(내 계산)</span></li>
+<li>회사가 주가에 대해 한 말: 슬라이드·컨콜에 없음</li>
+</ul>
+<h2>8. 리스크</h2>
+<ol>
+<li><strong>AMPC 의존:</strong> 3Q26 영업이익의 30%가 AMPC. 2030년부터 단계 축소, Non-PFE 요건을 못 맞추면 수혜 자체가 줄어든다</li>
+<li><strong>BBU 숫자 부재:</strong> 슬라이드·컨콜 모두 BBU 매출 규모를 밝히지 않았다. «시장 연 30%»는 회사 전망일 뿐 회사 점유율·단가는 알 수 없다</li>
+<li><strong>원형 LFP는 공개 단계:</strong> 9월에 처음 공개했고 수주·양산 일정은 발표되지 않았다. LFP는 중국 업체가 원가에서 앞서는 영역이다</li>
+<li><strong>수주의 질:</strong> 60GWh 이상은 용량만 공개. 단가·기간·고객 구성이 없고 장기 계약은 2030년 이후 가격 재협상 위험이 남는다</li>
+<li><strong>EV 감소:</strong> 미국 수요 둔화, 기존 프로젝트 물량 감소가 4분기에도 부담<span class="src">(회사)</span></li>
+</ol>
+<section class="box warn"><h2>검증실</h2>
+<h3>이 해석이 틀릴 수 있는 곳</h3>
+<ul>
+<li><strong>자료가 한 장뿐이다</strong> — 원문은 슬라이드 사진 한 장과 메모 한 줄이다. 이 노트의 회사 설명 대부분은 같은 날 컨콜 전문(디일렉)과 버틀러 요약에서 가져왔다. 슬라이드 자체가 말하는 숫자는 60GWh와 북미 수요 130·190·240GWh가 전부다</li>
+<li><strong>작성자 메모의 범위</strong> — 메모는 상신이디피에 대한 회고이지 삼성SDI 평가가 아니다. 「BBU → 원형 캔 수요」 연결은 내 판단이고, 상신이디피 원통형 캔 증가에는 전동공구·전기자전거도 섞여 있다(외부). 분홍 점선 표시가 게시자 것인지도 추정이다</li>
+<li><strong>종류 재분류</strong> — 원문 머리말 «탐방»을 «실적발표»로 바꿨다. 게시자가 슬라이드를 탐방 자리에서 받았을 가능성은 남지만, 슬라이드 머리(«2. 2026년 3분기 Review»)와 내용이 10/29 실적발표와 같아 실적발표 자료로 봤다<span class="src">(내 판단)</span></li>
+</ul>
+<h3>숫자 대조</h3>
+<table>
+<thead>
+<tr>
+<th>슬라이드·회사</th>
+<th>대조</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>'26년(YTD) 60+GWh 수주</td>
+<td>컨콜 «10월까지 60GWh 이상», 전기신문·CEO스코어데일리 보도</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>美 SPE LFP ESS 셀 양산 개시(10월)</td>
+<td>컨콜 «10월 초 양산, 10월 중순 셀 출하», 버틀러 요약</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>BBU용 원형 LFP 셀 공개(DCWA, 9월)</td>
+<td>디일렉: 2026-09-29 싱가포르 DCWA 2026에서 «처음 공개»</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>Synergy Cells 단독 거점(구 GM JV)</td>
+<td>컨콜 «8월 GM 합작 시너지셀즈 지분 전량 인수, 북미 첫 단독 거점»</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>3Q 매출 4조 6,856억</td>
+<td>DART 3분기보고서 «매출액 및 기타수익» 4,685,585,759,008원</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>3Q 영업이익 4,078억</td>
+<td>DART 407,780,328,153원</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>배터리 매출 «4조499억»(컨콜 전문 표기)</td>
+<td>전사 46,856 − 전자재료 2,757 = 44,099억<span class="src">(내 계산)</span>, 버틀러 요약 4조 4,099억</td>
+<td>불일치(전문 표기의 자릿수 누락으로 보임)</td>
+</tr>
+<tr>
+<td>배터리 OP 3,619억 + 전자재료 OP 459억</td>
+<td>합계 4,078억 = 전사 영업이익</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>3Q 순이익 3,422억(실적발표)</td>
+<td>DART 3분기보고서 6,480억(법인세 회계처리 정정)</td>
+<td>기준 변경</td>
+</tr>
+<tr>
+<td>북미 ESS 130+ → 190+ → 240+GWh</td>
+<td>외부 공개 통계와 대조 못 함(회사 자체 전망 «SDI Marketing»)</td>
+<td>확인 불가</td>
+</tr>
+<tr>
+<td>상신이디피 «BBU 기대감 없었음»(작성자 메모)</td>
+<td>상신이디피 2025-11 탐방 원문 보관 안 됨. 2Q26 원통형 캔 +59%(외부)는 그 뒤 변화와 부합</td>
+<td>확인 불가(방향은 부합)</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box mint"><h2>핵심 결론</h2>
+<ul>
+<li><strong>원문은 실적발표 슬라이드 한 장</strong> — 3Q26 «경영 Highlights»의 세 축은 미국 ESS, LFP, 차세대 응용처. 숫자는 60GWh 수주와 북미 ESS 수요 130→240GWh(회사 전망)</li>
+<li><strong>게시자가 본 것은 BBU</strong> — 9월 공개한 BBU용 원형 LFP 셀과 사이드카 구조의 21700 채용 확대가, 1년 전 부품사 탐방 때는 없던 기대를 만들었다는 회고(작성자 메모)</li>
+<li><strong>숫자는 흑자 전환을 확인</strong> — 3Q26 영업이익 4,078억, 영업이익률 8.7%<span class="src">(DART)</span>. 다만 AMPC 1,225억이 들어 있고 빼면 2,853억<span class="src">(내 계산)</span></li>
+<li><strong>남은 빈칸은 BBU의 크기</strong> — 회사는 시장 성장률만 말했고 자사 BBU 매출은 밝히지 않았다. 원형 LFP는 공개 단계</li>
+<li><strong>한 줄:</strong><mark> 미국 ESS 수주로 흑자를 만든 삼성SDI가 같은 데이터센터 전력 수요를 원형 BBU(21700·LFP)로 넓히는 중이고, 게시자는 그 수요가 원형 캔 같은 부품사로 번지는 변화를 짚었다</mark></li>
+</ul>
+<p><em>본 노트는 팀 이너프 자료방에 공유된 실적발표 슬라이드 사진·게시자 메모와 공시·외부 자료를 바탕으로 한 개인 기록이며 투자 권유가 아님.</em></p>
+</section><h2>부록 A. 용어 설명집</h2>
+<table>
+<thead>
+<tr>
+<th>약어·용어</th>
+<th>원어</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BBU</td>
+<td>Battery Backup Unit</td>
+<td>정전 때 서버에 전기를 대는 보조 배터리 장치</td>
+</tr>
+<tr>
+<td>사이드카</td>
+<td>Side-car (Power Rack)</td>
+<td>BBU를 서버 랙 밖 별도 랙에 모아 용량을 키우는 구조</td>
+</tr>
+<tr>
+<td>ESS</td>
+<td>Energy Storage System</td>
+<td>전력을 저장했다가 꺼내 쓰는 에너지저장장치</td>
+</tr>
+<tr>
+<td>LFP</td>
+<td>Lithium Iron Phosphate</td>
+<td>리튬인산철 배터리. 싸고 안전하지만 에너지밀도가 낮음</td>
+</tr>
+<tr>
+<td>NCA</td>
+<td>Nickel Cobalt Aluminum</td>
+<td>니켈·코발트·알루미늄 양극재 배터리</td>
+</tr>
+<tr>
+<td>BTM</td>
+<td>Behind the Meter</td>
+<td>계량기 뒤(공장·건물 등 수용가 쪽)에 설치하는 ESS</td>
+</tr>
+<tr>
+<td>FTM</td>
+<td>Front of the Meter</td>
+<td>계량기 앞(전력망·발전소 쪽)에 설치하는 ESS</td>
+</tr>
+<tr>
+<td>AMPC</td>
+<td>Advanced Manufacturing Production Credit</td>
+<td>미국 첨단제조 생산세액공제(IRA 45X)</td>
+</tr>
+<tr>
+<td>PFE</td>
+<td>Prohibited Foreign Entity</td>
+<td>미국 세액공제에서 관여가 제한되는 우려국 기업</td>
+</tr>
+<tr>
+<td>SCM</td>
+<td>Supply Chain Management</td>
+<td>공급망 관리</td>
+</tr>
+<tr>
+<td>SPE</td>
+<td>StarPlus Energy</td>
+<td>삼성SDI·스텔란티스 미국 합작 법인</td>
+</tr>
+<tr>
+<td>시너지셀즈</td>
+<td>Synergy Cells</td>
+<td>인디애나 공장. 구 GM 합작, 2026-08 단독 법인화</td>
+</tr>
+<tr>
+<td>SBB</td>
+<td>Samsung Battery Box</td>
+<td>삼성SDI 컨테이너형 ESS 완제품</td>
+</tr>
+<tr>
+<td>DCWA</td>
+<td>Data Centre World Asia</td>
+<td>싱가포르 데이터센터 전시회</td>
+</tr>
+<tr>
+<td>CSP</td>
+<td>Cloud Service Provider</td>
+<td>클라우드 서비스 회사</td>
+</tr>
+<tr>
+<td>UPS</td>
+<td>Uninterruptible Power Supply</td>
+<td>무정전 전원장치</td>
+</tr>
+<tr>
+<td>18650·21700</td>
+<td>—</td>
+<td>원형 배터리 규격(지름 18·21mm, 길이 65·70mm)</td>
+</tr>
+<tr>
+<td>탭리스</td>
+<td>Tabless</td>
+<td>전극 탭을 없애 출력을 높인 원형 셀 구조</td>
+</tr>
+<tr>
+<td>전고체 배터리</td>
+<td>All-solid-state battery</td>
+<td>고체 전해질을 쓰는 배터리</td>
+</tr>
+<tr>
+<td>EMC</td>
+<td>Epoxy Molding Compound</td>
+<td>반도체 칩을 감싸는 봉지재</td>
+</tr>
+<tr>
+<td>YTD</td>
+<td>Year to Date</td>
+<td>연초부터 현재까지</td>
+</tr>
+<tr>
+<td>PER·PBR</td>
+<td>Price to Earnings·Book-value Ratio</td>
+<td>주가수익비율·주가순자산비율</td>
+</tr>
+</tbody>
+</table>
+<h2>부록 B. 출처</h2>
+<ul>
+<li>원문: 2026-11-08 삼성SDI 탐방 (팀 이너프 자료방, 게시자 enough, 메시지 22463, 사진 <code>daily/jaryo/media/22463.jpg</code> 직접 판독)</li>
+<li>같은 회사 자료: 2026-11-05 삼성SDI 26Q3 실적발표(버틀러), 2026-11-24 삼성SDI 콥데이 정리, 2026-09-03 삼성SDI IR / 작성자 메모 관련: 2026-09-11 상신이디피 IR</li>
+<li>DART: 2026년 3분기보고서(20261116002248), 반기보고서(20260814003578), 1분기보고서(20260515002408), 2025년 사업보고서(20260310002954), 2025년 분기·반기보고서(20250430000991·20250814003107·20251114002598), 주식소각결정(20261126800186). 연결 잠정실적(20261029800053)·정정(20261116801515)은 콥데이 정리에서 확인한 값</li>
+<li>보도: <a href="https://www.thelec.kr/news/articleView.html?idxno=64513">디일렉 3Q26 컨퍼런스콜 전문</a>, <a href="https://www.thelec.kr/news/articleView.html?idxno=62894">디일렉 원통형 LFP 공개(2026-09)</a>, <a href="https://www.newstomato.com/readnews.aspx?no=1318440">뉴스토마토 3분기 흑자전환</a>, <a href="https://www.electimes.com/news/articleView.html?idxno=374093">전기신문 K배터리 3분기</a>, <a href="https://ket.kr/news/article.html?no=40141">경제타임스 상신이디피(유진투자증권 2026-08-19)</a>, <a href="https://newsbox.co.kr/articles/NTQwMDNfYjYxZQ">더밸류뉴스 주피터파워 16GWh(2026-11-16)</a></li>
+</ul><script type="module">import m from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";m.initialize({startOnLoad:true,theme:"base",themeVariables:{primaryColor:"#eaf2fd",primaryBorderColor:"#2f6fbf",lineColor:"#555",fontFamily:"-apple-system,Apple SD Gothic Neo,sans-serif"}});</script></body></html>
