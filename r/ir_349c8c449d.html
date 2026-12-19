@@ -1,0 +1,1121 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>[AMD(반도체)] 261103 컨콜 · Helios 랙 첫 출하와 내년 매출 80% 초과 성장 전망</title><style>
+:root{--ink:#222;--mut:#555;--line:#e3e6ea;--blue:#2f6fbf;--pink:#c2185b;--mint:#e9f7f2;--mintb:#3aa57a;
+--info:#eaf2fd;--infob:#3b7dd8;--warn:#fff4e5;--warnb:#e08a00;--mark:#fff3a3}
+*{box-sizing:border-box}
+body{font-family:-apple-system,"Pretendard","Apple SD Gothic Neo",sans-serif;background:#fff;color:var(--ink);
+max-width:860px;margin:0 auto;padding:36px 20px 80px;line-height:1.75;font-size:16px}
+h1{font-size:28px;line-height:1.35;margin:0 0 20px;letter-spacing:-.3px}
+h2{font-size:22px;color:var(--ink);margin:44px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:18px;color:var(--blue);margin:28px 0 10px}
+p{margin:8px 0}ul,ol{padding-left:22px;margin:8px 0}li{margin:5px 0}li>ul{margin:3px 0}
+strong{font-weight:700}
+li>strong:first-child,p>strong:first-child{color:var(--pink)}
+.src{color:var(--pink);font-weight:600;font-size:.92em}
+mark{background:var(--mark);padding:0 2px;border-radius:2px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#f4f6f8;font-weight:700}tr:nth-child(even) td{background:#fafbfc}
+blockquote{border-left:4px solid var(--infob);background:var(--info);margin:12px 0;padding:8px 14px;border-radius:0 6px 6px 0}
+code{background:#f2f3f5;padding:1px 5px;border-radius:4px;font-size:.9em}
+a{color:var(--blue)}
+.box{border-radius:10px;padding:6px 20px 12px;margin:22px 0;border:1px solid}
+.box>h2{border:0;margin:12px 0 6px;font-size:19px;padding:0}
+.box.mint{background:var(--mint);border-color:#bfe6d6}.box.mint>h2{color:var(--mintb)}
+.box.info{background:var(--info);border-color:#c9dcf7}.box.info>h2{color:var(--infob)}
+.box.warn{background:var(--warn);border-color:#f3d8a8}.box.warn>h2{color:var(--warnb)}
+.box table td{background:#fff}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:22px 0;background:#fbfcfd}
+.kpi .kt{font-weight:700;font-size:17px}.kpi .ks{color:var(--mut);font-size:13.5px;margin-bottom:12px}
+.kpi .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi .c{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .l{font-size:13px;color:var(--mut)}.kpi .v{font-size:26px;font-weight:800;color:var(--blue);line-height:1.3}
+.kpi .d{font-size:12.5px;color:var(--mut)}
+.chart{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:20px 0;background:#fff}
+.chart .ct{font-weight:700}.chart .cs{color:var(--mut);font-size:13px}
+.chart svg{width:100%;height:auto;display:block;margin-top:6px}
+pre.mermaid{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+</style></head><body><h1>AMD(AMD) 컨콜 정리 — 2026-11-03</h1>
+<section class="box mint"><h2>핵심 요약</h2>
+<ul>
+<li><strong>한 줄:</strong><mark> AMD의 3Q26은 매출 133.8억 달러(+45%)로 가이던스 상단을 넘었고, <mark>데이터센터 매출이 85.5억 달러(+97%)로 전체의 64%</mark>가 됐다. 회사는 4Q26 매출 170억 달러(±3%)와 «2027년 매출 80% 초과 성장»을 제시했지만, PC 쪽은 메모리 가격 탓에 4분기 20% 넘게 줄어든다고 밝혔다</mark></li>
+<li><strong>3Q26 실적 (회사 발표·SEC):</strong> 매출 133.77억 달러(전년 +44.7%, 전 분기 +16.0%), non-GAAP 매출총이익률 55.9%, non-GAAP 영업이익 39.23억 달러(이익률 29.3%), non-GAAP EPS 2.09달러(+74%). GAAP EPS는 1.46달러 — 고객 워런트 평가손 약 11억 달러가 영업외로 빠짐</li>
+<li><strong>데이터센터 <span class="src">(회사)</span>:</strong> 서버 CPU(EPYC)는 클라우드·기업 모두 전년 대비 두 배 넘게 늘었고(«80% 초과» 전망을 크게 넘음), AI 가속기(Instinct)는 MI455X·Helios 랙이 이 분기 처음 매출로 출하. 부문 영업이익률 33.7%(전년 24.7%)</li>
+<li><strong>4Q26 가이던스 <span class="src">(회사)</span>:</strong> 매출 약 170억 달러(중간값 전년 +66%, 전 분기 +27%). 데이터센터 약 +50%, 클라이언트·게이밍 20% 초과 감소, 임베디드 두 자릿수 증가(모두 전 분기 대비). non-GAAP 매출총이익률 약 55%, 영업비용 약 37.5억 달러, 세율 13%, 희석주식 약 16.7억 주</li>
+<li><strong>4분기 «AI가 서버를 넘는다» <span class="src">(회사)</span>:</strong> 4Q에 데이터센터 AI 매출이 서버 CPU 매출을 처음 «훨씬 크게» 넘어선다. AI는 회사 평균보다 매출총이익률이 «조금 낮아» 4Q 이익률이 55%로 내려가는 이유</li>
+<li><strong>2027 전망 <span class="src">(회사)</span>:</strong> 전체 매출 80% 초과 성장, 서버 매출 약 두 배, 데이터센터 AI는 두 배를 «크게» 넘음, 데이터센터 비중 80% 초과. 영업비용 증가율은 매출 증가율의 절반 아래. 2026E 매출 521.7억 달러 기준이면 2027년 939억 달러 이상<span class="src">(내 계산)</span></li>
+<li><strong>주의: 현금흐름 (회사 발표):</strong> 재고가 한 분기에 30억 달러 늘어 114.6억 달러. 영업현금흐름 12.0억 달러(전년 17.9억), 잉여현금흐름 5.5억 달러(잉여현금흐름률 4%, 전년 17%). 회사는 2027년 성장을 위해 재고·설비 투자를 계속하겠다고 밝힘</li>
+<li><strong>주의: 워런트 희석 (10-Q):</strong> OpenAI(2025-10)·Meta(2026-02)에 각 최대 1.6억 주, 합계 3.2억 주 워런트(행사가 0.01달러). 발행주식 16.4억 주의 약 19.5%<span class="src">(내 계산)</span>. 조건 충족 전엔 희석 주식 수에 안 들어가고, 미인식 부여일 공정가치 45억 달러는 앞으로 매출 차감으로 들어옴</li>
+<li><strong>주가 (시세 자료):</strong> 11/3 종가 483.90달러(+3.65%) → 시간외 약 520달러 → 11/4 상승 폭 대부분 반납. 11/25 장중 저점 406.03달러, 12/18 종가 512.84달러. 시가총액 약 8,411억 달러, 최근 4분기 non-GAAP PER 약 77배<span class="src">(내 계산)</span></li>
+</ul>
+<div class="kpi"><div class="kt">AMD 컨콜 핵심 숫자</div><div class="ks">2026-11-03 컨콜 · 3Q26 실적 발표문(SEC 8-K 99.1)·컨콜 녹취</div><div class="g"><div class="c"><div class="l">3Q26 매출</div><div class="v">133.8억 달러</div><div class="d">전년 +45%, 가이던스(130억±3억) 상단 초과 (회사 발표)</div></div><div class="c"><div class="l">데이터센터 매출</div><div class="v">85.5억 달러</div><div class="d">전년 +97%, 전체의 64%, 부문 이익률 33.7% (회사 발표)</div></div><div class="c"><div class="l">4Q26 매출 가이던스</div><div class="v">170억 달러</div><div class="d">±3%, 전 분기 +27%, 데이터센터 약 +50% (회사)</div></div><div class="c"><div class="l">2027 매출 성장 전망</div><div class="v">80% 초과</div><div class="d">서버 약 2배, 데이터센터 비중 80% 초과 (회사)</div></div></div></div>
+</section><section class="box mint"><h2>시장의 시각 vs 회사 설명</h2>
+<table>
+<thead>
+<tr>
+<th>시장이 보는 것</th>
+<th>회사 설명</th>
+<th>남는 확인 사항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AI 인프라 과잉 투자 우려(발표 직전 3일 연속 하락)</td>
+<td>주요 고객과 수년 전부터 배치 계획을 같이 짰고, 2027년 물량(약 3GW로 질문자가 언급)이 들어갈 데이터센터 위치·전력·건물까지 안다</td>
+<td>고객들의 2027 설비투자 계획 유지 여부</td>
+</tr>
+<tr>
+<td>수요는 있어도 공급이 막힌다</td>
+<td>수요가 공급보다 크다. 웨이퍼·기판·첨단 패키징·메모리를 확보해 80% 성장을 뒷받침하고, 더 늘리려고 협의 중</td>
+<td>구매 약정 487.6억 달러(10-Q)의 집행 속도</td>
+</tr>
+<tr>
+<td>HBM·부품 값이 오르면 GPU 이익률이 깎인다</td>
+<td>일부는 장기 계약으로 묶었고, 나머지는 고객과 비용을 나누는 중. 토큰당 비용(TCO)에서 여전히 우위</td>
+<td>4Q 55% 이후 2027 분기 매출총이익률 경로(회사는 분기 범위 미제시)</td>
+</tr>
+<tr>
+<td>맞춤형 칩(ASIC)이 GPU 몫을 뺏는다</td>
+<td>범용 GPU라 작업 전환이 쉽고, MI500·MI600을 프런티어 랩과 공동 설계 중</td>
+<td>MI500 수주 공시·고객 발표</td>
+</tr>
+<tr>
+<td>PC는 인텔과의 싸움에서 이기고 있다(게시자 메모)</td>
+<td>3Q 클라이언트는 +7%지만 분기 말 판매가 둔화. 4Q 클라이언트·게이밍 20% 초과 감소, 2027 PC 시장 출하는 두 자릿수 감소 가정</td>
+<td>1Q27 클라이언트 매출 감소 폭</td>
+</tr>
+<tr>
+<td>GAAP 이익이 non-GAAP와 너무 벌어진다</td>
+<td>워런트 평가손은 비현금이고 non-GAAP·잉여현금흐름에 영향 없음. 앞으로 분기마다 커질 수 있음</td>
+<td>워런트 행사 조건 충족 시점(2027년 중 안내 예정)</td>
+</tr>
+<tr>
+<td>재고가 너무 빨리 쌓인다</td>
+<td>데이터센터 수요를 맞추려는 재고. 2027년 성장 위해 재고·설비 투자 계속</td>
+<td>4Q 매출 170억 달러로 재고가 빠지는지</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box info"><h2>자료 안내</h2>
+<ul>
+<li>원자료: 2026-11-03 AMD 컨콜 — 팀 이너프 자료방 2026-11-04 06:37 게시(게시자 enough, 메시지 22143). 구성은 ① 게시자 한 줄 메모 ② 한국어 실적 속보(증권사·통신사 요약으로 보이나 작성처 표기 없음) ③ StreetAccount 지표 요약 캡처 OCR ④ AMD 실적 발표문 본문(조정표 중간에서 잘림). <strong>실제 컨콜 녹음·녹취는 원문에 없음</strong></li>
+<li>형식 보강: 컨콜 질의응답·가이던스 세부(영업비용·세율·부문별 4Q 방향·2027 전망)는 원문에 없어 AMD IR 공식 녹취(PDF)로 보강. 발표자 Lisa Su(CEO), Jean Hu(CFO), 진행 Matt Ramsay(IR)</li>
+<li>표시 규칙: <span class="src">(회사)</span> = 컨콜 발언, (회사 발표) = 실적 발표문·10-Q, (원문) = 원문 속보·캡처, <span class="src">(내 계산)</span>, <span class="src">(내 판단)</span></li>
+<li>재무 숫자 기준: 3Q26 실적 발표문(SEC 8-K 첨부 99.1, 2026-11-03 제출), 3Q26 10-Q(2026-11-04 제출, 분기 말 2026-09-26). 과거 분기는 4Q25·1Q26·2Q26 발표문과 SEC XBRL(companyfacts) 누계 차감. 단위는 억 달러(100M 달러) 또는 백만 달러</li>
+<li>DART 대조: <strong>해당 없음</strong>(미국 나스닥 상장). SEC 공시로 대조</li>
+<li>진행일: 컨콜은 미국 동부 2026-11-03 17:00(태평양 14:00) = 한국시간 11/4 07:00. 원문 진행일 11-03은 미국 날짜 기준이라 맞음</li>
+<li><strong>OCR 정정 목록(캡처):</strong> «S483.90» = <strong>$483.90</strong>(11/3 종가) / «yIy» = <strong>y/y</strong> / «S3.08B» = <strong>$3.08B</strong> / «S666.5M» = <strong>$666.5M</strong> / «Embedded $1.71B» = <strong>$1.11B</strong>(발표문 1,109백만 달러, 원문 속보도 11.1억 달러) / «S1.08B» = <strong>$1.08B</strong> / «Incorne» = <strong>Income</strong> / «S573M» = <strong>$573M</strong> / «S648M vs SA S667.3M» = <strong>$648M vs SA $667.3M</strong> / «S554M Vs SA S793.OM» = <strong>$554M vs SA $793.0M</strong> / «(AsialSeoul)» = <strong>(Asia/Seoul)</strong></li>
+<li>원문 속보 숫자 점검: 속보의 증감률·컨센서스 대비 비율은 발표문으로 거의 모두 재현됨(검증실 «숫자 대조»). 영업현금흐름 «전년 -32.8%»는 «계속영업» 기준(17.88억 → 12.02억)이고, 중단영업 포함 총액 기준(21.59억)으로는 -44%</li>
+<li>외부 대조: <a href="https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm">AMD 3Q26 실적 발표문(SEC 8-K 99.1)</a> / <a href="https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm">3Q26 10-Q</a> / <a href="https://d1io3yog0oux5.cloudfront.net/_c6535fc3a678e68d3bb60c4bb4dc902e/amd/db/841/9247/webcast_transcript/AMD_Q3_2026_Earnings_Call.pdf">AMD IR 컨콜 녹취 PDF</a> / <a href="https://cnbc.com/2026/11/03/amd-amd-q3-earnings-report-2026-.html">CNBC 11/3</a> / <a href="https://investing.com/news/company-news/amd-q3-2026-slides-data-center-surges-97-record-earnings-beat-93CH-4996928">Investing.com 슬라이드 요약</a> / <a href="https://finance.yahoo.com/markets/stocks/articles/amd-earnings-analysis-questions-answered-180046265.html">Investing.com 11/4 분석</a> / <a href="https://fool.com/investing/2026/11/04/amd-stock-jumped-after-its-report-i-d-wait-for-a-lower-price-to-buy">Motley Fool 11/4</a> / <a href="https://fool.com/investing/2026/11/07/amd-stock-popped-after-earnings-then-gave-it-back">Motley Fool 11/7</a> / <a href="https://stockanalysis.com/stocks/amd/history">stockanalysis 시세</a> / <a href="https://cards.keenable.ai/w/01a29032-55c3-7363-9bbc-52358d9b3c63">keenable 시세 카드 11/18~12/18</a></li>
+<li>관련 원문: 같은 폴더 2026-05-06 AMD 컨콜(1Q26)</li>
+</ul>
+<hr />
+</section><h2>1. 회사 개요</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>내용</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>정체</td>
+<td>CPU·GPU·AI 가속기·FPGA를 설계하는 팹리스(생산은 외부 파운드리·후공정사에 맡김). 3개 보고 부문: 데이터센터 / 클라이언트·게이밍 / 임베디드</td>
+<td>회사 발표</td>
+</tr>
+<tr>
+<td>상장·본사</td>
+<td>나스닥 AMD, 본사 미국 캘리포니아 산타클래라. 회계연도는 12월 마지막 토요일 종료(3Q26 = 2026-06-28~09-26)</td>
+<td>10-Q</td>
+</tr>
+<tr>
+<td>경영진</td>
+<td>CEO 겸 의장 Lisa Su, CFO Jean Hu</td>
+<td>컨콜</td>
+</tr>
+<tr>
+<td>2025 실적</td>
+<td>매출 346.4억 달러, GAAP 영업이익 36.9억 달러, 데이터센터 매출 166.4억 달러</td>
+<td>4Q25 발표문·XBRL</td>
+</tr>
+<tr>
+<td>2026 누적(1~3Q)</td>
+<td>매출 351.7억 달러(+44.3%), 데이터센터 210.4억 달러(+87%)</td>
+<td>회사 발표, 증감률 내 계산</td>
+</tr>
+<tr>
+<td>주요 AI 고객</td>
+<td>Anthropic·Meta·Microsoft·OpenAI·Oracle가 첫 Helios 랙을 가동. OpenAI·Meta에는 매출 연동 워런트 발행</td>
+<td>회사 발표·10-Q</td>
+</tr>
+<tr>
+<td>인수 진행</td>
+<td>Taalas(추론 특화 칩, 약 29억 달러, 조건부 대가 최대 약 14억 포함), World Labs(공간지능 모델 연구, 전액 주식 약 82억 달러). 둘 다 4Q26 종결 예정, Fei-Fei Li가 최고과학자로 합류</td>
+<td>10-Q·컨콜</td>
+</tr>
+<tr>
+<td>해외 매출</td>
+<td>청구지 기준 해외 매출 비중 3Q26 57%(전년 64%)</td>
+<td>10-Q</td>
+</tr>
+</tbody>
+</table>
+<p><strong>3Q26 부문별 매출 (회사 발표, 억 달러)</strong></p>
+<div class="chart"><div class="ct">3Q26 부문별 매출 (회사 발표)</div><svg viewBox="0 0 760 160" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">데이터센터</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">85.5억 달러 (64%)</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">클라이언트</text><rect x="170" y="48" width="151.8" height="22" rx="3" fill="#2f6fbf"/><text x="329.8" y="64" font-size="13" fill="#222">29.5억 달러 (22%)</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">임베디드</text><rect x="170" y="84" width="57.1" height="22" rx="3" fill="#2f6fbf"/><text x="235.1" y="100" font-size="13" fill="#222">11.1억 달러 (8%)</text><text x="160" y="136" font-size="13.5" text-anchor="end" fill="#222">게이밍</text><rect x="170" y="120" width="39.6" height="22" rx="3" fill="#2f6fbf"/><text x="217.6" y="136" font-size="13" fill="#222">7.7억 달러 (6%)</text></svg></div>
+<table>
+<thead>
+<tr>
+<th>부문</th>
+<th style="text-align: right;">3Q26 매출</th>
+<th style="text-align: right;">전년 대비</th>
+<th style="text-align: right;">전 분기 대비</th>
+<th style="text-align: right;">3Q26 부문 영업이익</th>
+<th style="text-align: right;">부문 이익률</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>데이터센터</td>
+<td style="text-align: right;">85.46</td>
+<td style="text-align: right;">+96.9%</td>
+<td style="text-align: right;">+27.2%</td>
+<td style="text-align: right;">28.82</td>
+<td style="text-align: right;">33.7%</td>
+</tr>
+<tr>
+<td>클라이언트</td>
+<td style="text-align: right;">29.49</td>
+<td style="text-align: right;">+7.2%</td>
+<td style="text-align: right;">-3.7%</td>
+<td style="text-align: right;">5.73(게이밍 합산)</td>
+<td style="text-align: right;">15.4%(합산)</td>
+</tr>
+<tr>
+<td>게이밍</td>
+<td style="text-align: right;">7.73</td>
+<td style="text-align: right;">-40.4%</td>
+<td style="text-align: right;">-0.8%</td>
+<td style="text-align: right;">(위에 포함)</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>임베디드</td>
+<td style="text-align: right;">11.09</td>
+<td style="text-align: right;">+29.4%</td>
+<td style="text-align: right;">+13.5%</td>
+<td style="text-align: right;">4.53</td>
+<td style="text-align: right;">40.8%</td>
+</tr>
+<tr>
+<td>기타(배분 안 한 비용)</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">-10.76</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td><strong>합계</strong></td>
+<td style="text-align: right;"><strong>133.77</strong></td>
+<td style="text-align: right;"><strong>+44.7%</strong></td>
+<td style="text-align: right;"><strong>+16.0%</strong></td>
+<td style="text-align: right;"><strong>28.32(GAAP)</strong></td>
+<td style="text-align: right;"><strong>21.2%</strong></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>증감률·이익률은 회사 발표 숫자로 내 계산. «기타»는 인수 무형자산 상각·주식보상비·인수 비용처럼 부문에 나누지 않는 비용</li>
+</ul>
+<pre class="mermaid">flowchart LR
+  S1[파운드리·후공정&lt;br/&gt;웨이퍼·기판·첨단 패키징] --&gt; A[AMD&lt;br/&gt;설계·소프트웨어 ROCm]
+  S2[메모리&lt;br/&gt;HBM·DDR5] --&gt; A
+  A --&gt; DC1[서버 CPU EPYC&lt;br/&gt;Turin → Venice]
+  A --&gt; DC2[AI 가속기 Instinct&lt;br/&gt;MI455X·Helios 랙]
+  A --&gt; CL[PC CPU Ryzen&lt;br/&gt;게이밍 GPU·콘솔 칩]
+  A --&gt; EM[임베디드&lt;br/&gt;FPGA·적응형 SoC]
+  DC1 --&gt; H[하이퍼스케일러·클라우드&lt;br/&gt;기업]
+  DC2 --&gt; F[프런티어 랩·하이퍼스케일러&lt;br/&gt;OEM·ODM 경유]
+  CL --&gt; P[PC 제조사·콘솔사]
+  EM --&gt; I[항공우주·방산·자동차&lt;br/&gt;통신·산업]
+</pre>
+<ul>
+<li>흐름의 뜻<span class="src">(내 판단)</span>: AMD는 칩만 팔던 회사에서 «랙 단위(Helios: GPU·CPU·네트워크를 한 랙으로 묶은 시스템)»로 파는 회사로 바뀌는 중이다. 랙에는 HBM·네트워크 등 외부 부품이 많이 들어가 매출은 크게 늘지만 매출총이익률은 CPU보다 낮다. 4Q 이익률 가이던스가 55%로 내려간 이유가 이 구성 변화다(회사 설명과 일치)</li>
+</ul>
+<h2>2. 실적 흐름과 가이던스</h2>
+<div class="chart"><div class="ct">분기 매출과 non-GAAP 영업이익률</div><div class="cs">회사 발표 수치. 2Q25는 MI308 대중국 수출 제한 관련 재고 비용 약 8억 달러로 이익률 급락. 4Q26E는 가이던스 중간값 매출 170억 달러, 매출총이익률 55%, 영업비용 37.5억 달러로 계산한 값(내 계산)</div><svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><line x1="60" x2="700" y1="290.0" y2="290.0" stroke="#e3e6ea"/><text x="52" y="294.0" font-size="12" text-anchor="end" fill="#555">0</text><line x1="60" x2="700" y1="222.5" y2="222.5" stroke="#e3e6ea"/><text x="52" y="226.5" font-size="12" text-anchor="end" fill="#555">50</text><line x1="60" x2="700" y1="155.0" y2="155.0" stroke="#e3e6ea"/><text x="52" y="159.0" font-size="12" text-anchor="end" fill="#555">100</text><line x1="60" x2="700" y1="87.5" y2="87.5" stroke="#e3e6ea"/><text x="52" y="91.5" font-size="12" text-anchor="end" fill="#555">150</text><line x1="60" x2="700" y1="20.0" y2="20.0" stroke="#e3e6ea"/><text x="52" y="24.0" font-size="12" text-anchor="end" fill="#555">200</text><text x="708" y="294.0" font-size="12" fill="#c2185b">0%</text><text x="708" y="226.5" font-size="12" fill="#c2185b">12.5%</text><text x="708" y="159.0" font-size="12" fill="#c2185b">25%</text><text x="708" y="91.5" font-size="12" fill="#c2185b">37.5%</text><text x="708" y="24.0" font-size="12" fill="#c2185b">50%</text><rect x="77.6" y="189.6" width="44.8" height="100.4" rx="3" fill="#2f6fbf"/><text x="100.0" y="183.6" font-size="12" text-anchor="middle" fill="#222">74.4</text><text x="100.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">1Q25</text><rect x="157.6" y="186.2" width="44.8" height="103.8" rx="3" fill="#2f6fbf"/><text x="180.0" y="180.2" font-size="12" text-anchor="middle" fill="#222">76.9</text><text x="180.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q25</text><rect x="237.6" y="165.1" width="44.8" height="124.9" rx="3" fill="#2f6fbf"/><text x="260.0" y="159.1" font-size="12" text-anchor="middle" fill="#222">92.5</text><text x="260.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q25</text><rect x="317.6" y="151.4" width="44.8" height="138.6" rx="3" fill="#2f6fbf"/><text x="340.0" y="145.4" font-size="12" text-anchor="middle" fill="#222">103</text><text x="340.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">4Q25</text><rect x="397.6" y="151.6" width="44.8" height="138.4" rx="3" fill="#2f6fbf"/><text x="420.0" y="145.6" font-size="12" text-anchor="middle" fill="#222">102</text><text x="420.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">1Q26</text><rect x="477.6" y="134.2" width="44.8" height="155.8" rx="3" fill="#2f6fbf"/><text x="500.0" y="128.2" font-size="12" text-anchor="middle" fill="#222">115</text><text x="500.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q26</text><rect x="557.6" y="109.4" width="44.8" height="180.6" rx="3" fill="#2f6fbf"/><text x="580.0" y="103.4" font-size="12" text-anchor="middle" fill="#222">134</text><text x="580.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q26</text><rect x="637.6" y="60.5" width="44.8" height="229.5" rx="3" fill="#a9c6ec"/><text x="660.0" y="54.5" font-size="12" text-anchor="middle" fill="#222">170</text><text x="660.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">4Q26E</text><polyline fill="none" stroke="#c2185b" stroke-width="2.5" points="100.0,160.9 180.0,226.8 260.0,159.3 340.0,139.9 420.0,156.1 500.0,145.3 580.0,131.8 660.0,112.3"/><circle cx="100.0" cy="160.9" r="4" fill="#c2185b"/><text x="100.0" y="151.9" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">23.9%</text><circle cx="180.0" cy="226.8" r="4" fill="#c2185b"/><text x="180.0" y="217.8" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">11.7%</text><circle cx="260.0" cy="159.3" r="4" fill="#c2185b"/><text x="260.0" y="150.3" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">24.2%</text><circle cx="340.0" cy="139.9" r="4" fill="#c2185b"/><text x="340.0" y="130.9" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">27.8%</text><circle cx="420.0" cy="156.1" r="4" fill="#c2185b"/><text x="420.0" y="147.1" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">24.8%</text><circle cx="500.0" cy="145.3" r="4" fill="#c2185b"/><text x="500.0" y="136.3" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">26.8%</text><circle cx="580.0" cy="131.8" r="4" fill="#c2185b"/><text x="580.0" y="122.8" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">29.3%</text><circle cx="660.0" cy="112.3" r="4" fill="#c2185b"/><text x="660.0" y="103.3" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">32.9%</text><rect x="60" y="318" width="12" height="12" fill="#2f6fbf"/><text x="78" y="328" font-size="12.5">매출(억 달러)</text><line x1="250" x2="270" y1="324" y2="324" stroke="#c2185b" stroke-width="2.5"/><text x="276" y="328" font-size="12.5">non-GAAP 영업이익률(%)</text></svg></div>
+<h3>2-1. 분기 실적 (회사 발표, 백만 달러)</h3>
+<table>
+<thead>
+<tr>
+<th>분기</th>
+<th style="text-align: right;">매출</th>
+<th style="text-align: right;">QoQ</th>
+<th style="text-align: right;">YoY</th>
+<th style="text-align: right;">non-GAAP 매출총이익률</th>
+<th style="text-align: right;">GAAP 영업이익</th>
+<th style="text-align: right;">non-GAAP 영업이익</th>
+<th style="text-align: right;">non-GAAP 영업이익률</th>
+<th style="text-align: right;">GAAP 순이익</th>
+<th style="text-align: right;">non-GAAP EPS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1Q25</td>
+<td style="text-align: right;">7,438</td>
+<td style="text-align: right;">-2.9%</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">54%</td>
+<td style="text-align: right;">806</td>
+<td style="text-align: right;">1,779</td>
+<td style="text-align: right;">23.9%</td>
+<td style="text-align: right;">709</td>
+<td style="text-align: right;">0.96</td>
+</tr>
+<tr>
+<td>2Q25</td>
+<td style="text-align: right;">7,685</td>
+<td style="text-align: right;">+3.3%</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">43%</td>
+<td style="text-align: right;">-134</td>
+<td style="text-align: right;">897</td>
+<td style="text-align: right;">11.7%</td>
+<td style="text-align: right;">872</td>
+<td style="text-align: right;">0.48</td>
+</tr>
+<tr>
+<td>3Q25</td>
+<td style="text-align: right;">9,246</td>
+<td style="text-align: right;">+20.3%</td>
+<td style="text-align: right;">+35.6%</td>
+<td style="text-align: right;">54%</td>
+<td style="text-align: right;">1,270</td>
+<td style="text-align: right;">2,238</td>
+<td style="text-align: right;">24.2%</td>
+<td style="text-align: right;">1,243</td>
+<td style="text-align: right;">1.20</td>
+</tr>
+<tr>
+<td>4Q25</td>
+<td style="text-align: right;">10,270</td>
+<td style="text-align: right;">+11.1%</td>
+<td style="text-align: right;">+34.1%</td>
+<td style="text-align: right;">57%</td>
+<td style="text-align: right;">1,752</td>
+<td style="text-align: right;">2,854</td>
+<td style="text-align: right;">27.8%</td>
+<td style="text-align: right;">1,511</td>
+<td style="text-align: right;">1.53</td>
+</tr>
+<tr>
+<td>1Q26</td>
+<td style="text-align: right;">10,253</td>
+<td style="text-align: right;">-0.2%</td>
+<td style="text-align: right;">+37.8%</td>
+<td style="text-align: right;">55%</td>
+<td style="text-align: right;">1,476</td>
+<td style="text-align: right;">2,540</td>
+<td style="text-align: right;">24.8%</td>
+<td style="text-align: right;">1,383</td>
+<td style="text-align: right;">1.37</td>
+</tr>
+<tr>
+<td>2Q26</td>
+<td style="text-align: right;">11,536</td>
+<td style="text-align: right;">+12.5%</td>
+<td style="text-align: right;">+50.1%</td>
+<td style="text-align: right;">56%</td>
+<td style="text-align: right;">1,990</td>
+<td style="text-align: right;">3,094</td>
+<td style="text-align: right;">26.8%</td>
+<td style="text-align: right;">2,297</td>
+<td style="text-align: right;">1.66</td>
+</tr>
+<tr>
+<td>3Q26</td>
+<td style="text-align: right;">13,377</td>
+<td style="text-align: right;">+16.0%</td>
+<td style="text-align: right;">+44.7%</td>
+<td style="text-align: right;">55.9%</td>
+<td style="text-align: right;">2,832</td>
+<td style="text-align: right;">3,923</td>
+<td style="text-align: right;">29.3%</td>
+<td style="text-align: right;">2,428</td>
+<td style="text-align: right;">2.09</td>
+</tr>
+<tr>
+<td>4Q26E</td>
+<td style="text-align: right;">17,000(16,490~17,510)</td>
+<td style="text-align: right;">+27.1%</td>
+<td style="text-align: right;">+65.5%</td>
+<td style="text-align: right;">약 55%</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">약 5,600</td>
+<td style="text-align: right;">약 32.9%</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">약 2.92</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>QoQ·YoY·이익률·4Q25 수치(연간 − 3분기 누계)는 SEC XBRL과 발표문으로 내 계산. 3Q24 매출 6,819, 4Q24 7,658(XBRL)</li>
+<li>4Q26E 영업이익·EPS는 가이던스(매출 170억, 매출총이익률 55%, 영업비용 37.5억, 영업외 +0.04억, 세율 13%, 희석주식 16.7억 주)로 계산한 값(내 계산, 회사 수치 아님)</li>
+<li>2Q25 non-GAAP 매출총이익률 43%는 MI308 대중국 수출 제한 관련 재고 비용 반영값(이를 빼면 54%, 회사 발표)</li>
+<li>3Q26 GAAP 순이익(24.28억)이 GAAP 영업이익(28.32억)보다 작은 이유: 영업외손익 -9.02억 달러(워런트 공정가치 변동 -10.97억 포함), 법인세는 5.55억 달러 효익(마이너스 비용)으로 오히려 순이익을 올림(회사 발표)</li>
+</ul>
+<h3>2-2. 가이던스 대비 3Q 결과</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>3Q26 실제</th>
+<th>회사 가이던스(8월)</th>
+<th>외부 컨센서스</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>매출</td>
+<td>133.77억 달러</td>
+<td>130억 ± 3억 달러(상단 133억)</td>
+<td>FactSet 131.0억(원문), LSEG 130.9억(CNBC)</td>
+</tr>
+<tr>
+<td>non-GAAP 매출총이익률</td>
+<td>55.9%</td>
+<td>약 56%</td>
+<td>56.0%(원문, StreetAccount)</td>
+</tr>
+<tr>
+<td>non-GAAP 영업비용</td>
+<td>35.6억 달러</td>
+<td>—</td>
+<td>36.6억(원문)</td>
+</tr>
+<tr>
+<td>non-GAAP 영업이익률</td>
+<td>29.3%</td>
+<td>—</td>
+<td>28.0%(원문, FactSet)</td>
+</tr>
+<tr>
+<td>non-GAAP EPS</td>
+<td>2.09달러</td>
+<td>—</td>
+<td>1.95달러(원문·CNBC), 1.94달러(Investing)</td>
+</tr>
+</tbody>
+</table>
+<h3>2-3. 4Q26 가이던스와 2027 방향 <span class="src">(회사)</span></h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>4Q26</th>
+<th>2027 (방향)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>매출</td>
+<td>약 170억 달러 ±3%</td>
+<td>80% 초과 성장</td>
+</tr>
+<tr>
+<td>데이터센터</td>
+<td>전 분기 대비 약 +50%(약 128억 달러, 내 계산). AI가 서버 CPU를 처음 넘어섬</td>
+<td>비중 80% 초과. 서버 약 2배, AI는 2배 «크게» 초과</td>
+</tr>
+<tr>
+<td>클라이언트·게이밍</td>
+<td>전 분기 대비 20% 초과 감소(30억 달러 미만, 내 계산)</td>
+<td>PC 시장 출하 두 자릿수 감소 가정, 시장보다는 낫게</td>
+</tr>
+<tr>
+<td>임베디드</td>
+<td>전 분기 대비 두 자릿수 증가</td>
+<td>성장 가속, 1Q는 계절적 약세</td>
+</tr>
+<tr>
+<td>non-GAAP 매출총이익률</td>
+<td>약 55%</td>
+<td>분기별 범위 미제시. 데이터센터 AI·서버 구성에 따라 분기마다 달라짐</td>
+</tr>
+<tr>
+<td>non-GAAP 영업비용</td>
+<td>약 37.5억 달러(전 분기 +5.3%, 내 계산)</td>
+<td>증가율 &lt; 매출 증가율의 절반</td>
+</tr>
+<tr>
+<td>세율·주식 수</td>
+<td>13%, 약 16.7억 주(Taalas·World Labs 인수 반영, 워런트 미반영)</td>
+<td>워런트 희석은 조건 충족 시 2027년 중 안내</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>2026 데이터센터 매출 «2025년의 두 배 초과»<span class="src">(회사)</span>: 1~3Q 210.4억 + 4Q 약 128억 = 약 339억 달러, 2025년 166.4억의 약 2.0배<span class="src">(내 계산)</span></li>
+</ul>
+<h2>3. 데이터센터 — 서버 CPU와 AI 가속기</h2>
+<h3>3-1. 데이터센터 분기 흐름 (회사 발표, 백만 달러)</h3>
+<div class="chart"><div class="ct">데이터센터 매출과 전체 매출 중 비중</div><div class="cs">4Q26E는 3Q26 85.46억 달러에 회사가 말한 약 +50%를 곱한 값, 비중은 가이던스 중간값 170억 달러 기준(내 계산)</div><svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><line x1="60" x2="700" y1="290.0" y2="290.0" stroke="#e3e6ea"/><text x="52" y="294.0" font-size="12" text-anchor="end" fill="#555">0</text><line x1="60" x2="700" y1="222.5" y2="222.5" stroke="#e3e6ea"/><text x="52" y="226.5" font-size="12" text-anchor="end" fill="#555">50</text><line x1="60" x2="700" y1="155.0" y2="155.0" stroke="#e3e6ea"/><text x="52" y="159.0" font-size="12" text-anchor="end" fill="#555">100</text><line x1="60" x2="700" y1="87.5" y2="87.5" stroke="#e3e6ea"/><text x="52" y="91.5" font-size="12" text-anchor="end" fill="#555">150</text><line x1="60" x2="700" y1="20.0" y2="20.0" stroke="#e3e6ea"/><text x="52" y="24.0" font-size="12" text-anchor="end" fill="#555">200</text><text x="708" y="294.0" font-size="12" fill="#c2185b">0%</text><text x="708" y="226.5" font-size="12" fill="#c2185b">25%</text><text x="708" y="159.0" font-size="12" fill="#c2185b">50%</text><text x="708" y="91.5" font-size="12" fill="#c2185b">75%</text><text x="708" y="24.0" font-size="12" fill="#c2185b">100%</text><rect x="83.5" y="231.4" width="59.7" height="58.6" rx="3" fill="#2f6fbf"/><text x="113.3" y="225.4" font-size="12" text-anchor="middle" fill="#222">43.4</text><text x="113.3" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q25</text><rect x="190.1" y="217.4" width="59.7" height="72.6" rx="3" fill="#2f6fbf"/><text x="220.0" y="211.4" font-size="12" text-anchor="middle" fill="#222">53.8</text><text x="220.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">4Q25</text><rect x="296.8" y="212.0" width="59.7" height="78.0" rx="3" fill="#2f6fbf"/><text x="326.7" y="206.0" font-size="12" text-anchor="middle" fill="#222">57.8</text><text x="326.7" y="308" font-size="12.5" text-anchor="middle" fill="#222">1Q26</text><rect x="403.5" y="199.3" width="59.7" height="90.7" rx="3" fill="#2f6fbf"/><text x="433.3" y="193.3" font-size="12" text-anchor="middle" fill="#222">67.2</text><text x="433.3" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q26</text><rect x="510.1" y="174.6" width="59.7" height="115.4" rx="3" fill="#2f6fbf"/><text x="540.0" y="168.6" font-size="12" text-anchor="middle" fill="#222">85.5</text><text x="540.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q26</text><rect x="616.8" y="116.9" width="59.7" height="173.1" rx="3" fill="#a9c6ec"/><text x="646.7" y="110.9" font-size="12" text-anchor="middle" fill="#222">128</text><text x="646.7" y="308" font-size="12.5" text-anchor="middle" fill="#222">4Q26E</text><polyline fill="none" stroke="#c2185b" stroke-width="2.5" points="113.3,163.1 220.0,148.5 326.7,138.0 433.3,132.9 540.0,117.5 646.7,86.4"/><circle cx="113.3" cy="163.1" r="4" fill="#c2185b"/><text x="113.3" y="154.1" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">47%</text><circle cx="220.0" cy="148.5" r="4" fill="#c2185b"/><text x="220.0" y="139.5" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">52.4%</text><circle cx="326.7" cy="138.0" r="4" fill="#c2185b"/><text x="326.7" y="129.0" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">56.3%</text><circle cx="433.3" cy="132.9" r="4" fill="#c2185b"/><text x="433.3" y="123.9" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">58.2%</text><circle cx="540.0" cy="117.5" r="4" fill="#c2185b"/><text x="540.0" y="108.5" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">63.9%</text><circle cx="646.7" cy="86.4" r="4" fill="#c2185b"/><text x="646.7" y="77.4" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">75.4%</text><rect x="60" y="318" width="12" height="12" fill="#2f6fbf"/><text x="78" y="328" font-size="12.5">데이터센터 매출(억 달러)</text><line x1="250" x2="270" y1="324" y2="324" stroke="#c2185b" stroke-width="2.5"/><text x="276" y="328" font-size="12.5">전체 매출 중 비중(%)</text></svg></div>
+<table>
+<thead>
+<tr>
+<th>분기</th>
+<th style="text-align: right;">데이터센터 매출</th>
+<th style="text-align: right;">QoQ</th>
+<th style="text-align: right;">부문 영업이익</th>
+<th style="text-align: right;">부문 이익률</th>
+<th style="text-align: right;">전체 중 비중</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3Q25</td>
+<td style="text-align: right;">4,341</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">1,074</td>
+<td style="text-align: right;">24.7%</td>
+<td style="text-align: right;">47.0%</td>
+</tr>
+<tr>
+<td>4Q25</td>
+<td style="text-align: right;">5,380</td>
+<td style="text-align: right;">+23.9%</td>
+<td style="text-align: right;">1,752</td>
+<td style="text-align: right;">32.6%</td>
+<td style="text-align: right;">52.4%</td>
+</tr>
+<tr>
+<td>1Q26</td>
+<td style="text-align: right;">5,775</td>
+<td style="text-align: right;">+7.3%</td>
+<td style="text-align: right;">1,599</td>
+<td style="text-align: right;">27.7%</td>
+<td style="text-align: right;">56.3%</td>
+</tr>
+<tr>
+<td>2Q26</td>
+<td style="text-align: right;">6,718</td>
+<td style="text-align: right;">+16.3%</td>
+<td style="text-align: right;">2,103</td>
+<td style="text-align: right;">31.3%</td>
+<td style="text-align: right;">58.2%</td>
+</tr>
+<tr>
+<td>3Q26</td>
+<td style="text-align: right;">8,546</td>
+<td style="text-align: right;">+27.2%</td>
+<td style="text-align: right;">2,882</td>
+<td style="text-align: right;">33.7%</td>
+<td style="text-align: right;">63.9%</td>
+</tr>
+<tr>
+<td>4Q26E</td>
+<td style="text-align: right;">약 12,820</td>
+<td style="text-align: right;">약 +50%</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">약 75.4%</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>증감률·이익률·비중·4Q26E는 내 계산. 회사는 서버 CPU와 GPU 매출을 따로 공개하지 않음(원문 속보와 같음)</li>
+</ul>
+<h3>3-2. 서버 CPU <span class="src">(회사)</span></h3>
+<ul>
+<li>3Q 서버는 클라우드·기업 모두 전년 대비 두 배 초과. 직전 전망 «80% 초과»를 크게 넘었고 매출 점유율도 올랐다고 설명</li>
+<li>클라우드: 5세대 EPYC(Turin)가 공용 클라우드에서 가장 많이 깔린 세대, 인스턴스 540종 이상. «개인·기업 에이전트»가 클라우드 CPU의 «다음 킬러 앱» — Meta Muse 에이전트는 첫 6주 활성 사용자 1,000만 명 초과</li>
+<li>헤드 노드: 대형 모델 개발사·클라우드에서 대규모 수주, 몇 분기에 걸쳐 늘어남. OpenAI가 첫 자체 가속기 플랫폼의 호스트 CPU로 Turin 채택</li>
+<li>기업: EPYC 판매(sell-through) 사상 최대, 금융·통신·유통·의료 대기업 수십 곳 신규</li>
+<li>6세대 EPYC(Venice): 3Q부터 매출 출하, 첫 OEM 시스템은 4Q 출시. OEM·ODM 플랫폼 240개 이상(Turin보다 20% 많음), 클라우드 인스턴스는 2027 초</li>
+<li>Helion: Venice 기반 CPU 랙 참조 설계(CPU 144개, 스레드 약 7.4만 개). 모든 주요 서버 OEM·ODM이 내놓을 계획, 첫 시스템 4Q 출하</li>
+<li>서버 CPU 시장(TAM)은 2030년 약 2,200억 달러, 3~4년 연평균 약 50% 성장 전망. 2027 서버 매출 «약 두 배»는 주로 출하량과 코어 수 증가이고 판매가 상승 몫은 작음</li>
+</ul>
+<h3>3-3. AI 가속기 <span class="src">(회사)</span></h3>
+<ul>
+<li>MI455X 대량 출하 시작, 3Q가 MI455·Helios 랙의 «첫 매출 분기». 4Q에 «큰 폭 증가», 2027년 내내 증가</li>
+<li>MI455X는 연산 성능·메모리 용량·스케일아웃 대역폭에서 앞서고, Helios 랙은 메모리 대역폭·스케일업 대역폭에서 «경쟁사보다 더 큰 우위»라고 주장</li>
+<li>4Q부터 HPE·Dell·Lenovo·Supermicro 등 OEM·ODM도 Helios 출하 시작</li>
+<li>MI430X: EuroHPC의 LUMI-AI(2027 하반기 가동) 채택. 배정밀도 성능이 경쟁사의 약 9배라고 주장</li>
+<li>다음 세대: MI500은 여러 프런티어 랩과 «멀티 GW» 배치를 전제로 최적화 중, MI600도 공동 설계</li>
+<li>소프트웨어: ROCm 10 출시. Anthropic 엔지니어 1명이 Claude로 주말 사이 최신 모델을 MI355X 랙에 올렸다는 사례 언급</li>
+</ul>
+<h2>4. 클라이언트·게이밍·임베디드</h2>
+<h3>4-1. 클라이언트·게이밍 (회사 발표, 백만 달러)</h3>
+<table>
+<thead>
+<tr>
+<th>분기</th>
+<th style="text-align: right;">클라이언트</th>
+<th style="text-align: right;">게이밍</th>
+<th style="text-align: right;">합산</th>
+<th style="text-align: right;">부문 영업이익</th>
+<th style="text-align: right;">부문 이익률</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3Q25</td>
+<td style="text-align: right;">2,750</td>
+<td style="text-align: right;">1,298</td>
+<td style="text-align: right;">4,048</td>
+<td style="text-align: right;">867</td>
+<td style="text-align: right;">21.4%</td>
+</tr>
+<tr>
+<td>4Q25</td>
+<td style="text-align: right;">3,097</td>
+<td style="text-align: right;">843</td>
+<td style="text-align: right;">3,940</td>
+<td style="text-align: right;">725</td>
+<td style="text-align: right;">18.4%</td>
+</tr>
+<tr>
+<td>1Q26</td>
+<td style="text-align: right;">2,885</td>
+<td style="text-align: right;">720</td>
+<td style="text-align: right;">3,605</td>
+<td style="text-align: right;">575</td>
+<td style="text-align: right;">16.0%</td>
+</tr>
+<tr>
+<td>2Q26</td>
+<td style="text-align: right;">3,062</td>
+<td style="text-align: right;">779</td>
+<td style="text-align: right;">3,841</td>
+<td style="text-align: right;">582</td>
+<td style="text-align: right;">15.2%</td>
+</tr>
+<tr>
+<td>3Q26</td>
+<td style="text-align: right;">2,949</td>
+<td style="text-align: right;">773</td>
+<td style="text-align: right;">3,722</td>
+<td style="text-align: right;">573</td>
+<td style="text-align: right;">15.4%</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>합산·이익률은 내 계산</li>
+<li><strong>클라이언트 <span class="src">(회사)</span>:</strong> 전년 +7%는 Ryzen 모바일 판매 덕. 전 분기 -4%는 메모리 가격 상승으로 PC 수요가 눌린 탓(고가 제품 비중 상승이 일부 상쇄). 분기 말로 갈수록 판매 둔화 → 출하(sell-in)를 판매(sell-through)에 맞춰 재고를 관리. 기업용 Ryzen PRO 확대(세계 10대 은행 중 8곳)</li>
+<li><strong>게이밍 <span class="src">(회사)</span>:</strong> 콘솔 주기 후반이라 세미커스텀(콘솔 칩)이 줄어 -40%. Radeon GPU 채널 판매는 전 분기보다 늘었고, Radeon AI PRO가 크게 성장</li>
+<li><strong>PC 저가 시장 <span class="src">(회사)</span>:</strong> 경쟁사가 가격을 내리면? → 기업·고급 소비자·데스크톱 채널 등 수익성 높은 구간에 집중, 변동이 큰 저가 구간 노출은 가장 작다고 답함</li>
+<li>PC와 데이터센터의 공급망이 서로 돌려 쓸 수 있어, PC가 약하면 공급을 데이터센터로 옮길 수 있다<span class="src">(회사)</span></li>
+</ul>
+<h3>4-2. 임베디드 <span class="src">(회사)</span></h3>
+<ul>
+<li>매출 11.09억 달러(+29%), 4개 분기 연속 성장 가속. 항공우주·방산·자동차·통신·산업 모두 강함. 데이터센터 구축에 따라 제어 평면·광네트워크용 임베디드 CPU·적응형 SoC 수요도 증가</li>
+<li>2026 디자인 윈 180억 달러 초과(3년 연속 최대) 목표 순항. 장기적으로 «강한 두 자릿수» 연 성장</li>
+<li>부문 이익률 40.8%(전년 33.0%)로 세 부문 중 가장 높음<span class="src">(내 계산)</span></li>
+</ul>
+<h2>5. 현금흐름·재무와 워런트</h2>
+<h3>5-1. 현금흐름 (회사 발표, 백만 달러)</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th style="text-align: right;">3Q25</th>
+<th style="text-align: right;">4Q25</th>
+<th style="text-align: right;">1Q26</th>
+<th style="text-align: right;">2Q26</th>
+<th style="text-align: right;">3Q26</th>
+<th style="text-align: right;">9M26</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>영업현금흐름(계속영업)</td>
+<td style="text-align: right;">1,788</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">2,366</td>
+<td style="text-align: right;">1,202</td>
+<td style="text-align: right;">6,523</td>
+</tr>
+<tr>
+<td>설비투자</td>
+<td style="text-align: right;">258</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">389</td>
+<td style="text-align: right;">808</td>
+<td style="text-align: right;">648</td>
+<td style="text-align: right;">1,845</td>
+</tr>
+<tr>
+<td>잉여현금흐름</td>
+<td style="text-align: right;">1,530</td>
+<td style="text-align: right;">2,082</td>
+<td style="text-align: right;">2,566</td>
+<td style="text-align: right;">1,558</td>
+<td style="text-align: right;">554</td>
+<td style="text-align: right;">4,678</td>
+</tr>
+<tr>
+<td>재고(분기 말)</td>
+<td style="text-align: right;">7,313</td>
+<td style="text-align: right;">7,920</td>
+<td style="text-align: right;">8,045</td>
+<td style="text-align: right;">8,468</td>
+<td style="text-align: right;">11,463</td>
+<td style="text-align: right;">—</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>1Q26 설비투자는 XBRL 누계(389)로 확인, 4Q25·1Q26 영업현금흐름은 이번 자료에 없어 비움</li>
+<li>3Q26 운전자본: 매출채권 +19.28억, 재고 +29.95억, 선급·기타 +10.70억 달러(현금 유출), 매입채무 +23.13억 달러(현금 유입) (회사 발표)</li>
+<li>재고는 분기 매출의 약 86%, 분기 매출원가 기준 약 169일치<span class="src">(내 계산)</span>. 회사는 «강한 데이터센터 수요를 채우기 위한 재고»라고 설명</li>
+<li>분기 말 현금·단기투자 157.76억 달러, 총차입금 70.79억 달러(8월 선순위채 47.5억 달러 발행 포함) → 순현금 약 87.0억 달러<span class="src">(내 계산)</span></li>
+<li>구매 약정 총 487.6억 달러(웨이퍼·기판·메모리·후공정, 클라우드 연산 용량 등, 취소 불가 의무, 10-Q)</li>
+<li>주식: 3Q에 자사주 매입 0, 직원 주식 세금 원천징수용 매입 14.95억 달러(회사 발표)</li>
+</ul>
+<h3>5-2. 고객 워런트 (10-Q·컨콜)</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>대상</td>
+<td>OpenAI(2025-10 발행), Meta(2026-02 발행) — 각 최대 1.6억 주, 행사가 0.01달러, 만기 5년</td>
+</tr>
+<tr>
+<td>가득 조건</td>
+<td>고객 구매 실적(마일스톤) + AMD 주가 목표(일부는 시장지수 대비) + 고객의 기술·상업 조건</td>
+</tr>
+<tr>
+<td>매출 처리</td>
+<td>부여일 공정가치 중 가득 가능성이 높은 몫을 고객 매출에 비례해 «매출 차감». 회사가 말하는 매출은 이미 차감 후 순매출. 미인식 잔액 45억 달러</td>
+</tr>
+<tr>
+<td>평가손</td>
+<td>매 분기 공정가치 재측정 → 영업외손익. 3Q26 -10.97억 달러(주가 상승·조건 충족 확률 변경). 분기 말 부채 약 12억 달러, 주당 공정가치 178.58달러</td>
+</tr>
+<tr>
+<td>앞으로</td>
+<td>평가손은 «분기마다 커질 것»(CFO). non-GAAP·잉여현금흐름에는 영향 없음. 4Q 희석주식 수에는 미반영, 2027년 중 안내</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>희석 규모: 3.2억 주 ÷ 발행주식 16.40억 주(10/28) = 약 19.5%(내 계산, 전량 가득 가정)</li>
+</ul>
+<h2>6. 주요 질의응답 (AMD 공식 녹취 보강, 원문에는 없음)</h2>
+<table>
+<thead>
+<tr>
+<th>질문</th>
+<th>회사 답</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2027 80% 성장은 공급(웨이퍼·패키징·기판·메모리)이 받쳐 주나, 수요가 더 큰가 (Barclays)</td>
+<td>수년간 고객·공급사와 함께 계획. 수요가 공급보다 커서 공급을 더 늘리는 중. 서버는 높은 2026 기준에서 약 두 배</td>
+</tr>
+<tr>
+<td>PC 4Q 20% 초과 감소, 조정은 얼마나 가나 (Barclays)</td>
+<td>하반기 계절성 이하는 예고해 왔음. 부품값이 시스템 가격을 올려 소비자 수요가 둔화. 2027 PC 시장 두 자릿수 감소 가정, 기업·고급 소비자·데스크톱 채널에 집중</td>
+</tr>
+<tr>
+<td>고객의 자금 조달·전력·부지 확보는? 경쟁사의 잔존가치 보증 등 생태계 투자는? (BofA)</td>
+<td>2027 배치는 어느 데이터센터·어느 위치에 들어갈지까지 안다. 2028 이후는 R&amp;D·공급망 투자 우선, 데이터센터 인프라 확보가 필요하면 주요 파트너에 선별 투자</td>
+</tr>
+<tr>
+<td>고객은 ASIC과 AMD GPU를 무엇으로 고르나 (BofA)</td>
+<td>TCO가 가장 중요. 범용 GPU라 작업 전환성이 높고, MI500·MI600을 프런티어 랩과 공동 설계</td>
+</tr>
+<tr>
+<td>HBM 가격 상승을 GW당 매출(150~200억 달러)에 전가할 수 있나 (TD Cowen)</td>
+<td>일부 공급사·고객과 장기 계약. 메모리 외 부품도 인플레 압력, 고객과 비용 분담 중. 토큰당 비용 우위 유지</td>
+</tr>
+<tr>
+<td>2027 영업비용, 매출총이익률 55% 바닥 유지? (TD Cowen)</td>
+<td>영업비용은 매출 증가율의 절반 아래. 4Q는 AI가 서버를 넘어서는 첫 분기라 이익률이 조금 희석되지만 매출총이익 금액은 크게 늘어남. 임베디드 강세도 이익률에 도움</td>
+</tr>
+<tr>
+<td>2027 데이터센터 안에서 GPU·CPU 비율, 연중 모양은 (UBS)</td>
+<td>서버 약 2배, AI는 2배를 크게 초과. 4Q부터 AI가 CPU보다 크고 두 사업 모두 연중 증가</td>
+</tr>
+<tr>
+<td>워런트가 모델에 어떻게 들어오나 (UBS)</td>
+<td>세 갈래: ① 순매출에 이미 반영 ② 주식 수는 조건 충족 뒤에만, 2027년에 안내 ③ 분기 비현금 평가손은 non-GAAP·잉여현금흐름 무관</td>
+</tr>
+<tr>
+<td>서버 2배 = 수량인가 가격인가 (Cantor)</td>
+<td>주로 출하량과 코어 수, 판매가 상승 몫은 작음</td>
+</tr>
+<tr>
+<td>1Q27 계절성 (Cantor)</td>
+<td>임베디드는 1Q 계절적 약세지만 연간으로 크게 성장, 연중 강해짐</td>
+</tr>
+<tr>
+<td>4Q AI가 CPU를 넘는 폭은 (Bernstein)</td>
+<td>근소한 차이가 아니라 «훨씬 큼», 달러 기준</td>
+</tr>
+<tr>
+<td>2027 매출총이익률 시작·끝 수준 (Bernstein)</td>
+<td>데이터센터 AI·서버 구성이 결정해 분기별 범위는 못 줌. 4Q(AI가 CPU보다 훨씬 큰 분기)가 좋은 기준점</td>
+</tr>
+<tr>
+<td>Helion CPU 랙은 무엇이 다른가, 2027 서버 공급은 충분한가 (Morgan Stanley)</td>
+<td>하이퍼스케일러는 CPU만 꽉 채우고 기업은 CPU·GPU를 섞음, OCP에 공개한 개방형 랙. 서버 수요는 더 있고 기판·DDR5 확보가 관건</td>
+</tr>
+<tr>
+<td>Helios 점유율 목표, 기업 시장은 (BMO)</td>
+<td>프런티어 랩·하이퍼스케일러의 «매우 큰» 연산 공급자가 목표, MI500·MI600 협의 활발. 기업은 느리지만 기업용 GPU를 내놓는 중</td>
+</tr>
+</tbody>
+</table>
+<h2>7. 밸류에이션</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th style="text-align: right;">값</th>
+<th>기준</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>발표일 종가</td>
+<td style="text-align: right;">483.90달러 (+3.65%)</td>
+<td>11/3 정규장(Investing.com·Motley Fool), 원문 캡처 «$483.90»과 일치</td>
+</tr>
+<tr>
+<td>시간외</td>
+<td style="text-align: right;">약 518.99~520.40달러 (+7.3~7.5%)</td>
+<td>11/3 시간외(Investing.com)</td>
+</tr>
+<tr>
+<td>다음 날</td>
+<td style="text-align: right;">상승 폭 대부분 반납, 약 +1% 마감</td>
+<td>11/4(Motley Fool 11/7)</td>
+</tr>
+<tr>
+<td>발표 전 고점</td>
+<td style="text-align: right;">종가 기준 649.42달러(10/6), 52주 장중 최고 658.52달러</td>
+<td>Motley Fool·Yahoo</td>
+</tr>
+<tr>
+<td>발표 뒤 저점</td>
+<td style="text-align: right;">장중 406.03달러(11/25)</td>
+<td>keenable 시세 카드</td>
+</tr>
+<tr>
+<td>최근</td>
+<td style="text-align: right;">512.84달러</td>
+<td>12/18 종가(stockanalysis·Yahoo)</td>
+</tr>
+<tr>
+<td>시가총액</td>
+<td style="text-align: right;">약 8,411억 달러</td>
+<td>16.40억 주(10/28) × 512.84달러, 내 계산</td>
+</tr>
+<tr>
+<td>순현금</td>
+<td style="text-align: right;">약 87.0억 달러</td>
+<td>현금·단기투자 157.76억 − 차입금 70.79억, 내 계산</td>
+</tr>
+<tr>
+<td>PER(최근 4분기 non-GAAP)</td>
+<td style="text-align: right;">약 77배</td>
+<td>EPS 합계 6.65달러(1.53 + 1.37 + 1.66 + 2.09), 내 계산</td>
+</tr>
+<tr>
+<td>PER(2026E non-GAAP)</td>
+<td style="text-align: right;">약 64배</td>
+<td>1~3Q 실제 5.12달러 + 4Q 가이던스 계산값 2.92달러 = 8.04달러, 내 계산</td>
+</tr>
+<tr>
+<td>PER(4Q26E 연환산)</td>
+<td style="text-align: right;">약 44배</td>
+<td>2.92달러 × 4, 내 계산(참고)</td>
+</tr>
+<tr>
+<td>PER(최근 4분기 GAAP)</td>
+<td style="text-align: right;">약 110배</td>
+<td>Yahoo 표시값(EPS 4.68달러)</td>
+</tr>
+<tr>
+<td>선행 PER(외부)</td>
+<td style="text-align: right;">60.5배</td>
+<td>Investing.com, 11/4 기준</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>회사가 주가에 대해 한 말: 직접 언급 없음. 워런트 평가손이 «주가 상승» 때문에 커졌다고만 설명(주가가 오를수록 GAAP 이익이 깎이는 구조)</li>
+<li>발표 직후 상승을 반납한 배경으로 보도는 «2027 성장이 이미 주가에 반영됨»(Motley Fool), «발표 전 한 달 -23%, AI 인프라 과잉 투자 우려»(Investing.com·CNBC)를 꼽음 — 보도 해석이며 회사 설명 아님</li>
+</ul>
+<h2>8. 리스크</h2>
+<ol>
+<li><strong>공급 병목:</strong> 회사 스스로 «수요 &gt; 공급»이라 말한다. 웨이퍼·CoWoS류 첨단 패키징·기판·HBM·DDR5 중 하나라도 막히면 80% 성장 전망이 공급 쪽에서 깨진다. 랙 단위 판매는 외부 부품 품질·공급에도 묶인다(10-Q 위험 요인)</li>
+<li><strong>고객 집중과 워런트:</strong> AI 매출이 소수 프런티어 랩·하이퍼스케일러에 몰려 있고, 그중 둘(OpenAI·Meta)은 주식 워런트를 받는 구조. 이들의 설비투자 계획·자금 조달이 흔들리면 매출과 워런트 조건이 함께 흔들린다. 전량 가득 시 약 19.5% 희석<span class="src">(내 계산)</span></li>
+<li><strong>이익률 구성:</strong> 4Q부터 AI가 서버 CPU보다 커져 매출총이익률이 55%로 내려간다. HBM·부품 가격 상승을 고객과 «나눈다»고 했으므로 일부는 AMD가 떠안는다. 회사는 2027 분기 이익률 범위를 주지 않았다</li>
+<li><strong>운전자본·현금:</strong> 재고 114.6억 달러(한 분기 +30억), 잉여현금흐름률 4%. 4Q 매출이 가이던스에 못 미치면 재고 부담이 커진다</li>
+<li><strong>PC 하강:</strong> 메모리 가격 상승으로 2027 PC 시장 두 자릿수 감소 가정. 클라이언트·게이밍은 4Q부터 크게 줄고, 경쟁사 가격 인하 압력이 남는다</li>
+</ol>
+<section class="box warn"><h2>검증실</h2>
+<h3>이 해석이 틀릴 수 있는 곳</h3>
+<ul>
+<li><strong>«PC도 이기고 있다»는 원문 메모의 함정</strong> — 게시자는 «PC 매출도 전년대비 성장, 인텔이 문제 아닐까»라고 적었지만, 같은 날 컨콜에서 회사는 PC 판매 둔화와 4Q 클라이언트·게이밍 20% 초과 감소, 2027 PC 시장 두 자릿수 감소를 말했다. 3Q 클라이언트는 이미 전 분기 대비 -3.7%였고 StreetAccount 예상(30.8억)에 4.3% 못 미쳤다. 원문만 보면 PC가 강해 보이지만 방향은 반대다</li>
+<li><strong>«80% 성장»의 뜻</strong> — 2027 성장률은 «현재 가시성 기준» 전망이고 공급 확보를 전제로 한다. 회사는 2027 분기 매출총이익률 범위도, 데이터센터 AI 금액도 주지 않았다. 매출이 늘어도 이익률이 AI 비중 상승으로 낮아지면 이익 증가 폭은 매출만큼 크지 않을 수 있다(회사는 영업비용 통제로 영업이익률은 오른다고 설명)</li>
+<li><strong>GAAP과 non-GAAP 괴리</strong> — 3Q GAAP 순이익(24.3억)과 non-GAAP 순이익(34.7억)의 차이 중 가장 큰 항목이 워런트 평가손(11.0억)이다. CFO는 이 손실이 «분기마다 커질 것»이라 했고, 주가가 오를수록 커진다. GAAP PER(약 110배)와 non-GAAP PER(약 77배) 중 무엇으로 보느냐에 따라 밸류에이션 판단이 크게 달라진다. 또 워런트는 매출 차감(미인식 45억 달러)으로도 들어오므로 «순매출» 성장률이 실제 출하 가치보다 낮게 찍힌다</li>
+<li><strong>«4Q 데이터센터 약 128억 달러»는 내 계산</strong> — 회사는 «약 50%»라고만 했다. 50%를 그대로 곱한 값이라 실제는 위아래로 수억 달러 차이 날 수 있다</li>
+</ul>
+<h3>숫자 대조 (원문 ↔ 회사 발표·SEC)</h3>
+<table>
+<thead>
+<tr>
+<th>원문 내용</th>
+<th>회사 발표·SEC</th>
+<th>결과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>매출 133.8억 달러, YoY +44.7%, QoQ +16.0%</td>
+<td>13,377 / 9,246 / 11,536백만 달러 → +44.7% / +16.0%</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>조정 영업이익 39.2억, YoY +75.3%, QoQ +26.8%</td>
+<td>3,923 / 2,238 / 3,094 → +75.3% / +26.8%</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>조정 EPS 2.09달러, YoY +74.2%, QoQ +25.9%</td>
+<td>2.09 / 1.20 / 1.66 → +74.2% / +25.9%</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>조정 매출총이익률 55.9%, 약 1.9%p 개선</td>
+<td>7,483 ÷ 13,377 = 55.9%, 전년 54.0%</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>조정 영업이익률 29.3%, 전년 24.2%</td>
+<td>29.3% / 24.2%</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>데이터센터 85.5억, YoY +96.9%, QoQ +27.2%, 비중 63.9%</td>
+<td>8,546 / 4,341 / 6,718 → +96.9% / +27.2%, 63.9%</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>데이터센터 영업이익 28.8억, YoY +168.3%, 이익률 33.7%</td>
+<td>2,882 / 1,074 → +168.3%, 33.7%</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>클라이언트·게이밍 37.2억(YoY -8.1%), 영업이익 5.7억(-33.9%)</td>
+<td>3,722 / 4,048 → -8.1%, 573 / 867 → -33.9%</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>클라이언트 29.5억(+7.2%), 게이밍 7.7억(-40.4%)</td>
+<td>2,949(+7.2%), 773(-40.4%)</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>임베디드 11.1억(+29.4%), 영업이익 4.5억(+60.1%), 이익률 40.8%</td>
+<td>1,109 / 857 → +29.4%, 453 / 283 → +60.1%, 40.8%</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>캡처 «Embedded $1.71B»</td>
+<td>1,109백만 달러</td>
+<td>불일치(OCR 오인식, 원문 속보 11.1억은 맞음)</td>
+</tr>
+<tr>
+<td>영업현금흐름 12.0억(YoY -32.8%)</td>
+<td>계속영업 1,202 / 1,788 → -32.8%. 총액 기준 2,159 대비 -44.3%</td>
+<td>일치(계속영업 기준)</td>
+</tr>
+<tr>
+<td>FCF 5.5억(YoY -63.8%, QoQ -64.4%), 누적 46.8억(+36.1%)</td>
+<td>554 / 1,530 / 1,558, 누적 4,678 / 3,437</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>설비투자 6.5억(전년 2.6억)</td>
+<td>648 / 258</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>재고 유출 30.0억, 매출채권 19.3억, 매입채무 유입 23.1억</td>
+<td>2,995 / 1,928 / 2,313</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>현금·단기투자 157.8억, 총차입금 70.8억</td>
+<td>15,776 / 7,079</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>4Q 가이던스 170억(±3%, 164.9억~175.1억), YoY 약 66%, QoQ 약 27%</td>
+<td>발표문 동일. 17,000 ÷ 10,270 = +65.5%, ÷ 13,377 = +27.1%</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>«별도의 사업부별 매출 가이던스는 공개하지 않았음»</td>
+<td>발표문엔 없지만 컨콜에서 데이터센터 약 +50%, 클라이언트·게이밍 20% 초과 감소, 임베디드 두 자릿수 증가를 말함</td>
+<td>원문은 발표문 기준(컨콜 내용 누락)</td>
+</tr>
+<tr>
+<td>«GPU와 서버 CPU 개별 매출 비공개»</td>
+<td>금액은 비공개, 4Q에 AI가 CPU를 «훨씬 크게» 넘는다는 방향만 제시</td>
+<td>일치(방향 정보 추가)</td>
+</tr>
+<tr>
+<td>컨센서스(FactSet 131.0억·EPS 1.95달러)</td>
+<td>CNBC(LSEG) 130.9억·1.95달러, Investing 130.6억·1.94달러</td>
+<td>출처별 소폭 차이</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>SEC XBRL 분기 누계 차감값과 발표문 표가 일치(4Q25 매출 10,270 = 34,639 − 24,369, GAAP 영업이익 1,752 = 3,694 − 1,942)</li>
+</ul>
+</section><section class="box mint"><h2>핵심 결론</h2>
+<ul>
+<li><strong>3Q26은 «데이터센터 회사로의 전환»이 숫자로 찍힌 분기</strong> — 매출 133.8억 달러(+45%) 중 64%가 데이터센터, 부문 이익률 33.7%. 원문 속보의 숫자는 발표문과 모두 맞고, 캡처 OCR의 임베디드 금액만 틀렸다</li>
+<li><strong>성장의 다음 단계는 Helios 랙</strong> — MI455X·Helios가 3Q에 첫 매출, 4Q 데이터센터 약 +50%로 AI가 서버 CPU를 처음 넘는다. 회사는 2027 매출 80% 초과, 서버 약 2배를 제시하며 «수요 &gt; 공급»이라 말했다</li>
+<li><strong>대가는 이익률·현금·희석</strong> — AI 비중이 커지며 매출총이익률은 56% → 55%로 내려가고, 재고가 한 분기 30억 달러 늘어 잉여현금흐름률은 4%로 떨어졌다. OpenAI·Meta 워런트 3.2억 주는 GAAP 이익과 주식 수 두 경로로 부담이 된다</li>
+<li><strong>PC는 원문 메모와 반대 방향</strong> — 3Q 클라이언트 +7%는 이미 지난 일이고, 회사는 4Q 20% 초과 감소와 2027 PC 시장 두 자릿수 감소를 가정했다</li>
+<li><strong>한 줄:</strong><mark> AMD는 데이터센터 매출을 두 배로 키우며 2027년 80% 초과 성장까지 내걸었지만, 그 약속은 공급 확보·AI 이익률·워런트 희석이라는 세 가지 비용과 함께 왔고 PC는 이미 하강 국면에 들어섰다</mark></li>
+</ul>
+<p><em>본 노트는 자료방에 올라온 실적 속보·캡처·발표문과 회사 공식 녹취·SEC 공시를 바탕으로 한 개인 기록이며 투자 권유가 아님.</em></p>
+</section><h2>부록 A. 용어 설명집</h2>
+<table>
+<thead>
+<tr>
+<th>약어·용어</th>
+<th>원어</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>EPYC</td>
+<td>—</td>
+<td>AMD 서버용 CPU 브랜드. Turin = 5세대, Venice = 6세대</td>
+</tr>
+<tr>
+<td>Instinct</td>
+<td>—</td>
+<td>AMD 데이터센터 AI 가속기(GPU) 브랜드. MI355X·MI430X·MI455X 등</td>
+</tr>
+<tr>
+<td>Helios</td>
+<td>—</td>
+<td>MI455X GPU와 Venice CPU를 묶은 AMD의 랙 단위 AI 시스템</td>
+</tr>
+<tr>
+<td>Helion</td>
+<td>—</td>
+<td>Venice 기반 CPU 랙 참조 설계(에이전트 작업용), 필요하면 GPU를 섞음</td>
+</tr>
+<tr>
+<td>Ryzen</td>
+<td>—</td>
+<td>AMD PC용 CPU 브랜드. Ryzen PRO = 기업용</td>
+</tr>
+<tr>
+<td>세미커스텀</td>
+<td>Semi-custom</td>
+<td>게임 콘솔용으로 맞춤 설계해 파는 칩</td>
+</tr>
+<tr>
+<td>ROCm</td>
+<td>Radeon Open Compute</td>
+<td>AMD GPU용 개방형 소프트웨어 스택</td>
+</tr>
+<tr>
+<td>HBM</td>
+<td>High Bandwidth Memory</td>
+<td>AI 가속기에 붙는 고대역폭 메모리</td>
+</tr>
+<tr>
+<td>ASIC</td>
+<td>Application-Specific Integrated Circuit</td>
+<td>특정 작업 전용 맞춤 칩(구글 TPU 등)</td>
+</tr>
+<tr>
+<td>TCO</td>
+<td>Total Cost of Ownership</td>
+<td>구매·전력·운영을 합친 총소유비용</td>
+</tr>
+<tr>
+<td>TAM</td>
+<td>Total Addressable Market</td>
+<td>회사가 노릴 수 있는 전체 시장 규모</td>
+</tr>
+<tr>
+<td>헤드 노드</td>
+<td>Head node</td>
+<td>가속기 묶음을 관리·지휘하는 호스트 CPU 서버</td>
+</tr>
+<tr>
+<td>OEM·ODM</td>
+<td>Original Equipment / Design Manufacturer</td>
+<td>서버·PC 제조사(브랜드)·위탁 설계 생산사</td>
+</tr>
+<tr>
+<td>OCP</td>
+<td>Open Compute Project</td>
+<td>데이터센터 하드웨어 개방형 표준 단체</td>
+</tr>
+<tr>
+<td>워런트</td>
+<td>Warrant</td>
+<td>정해진 가격에 신주를 살 권리. 여기서는 고객에게 준 행사가 0.01달러짜리</td>
+</tr>
+<tr>
+<td>non-GAAP</td>
+<td>Non-GAAP</td>
+<td>주식보상비·인수 무형자산 상각·워런트 평가손 등을 뺀 회사 기준 이익</td>
+</tr>
+<tr>
+<td>잉여현금흐름</td>
+<td>Free Cash Flow</td>
+<td>영업현금흐름 − 설비투자</td>
+</tr>
+<tr>
+<td>sell-in / sell-through</td>
+<td>—</td>
+<td>회사가 유통·제조사에 넘긴 물량 / 최종 소비자에게 팔린 물량</td>
+</tr>
+<tr>
+<td>GW</td>
+<td>Gigawatt</td>
+<td>데이터센터 전력 규모 단위, AI 배치 규모를 셀 때 씀</td>
+</tr>
+<tr>
+<td>PER</td>
+<td>Price to Earnings Ratio</td>
+<td>주가 ÷ 주당순이익</td>
+</tr>
+</tbody>
+</table>
+<h2>부록 B. 출처</h2>
+<ul>
+<li>원문: 2026-11-03 AMD 컨콜 (팀 이너프 자료방, 메시지 22143, 사진 <code>22143.jpg</code>, 링크 본문 = AMD 3Q26 실적 발표문)</li>
+<li>회사 발표: 3Q26 실적 발표문(SEC 8-K 첨부 99.1, 2026-11-03), 3Q26 10-Q(2026-11-04), 2Q26·1Q26·4Q25·3Q25 실적 발표문(8-K 99.1, 2026-08-04·05-05·02-03, 2025-11-04), SEC XBRL companyfacts(CIK 0000002488)</li>
+<li>컨콜 녹취: AMD IR 공식 녹취 PDF(Q3 2026 Earnings Call), 보조로 Motley Fool·Investing.com 녹취</li>
+<li>보도: CNBC(11/3), Investing.com(11/3 슬라이드 요약, 11/4 분석), Motley Fool(11/4, 11/7), GuruFocus(11/4)</li>
+<li>시세: Investing.com·Motley Fool(11/3 종가·시간외), keenable 시세 카드(11/18~12/18), stockanalysis·Yahoo(12/18 종가, 52주 범위)</li>
+<li>DART: 해당 없음(해외 기업)</li>
+</ul><script type="module">import m from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";m.initialize({startOnLoad:true,theme:"base",themeVariables:{primaryColor:"#eaf2fd",primaryBorderColor:"#2f6fbf",lineColor:"#555",fontFamily:"-apple-system,Apple SD Gothic Neo,sans-serif"}});</script></body></html>
