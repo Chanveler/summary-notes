@@ -1,0 +1,767 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>[카나프테라퓨틱스(바이오)] 261104 스터디 · 안과 이중항체 글로벌 계약과 첫 사람 데이터 대기</title><style>
+:root{--ink:#222;--mut:#555;--line:#e3e6ea;--blue:#2f6fbf;--pink:#c2185b;--mint:#e9f7f2;--mintb:#3aa57a;
+--info:#eaf2fd;--infob:#3b7dd8;--warn:#fff4e5;--warnb:#e08a00;--mark:#fff3a3}
+*{box-sizing:border-box}
+body{font-family:-apple-system,"Pretendard","Apple SD Gothic Neo",sans-serif;background:#fff;color:var(--ink);
+max-width:860px;margin:0 auto;padding:36px 20px 80px;line-height:1.75;font-size:16px}
+h1{font-size:28px;line-height:1.35;margin:0 0 20px;letter-spacing:-.3px}
+h2{font-size:22px;color:var(--ink);margin:44px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:18px;color:var(--blue);margin:28px 0 10px}
+p{margin:8px 0}ul,ol{padding-left:22px;margin:8px 0}li{margin:5px 0}li>ul{margin:3px 0}
+strong{font-weight:700}
+li>strong:first-child,p>strong:first-child{color:var(--pink)}
+.src{color:var(--pink);font-weight:600;font-size:.92em}
+mark{background:var(--mark);padding:0 2px;border-radius:2px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#f4f6f8;font-weight:700}tr:nth-child(even) td{background:#fafbfc}
+blockquote{border-left:4px solid var(--infob);background:var(--info);margin:12px 0;padding:8px 14px;border-radius:0 6px 6px 0}
+code{background:#f2f3f5;padding:1px 5px;border-radius:4px;font-size:.9em}
+a{color:var(--blue)}
+.box{border-radius:10px;padding:6px 20px 12px;margin:22px 0;border:1px solid}
+.box>h2{border:0;margin:12px 0 6px;font-size:19px;padding:0}
+.box.mint{background:var(--mint);border-color:#bfe6d6}.box.mint>h2{color:var(--mintb)}
+.box.info{background:var(--info);border-color:#c9dcf7}.box.info>h2{color:var(--infob)}
+.box.warn{background:var(--warn);border-color:#f3d8a8}.box.warn>h2{color:var(--warnb)}
+.box table td{background:#fff}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:22px 0;background:#fbfcfd}
+.kpi .kt{font-weight:700;font-size:17px}.kpi .ks{color:var(--mut);font-size:13.5px;margin-bottom:12px}
+.kpi .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi .c{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .l{font-size:13px;color:var(--mut)}.kpi .v{font-size:26px;font-weight:800;color:var(--blue);line-height:1.3}
+.kpi .d{font-size:12.5px;color:var(--mut)}
+.chart{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:20px 0;background:#fff}
+.chart .ct{font-weight:700}.chart .cs{color:var(--mut);font-size:13px}
+.chart svg{width:100%;height:auto;display:block;margin-top:6px}
+pre.mermaid{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+</style></head><body><h1>카나프테라퓨틱스(0082N0) 스터디 정리 — 2026-11-04</h1>
+<section class="box mint"><h2>핵심 요약</h2>
+<ul>
+<li><strong>한 줄:</strong><mark> 4분짜리 스터디 영상은 카나프를 «유전체 데이터로 고른 타겟을 국내 제약사에 넘기고 계약금·마일스톤·로열티를 나눠 받는 회사»로 소개하고, <mark>남은 빈칸 두 개(글로벌 계약, 사람 데이터)를 KNP-301 본계약과 KNP-502 임상 데이터가 채우느냐</mark>가 관건이라고 정리했다. 숫자는 DART와 맞지만, 일정은 영상 뒤에 한 번 더 밀렸다(KNP-301 «연내» → 다올 12/14 리포트 «2027년 상반기»)</mark></li>
+<li><strong>자료 성격 <span class="src">(내 판단)</span>:</strong> 회사 행사가 아니라 공유방에 올라온 4분 스터디 영상의 받아쓰기. 질의응답 없음. 회사 발언은 전날(11/03) 회사 IR 정리본과 버틀러 IR북 요약으로 대조함</li>
+<li><strong>사업화 실적 <span class="src">(DART)</span>:</strong> 3분기보고서에 «누적계약금 159억원, 총 계약금액 7,748억원» 그대로 적혀 있음. 공개된 건 동아ST KNP-101 총 2,030억(계약금 50억)·유한양행 KNP-504 총 2,080억(계약금 60억)뿐, 오스코텍·GC녹십자는 비공개</li>
+<li><strong>주의: 유한양행 몫 <span class="src">(DART)</span>:</strong> KNP-504 계약은 사이러스테라퓨틱스와 «5:5로 수익 배분». 7,748억에 2,080억이 통째로 들어가 있다면 카나프 몫은 그만큼 작아짐(합산 방식은 공시에 없음, 확인 필요)</li>
+<li><strong>3Q26 손익 <span class="src">(DART)</span>:</strong> 영업수익 0.2억, 영업손실 35.5억, 순손실 32.2억. 1~3분기 누적 영업손실 136.7억, 그중 경상연구개발비 80.2억</li>
+<li><strong>현금 (DART·내 계산):</strong> 영상의 «현금성 재원 451억»은 6월 말 현금 101.4억 + 단기금융상품 350억과 맞음. 9월 말은 417.7억(장기금융상품 1억 포함). 1~3분기 영업현금흐름 -93.0억이라 같은 속도면 약 3년, 영상 가정(연 200억)이면 약 2년</li>
+<li><strong>KNP-301 (영상·DART):</strong> VEGF와 보체 C3b를 한 분자로 막는 안과 이중항체. GLP 독성·CMC 완료, 글로벌 기술이전 협의 중. 시험관 보체 억제 IC50 42.3nM로 시포브레 141.8nM보다 약 3.4배 낮음(메디파나, ARVO 2026)</li>
+<li><strong>주의: 지도모양위축 약의 유럽 사정 (EMA):</strong> 시포브레는 2024년 9월 승인 거절 확정, 아이저베이는 2024년 10월 신청 철회. 이유는 «병변 진행은 늦췄지만 시력 개선으로 이어지지 않음». KNP-301이 같은 1차 지표(진행 억제)로 간다면 유럽에서 같은 벽을 만날 수 있음</li>
+<li><strong>KNP-502 (DART·보도):</strong> 오스코텍 OCT-598, 2025년 12월 국내 첫 환자 투여. 임상 1상은 단독 용량 증량(Part A) 뒤 도세탁셀 병용(Part B), 최대 51명. 영상의 «2027년 1분기 초기 병용 신호»는 소규모 1상의 초기 데이터이고, 공개 시점·방식은 오스코텍이 쥠</li>
+<li><strong>주가 (네이버 증권):</strong> 영상 날 종가 9,430원(공모가 2만원 대비 -53%), 12/18 종가 13,760원·시가총액 1,830억. 자본총계 433.9억 기준 PBR 4.2배</li>
+</ul>
+<div class="kpi"><div class="kt">카나프테라퓨틱스 스터디 핵심 숫자</div><div class="ks">2026-11-04 스터디 영상 · DART 3분기보고서(2026-11-11)</div><div class="g"><div class="c"><div class="l">누적 총 계약금액</div><div class="v">7,748억</div><div class="d">계약금 누적 159억, 나머지는 조건부 마일스톤 (DART)</div></div><div class="c"><div class="l">3Q26 말 현금성 재원</div><div class="v">417.7억</div><div class="d">현금 76.7억 + 금융상품 341억, 6월 말 452.4억 (DART)</div></div><div class="c"><div class="l">1~3Q26 영업손실</div><div class="v">136.7억</div><div class="d">영업수익 1.7억, 경상연구개발비 80.2억 (DART)</div></div><div class="c"><div class="l">시가총액</div><div class="v">1,830억</div><div class="d">12/18 종가 13,760원, 영상 날은 약 1,250억 (네이버 증권, 내 계산)</div></div></div></div>
+</section><section class="box mint"><h2>시장의 시각 vs 회사 설명</h2>
+<table>
+<thead>
+<tr>
+<th>시장이 보는 것</th>
+<th>영상·회사 설명</th>
+<th>남는 확인 사항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>계약 총액 7,748억은 부풀려진 숫자</td>
+<td>영상도 «총액은 어디까지나 조건부»라고 짚음. 손에 쥔 건 계약금 159억</td>
+<td>유한양행 건 5:5 배분이 총액에 어떻게 반영됐는지(DART 주석에 없음)</td>
+</tr>
+<tr>
+<td>국내 제약사에만 팔았고 글로벌 레퍼런스가 없음</td>
+<td>회사도 약점으로 인정. KNP-301을 직접 글로벌로 넘기는 쪽으로 전략 전환(11/03 IR)</td>
+<td>본계약 시점이 «연내»에서 «2027 상반기»로 이동(다올 12/14)</td>
+</tr>
+<tr>
+<td>사람(임상) 데이터가 하나도 없음</td>
+<td>KNP-502가 첫 사람 데이터, 2027년 1분기 병용 초기 신호 목표</td>
+<td>데이터 공개 주체는 오스코텍. 1상이라 안전성·용량이 1차 목적</td>
+</tr>
+<tr>
+<td>지도모양위축 약은 효과 논란</td>
+<td>습성 + 지도모양위축을 한 주사로 잡는 약은 아직 없음, «비어 있는 칸»</td>
+<td>유럽은 기존 두 약을 «시력 효과 없음»으로 막음</td>
+</tr>
+<tr>
+<td>공모가 반토막, 추가 증자 걱정</td>
+<td>현금 451억, 연 200억 써도 2년 남짓(영상). 회사는 «지금 주가대에선 조달 안 함»(11/03 IR)</td>
+<td>9월 말 417.7억, 2027년 비용 150억 계획(11/03 IR)</td>
+</tr>
+<tr>
+<td>플랫폼 회사라기엔 개별 물질 이야기뿐</td>
+<td>ADC 친수성 링커를 롯데바이오로직스와 함께 키움 → «약 하나가 아니라 기술이 버는 구조»</td>
+<td>플랫폼 계약의 금액·수익 배분은 공시에 없음</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box info"><h2>자료 안내</h2>
+<ul>
+<li>원자료: 텔레그램 공유방에 2026-11-04 21:23 게시된 영상 <code>카나프테라퓨틱스_스터디_영상_2611_v3.mp4</code>(4분) 받아쓰기 → 2026-11-04 카나프테라퓨틱스 세미나. 게시자 enough, 원문 머리말 <code>주최:</code> 비어 있음</li>
+<li>자료 성격 <span class="src">(내 판단)</span>: 회사 발표·증권사 콥데이가 아니라 제3자가 만든 요약 영상(나레이션 + «판단과 책임은 각자의 몫입니다»로 끝남). 그래서 종류를 «콥데이»가 아니라 «스터디»로 적음. 영상의 숫자는 회사 IR 자료에서 옮긴 것으로 보임(7,748억·159억·451억이 IR북·공시와 그대로 같음)</li>
+<li>회사 발언 대조: 전날 같은 공유방의 2026-11-03 카나프테라퓨틱스 IR(회사 IR 노션 정리), 버틀러 IR북 요약 2026-09-16 카나프테라퓨틱스 기업설명회(버틀러)·2026-10-19 카나프테라퓨틱스 기업설명회(버틀러), 증권사 요약 2026-12-14 카나프테라퓨틱스 다올투자증권 기업리포트(버틀러)</li>
+<li>형식: 나레이션 단독, 질의응답 없음. 순서는 데이터 → 돈 버는 구조 → 후보 3축(301·502·ADC) → 재무 → 일정</li>
+<li>표시 규칙: (영상) = 스터디 영상 내용, <span class="src">(회사)</span> = 11/03 IR·IR북에 실린 회사 설명, <span class="src">(DART)</span> = 공시 확인, <span class="src">(내 계산)</span> = 공시 숫자로 계산, <span class="src">(내 판단)</span> = 해석. 외부 보도는 매체명을 붙임</li>
+<li>재무 숫자: DART 별도(연결 재무제표 없음). 2026년 3분기보고서(2026-11-11 제출, 20261111000254), 반기보고서(20260812000713), 1분기보고서(20260513000637), 2025년 사업보고서(20260319000725). 분기값은 누적 차감<span class="src">(내 계산)</span>. 3분기보고서 본문의 계약 총괄표·연구개발비·파이프라인 표</li>
+<li>녹취 품질: 짧고 문장은 또렷하나 파이프라인 번호가 모두 말로 읽혀 깨짐</li>
+<li>음성 인식 정정: «300일·301-2» = <strong>KNP-301</strong> / «500위·502» = <strong>KNP-502</strong> / «504» = <strong>KNP-504</strong> / «700일·칠백이» = <strong>KNP-701</strong> / «ABC» = <strong>ADC</strong>(항체약물접합체) / «지시녹십자» = <strong>GC녹십자</strong> / «보채 C3B» = <strong>보체 C3b</strong> / «막막이 말라가는» = <strong>망막이 말라가는</strong> / «남짓게» = <strong>남짓</strong></li>
+<li>추정 정정(확인 필요): «물질평가 협의 단계» = 물질이전계약(MTA)으로 파트너사가 물질을 평가하는 단계(11/03 IR «MTA 2곳 체결»과 맞음) / «1150만 명 규모의 다인종 유전체» = 23andMe 데이터(버틀러 IR북 요약은 «2026년 4월 23andMe 1,100만명 계약», 11/03 IR은 «~1,150만명»)</li>
+<li>외부 대조: 메디파나 «카나프, 황반변성 L/O 추진…항암 병용 개발 확대»(KNP-301 IC50, KNP-502 2027 1Q 목표) / 머니투데이 2026-07-21·2026-10-26 / 히트뉴스(바이오USA 2026, «연내 기술이전 목표») / 더바이오 «오스코텍 OCT-598 국내 임상1상 승인»(최대 51명, Part A·B) / 바이오스펙테이터 «화학硏 OCT-598(KNP-502) 첫 투여» / 조선비즈·파이낸셜뉴스 2026-11-05(오스코텍 밸류업 이행) / EMA Syfovre 승인 거절·Izelvay 신청 철회 문서 / 비즈워치 2026-11-27(바이엘–한소 EGFR×cMET ADC) / 공모 정보: 뉴시스 2026-03-04, 공모Know / 네이버 증권(2026-12-20 조회)</li>
+</ul>
+<hr />
+</section><h2>1. 회사 개요</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>내용</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>설립·상장</td>
+<td>2019년 설립, 2026-03-16 코스닥 기술특례 상장. 공모가 20,000원(밴드 상단), 공모 400억(신주 200만주)</td>
+<td>뉴시스, 공모Know</td>
+</tr>
+<tr>
+<td>대표</td>
+<td>이병철(제넨텍 → 트리니티3M → 산텐 미국 출신, BD 직접 총괄)</td>
+<td>회사(11/03 IR)</td>
+</tr>
+<tr>
+<td>인력</td>
+<td>35~40명, 연구개발 약 80%</td>
+<td>회사(11/03 IR)</td>
+</tr>
+<tr>
+<td>데이터</td>
+<td>UK 바이오뱅크 50만명 + 23andMe 등 약 1,100만~1,150만명 다인종 유전체</td>
+<td>영상, 버틀러 IR북</td>
+</tr>
+<tr>
+<td>발굴 타겟</td>
+<td>36개(영상), 36~37개<span class="src">(회사)</span></td>
+<td>영상, 회사</td>
+</tr>
+<tr>
+<td>과제</td>
+<td>이중항체 2(KNP-101·301), ADC 1(KNP-701), ADC 플랫폼 1, 합성신약 2(KNP-502·504) = 6건</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>파트너</td>
+<td>오스코텍·동아ST·유한양행·GC녹십자·롯데바이오로직스 5곳</td>
+<td>영상, DART</td>
+</tr>
+<tr>
+<td>계약 반환</td>
+<td>«최근 3년 내 기술이전 계약의 반환, 상대방 불만·소송 없음»</td>
+<td>DART</td>
+</tr>
+</tbody>
+</table>
+<p><strong>파이프라인 현황</strong></p>
+<table>
+<thead>
+<tr>
+<th>과제</th>
+<th>정체</th>
+<th>파트너·구조</th>
+<th>단계(DART 3Q26)</th>
+<th>영상이 말한 다음 관문</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>KNP-301</td>
+<td>VEGF × 보체 C3b 이중항체, 습성 황반변성 + 지도모양위축</td>
+<td>자체 보유, 글로벌 직접 기술이전 추진</td>
+<td>비임상(GLP 독성·CMC 완료)</td>
+<td>유상 본계약 공시</td>
+</tr>
+<tr>
+<td>KNP-502</td>
+<td>EP2·EP4 이중 저해제(먹는 약), 항암 내성</td>
+<td>오스코텍(OCT-598), 2022-03 계약금 20억</td>
+<td>임상 1상(한국 2025-12 첫 투여)</td>
+<td>2027년 1분기 병용 초기 신호</td>
+</tr>
+<tr>
+<td>KNP-504</td>
+<td>SOS1 저해제</td>
+<td>유한양행, 사이러스와 5:5</td>
+<td>비임상(IND 준비 시험 중)</td>
+<td>내년 병용 임상 진입·마일스톤</td>
+</tr>
+<tr>
+<td>KNP-701</td>
+<td>EGFR × cMET 이중항체 ADC, 폐암</td>
+<td>GC녹십자 공동개발</td>
+<td>비임상</td>
+<td>임상 신청(IND)</td>
+</tr>
+<tr>
+<td>KNP-101</td>
+<td>FAP × IL-12 변이체 이중항체 면역항암</td>
+<td>동아ST 5:5 공동개발</td>
+<td>비임상</td>
+<td>영상 언급 없음</td>
+</tr>
+<tr>
+<td>ADC 플랫폼</td>
+<td>친수성 링커 «솔루플렉스 링크»</td>
+<td>롯데바이오로직스 공동개발</td>
+<td>-</td>
+<td>플랫폼 검증</td>
+</tr>
+<tr>
+<td>KNP-503</td>
+<td>SHP2 저분자</td>
+<td>미계약, 글로벌 추진</td>
+<td>DART 표에 없음</td>
+<td>영상 언급 없음</td>
+</tr>
+</tbody>
+</table>
+<pre class="mermaid">flowchart LR
+  A[유전체 데이터&lt;br/&gt;UK 바이오뱅크 50만&lt;br/&gt;23andMe 약 1,100만] --&gt; B[카나프 타겟 발굴&lt;br/&gt;36개]
+  B --&gt; C1[이중항체&lt;br/&gt;KNP-101 KNP-301]
+  B --&gt; C2[합성신약&lt;br/&gt;KNP-502 KNP-504]
+  B --&gt; C3[ADC&lt;br/&gt;KNP-701 + 링커 플랫폼]
+  C2 --&gt; D1[오스코텍 KNP-502&lt;br/&gt;유한양행 KNP-504]
+  C1 --&gt; D2[동아ST KNP-101 5:5]
+  C3 --&gt; D3[GC녹십자 KNP-701&lt;br/&gt;롯데바이오로직스 플랫폼]
+  C1 --&gt; D4[KNP-301&lt;br/&gt;글로벌 직접 협의]
+  D1 --&gt; E[계약금 → 마일스톤 → 로열티]
+  D2 --&gt; E
+  D3 --&gt; E
+  D4 --&gt; E
+</pre>
+<ul>
+<li><strong>돈 버는 구조 (영상):</strong> 설계한 약을 파트너에게 넘기면서 계약금, 임상 단계를 넘을 때마다 마일스톤, 팔리면 로열티 — «세 번 나눠 받는 구조»</li>
+<li><strong>두 가지 계약 방식 (회사, 11/03 IR):</strong> ① 100% 기술이전(오스코텍·유한양행) — 임상 비용 부담이 적은 대신 상방이 제한 ② 5:5 공동개발(동아ST·GC녹십자) — 비용을 나누고 상방을 확보. 상장 뒤에는 KNP-301·503을 국내를 거치지 않고 바로 글로벌로 넘기는 쪽으로 바꿈</li>
+<li><strong>임상 성공 확률 2.6배 (영상):</strong> 사람 유전체 근거가 있는 타겟의 임상 성공 확률이 평균의 2.6배라는 Nature 논문. 업계 전체 통계이지 카나프 과제의 실적이 아님<span class="src">(내 판단)</span></li>
+</ul>
+<hr />
+<h2>2. 실적 흐름과 가이던스</h2>
+<div class="chart"><div class="ct">분기말 현금성 재원과 버틸 수 있는 분기 수</div><div class="cs">현금성 재원 = 현금 + 단기·장기금융상품(DART 별도). 1Q26 급증은 3월 상장 공모 400억. 선은 내 계산</div><svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><line x1="60" x2="700" y1="290.0" y2="290.0" stroke="#e3e6ea"/><text x="52" y="294.0" font-size="12" text-anchor="end" fill="#555">0</text><line x1="60" x2="700" y1="222.5" y2="222.5" stroke="#e3e6ea"/><text x="52" y="226.5" font-size="12" text-anchor="end" fill="#555">250</text><line x1="60" x2="700" y1="155.0" y2="155.0" stroke="#e3e6ea"/><text x="52" y="159.0" font-size="12" text-anchor="end" fill="#555">500</text><line x1="60" x2="700" y1="87.5" y2="87.5" stroke="#e3e6ea"/><text x="52" y="91.5" font-size="12" text-anchor="end" fill="#555">750</text><line x1="60" x2="700" y1="20.0" y2="20.0" stroke="#e3e6ea"/><text x="52" y="24.0" font-size="12" text-anchor="end" fill="#555">1,000</text><text x="708" y="294.0" font-size="12" fill="#c2185b">0%</text><text x="708" y="226.5" font-size="12" fill="#c2185b">5%</text><text x="708" y="159.0" font-size="12" fill="#c2185b">10%</text><text x="708" y="91.5" font-size="12" fill="#c2185b">15%</text><text x="708" y="24.0" font-size="12" fill="#c2185b">20%</text><rect x="95.2" y="264.8" width="89.6" height="25.2" rx="3" fill="#2f6fbf"/><text x="140.0" y="258.8" font-size="12" text-anchor="middle" fill="#222">93.2</text><text x="140.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">4Q25</text><rect x="255.2" y="157.7" width="89.6" height="132.3" rx="3" fill="#2f6fbf"/><text x="300.0" y="151.7" font-size="12" text-anchor="middle" fill="#222">490</text><text x="300.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">1Q26</text><rect x="415.2" y="167.9" width="89.6" height="122.1" rx="3" fill="#2f6fbf"/><text x="460.0" y="161.9" font-size="12" text-anchor="middle" fill="#222">452</text><text x="460.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q26</text><rect x="575.2" y="177.2" width="89.6" height="112.8" rx="3" fill="#2f6fbf"/><text x="620.0" y="171.2" font-size="12" text-anchor="middle" fill="#222">418</text><text x="620.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q26</text><polyline fill="none" stroke="#c2185b" stroke-width="2.5" points="140.0,252.2 300.0,169.8 460.0,161.8 620.0,132.1"/><circle cx="140.0" cy="252.2" r="4" fill="#c2185b"/><text x="140.0" y="243.2" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">2.8%</text><circle cx="300.0" cy="169.8" r="4" fill="#c2185b"/><text x="300.0" y="160.8" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">8.9%</text><circle cx="460.0" cy="161.8" r="4" fill="#c2185b"/><text x="460.0" y="152.8" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">9.5%</text><circle cx="620.0" cy="132.1" r="4" fill="#c2185b"/><text x="620.0" y="123.1" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">11.7%</text><rect x="60" y="318" width="12" height="12" fill="#2f6fbf"/><text x="78" y="328" font-size="12.5">현금성 재원(억원)</text><line x1="250" x2="270" y1="324" y2="324" stroke="#c2185b" stroke-width="2.5"/><text x="276" y="328" font-size="12.5">재원 ÷ 그 분기 영업비용(배)</text></svg></div>
+<ul>
+<li>영업손실이 매 분기 나는 회사라 매출·이익률 그래프 대신 «현금과 버틸 기간»을 그림. 손익은 아래 표(음수 포함)</li>
+<li>매출 가이던스 없음. 회사는 올해 연구개발 현금 소진 약 120억, 내년 약 150억(임상 1상 2개 추가)이라고 함(11/03 IR)</li>
+</ul>
+<h3>2-1. 분기 실적 (별도, DART)</h3>
+<table>
+<thead>
+<tr>
+<th>분기</th>
+<th style="text-align: right;">영업수익</th>
+<th style="text-align: right;">영업비용</th>
+<th style="text-align: right;">영업이익</th>
+<th style="text-align: right;">순이익</th>
+<th style="text-align: right;">영업현금흐름</th>
+<th style="text-align: right;">분기말 현금성 재원</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1Q25</td>
+<td style="text-align: right;">0.0억</td>
+<td style="text-align: right;">22.0억</td>
+<td style="text-align: right;">-22.0억</td>
+<td style="text-align: right;">-34.3억</td>
+<td style="text-align: right;">-8.5억</td>
+<td style="text-align: right;">-</td>
+</tr>
+<tr>
+<td>2Q25</td>
+<td style="text-align: right;">0.8억</td>
+<td style="text-align: right;">20.5억</td>
+<td style="text-align: right;">-19.7억</td>
+<td style="text-align: right;">-6.6억</td>
+<td style="text-align: right;">-17.1억</td>
+<td style="text-align: right;">-</td>
+</tr>
+<tr>
+<td>3Q25</td>
+<td style="text-align: right;">18.7억</td>
+<td style="text-align: right;">22.3억</td>
+<td style="text-align: right;">-3.6억</td>
+<td style="text-align: right;">-317.6억</td>
+<td style="text-align: right;">-19.3억</td>
+<td style="text-align: right;">-</td>
+</tr>
+<tr>
+<td>4Q25</td>
+<td style="text-align: right;">36.2억</td>
+<td style="text-align: right;">33.6억</td>
+<td style="text-align: right;">2.6억</td>
+<td style="text-align: right;">2.9억</td>
+<td style="text-align: right;">-26.9억</td>
+<td style="text-align: right;">93.2억</td>
+</tr>
+<tr>
+<td>1Q26</td>
+<td style="text-align: right;">0.8억</td>
+<td style="text-align: right;">55.0억</td>
+<td style="text-align: right;">-54.2억</td>
+<td style="text-align: right;">-53.2억</td>
+<td style="text-align: right;">-13.8억</td>
+<td style="text-align: right;">489.9억</td>
+</tr>
+<tr>
+<td>2Q26</td>
+<td style="text-align: right;">0.7억</td>
+<td style="text-align: right;">47.7억</td>
+<td style="text-align: right;">-47.0억</td>
+<td style="text-align: right;">-43.4억</td>
+<td style="text-align: right;">-47.3억</td>
+<td style="text-align: right;">452.4억</td>
+</tr>
+<tr>
+<td>3Q26</td>
+<td style="text-align: right;">0.2억</td>
+<td style="text-align: right;">35.7억</td>
+<td style="text-align: right;">-35.5억</td>
+<td style="text-align: right;">-32.2억</td>
+<td style="text-align: right;">-32.0억</td>
+<td style="text-align: right;">417.7억</td>
+</tr>
+<tr>
+<td><strong>1~3Q26</strong></td>
+<td style="text-align: right;"><strong>1.7억</strong></td>
+<td style="text-align: right;"><strong>138.5억</strong></td>
+<td style="text-align: right;"><strong>-136.7억</strong></td>
+<td style="text-align: right;"><strong>-128.9억</strong></td>
+<td style="text-align: right;"><strong>-93.0억</strong></td>
+<td style="text-align: right;">-</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>2Q25·4Q25 분기값은 누적 차감<span class="src">(내 계산)</span>. 2025년 연간: 영업수익 55.6억, 영업손실 42.7억, 순손실 355.6억<span class="src">(DART)</span></li>
+<li><strong>4Q25 흑자 (DART·보도):</strong> 2025년 12월 GC녹십자 KNP-701 계약으로 영업수익 36.2억. 공모 기사 «가결산 기준 약 36억 2,000만원»(그린이디)과 맞음 → 일회성 계약금</li>
+<li><strong>3Q25 순손실 317.6억 <span class="src">(DART)</span>:</strong> 그 분기 금융비용 289.5억. 상장 전 우선주 공정가치 평가손실로 보임(보도, 확인 필요). 상장 뒤에는 금융비용이 거의 사라짐(1~3Q26 0.2억)</li>
+<li><strong>1Q26 영업비용 55.0억 <span class="src">(DART)</span>:</strong> 2025년 분기 평균(24.6억)의 두 배. 상장 비용·주식보상 영향일 수 있으나 공시에서 원인은 확인 못 함<span class="src">(내 판단)</span></li>
+<li><strong>영상 숫자 대조:</strong> «반기 영업손실 101억» = DART 1H26 101.2억, 맞음</li>
+</ul>
+<h3>2-2. 비용 구성</h3>
+<div class="chart"><div class="ct">1~3Q26 영업비용 구성</div><svg viewBox="0 0 760 88" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">경상연구개발비</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">80.2억 (58%)</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">그 밖의 영업비용</text><rect x="170" y="48" width="319.9" height="22" rx="3" fill="#2f6fbf"/><text x="497.9" y="64" font-size="13" fill="#222">58.3억 (42%)</text></svg></div>
+<ul>
+<li>경상연구개발비 80.2억(DART 연구개발비 표). 2025년 연간 57.7억, 2024년 55.4억 → 올해 9개월에 이미 작년 연간을 넘음</li>
+<li>그 밖의 영업비용 58.3억 = 영업비용 138.5억 − 연구개발비<span class="src">(내 계산)</span>. 내역은 공시 본문에서 확인 못 함</li>
+</ul>
+<hr />
+<h2>3. 후보물질별 쟁점</h2>
+<h3>3-1. KNP-301 — 첫 글로벌 계약 후보</h3>
+<ul>
+<li><strong>약의 생김새 (영상·회사):</strong> 한 분자가 VEGF(혈관 새는 습성 황반변성의 원인)와 보체 C3b(망막이 말라가는 지도모양위축의 원인)를 동시에 잡음. 두 주사를 한 눈에 같이 놓으면 안압이 올라 어렵다는 것이 출발점</li>
+<li><strong>시험관 데이터 (영상·보도):</strong> 영상은 «경쟁약보다 3배 이상 낮은 농도로 같은 억제». ARVO 2026 발표 IC50 42.3nM vs 시포브레 141.8nM(약 3.4배), 아이저베이 300nM 초과(메디파나)</li>
+<li><strong>단계 <span class="src">(DART)</span>:</strong> GLP 독성시험·CMC 완료, «글로벌 기술이전을 목표로 한 사업개발 활동 추진»</li>
+<li><strong>협상 상황 (회사, 11/03 IR):</strong> MTA 2곳 체결, 글로벌 제약사 DD룸 열람, 뉴코·VC 등 선택지 4개. 가장 빠른 선택지면 «12월 내 가능», 큰 곳을 고르면 «내년 초로 소폭 지연». 회사는 «과거 맥시멈 딜 2,500억보다 큰 조 단위»를 목표로 말함</li>
+<li><strong>시장 사정 (영상):</strong> 습성은 표준약이 꽉 잡고 있고, 지도모양위축은 «승인약이 사실상 하나뿐»이며 유럽에서 반려 → 양쪽을 한 번에 잡는 약은 없음</li>
+<li><strong>외부 환경 (보도):</strong> 2026년 바이오젠의 아펠리스 인수(56억 달러), J&amp;J의 올린 인수(최대 33.25억 달러)(다올 요약)</li>
+</ul>
+<h3>3-2. KNP-502 — 첫 사람 데이터</h3>
+<ul>
+<li><strong>기전 (영상):</strong> 항암제를 쓰다 생기는 내성에 관여하는 신호 EP2·EP4를 동시에 막는 먹는 약, 기존 약 효과를 오래 끌고 감</li>
+<li><strong>임상 설계 (더바이오):</strong> 한국·미국 약 10개 병원, 최대 51명, 약 32개월. Part A 단독 용량 증량 → Part B 도세탁셀 병용 용량 증량·2상 용량 결정</li>
+<li><strong>경과 <span class="src">(DART)</span>:</strong> 미국 IND 2025-05-30, 한국 IND 2025-11-18, 한국 첫 투여 2025-12-18. 첫 투여로 화학연·카나프에 개발 마일스톤 발생(바이오스펙테이터)</li>
+<li><strong>목표 시점:</strong> 영상·버틀러 IR북 «2027년 1분기», 11/03 IR «내년 상반기», 다올 «2027년 상반기 도세탁셀 병용 데이터 발표»</li>
+</ul>
+<h3>3-3. ADC — KNP-701과 링커 플랫폼</h3>
+<ul>
+<li><strong>엣지 (영상·DART):</strong> 물에 친한(친수성) 링커라 약을 많이 실어도 뭉치지 않음. 동물시험에서 «경쟁 ADC에서 체중 감소가 관찰된 용량보다 3배 이상 높은 용량에서도 주요 독성 소견 없음»(DART 3분기보고서, 영상과 같은 내용)</li>
+<li><strong>설계 <span class="src">(DART)</span>:</strong> EGFR은 중간 결합력, cMET은 높은 결합력 → 두 표적이 함께 있는 암세포에만 잘 붙게 함</li>
+<li><strong>일정:</strong> 11/03 IR «내년 상반기 원숭이 데이터 → 하반기 IND», 다올 12/14 «2027년 1분기 영장류 독성 → 2분기 글로벌 1상 IND» — 영상 이후 오히려 앞당겨진 표현</li>
+<li><strong>같은 표적 거래 (비즈워치 2026-11-27):</strong> 바이엘이 중국 한소제약의 EGFR × cMET 이중항체 ADC를 최대 32.5억 달러에 도입. 카나프는 1상 데이터 확보 뒤 기술이전 계획</li>
+</ul>
+<h3>3-4. 계약 구조 — 7,748억의 속</h3>
+<div class="chart"><div class="ct">누적 총 계약금액 7,748억 구성</div><svg viewBox="0 0 760 124" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">유한양행 KNP-504(사이러스와 5:5)</text><rect x="170" y="12" width="251.6" height="22" rx="3" fill="#2f6fbf"/><text x="429.6" y="28" font-size="13" fill="#222">2,080억 (27%)</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">동아ST KNP-101</text><rect x="170" y="48" width="245.5" height="22" rx="3" fill="#2f6fbf"/><text x="423.5" y="64" font-size="13" fill="#222">2,030억 (26%)</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">오스코텍·GC녹십자·롯데(비공개 합)</text><rect x="170" y="84" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="100" font-size="13" fill="#222">3,638억 (47%)</text></svg></div>
+<table>
+<thead>
+<tr>
+<th>계약</th>
+<th>체결</th>
+<th style="text-align: right;">총액</th>
+<th style="text-align: right;">계약금(수취)</th>
+<th>비고</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>오스코텍 KNP-502</td>
+<td>2022-03-30</td>
+<td style="text-align: right;">비공개</td>
+<td style="text-align: right;">20억(본문), 수취 비공개</td>
+<td>독점 실시권, 공동연구</td>
+</tr>
+<tr>
+<td>동아ST KNP-101</td>
+<td>2022-12-21</td>
+<td style="text-align: right;">2,030억</td>
+<td style="text-align: right;">50억</td>
+<td>연구·개발·생산 권리 50:50, 비용 50:50</td>
+</tr>
+<tr>
+<td>유한양행 KNP-504</td>
+<td>2024-03-07</td>
+<td style="text-align: right;">2,080억</td>
+<td style="text-align: right;">60억</td>
+<td>사이러스와 5:5 수익 배분</td>
+</tr>
+<tr>
+<td>GC녹십자 KNP-701</td>
+<td>2025-12-16</td>
+<td style="text-align: right;">비공개</td>
+<td style="text-align: right;">비공개</td>
+<td>공동연구, 4Q25 영업수익 36.2억</td>
+</tr>
+<tr>
+<td>롯데바이오로직스 ADC 플랫폼</td>
+<td>2023-07, 2025-05</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">-</td>
+<td>공동개발·위탁연구</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>세 번째 막대 3,638억 = 7,748억 − 2,030억 − 2,080억<span class="src">(내 계산)</span>. 회사별 금액은 공시에 없음</li>
+<li>계약금 합 159억<span class="src">(DART)</span>도 공개분(20 + 50 + 60 = 130억) 외 나머지는 비공개<span class="src">(내 계산)</span></li>
+</ul>
+<hr />
+<h2>4. 주요 질의응답</h2>
+<ul>
+<li>이 자료는 질의응답이 없는 요약 영상이다. 회사에 묻고 들은 답은 전날 2026-11-03 카나프테라퓨틱스 IR에 있고, 영상 내용과 겹치는 질문만 아래에 옮긴다</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>질문(11/03 IR 정리 기준)</th>
+<th>회사 답</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>현금이 줄어드는데 증자하나</td>
+<td>현금 470억(6/30 기준이라고 함), 러닝웨이 최소 2~2.5년. «지금 밴드에선 조달 안 함»</td>
+</tr>
+<tr>
+<td>상장 전 투자자 물량 부담은</td>
+<td>락업은 거의 풀렸고, 남은 건 GC녹십자·롯데바이오로직스·동아 강정석 회장 등 전략 투자자. 모두 파트너라 «한 주도 안 판다»</td>
+</tr>
+<tr>
+<td>KNP-301 계약은 언제·얼마나</td>
+<td>선택지에 따라 12월 내 또는 내년 초. 조 단위 가치와 그에 맞는 계약금 목표</td>
+</tr>
+<tr>
+<td>사람 데이터가 없다는 약점은</td>
+<td>KNP-502 1상 데이터로 극복, 서브 라이선스 시 카나프도 몫을 나눔</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>5. 밸류에이션</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th style="text-align: right;">값</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>종가(2026-12-18)</td>
+<td style="text-align: right;">13,760원</td>
+<td>네이버 증권</td>
+</tr>
+<tr>
+<td>시가총액</td>
+<td style="text-align: right;">1,830억</td>
+<td>네이버 증권</td>
+</tr>
+<tr>
+<td>영상 날 종가(2026-11-04)</td>
+<td style="text-align: right;">9,430원</td>
+<td>네이버 증권</td>
+</tr>
+<tr>
+<td>영상 날 시가총액</td>
+<td style="text-align: right;">약 1,250억</td>
+<td>주식수 약 1,330만주로 내 계산(영상은 1,249억)</td>
+</tr>
+<tr>
+<td>공모가 / 상장일 종가</td>
+<td style="text-align: right;">20,000원 / 50,600원</td>
+<td>공모Know</td>
+</tr>
+<tr>
+<td>52주 범위</td>
+<td style="text-align: right;">7,040 ~ 70,000원</td>
+<td>네이버 증권</td>
+</tr>
+<tr>
+<td>PER</td>
+<td style="text-align: right;">산출 불가(적자)</td>
+<td>-</td>
+</tr>
+<tr>
+<td>PBR</td>
+<td style="text-align: right;">4.2배</td>
+<td>3Q26 자본총계 433.9억 기준</td>
+</tr>
+<tr>
+<td>순현금</td>
+<td style="text-align: right;">약 418억</td>
+<td>3Q26 현금성 재원, 차입금 없음<span class="src">(DART)</span></td>
+</tr>
+<tr>
+<td>현금 차감 시가총액(EV)</td>
+<td style="text-align: right;">약 1,412억</td>
+<td>내 계산</td>
+</tr>
+<tr>
+<td>컨센서스</td>
+<td style="text-align: right;">없음</td>
+<td>다올 12/14 리포트 의견·목표가 없음</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>영상 이후 주가는 +46%(9,430 → 13,760원, 내 계산). 그 사이 회사 공시로 나온 계약·데이터는 없음(DART 공시 목록 기준, 12/14 주주명부 기준일 공시만)</li>
+<li>시가총액 1,830억 중 순현금 약 418억을 빼면 시장이 파이프라인에 매기는 값은 약 1,400억<span class="src">(내 계산)</span></li>
+<li>회사가 주가에 대해 한 말(11/03 IR): 시리즈 A~C 평균 단가 9,370원, CFO가 스톡옵션 6만주와 별도로 장내 매수, «딜이 실제로 나와야 반응하는 시장»</li>
+</ul>
+<hr />
+<h2>6. 리스크</h2>
+<ul>
+<li><strong>계약 시점이 계속 밀림</strong> — KNP-301: «연내»(6~7월 보도) → «이르면 내년»(10/26 머니투데이) → «12월 내 또는 내년 초»(11/03 IR) → «2027년 상반기»(다올 12/14). KNP-504: «2025년 하반기 IND 목표»(2024-03 회사 소식) → 3Q26 «IND 제출을 위한 시험 진행 중»</li>
+<li><strong>지도모양위축 시장의 규제 벽</strong> — 유럽은 진행 억제만으로는 승인하지 않음. 미국 두 약도 시력 보존은 증명 못 함(Optometry Times 2026-12-11)</li>
+<li><strong>첫 사람 데이터가 파트너 손에</strong> — KNP-502 데이터 공개 시점·내용은 오스코텍이 결정. 1상은 안전성 중심이라 «효능 신호»는 숫자가 작고 해석 여지가 큼</li>
+<li><strong>현금 소진 가속</strong> — 연구개발비가 작년 연간을 9개월에 넘었고, 내년 150억 계획. 마일스톤이 안 들어오고 연 150억을 쓰면 9월 말 재원은 약 2.8년 뒤(2029년 전후) 바닥(내 계산, 가정)</li>
+<li><strong>계약 총액 착시</strong> — 7,748억 중 계약금 159억만 확정, 일부 계약은 공동 권리자와 5:5 배분</li>
+</ul>
+<hr />
+<section class="box warn"><h2>검증실</h2>
+<p><strong>틀릴 수 있는 곳</strong></p>
+<ul>
+<li><strong>«빈칸이 두 개뿐»이라는 틀 <span class="src">(내 판단)</span>:</strong> 영상은 글로벌 계약과 사람 데이터만 채우면 된다고 정리하지만, 실제 상업 가치는 그 뒤 2상 효능에서 정해짐. KNP-301은 1상조차 시작 전이고, 계약이 나와도 선급금보다 조건부 금액이 대부분일 가능성이 큼(카나프 기존 계약 구조가 그랬음: 계약금 비중 2~3%)</li>
+<li><strong>«지도모양위축 승인약이 사실상 하나뿐»은 틀린 서술:</strong> 미국에서는 시포브레(C3, 2023-02)와 아이저베이(C5, 2023-08) 두 약이 시판 중이고, 카나프 DART 3분기보고서 경쟁제품 표에도 둘 다 «시판 중»으로 적혀 있음. 유럽에선 하나는 거절, 하나는 철회 — 영상의 «유럽에서 반려»는 맞지만 그 이유(시력 개선 없음)는 KNP-301에도 적용되는 문제라 «비어 있는 칸»이 «기회»인지 «함정»인지 영상만으로는 판단 불가</li>
+<li><strong>영상이 고른 숫자만 말한 곳:</strong> 시험관 비교는 가장 약한 경쟁약 대비가 아니라 시포브레 대비 «3배»로 말했지만, 출처마다 배수가 다름(영상 3배 이상, 머니투데이 약 4배·7배, 다올 3.5~4.7배, 11/03 IR «6~7배»). 모두 시험관(in vitro) 숫자이고 동물·사람에서의 효능 비교는 공개되지 않음. ADC «3배 용량에서도 버팀»도 경쟁 물질과 같은 동물·같은 조건의 직접 비교인지 공시에 상세가 없음</li>
+<li><strong>KNP-502 «초기 병용 신호» <span class="src">(내 판단)</span>:</strong> 오스코텍은 11/05 밸류업 이행 공시에서 OCT-598을 «임상 1상 진입»으로만 적었고 데이터 일정은 내놓지 않음(조선비즈·파이낸셜뉴스). 2027년 1분기 일정은 카나프 쪽 설명뿐</li>
+</ul>
+<p><strong>숫자 대조</strong></p>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>영상·회사</th>
+<th>DART·외부</th>
+<th>판정</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>누적 총 계약금액</td>
+<td>7,748억(영상)</td>
+<td>7,748억(DART 3Q26 본문)</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>누적 계약금</td>
+<td>159억(영상)</td>
+<td>159억<span class="src">(DART)</span>. 공개분 합 130억</td>
+<td>일치, 내역 일부 비공개</td>
+</tr>
+<tr>
+<td>유한양행 계약</td>
+<td>영상은 언급 없음</td>
+<td>총 2,080억·계약금 60억, 사이러스와 5:5<span class="src">(DART)</span></td>
+<td>카나프 몫은 절반</td>
+</tr>
+<tr>
+<td>반기 영업손실</td>
+<td>101억(영상)</td>
+<td>101.2억(DART 1H26)</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>현금성 재원</td>
+<td>451억(영상), 470억(11/03 IR, «6/30»)</td>
+<td>6/30 현금 101.4억 + 단기금융상품 350억 = 451.4억, 9/30 417.7억<span class="src">(DART)</span></td>
+<td>영상 일치, IR의 470억은 공시로 재현 안 됨</td>
+</tr>
+<tr>
+<td>연간 소진</td>
+<td>200억 가정(영상), 올해 120억·내년 150억<span class="src">(회사)</span></td>
+<td>1~3Q26 영업현금흐름 -93.0억, 영업비용 138.5억<span class="src">(DART)</span></td>
+<td>영상 가정이 보수적</td>
+</tr>
+<tr>
+<td>시가총액</td>
+<td>1,249억(영상)</td>
+<td>11/03 종가 9,200원 × 약 1,330만주 = 약 1,224억, 11/04 약 1,254억<span class="src">(내 계산)</span></td>
+<td>대체로 일치</td>
+</tr>
+<tr>
+<td>공모가 대비</td>
+<td>«반토막 아래»(영상)</td>
+<td>9,430원 = 공모가 -52.9%<span class="src">(내 계산)</span></td>
+<td>일치</td>
+</tr>
+<tr>
+<td>임상 성공 2.6배</td>
+<td>«네이처 발표»(영상), «Nature 2025»(11/03 IR)</td>
+<td>Minikel 등, Nature 2024 «Refining the impact of genetic evidence on clinical success»</td>
+<td>연도 표기 차이, 업계 통계</td>
+</tr>
+<tr>
+<td>지도모양위축 승인약</td>
+<td>«사실상 하나뿐»(영상)</td>
+<td>미국 2개 시판(DART 경쟁제품 표, FDA)</td>
+<td>영상 틀림</td>
+</tr>
+<tr>
+<td>KNP-502 첫 데이터</td>
+<td>2027년 1분기(영상·IR북)</td>
+<td>11/03 IR «내년 상반기», 다올 «2027년 상반기»</td>
+<td>범위 표현 흔들림</td>
+</tr>
+<tr>
+<td>KNP-301 계약 시점</td>
+<td>«본계약 공시가 첫 홈런 포인트», 시점 미언급(영상)</td>
+<td>«연내»(히트뉴스·머니투데이) → «2027년 상반기»(다올 12/14)</td>
+<td>밀림</td>
+</tr>
+</tbody>
+</table>
+<hr />
+</section><section class="box mint"><h2>핵심 결론</h2>
+<ul>
+<li><strong>사업화 숫자는 공시와 맞음</strong> — 7,748억·159억·반기 손실 101억·현금 451억 모두 DART로 재현됨. 다만 7,748억 중 확정은 계약금뿐이고, 유한양행 건은 절반만 카나프 몫</li>
+<li><strong>다음 주가 재료는 두 개로 좁혀짐</strong> — KNP-301 글로벌 본계약과 KNP-502(오스코텍) 1상 병용 데이터. 둘 다 영상 시점 뒤로 일정이 흔들리고 있고, 영상 이후 주가 +46%는 이벤트 기대가 먼저 반영된 모습<span class="src">(내 판단)</span></li>
+<li><strong>KNP-301의 숨은 쟁점은 유럽 규제</strong> — 기존 지도모양위축 약 두 개가 «시력 효과 없음»으로 유럽 문턱을 못 넘었음. 계약이 나와도 파트너가 어떤 1차 지표로 임상을 설계하는지가 가치를 좌우</li>
+<li><strong>현금은 2~3년</strong> — 9월 말 417.7억, 올해 소진 속도면 약 3년, 내년 150억 계획이면 약 2.8년<span class="src">(내 계산)</span>. 마일스톤 유입 전까지는 증자 여부가 상시 변수</li>
+<li><strong>한 줄:</strong><mark> 카나프는 숫자보다 일정의 회사다. 공시 숫자는 영상과 맞지만, KNP-301 계약과 KNP-502 데이터가 실제로 찍히기 전까지는 «기대의 시가총액»이고, 지도모양위축의 유럽 사례가 그 기대에 붙은 가장 큰 단서다</mark></li>
+</ul>
+<hr />
+</section><h2>부록 A. 용어 설명집</h2>
+<table>
+<thead>
+<tr>
+<th>약어·용어</th>
+<th>원어</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>습성 황반변성</td>
+<td>Wet AMD, neovascular AMD</td>
+<td>망막 아래로 새 혈관이 자라 피·물이 새는 황반변성</td>
+</tr>
+<tr>
+<td>지도모양위축</td>
+<td>Geographic Atrophy, GA</td>
+<td>망막 세포가 지도 모양으로 말라 죽는 건성 황반변성 말기</td>
+</tr>
+<tr>
+<td>VEGF</td>
+<td>Vascular Endothelial Growth Factor</td>
+<td>혈관 생성 신호. 막으면 습성 황반변성 치료</td>
+</tr>
+<tr>
+<td>보체 C3b</td>
+<td>Complement component 3b</td>
+<td>면역 보체계의 핵심 조각. 지도모양위축 진행에 관여</td>
+</tr>
+<tr>
+<td>IC50</td>
+<td>Half-maximal Inhibitory Concentration</td>
+<td>절반을 억제하는 농도, 낮을수록 강함</td>
+</tr>
+<tr>
+<td>EP2·EP4</td>
+<td>Prostaglandin E2 receptor 2·4</td>
+<td>암이 면역을 피하고 내성을 만드는 데 쓰는 신호 수용체</td>
+</tr>
+<tr>
+<td>SOS1</td>
+<td>Son of Sevenless homolog 1</td>
+<td>KRAS를 켜는 단백질. 막으면 KRAS·EGFR 약의 내성 지연</td>
+</tr>
+<tr>
+<td>ADC</td>
+<td>Antibody-Drug Conjugate</td>
+<td>항체에 독성 약물을 묶어 암세포에만 배달하는 약</td>
+</tr>
+<tr>
+<td>링커·페이로드</td>
+<td>Linker·Payload</td>
+<td>ADC에서 약을 묶는 고리·실제로 세포를 죽이는 약</td>
+</tr>
+<tr>
+<td>이중항체</td>
+<td>Bispecific antibody</td>
+<td>한 분자가 표적 두 개에 붙는 항체</td>
+</tr>
+<tr>
+<td>GLP 독성시험</td>
+<td>Good Laboratory Practice toxicology</td>
+<td>규제 기준에 맞춘 임상 전 독성시험</td>
+</tr>
+<tr>
+<td>CMC</td>
+<td>Chemistry, Manufacturing and Controls</td>
+<td>의약품 제조·품질 관리 체계</td>
+</tr>
+<tr>
+<td>IND</td>
+<td>Investigational New Drug</td>
+<td>임상시험계획 승인 신청</td>
+</tr>
+<tr>
+<td>MTA</td>
+<td>Material Transfer Agreement</td>
+<td>물질이전계약, 파트너가 물질을 받아 직접 평가</td>
+</tr>
+<tr>
+<td>L/O</td>
+<td>License-Out</td>
+<td>기술이전</td>
+</tr>
+<tr>
+<td>마일스톤</td>
+<td>Milestone payment</td>
+<td>개발 단계를 넘을 때 받는 조건부 대금</td>
+</tr>
+<tr>
+<td>EMA</td>
+<td>European Medicines Agency</td>
+<td>유럽 의약품청</td>
+</tr>
+<tr>
+<td>UK 바이오뱅크</td>
+<td>UK Biobank</td>
+<td>영국 50만명 유전체·건강 정보 데이터베이스</td>
+</tr>
+<tr>
+<td>PBR</td>
+<td>Price to Book-value Ratio</td>
+<td>주가순자산비율</td>
+</tr>
+<tr>
+<td>EV</td>
+<td>Enterprise Value</td>
+<td>시가총액 − 순현금</td>
+</tr>
+</tbody>
+</table>
+<h2>부록 B. 출처</h2>
+<ul>
+<li>원문: 2026-11-04 카나프테라퓨틱스 세미나(스터디 영상 4분 받아쓰기)</li>
+<li>회사 설명 대조: 2026-11-03 카나프테라퓨틱스 IR, 2026-09-16 카나프테라퓨틱스 기업설명회(버틀러), 2026-10-19 카나프테라퓨틱스 기업설명회(버틀러), 2026-12-14 카나프테라퓨틱스 다올투자증권 기업리포트(버틀러)</li>
+<li>DART: 2026년 3분기보고서(20261111000254, 계약 총괄표·연구개발비·파이프라인 표·재무제표), 반기보고서(20260812000713), 1분기보고서(20260513000637), 2025년 사업보고서(20260319000725), 공시 목록(2025-01-01 ~ 2026-12-20)</li>
+<li>보도: 메디파나(KNP-301 IC50, KNP-502 2027 1Q) / 머니투데이 2026-07-21·10-26 / 히트뉴스(바이오USA 2026) / 서울경제 2026-02-27 / 더바이오(OCT-598 국내 1상 승인) / 바이오스펙테이터(OCT-598 첫 투여, GC녹십자 옵션 행사) / 뉴스웨이 2026-04-22 / 조선비즈·파이낸셜뉴스 2026-11-05(오스코텍 밸류업) / 비즈워치 2026-11-27 / 그린이디(KNP-701 4Q25 매출) / 뉴시스 2026-03-04(공모가)</li>
+<li>규제: EMA Syfovre 승인 거절(2024-09-19 재심 확정), EMA Izelvay 신청 철회(2024-10-24), Optometry Times 2026-12-11</li>
+<li>주가: 네이버 증권(2026-12-20 조회, 12/18 종가)</li>
+<li>논문: Minikel EV 외, «Refining the impact of genetic evidence on clinical success», Nature 2024</li>
+</ul><script type="module">import m from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";m.initialize({startOnLoad:true,theme:"base",themeVariables:{primaryColor:"#eaf2fd",primaryBorderColor:"#2f6fbf",lineColor:"#555",fontFamily:"-apple-system,Apple SD Gothic Neo,sans-serif"}});</script></body></html>
