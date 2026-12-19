@@ -1,0 +1,775 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>[에너지] 세미나 · AI 시대 원자력 산업, 이야기의 구간에서 숫자의 구간으로</title><style>
+:root{--ink:#222;--mut:#555;--line:#e3e6ea;--blue:#2f6fbf;--pink:#c2185b;--mint:#e9f7f2;--mintb:#3aa57a;
+--info:#eaf2fd;--infob:#3b7dd8;--warn:#fff4e5;--warnb:#e08a00;--mark:#fff3a3}
+*{box-sizing:border-box}
+body{font-family:-apple-system,"Pretendard","Apple SD Gothic Neo",sans-serif;background:#fff;color:var(--ink);
+max-width:860px;margin:0 auto;padding:36px 20px 80px;line-height:1.75;font-size:16px}
+h1{font-size:28px;line-height:1.35;margin:0 0 20px;letter-spacing:-.3px}
+h2{font-size:22px;color:var(--ink);margin:44px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:18px;color:var(--blue);margin:28px 0 10px}
+p{margin:8px 0}ul,ol{padding-left:22px;margin:8px 0}li{margin:5px 0}li>ul{margin:3px 0}
+strong{font-weight:700}
+li>strong:first-child,p>strong:first-child{color:var(--pink)}
+.src{color:var(--pink);font-weight:600;font-size:.92em}
+mark{background:var(--mark);padding:0 2px;border-radius:2px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#f4f6f8;font-weight:700}tr:nth-child(even) td{background:#fafbfc}
+blockquote{border-left:4px solid var(--infob);background:var(--info);margin:12px 0;padding:8px 14px;border-radius:0 6px 6px 0}
+code{background:#f2f3f5;padding:1px 5px;border-radius:4px;font-size:.9em}
+a{color:var(--blue)}
+.box{border-radius:10px;padding:6px 20px 12px;margin:22px 0;border:1px solid}
+.box>h2{border:0;margin:12px 0 6px;font-size:19px;padding:0}
+.box.mint{background:var(--mint);border-color:#bfe6d6}.box.mint>h2{color:var(--mintb)}
+.box.info{background:var(--info);border-color:#c9dcf7}.box.info>h2{color:var(--infob)}
+.box.warn{background:var(--warn);border-color:#f3d8a8}.box.warn>h2{color:var(--warnb)}
+.box table td{background:#fff}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:22px 0;background:#fbfcfd}
+.kpi .kt{font-weight:700;font-size:17px}.kpi .ks{color:var(--mut);font-size:13.5px;margin-bottom:12px}
+.kpi .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi .c{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .l{font-size:13px;color:var(--mut)}.kpi .v{font-size:26px;font-weight:800;color:var(--blue);line-height:1.3}
+.kpi .d{font-size:12.5px;color:var(--mut)}
+.chart{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:20px 0;background:#fff}
+.chart .ct{font-weight:700}.chart .cs{color:var(--mut);font-size:13px}
+.chart svg{width:100%;height:auto;display:block;margin-top:6px}
+pre.mermaid{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+</style></head><body><h1>AI 시대 원자력 산업과 투자 포인트 정리 — 2026-11-04</h1>
+<section class="box mint"><h2>핵심 요약</h2>
+<ul>
+<li><strong>한 줄:</strong><mark> AI 전력 수요가 원전을 다시 불러냈고 한국이 미국의 빈자리를 채운다는 4분짜리 산업 스터디 영상. 결론은 <mark>«수요라는 구조, 계약이라는 증거, 매출이라는 숫자»가 겹치는 자리</mark>를 찾으라는 것</mark></li>
+<li><strong>수요 (연사):</strong> 2030년 미국 전기의 최대 20%를 AI가 쓰고, 용인 반도체 클러스터 하나에 원전 16기 분량 전기가 필요. 용인 16GW는 보도와 일치, 미국 20%는 섹터 백과 범위(데이터센터 전체 8.0~11.7%, 유안타)보다 높음</li>
+<li><strong>미국 (연사):</strong> 1978년 이후 새 원전을 2기밖에 못 지은 나라가 2050년까지 용량 4배를 선언. 중간선거로 하원이 민주당으로 넘어갔지만 원전은 양당 지지 산업이라 방향 유지 (백과: 행정명령 400GW, 세출법 초당 가결과 일치)</li>
+<li><strong>한국 (연사):</strong> 체코 26조원 본계약(2025)으로 16년 만에 수출 재개. 올해는 웨스팅하우스 로열티 논란과 10월 체코 시공협상 결렬로 주가가 크게 흔들림</li>
+<li><strong>주가 (연사 · 내 계산):</strong> «주가를 움직인 건 실적이 아니라 정책과 수주». 두산에너빌리티 수정주가 월말 종가로 2020-03 3,028원 → 2026-04 127,100원 = 약 42배(연사 45배). 10월 한 달 81,900 → 53,600원(-34.6%)</li>
+<li><strong>숫자의 구간 (연사 · 회사 발표):</strong> 두산에너빌리티 수주잔고 26조원은 사상 최대, 매출 전환까지 2~3년 시차. 3Q26 말 수주잔고 26조5,805억원(회사 발표, 보도)과 일치</li>
+<li><strong>세 갈래 (연사):</strong> ① 원자로를 만드는 유일한 회사 두산에너빌리티(체크포인트: 체코 물량·미국 SMR 주단조) ② 미국 복원에 올라탄 현대건설(트리거: 착공 일정) ③ 테마가 식어도 버는 정비주 한전KPS·수산인더스트리</li>
+<li><strong>주의: 수주잔고 구성 <span class="src">(내 판단)</span>:</strong> 26조원은 원전만의 잔고가 아님. 2026년 신규 수주는 가스터빈·복합 EPC가 주력(상반기 7.1조원 중 원자력 0.3조원, 보도). «원전 숫자의 구간»으로 읽으려면 원자력 부문 잔고를 따로 봐야 함</li>
+<li><strong>주의: 시점 표현 <span class="src">(내 판단)</span>:</strong> «올해 웨스팅하우스 로열티 논란»은 2025-08 보도(연합뉴스) 기준 작년 일. «엑스에너지 착공»도 영상 시점(11/4)엔 건설허가 전(허가 11/9)</li>
+<li><strong>영상 이후 (뉴스):</strong> 원전 공론화위 12/17 권고 = 2040 원전 비중 30~50%(수요 750TWh 이상 가정), 12차 전기본 정부안은 2027-01 초·중순. 체코 신규 시공사는 2027-07 전 계약 목표</li>
+</ul>
+<div class="kpi"><div class="kt">AI 시대 원자력 산업 스터디 핵심 숫자</div><div class="ks">2026-11-04 세미나 영상 · 회사 발표·보도·섹터 백과 대조</div><div class="g"><div class="c"><div class="l">두산에너빌리티 수주잔고</div><div class="v">26.6조원</div><div class="d">3Q26 말, 전 분기 대비 약 1조원 증가 (회사 발표, 보도)</div></div><div class="c"><div class="l">체코 두코바니 본계약</div><div class="v">26조원</div><div class="d">2025-06, 16년 만의 원전 수출 (연사, 백과 iM)</div></div><div class="c"><div class="l">미국 원전 목표</div><div class="v">4배</div><div class="d">2050년까지, 행정명령 400GW (연사, 백과)</div></div><div class="c"><div class="l">주가 저점 대비</div><div class="v">약 42배</div><div class="d">두산에너빌리티 수정 월말 종가 2020-03 → 2026-04 (내 계산)</div></div></div></div>
+</section><section class="box mint"><h2>시장의 시각 vs 연사 설명</h2>
+<table>
+<thead>
+<tr>
+<th>시장이 보는 것</th>
+<th>연사 설명</th>
+<th>남는 확인 사항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AI 전력 수요 = 원전 수혜</td>
+<td>데이터센터는 24시간 돌아 기저전원이 필요, 2030년 미국 전기 최대 20%를 AI가 씀</td>
+<td>20%의 출처. 백과 하우스 범위는 데이터센터 전체 8.0~11.7%(2030)</td>
+</tr>
+<tr>
+<td>원전주는 테마주</td>
+<td>10년 주가를 움직인 건 정책과 수주. 이제 실적 구간이 시작</td>
+<td>수주잔고가 원전 매출로 바뀌는 속도(원자력 부문 분리 필요)</td>
+</tr>
+<tr>
+<td>미국 원전 르네상스</td>
+<td>미국은 기술은 있지만 짓는 능력이 없음, 그 빈자리를 한국이 채움</td>
+<td>한국 몫은 노형에 따라 1기당 주기기 4,000~5,000억원(AP1000) vs 2.5~3.0조원(APR1400) (백과 키움)</td>
+</tr>
+<tr>
+<td>중간선거 블루웨이브 = 정책 후퇴</td>
+<td>원전은 양당이 다 미는 산업이라 방향 그대로</td>
+<td>2027 DOE 지출 +33% 전망, 세출법 초당 가결(백과 메리츠)</td>
+</tr>
+<tr>
+<td>체코 결렬 = 수출 모델 훼손</td>
+<td>시련이었지만 수주 사이클은 유지</td>
+<td>2027-07 신규 시공사 계약, 테믈린 3·4 결정</td>
+</tr>
+<tr>
+<td>SMR은 먼 미래</td>
+<td>4세대 노형은 미국이 이미 착공, 모듈·소재 자리에 두산</td>
+<td>X-energy는 11/9 건설허가로 영상 시점엔 착공 전. HALEU 연료·초도호기 비용이 병목(백과)</td>
+</tr>
+<tr>
+<td>정비주는 성장성이 낮음</td>
+<td>테마가 식어도 꾸준히 버는 방어 축</td>
+<td>계속운전·해외 정비 계약(체코 시운전 정비 협력 등)의 규모</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box info"><h2>자료 안내</h2>
+<ul>
+<li>원자료: 팀 이너프 방에 enough가 2026-11-04 18:50 올린 영상 <code>원자력_산업스터디_영상_2611_v9.mp4</code>(약 4분)의 음성 받아쓰기 → 2026-11-04 AI 시대 원자력 산업과 투자 포인트 (메시지 18078, 원문 1,799자)</li>
+<li>형식: 내레이션 영상(산업 스터디 형식). 연사 이름·소속·주최 표기 없음, 질의응답 없음. 진행일은 게시일 기준이며 «어제 중간선거»(2026-11-03)라는 발언과 맞음</li>
+<li><strong>표시 규칙:</strong> (연사) = 영상 발언, (회사 발표) = 두산에너빌리티 실적 발표를 인용한 보도, (뉴스) = 외부 보도, (백과) = <code>산업의 이해/에너지/</code> 누적 내용(괄호 안 증권사·날짜), <span class="src">(내 계산)</span>, <span class="src">(내 판단)</span></li>
+<li>DART 대조: 해당 없음(산업 세미나). 두산에너빌리티 실적·수주잔고는 회사 발표를 인용한 보도로만 대조</li>
+<li>주가: 네이버 금융 월봉(수정주가) 2017-01 ~ 2026-12-18. 2017년 이전 자료는 받지 못함</li>
+<li>녹취 품질: 짧고 대체로 명확. 다만 «3세대 대형 원전»이 16번 연속 반복 인식된 구간이 있음(54~69행) — 그 사이 설명이 빠졌을 가능성(음성 불명확)</li>
+<li>음성 인식 정정: «인공지능의 말을 거는» = <strong>인공지능에 말을 거는</strong> / «자연순환으로 심는» = <strong>자연순환으로 식는</strong> / «두산 에너빌리티» = <strong>두산에너빌리티</strong> / «한전 KPS» = <strong>한전KPS</strong> / «수산 인더스트리» = <strong>수산인더스트리</strong> / «테라 파워» = <strong>테라파워(TerraPower)</strong> / «엑스에너지» = <strong>X-energy</strong> / «APR 1400» = <strong>APR1400</strong></li>
+<li>외부 대조: <a href="https://yna.co.kr/view/AKR20250820042351008">연합뉴스 2025-08-20 웨스팅하우스 합의 논란·원전주</a> / <a href="https://m.news.nate.com/view/20261030n01533">네이트(한국일보) 2026-10-30 체코 시공 협상 결렬</a> / <a href="https://biz.chosun.com/industry/company/2026/10/29/BV2DUUJZXFAD5LVL6WM2TVLICA">조선비즈 2026-10-29 두산에너빌리티 3Q26</a> / <a href="https://bloter.net/news/articleViewAmp.html?idxno=677157">블로터 2026-10-29 수주 10조 눈앞</a> / <a href="https://thepublic.kr/news/articleView.html?idxno=313008">더퍼블릭 상반기 수주 구성</a> / <a href="https://www.kmib.co.kr/article/20260106500039">국민일보 2026-01-06 용인 16GW</a> / <a href="https://seoul.co.kr/news/economy/2026/12/18/20261218008001">서울신문 2026-12-18 공론화 권고</a> / <a href="https://asiatoday.co.kr/kn/view.php?key=20261217010007417">아시아투데이 2026-12-17 12차 전기본 일정</a></li>
+</ul>
+<hr />
+</section><h2>1. 연사 주장 흐름</h2>
+<pre class="mermaid">flowchart LR
+  A[AI 데이터센터&lt;br/&gt;24시간 전력] --&gt; B[기저전원 부족&lt;br/&gt;미국·용인]
+  B --&gt; C[원자력 재조명]
+  C --&gt; D[미국: 기술 있으나&lt;br/&gt;건설 공백 · 2050 4배]
+  D --&gt; E[한국이 빈자리&lt;br/&gt;체코 26조원]
+  E --&gt; F[올해 시련&lt;br/&gt;로열티 · 체코 시공 결렬]
+  F --&gt; G[이야기 구간 끝&lt;br/&gt;숫자 구간 시작]
+  G --&gt; H1[두산에너빌리티&lt;br/&gt;체코·SMR 주단조]
+  G --&gt; H2[현대건설&lt;br/&gt;미국 착공 일정]
+  G --&gt; H3[정비주&lt;br/&gt;한전KPS·수산인더스트리]
+</pre>
+<h3>1-1. 왜 지금 원자력인가 (연사)</h3>
+<ul>
+<li>AI에 말을 거는 순간 발전기가 더 빨리 돈다 → AI 시대의 주인공은 전기</li>
+<li>데이터센터는 24시간 돈다(연사). 이를 «날씨에 따라 출력이 바뀌는 전원으로는 못 받친다»는 기저전원 논리로 읽음<span class="src">(내 판단)</span></li>
+<li>숫자 두 개: 2030년 미국 전기의 최대 20%를 AI가 사용, 용인 반도체 클러스터 하나에 원전 16기 분량</li>
+<li>그래서 세계가 원자력을 다시 꺼냈다</li>
+</ul>
+<h3>1-2. 원리와 설비 — 부품마다 주인이 있다 (연사)</h3>
+<ul>
+<li>핵분열: 우라늄 핵에 중성자가 박히면 두 조각으로 갈라지고, 사라진 아주 작은 질량이 열로 바뀜. 우라늄 1g = 석탄 3톤 몫. 튀어나온 중성자가 다음 핵을 쪼개는 연쇄 반응</li>
+<li>원자로: 연료봉 사이 제어봉을 내리면 중성자를 흡수해 출력이 내려가고 올리면 올라감 → 출력 조절·비상정지의 브레이크</li>
+<li>열 → 증기 → 터빈 → 전기</li>
+<li>설비별 국내 주인: 원자로·증기발생기 = 두산에너빌리티, 설계 = 한전기술, 60년 정비 = 한전KPS</li>
+</ul>
+<pre class="mermaid">flowchart LR
+  S[설계&lt;br/&gt;한전기술] --&gt; R[원자로·증기발생기&lt;br/&gt;두산에너빌리티]
+  R --&gt; T[증기 → 터빈 → 전기]
+  T --&gt; M[60년 정비&lt;br/&gt;한전KPS·수산인더스트리]
+  C[시공&lt;br/&gt;현대건설 등] --&gt; R
+</pre>
+<h3>1-3. 세대와 SMR (연사)</h3>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th>연사 설명</th>
+<th>백과 대조</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3세대 대형(수출 주력)</td>
+<td>APR1400, 1,400MW</td>
+<td>APR1400 전기출력 1,400MW (백과 iM)</td>
+</tr>
+<tr>
+<td>SMR</td>
+<td>300MW 아래로 줄이고 공장에서 모듈 생산 → 건설 기간 10년 → 3~4년</td>
+<td>NuScale 예상 건설기간 인허가 제외 40개월 미만(하나), Vogtle 3·4 약 10년(유진)</td>
+</tr>
+<tr>
+<td>피동 안전</td>
+<td>전기가 끊겨도 자연순환으로 식음</td>
+<td>(대조 자료 없음)</td>
+</tr>
+<tr>
+<td>4세대</td>
+<td>테라파워·X-energy는 미국이 이미 착공, 모듈·소재 자리에 두산</td>
+<td>Natrium 2026-03 건설허가·4월 착수, Xe-100 Long Mott 2026-11-09 건설허가(백과). 두산은 3Q26에 테라파워 SMR 핵심 기자재 제작 계약 수주(보도)</td>
+</tr>
+</tbody>
+</table>
+<h3>1-4. 큰 그림은 미국이 그린다 (연사)</h3>
+<ul>
+<li>미국은 기술은 있지만 1978년 이후 새 원전을 2기밖에 못 지은 나라 → 2050년까지 원전 용량 4배 선언</li>
+<li>어제(11/3) 중간선거에서 하원이 민주당으로 넘어갔지만 원전은 양당이 미는 산업 → 방향 유지</li>
+<li>그 빈자리를 한국이 채움: 작년 체코 26조원 본계약, 16년 만의 수출</li>
+</ul>
+<h3>1-5. 시련과 주가 (연사)</h3>
+<ul>
+<li>올해 시련: 웨스팅하우스 로열티 논란, 지난달 체코 시공협상 결렬 → 주가 크게 흔들림</li>
+<li>10년 차트: 주가를 움직인 건 실적이 아니라 정책과 수주. 탈원전 9년 동안 97% 하락 → 이번 사이클에 45배 상승</li>
+</ul>
+<h3>1-6. 이야기의 구간 → 숫자의 구간 (연사)</h3>
+<ul>
+<li>두산에너빌리티 수주잔고 26조원, 사상 최대. 계약이 매출로 찍히기까지 보통 2~3년 시차</li>
+<li>정리: 수요라는 구조 → 계약이라는 증거 → 매출이라는 숫자. 셋이 겹치는 자리가 이번 사이클의 투자 포인트</li>
+</ul>
+<h2>2. 숫자로 보는 쟁점</h2>
+<h3>2-1. AI가 미국 전기의 «최대 20%»인가 (백과·내 판단)</h3>
+<div class="chart"><div class="ct">2030년 미국 전력 중 데이터센터·AI 비중 (%)</div><svg viewBox="0 0 760 160" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">연사(AI, 최대)</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">20%</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">유안타 상단(DC 전체)</text><rect x="170" y="48" width="257.4" height="22" rx="3" fill="#2f6fbf"/><text x="435.4" y="64" font-size="13" fill="#222">11.7%</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">유안타 하단(DC 전체)</text><rect x="170" y="84" width="176.0" height="22" rx="3" fill="#2f6fbf"/><text x="354.0" y="100" font-size="13" fill="#222">8%</text><text x="160" y="136" font-size="13.5" text-anchor="end" fill="#222">현재(DC 전체)</text><rect x="170" y="120" width="96.8" height="22" rx="3" fill="#2f6fbf"/><text x="274.8" y="136" font-size="13" fill="#222">4.4%</text></svg></div>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th style="text-align: right;">값</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>연사: 2030년 AI 사용 비중</td>
+<td style="text-align: right;">최대 20%</td>
+<td>연사(출처 언급 없음)</td>
+</tr>
+<tr>
+<td>미국 전력 중 DC 비중(현재)</td>
+<td style="text-align: right;">4.4%</td>
+<td>유안타 2026-04-02(백과 02)</td>
+</tr>
+<tr>
+<td>미국 전력 중 DC 비중(2030 전망)</td>
+<td style="text-align: right;">8.0~11.7%</td>
+<td>유안타 2026-04-02(백과 02)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>연사의 20%는 백과에 쌓인 하우스 범위 상단의 약 1.7배<span class="src">(내 계산)</span>. 같은 «2030 미국 DC»도 S&amp;P 약 134GW vs 한화 약 65GW로 정의 차이가 커서(백과 02) 상단 시나리오를 인용했을 가능성<span class="src">(내 판단)</span></li>
+<li>방향은 같음: 미국 전력소비가 15년 정체를 깨고 연 2%대 증가로 전환(LS, 백과 02). 다만 선거 뒤 대신은 2026~2030 누적 순증설을 104.5 → 98.5GW로 낮춤(백과 02) — 규제로 일부 지연</li>
+</ul>
+<h3>2-2. 두산에너빌리티 수주잔고와 실적 (회사 발표·뉴스)</h3>
+<div class="chart"><div class="ct">두산에너빌리티 3분기 연결 매출과 영업이익률</div><div class="cs">회사 발표를 인용한 보도(블로터 2026-10-29). DART 대조 안 함</div><svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><line x1="60" x2="700" y1="290.0" y2="290.0" stroke="#e3e6ea"/><text x="52" y="294.0" font-size="12" text-anchor="end" fill="#555">0</text><line x1="60" x2="700" y1="222.5" y2="222.5" stroke="#e3e6ea"/><text x="52" y="226.5" font-size="12" text-anchor="end" fill="#555">25,000</text><line x1="60" x2="700" y1="155.0" y2="155.0" stroke="#e3e6ea"/><text x="52" y="159.0" font-size="12" text-anchor="end" fill="#555">50,000</text><line x1="60" x2="700" y1="87.5" y2="87.5" stroke="#e3e6ea"/><text x="52" y="91.5" font-size="12" text-anchor="end" fill="#555">75,000</text><line x1="60" x2="700" y1="20.0" y2="20.0" stroke="#e3e6ea"/><text x="52" y="24.0" font-size="12" text-anchor="end" fill="#555">100,000</text><text x="708" y="294.0" font-size="12" fill="#c2185b">0%</text><text x="708" y="226.5" font-size="12" fill="#c2185b">2.5%</text><text x="708" y="159.0" font-size="12" fill="#c2185b">5%</text><text x="708" y="91.5" font-size="12" fill="#c2185b">7.5%</text><text x="708" y="24.0" font-size="12" fill="#c2185b">10%</text><rect x="130.4" y="185.2" width="179.2" height="104.8" rx="3" fill="#2f6fbf"/><text x="220.0" y="179.2" font-size="12" text-anchor="middle" fill="#222">38,804</text><text x="220.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q25</text><rect x="450.4" y="169.9" width="179.2" height="120.1" rx="3" fill="#2f6fbf"/><text x="540.0" y="163.9" font-size="12" text-anchor="middle" fill="#222">44,495</text><text x="540.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q26</text><polyline fill="none" stroke="#c2185b" stroke-width="2.5" points="220.0,195.5 540.0,130.7"/><circle cx="220.0" cy="195.5" r="4" fill="#c2185b"/><text x="220.0" y="186.5" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">3.5%</text><circle cx="540.0" cy="130.7" r="4" fill="#c2185b"/><text x="540.0" y="121.7" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">5.9%</text><rect x="60" y="318" width="12" height="12" fill="#2f6fbf"/><text x="78" y="328" font-size="12.5">매출(억원)</text><line x1="250" x2="270" y1="324" y2="324" stroke="#c2185b" stroke-width="2.5"/><text x="276" y="328" font-size="12.5">영업이익률(%)</text></svg></div>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th style="text-align: right;">3Q25</th>
+<th style="text-align: right;">3Q26</th>
+<th style="text-align: right;">증감</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>연결 매출</td>
+<td style="text-align: right;">3조8,804억원</td>
+<td style="text-align: right;">4조4,495억원</td>
+<td style="text-align: right;">+14.7%</td>
+<td>블로터·조선비즈</td>
+</tr>
+<tr>
+<td>연결 영업이익</td>
+<td style="text-align: right;">1,371억원</td>
+<td style="text-align: right;">2,612억원</td>
+<td style="text-align: right;">+90.6%</td>
+<td>블로터·조선비즈</td>
+</tr>
+<tr>
+<td>영업이익률</td>
+<td style="text-align: right;">3.5%</td>
+<td style="text-align: right;">5.9%</td>
+<td style="text-align: right;">+2.4%p</td>
+<td>블로터</td>
+</tr>
+<tr>
+<td>수주잔고(분기 말)</td>
+<td style="text-align: right;">15조5,543억원</td>
+<td style="text-align: right;">26조5,805억원</td>
+<td style="text-align: right;">+70.9%</td>
+<td>블로터</td>
+</tr>
+<tr>
+<td>에너빌리티 누적 신규 수주(1~9월)</td>
+<td style="text-align: right;">5조3,903억원</td>
+<td style="text-align: right;">9조9,990억원</td>
+<td style="text-align: right;">+85.5%</td>
+<td>블로터</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>연사의 «26조원 사상 최대»는 3Q26 말 26조5,805억원과 맞음. 2Q26 말 25조5,288억원(블로터)에서 약 1조원 늘었음</li>
+<li>잔고 구성: 2026 상반기 신규 수주 7조1,225억원 = 원자력 3,000억 · 가스·수소 3조1,000억 · 복합 EPC 1조9,000억 · 기타 1조8,000억원(더퍼블릭) → 올해 잔고 증가는 가스터빈·EPC가 주도. 원전 잔고의 큰 덩어리는 2025년 체코 주기기(백과 교보: 주기기 5.6조원)</li>
+<li>4분기 추진 수주: SMR 약 1조원, 복합화력 주기기 약 5,000억, 해외 복합 EPC 약 5,000억, 해상풍력 등 약 7,000억원 + 대형원전 추가 기대(블로터) → 연사가 말한 «미국 SMR 주단조» 체크포인트와 연결</li>
+<li>«2~3년 시차»는 연사 발언. 백과 기준 AP1000 원자로용기 리드타임 42~54개월, 증기발생기 36~48개월(신한) → 대형 주기기는 3~4년 이상 걸릴 수 있음<span class="src">(내 판단)</span></li>
+</ul>
+<h3>2-3. 주가: «실적이 아니라 정책과 수주» <span class="src">(내 계산)</span></h3>
+<div class="chart"><div class="ct">두산에너빌리티 수정 월말 종가 (원)</div><svg viewBox="0 0 760 268" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">2017-01</text><rect x="170" y="12" width="72.7" height="22" rx="3" fill="#2f6fbf"/><text x="250.7" y="28" font-size="13" fill="#222">21,001원</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">2020-03(저점)</text><rect x="170" y="48" width="10.5" height="22" rx="3" fill="#2f6fbf"/><text x="188.5" y="64" font-size="13" fill="#222">3,028원</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">2025-05</text><rect x="170" y="84" width="139.7" height="22" rx="3" fill="#2f6fbf"/><text x="317.7" y="100" font-size="13" fill="#222">40,350원</text><text x="160" y="136" font-size="13.5" text-anchor="end" fill="#222">2026-04(고점권)</text><rect x="170" y="120" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="136" font-size="13" fill="#222">127,100원</text><text x="160" y="172" font-size="13.5" text-anchor="end" fill="#222">2026-09</text><rect x="170" y="156" width="283.5" height="22" rx="3" fill="#2f6fbf"/><text x="461.5" y="172" font-size="13" fill="#222">81,900원</text><text x="160" y="208" font-size="13.5" text-anchor="end" fill="#222">2026-10(체코 결렬)</text><rect x="170" y="192" width="185.6" height="22" rx="3" fill="#2f6fbf"/><text x="363.6" y="208" font-size="13" fill="#222">53,600원</text><text x="160" y="244" font-size="13.5" text-anchor="end" fill="#222">2026-11</text><rect x="170" y="228" width="163.4" height="22" rx="3" fill="#2f6fbf"/><text x="341.4" y="244" font-size="13" fill="#222">47,200원</text></svg></div>
+<table>
+<thead>
+<tr>
+<th>구간</th>
+<th style="text-align: right;">값</th>
+<th>계산</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2017-02 고가 → 2020-03 저가</td>
+<td style="text-align: right;">23,408 → 2,123원</td>
+<td>-90.9%</td>
+</tr>
+<tr>
+<td>2020-03 종가 → 2026-04 종가</td>
+<td style="text-align: right;">3,028 → 127,100원</td>
+<td>약 42.0배</td>
+</tr>
+<tr>
+<td>2020-03 저가 → 2026-05 고가</td>
+<td style="text-align: right;">2,123 → 139,200원</td>
+<td>약 65.6배</td>
+</tr>
+<tr>
+<td>2026-09 종가 → 2026-10 종가</td>
+<td style="text-align: right;">81,900 → 53,600원</td>
+<td>-34.6%</td>
+</tr>
+<tr>
+<td>2026-10 종가 → 2026-11 저가</td>
+<td style="text-align: right;">53,600 → 38,400원</td>
+<td>-28.4%</td>
+</tr>
+<tr>
+<td>2026-12-18 종가</td>
+<td style="text-align: right;">51,200원</td>
+<td>2026-05 고가 대비 -63.2%</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>연사의 «45배»는 종가 기준 약 42배와 가까움. «97% 하락»은 2017년 이전(2000년대 고점) 자료를 받지 못해 확인 못함. 2017년 이후만 보면 고점 대비 약 -91%</li>
+<li>10월 -34.6%는 체코 시공협상 결렬(10/28~29)과 같은 달. 영상(11/4) 뒤에도 11월 저가 38,400원까지 더 내림 → «시련» 구간은 영상 시점에 끝나지 않았음</li>
+<li>그 사이 3Q26 영업이익은 +90.6%(2-2) → 실적이 좋아진 분기에 주가가 크게 빠진 점은 «주가 = 정책·수주»라는 연사 주장과 같은 방향<span class="src">(내 판단)</span></li>
+</ul>
+<h3>2-4. 한국 몫의 크기는 노형이 정함 (백과)</h3>
+<div class="chart"><div class="ct">1기 건설 시 한국 주기기 공급 금액 (억원, 범위 상단)</div><svg viewBox="0 0 760 88" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">APR1400 건설 시</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">30,000억원</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">AP1000 건설 시</text><rect x="170" y="48" width="73.3" height="22" rx="3" fill="#2f6fbf"/><text x="251.3" y="64" font-size="13" fill="#222">5,000억원</text></svg></div>
+<table>
+<thead>
+<tr>
+<th>품목</th>
+<th>AP1000 건설 시</th>
+<th>APR1400 건설 시</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>주기기 범위</td>
+<td>RPV + SG + α</td>
+<td>주기기 전체 + 터빈·발전기</td>
+<td>키움 2026-09-08(백과 05)</td>
+</tr>
+<tr>
+<td>주기기 금액</td>
+<td>4,000~5,000억원</td>
+<td>2.5~3.0조원</td>
+<td>키움 2026-09-08(백과 05)</td>
+</tr>
+<tr>
+<td>설계 금액</td>
+<td>0~5,000억원</td>
+<td>6,000~8,000억원</td>
+<td>키움 2026-09-08(백과 05)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>연사는 «모든 수주가 두산을 지나간다»고 했지만, 미국 대미투자 패키지 8기는 AP1000 6기 + APR1400 2기(NH, 백과 05) → 두산 몫은 6기에선 RPV·SG 위주, 2기에서만 풀 스코프<span class="src">(내 판단)</span></li>
+<li>설계(한전기술)는 AP1000에선 없거나 일부 → 연사가 그린 «부품마다 주인» 그림은 APR1400 기준에 가까움</li>
+</ul>
+<h2>3. 최근 뉴스·섹터 백과 대조</h2>
+<h3>3-1. 영상 이후 나온 일 (뉴스)</h3>
+<table>
+<thead>
+<tr>
+<th>날짜</th>
+<th>내용</th>
+<th>연사 주장과의 관계</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026-10-29</td>
+<td>한수원, 대우건설·두산에너빌리티 컨소시엄과 체코 시공 협상 최종 결렬. 2027-01 설명회 → 3~4월 입찰공고 → 7월 전 신규 시공사 계약 목표. 국내 업체만 대상</td>
+<td>«지난달 결렬» 일치. 두산은 주기기 공급사이자 결렬된 시공 컨소시엄 당사자</td>
+<td>한국일보(네이트)</td>
+</tr>
+<tr>
+<td>2026-11-09</td>
+<td>X-energy Long Mott(Xe-100 4기) 건설허가</td>
+<td>영상 시점엔 «착공» 전</td>
+<td>백과 05</td>
+</tr>
+<tr>
+<td>2026-12-11</td>
+<td>현대건설, 불가리아 코즐로두이 7·8 추가 계약(ESC+). 발주처 새 일정 = 2027 말 계약자, 2031 착공</td>
+<td>«착공 일정이 트리거»의 실제 일정이 길다는 사례</td>
+<td>하나 2026-12-15(백과 05)</td>
+</tr>
+<tr>
+<td>2026-12-15</td>
+<td>한-체코 두코바니 완수 재확인, 1조1,500억원 공급망 협력, 한수원-한전KPS 시운전 정비 협력 계약</td>
+<td>정비주 축과 연결</td>
+<td>하나 2026-12-15(백과 05)</td>
+</tr>
+<tr>
+<td>2026-12-17</td>
+<td>원전 공론화위 권고: 2040 수요 750TWh 이상이면 원전 비중 30~50%. 750TWh 기준 대형 3~18기 범위(서울신문), 상단 적용 시 최대 12기 안팎(이투데이)</td>
+<td>국내 신규 원전 «숫자»는 2027-01 12차 전기본 정부안에서 결정</td>
+<td>서울신문·이투데이·아시아투데이</td>
+</tr>
+</tbody>
+</table>
+<h3>3-2. 같은 시각 / 다른 시각 / 새 정보</h3>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th>내용</th>
+<th>근거</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>같은 시각</td>
+<td>2027은 «기대 → 수주 숫자» 검증 구간 = 연사의 «이야기 → 숫자»</td>
+<td>백과 05 머리 요약</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>미국 공백은 «운영»이 아니라 «짓고 만드는 능력», 한국은 단조·주기기·시공 빈칸으로 들어감</td>
+<td>백과 05 ④, KB 2026-06-01</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>1978년 이후 착공해 상업운전까지 간 미국 원전은 Vogtle 3·4 두 기뿐</td>
+<td>KB 2026-06-01(백과 05)</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>원전은 블루웨이브 영향이 제한적인 초당 분야(FY2026 에너지·수자원 세출법 하원 397–28, 상원 82–15)</td>
+<td>메리츠 2026-12-01(백과 05)</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>2030 미국 DC 비중은 8.0~11.7% — 연사 20%보다 낮음</td>
+<td>유안타 2026-04-02(백과 02)</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>한국 몫은 노형에 따라 1기당 5~6배 차이, AP1000 위주면 두산 몫은 RPV·SG</td>
+<td>키움 2026-09-08(백과 05)</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>SMR 3~4년은 목표. Darlington BWRX-300 1호기 2030-10 지연·77억 CAD 초과, 초도호기는 N차호기보다 30~50% 비쌈, 4세대는 HALEU 연료 병목</td>
+<td>에너지경제연구원 11-27·메리츠 12-01·하나 10-12(백과 05)</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>미국 AP1000 LLI 첫 발주 시점이 하우스마다 2026 하반기(KB·신한) ~ 2H27~2028(대신)로 갈림</td>
+<td>백과 10</td>
+</tr>
+<tr>
+<td>새 정보</td>
+<td>정비주로 수산인더스트리를 지목 — 백과 05 공급망 표에는 정비에 한전KPS만 있음</td>
+<td>원문</td>
+</tr>
+<tr>
+<td>새 정보</td>
+<td>두산에너빌리티 주가가 체코 결렬 달(10월) -34.6%, 11월 저가 38,400원</td>
+<td>네이버 월봉<span class="src">(내 계산)</span></td>
+</tr>
+<tr>
+<td>새 정보</td>
+<td>영상 이후 공론화 권고(30~50%)와 12차 전기본 정부안 일정(2027-01)</td>
+<td>뉴스 3-1</td>
+</tr>
+</tbody>
+</table>
+<h2>4. 언급 종목 (참고)</h2>
+<table>
+<thead>
+<tr>
+<th>종목</th>
+<th>코드</th>
+<th>버틀러 섹터·중분류</th>
+<th style="text-align: right;">시가총액(억원)</th>
+<th>연사 역할 구분</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>두산에너빌리티</td>
+<td>034020</td>
+<td>에너지·화력발전</td>
+<td style="text-align: right;">317,078</td>
+<td>원자로·증기발생기, 체코·미국 SMR 주단조</td>
+</tr>
+<tr>
+<td>한전기술</td>
+<td>052690</td>
+<td>에너지·원자력발전</td>
+<td style="text-align: right;">29,085</td>
+<td>설계</td>
+</tr>
+<tr>
+<td>한전KPS</td>
+<td>051600</td>
+<td>에너지·전기설비</td>
+<td style="text-align: right;">15,638</td>
+<td>60년 정비</td>
+</tr>
+<tr>
+<td>수산인더스트리</td>
+<td>126720</td>
+<td>에너지·원자력발전</td>
+<td style="text-align: right;">2,714</td>
+<td>정비</td>
+</tr>
+<tr>
+<td>현대건설</td>
+<td>000720</td>
+<td>건설·주택공사</td>
+<td style="text-align: right;">88,528</td>
+<td>미국 원전 시공(착공 일정이 트리거)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>시가총액은 버틀러 기업목록 스냅샷(2026-12-05). 두산에너빌리티 2026-12-18 종가 51,200원(네이버). PER·컨센서스는 이 노트에서 다루지 않음</li>
+<li>연사는 주가·밸류에이션에 대해 «10년 주가는 정책과 수주가 움직였다»는 말만 함</li>
+</ul>
+<h2>5. 리스크 (연사 논리 기준)</h2>
+<ul>
+<li><strong>수요 숫자 과대:</strong> AI 20%가 하우스 범위 상단을 넘음. 선거 뒤 미국 DC 규제로 2028년 증설 일부가 지연(대신, 백과 02) → 수요 «구조»는 맞아도 속도는 느려질 수 있음</li>
+<li><strong>잔고의 원전 비중:</strong> 두산 잔고 증가는 가스터빈·EPC가 주도. 원전 «숫자의 구간»이 오려면 체코 주기기 매출 인식과 미국 LLI·SMR 신규 수주가 필요</li>
+<li><strong>체코 일정:</strong> 신규 시공사 2027-07, 건설허가 신청 일정 영향(한수원은 인허가 업무 지연 인정) → 테믈린 3·4 추가 수주에도 영향 가능(뉴스)</li>
+<li><strong>노형 리스크:</strong> 미국 첫 물량이 AP1000이면 한국 몫은 RPV·SG 위주. 웨스팅하우스 합의(기당 1.75억$ 기술료·6.5억$ 구매 의무, 북미·EU 진출 제한)가 그대로면 APR1400 확장은 대미투자 사업에 한정(백과 05)</li>
+<li><strong>SMR 초도호기:</strong> 비용 초과·지연(Darlington), HALEU 연료, 시공사 철수(Natrium 벡텔, 유진) → «3~4년 건설»은 아직 검증 전</li>
+</ul>
+<section class="box warn"><h2>검증실</h2>
+<h3>이 해석이 틀릴 수 있는 곳</h3>
+<ol>
+<li><strong>«숫자의 구간 시작»의 기준이 원전이 아닐 수 있음.</strong> 연사는 두산 수주잔고 26조원을 원전 사이클의 증거로 썼지만 2026년 잔고 증가는 가스터빈·복합 EPC가 이끌었다(상반기 원자력 수주 3,000억원). 원전만의 «숫자»는 체코 주기기 매출과 미국 LLI 발주가 나와야 확인된다. 반대로 가스터빈도 같은 AI 전력 수요에서 나온 것이라 «AI 전력 → 두산 숫자»라는 큰 틀은 맞을 수 있다</li>
+<li><strong>주가 배수는 기준점에 따라 크게 달라짐.</strong> 수정주가 월말 종가로는 약 42배, 장중 저가·고가로는 약 65.6배, 2026-12-18 종가 기준으로는 2020-03 종가 대비 약 16.9배<span class="src">(내 계산)</span>. 연사의 45배가 어느 날을 끝점으로 했는지 밝히지 않아 «이번 사이클 45배»는 고점권 수치로 읽어야 함. 97% 하락은 2017년 이전 자료가 없어 확인 못함</li>
+<li><strong>시점이 섞였을 가능성.</strong> «올해 웨스팅하우스 로열티 논란»은 2025-08 보도로 원전주가 급락했던 일(연합뉴스 2025-08-20: 두산에너빌리티 8/19 -8.60%). 2026년에도 지재권 합의 개정 논의(백과 05: APR1400 미국 건설 «대미투자 사업에 한해 허용» 개정 추진, iM 09-28)가 있었으나 2026년 별도 급락 사건인지는 확인 못함. «3세대 대형 원전» 반복 인식 구간에서 설명이 빠졌을 수 있음</li>
+</ol>
+<h3>숫자 대조</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>연사</th>
+<th>외부·백과</th>
+<th>판정</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>미국 전기 중 AI 비중(2030)</td>
+<td>최대 20%</td>
+<td>DC 전체 8.0~11.7%(유안타, 백과 02)</td>
+<td>연사가 높음, 출처 불명</td>
+</tr>
+<tr>
+<td>용인 클러스터 전력</td>
+<td>원전 16기 분량</td>
+<td>16GW, «원전 16기 분량»(국민일보 2026-01-06, 그린포스트)</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>우라늄 1g</td>
+<td>석탄 3톤</td>
+<td>외부 대조 안 함</td>
+<td>교과서 수치로 둠</td>
+</tr>
+<tr>
+<td>APR1400 출력</td>
+<td>1,400MW</td>
+<td>1,400MW(iM, 백과 05)</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>SMR 건설 기간</td>
+<td>10년 → 3~4년</td>
+<td>대형 Vogtle 약 10년(유진) vs 14년(iM), NuScale 40개월 미만(하나)</td>
+<td>대체로 일치, 목표치</td>
+</tr>
+<tr>
+<td>4세대 착공</td>
+<td>테라파워·X-energy 착공</td>
+<td>Natrium 2026-04 착수, Xe-100 건설허가 2026-11-09</td>
+<td>테라파워 일치, X-energy는 영상 시점 착공 전</td>
+</tr>
+<tr>
+<td>미국 신규 원전</td>
+<td>1978년 이후 2기</td>
+<td>Vogtle 3·4 2기(KB, 백과 05)</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>미국 목표</td>
+<td>2050년까지 4배</td>
+<td>행정명령 400GW, 현재 운영 102.5GW(IAEA, 백과 05) → 약 3.9배<span class="src">(내 계산)</span></td>
+<td>일치</td>
+</tr>
+<tr>
+<td>중간선거</td>
+<td>하원 민주당</td>
+<td>블루웨이브, 원전 세출법 초당 가결(메리츠, 백과 05)</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>체코 본계약</td>
+<td>작년, 26조원, 16년 만</td>
+<td>2025-06 본계약 약 26조원(iM, 백과 05). 직전 수출 UAE 2009 → 16년<span class="src">(내 계산)</span></td>
+<td>일치</td>
+</tr>
+<tr>
+<td>웨스팅하우스 로열티 논란</td>
+<td>올해</td>
+<td>2025-08(연합뉴스·이데일리)</td>
+<td>연도 불일치(확인 필요)</td>
+</tr>
+<tr>
+<td>체코 시공협상 결렬</td>
+<td>지난달</td>
+<td>2026-10-28~29(한국일보)</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>주가 하락</td>
+<td>탈원전 9년 -97%</td>
+<td>2017-02 고가 → 2020-03 저가 -90.9%(2017 이후만)</td>
+<td>확인 불가</td>
+</tr>
+<tr>
+<td>주가 상승</td>
+<td>45배</td>
+<td>월말 종가 약 42.0배, 장중 약 65.6배</td>
+<td>대체로 일치</td>
+</tr>
+<tr>
+<td>두산 수주잔고</td>
+<td>26조원, 사상 최대</td>
+<td>3Q26 말 26조5,805억원(회사 발표, 블로터·조선비즈). 한국정경신문은 26조8,892억원(기준 차이 추정)</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>계약 → 매출 시차</td>
+<td>2~3년</td>
+<td>AP1000 RV 42~54개월·SG 36~48개월(신한, 백과 05)</td>
+<td>대형 주기기는 더 길 수 있음</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box mint"><h2>핵심 결론</h2>
+<ul>
+<li>연사의 뼈대(AI 전력 수요 → 원전 재조명 → 미국 공백을 한국 공급망이 채움 → 2027부터 숫자로 검증)는 섹터 백과에 쌓인 하우스 시각과 같다</li>
+<li>숫자는 대부분 맞다: 용인 16GW, 미국 1978년 이후 2기, 2050 4배, 체코 26조원, 두산 수주잔고 26조원. 다만 «AI 20%»는 하우스 범위보다 높고, «올해 로열티 논란»은 2025년 일, «X-energy 착공»은 영상 시점엔 이르다</li>
+<li>두산 수주잔고 26조원의 2026년 증가분은 가스터빈·EPC가 주도했다. 원전만의 «숫자»는 체코 주기기 매출, 미국 LLI·SMR 주단조 수주에서 확인해야 한다</li>
+<li>한국 몫은 노형이 정한다: 미국 8기 중 6기가 AP1000이면 두산은 RPV·SG 위주, 한전기술 설계 몫은 작다. 국내 신규 원전 기수는 2027-01 12차 전기본 정부안에서 나온다(공론화 권고 30~50%)</li>
+<li><strong>한 줄:</strong><mark> «이야기 → 숫자»라는 연사의 틀은 백과와 같지만, 지금 두산 숫자를 끌어올린 건 가스터빈이고 원전 숫자는 체코·미국 LLI·12차 전기본이 정해지는 2027년에야 나온다</mark></li>
+</ul>
+</section><h2>부록 A. 용어 설명집</h2>
+<table>
+<thead>
+<tr>
+<th>약어·용어</th>
+<th>원어</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>핵분열</td>
+<td>Nuclear Fission</td>
+<td>무거운 원자핵이 중성자를 맞고 둘로 갈라지며 열을 내는 반응</td>
+</tr>
+<tr>
+<td>연쇄 반응</td>
+<td>Chain Reaction</td>
+<td>분열에서 나온 중성자가 다음 핵을 쪼개며 반응이 이어지는 것</td>
+</tr>
+<tr>
+<td>제어봉</td>
+<td>Control Rod</td>
+<td>중성자를 흡수해 원자로 출력을 조절·정지하는 봉</td>
+</tr>
+<tr>
+<td>증기발생기</td>
+<td>Steam Generator (SG)</td>
+<td>원자로 열로 2차측 물을 끓여 증기를 만드는 대형 주기기</td>
+</tr>
+<tr>
+<td>RPV</td>
+<td>Reactor Pressure Vessel</td>
+<td>원자로 압력용기</td>
+</tr>
+<tr>
+<td>주단조</td>
+<td>Casting &amp; Forging</td>
+<td>쇳물을 부어 만드는 주조와 두드려 만드는 단조, 원자로 용기 등 대형 부품 소재</td>
+</tr>
+<tr>
+<td>APR1400</td>
+<td>Advanced Power Reactor 1400</td>
+<td>한국형 3세대 가압경수로, 1,400MW</td>
+</tr>
+<tr>
+<td>AP1000</td>
+<td>Advanced Passive 1000</td>
+<td>웨스팅하우스 3세대 가압경수로, 약 1,117MWe</td>
+</tr>
+<tr>
+<td>SMR</td>
+<td>Small Modular Reactor</td>
+<td>소형모듈원자로, 대략 300MW 이하</td>
+</tr>
+<tr>
+<td>피동 안전</td>
+<td>Passive Safety</td>
+<td>전원·펌프 없이 자연순환·중력으로 냉각되는 안전 설계</td>
+</tr>
+<tr>
+<td>4세대 원자로</td>
+<td>Generation IV</td>
+<td>소듐·헬륨·용융염 등 물이 아닌 냉각재를 쓰는 차세대 노형(Natrium·Xe-100 등)</td>
+</tr>
+<tr>
+<td>HALEU</td>
+<td>High-Assay Low-Enriched Uranium</td>
+<td>농축도 5~20% 우라늄, 4세대 노형 연료</td>
+</tr>
+<tr>
+<td>LLI</td>
+<td>Long Lead Item</td>
+<td>제작 기간이 긴 기자재(원자로용기·증기발생기 등) 선발주 품목</td>
+</tr>
+<tr>
+<td>FID</td>
+<td>Final Investment Decision</td>
+<td>최종 투자 결정</td>
+</tr>
+<tr>
+<td>EPC</td>
+<td>Engineering, Procurement, Construction</td>
+<td>설계·조달·시공 일괄 계약</td>
+</tr>
+<tr>
+<td>수주잔고</td>
+<td>Order Backlog</td>
+<td>계약했지만 아직 매출로 인식하지 않은 금액</td>
+</tr>
+<tr>
+<td>전기본</td>
+<td>전력수급기본계획</td>
+<td>정부의 2년 주기 15년 전력 수급 계획</td>
+</tr>
+<tr>
+<td>공론화위원회</td>
+<td>-</td>
+<td>시민참여단 숙의로 정책 권고안을 내는 자문기구</td>
+</tr>
+<tr>
+<td>수정주가</td>
+<td>Adjusted Price</td>
+<td>액면분할·증자 등을 반영해 과거 주가를 현재 기준으로 고친 값</td>
+</tr>
+</tbody>
+</table>
+<h2>부록 B. 출처</h2>
+<ul>
+<li>원문: 2026-11-04 AI 시대 원자력 산업과 투자 포인트 (팀 이너프, enough, 메시지 18078, 2026-11-04 18:50, 영상 <code>원자력_산업스터디_영상_2611_v9.mp4</code> 약 4분 받아쓰기)</li>
+<li>뉴스: 연합뉴스 2025-08-20(웨스팅하우스 합의 논란) · 이데일리(50년 로열티) · 헤럴드경제 2025-08-19 · 한국일보(네이트) 2026-10-30(체코 시공 결렬) · 조선비즈 2026-10-29 · 블로터 2026-10-29 · 더퍼블릭(상반기 수주 구성) · 한국정경신문 2026-12-17 · 국민일보 2026-01-06 · 그린포스트코리아(용인 16GW) · 서울신문 2026-12-18 · 이투데이(공론화 권고) · 아시아투데이 2026-12-17 · 연합뉴스 2026-12-17</li>
+<li>주가: 네이버 금융 월봉 수정주가(두산에너빌리티 034020, 2017-01 ~ 2026-12-18)</li>
+<li>종목 정보: <code>_원자료/버틀러/기업목록.json</code>(2026-12-05 스냅샷)</li>
+<li>섹터 백과: <code>산업의 이해/에너지/05_에너지_원자력</code>(①~⑤) · <code>02_에너지_전력수요</code> · <code>10_에너지_하우스시각_변경이력</code>(q7) · <code>11_에너지_트래킹캘린더</code>(원전)</li>
+<li>백과가 인용한 증권사: KB 2026-06-01 · 신한 2026-06-25·11-09 · iM 2025-12-01·2026-09-28 · 키움 2026-09-08 · NH 2026-11-16 · 대신 2026-10-30·12-14 · 하나 2026-10-12·12-15 · 메리츠 2026-12-01 · 유진 2026-09-21 · 유안타 2026-04-02 · LS 2026-06-30 · 에너지경제연구원 2026-11-27</li>
+</ul><script type="module">import m from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";m.initialize({startOnLoad:true,theme:"base",themeVariables:{primaryColor:"#eaf2fd",primaryBorderColor:"#2f6fbf",lineColor:"#555",fontFamily:"-apple-system,Apple SD Gothic Neo,sans-serif"}});</script></body></html>
