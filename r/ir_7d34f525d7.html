@@ -1,0 +1,881 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>[반도체] 세미나 · 메모리 현물가보다 AI 연구소 검증, 학습 연산 75~80%</title><style>
+:root{--ink:#222;--mut:#555;--line:#e3e6ea;--blue:#2f6fbf;--pink:#c2185b;--mint:#e9f7f2;--mintb:#3aa57a;
+--info:#eaf2fd;--infob:#3b7dd8;--warn:#fff4e5;--warnb:#e08a00;--mark:#fff3a3}
+*{box-sizing:border-box}
+body{font-family:-apple-system,"Pretendard","Apple SD Gothic Neo",sans-serif;background:#fff;color:var(--ink);
+max-width:860px;margin:0 auto;padding:36px 20px 80px;line-height:1.75;font-size:16px}
+h1{font-size:28px;line-height:1.35;margin:0 0 20px;letter-spacing:-.3px}
+h2{font-size:22px;color:var(--ink);margin:44px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:18px;color:var(--blue);margin:28px 0 10px}
+p{margin:8px 0}ul,ol{padding-left:22px;margin:8px 0}li{margin:5px 0}li>ul{margin:3px 0}
+strong{font-weight:700}
+li>strong:first-child,p>strong:first-child{color:var(--pink)}
+.src{color:var(--pink);font-weight:600;font-size:.92em}
+mark{background:var(--mark);padding:0 2px;border-radius:2px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#f4f6f8;font-weight:700}tr:nth-child(even) td{background:#fafbfc}
+blockquote{border-left:4px solid var(--infob);background:var(--info);margin:12px 0;padding:8px 14px;border-radius:0 6px 6px 0}
+code{background:#f2f3f5;padding:1px 5px;border-radius:4px;font-size:.9em}
+a{color:var(--blue)}
+.box{border-radius:10px;padding:6px 20px 12px;margin:22px 0;border:1px solid}
+.box>h2{border:0;margin:12px 0 6px;font-size:19px;padding:0}
+.box.mint{background:var(--mint);border-color:#bfe6d6}.box.mint>h2{color:var(--mintb)}
+.box.info{background:var(--info);border-color:#c9dcf7}.box.info>h2{color:var(--infob)}
+.box.warn{background:var(--warn);border-color:#f3d8a8}.box.warn>h2{color:var(--warnb)}
+.box table td{background:#fff}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:22px 0;background:#fbfcfd}
+.kpi .kt{font-weight:700;font-size:17px}.kpi .ks{color:var(--mut);font-size:13.5px;margin-bottom:12px}
+.kpi .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi .c{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .l{font-size:13px;color:var(--mut)}.kpi .v{font-size:26px;font-weight:800;color:var(--blue);line-height:1.3}
+.kpi .d{font-size:12.5px;color:var(--mut)}
+.chart{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:20px 0;background:#fff}
+.chart .ct{font-weight:700}.chart .cs{color:var(--mut);font-size:13px}
+.chart svg{width:100%;height:auto;display:block;margin-top:6px}
+pre.mermaid{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+</style></head><body><h1>반도체·AI 산업 연말 시황 세미나 정리 — 2026-12-19</h1>
+<blockquote>
+<p>원자료는 같은 노션 페이지(«261219»)를 두 방이 따로 보관한 원문 두 개다. 이 정리는 그중 반도체·AI 부분, 즉 호스트(김용태 상무)의 연말 시황 코멘트와 연사(노근창 대표, 세미콘리서치랩) 강연만 다룬다. 노션 메모를 옮기고, 노션에 첨부된 연사 발표 자료(PDF 74쪽)로 숫자를 보강·대조했다. 표시: (호스트) = 김용태 상무 발언 메모 / (연사) = 노근창 대표 발언 메모 / (자료) = 연사 발표 자료 PDF / (백과) = 섹터 백과에 쌓인 증권사 리포트 값 / (뉴스) = 외부 보도·시세 / (계산) = 내 계산. 연사·호스트 의견은 그들의 의견이고, 이 정리는 의견을 더하지 않는다.</p>
+</blockquote>
+<section class="box mint"><h2>핵심 요약</h2>
+<ul>
+<li><strong>한 줄:</strong><mark> 연사는 반도체 주가가 <mark>실적이 아니라 «전방(AI 연구소)에 대한 의심» 때문에 빠졌다</mark>고 보고, 데이터센터 연산의 75~80%가 새 모델 학습에 쓰이니 매출 둔화만으로 발주가 멈추진 않는다고 했다(연사). 호스트는 1월 말 빅테크 실적에서 나올 수 있는 CAPEX 둔화 발언을 가장 두려운 변수로 꼽았다(호스트).</mark></li>
+<li><strong>가장 두려운 시나리오 (호스트):</strong> ① 빅테크 CAPEX 둔화 발언 — 1월 말 실적 발표에서 한 곳이라도 뉘앙스가 바뀌면 «마지막 한 방»이 남아 있을 수 있다. ② 반도체 가격 하락 지속 — «D램 좋고 낸드 나쁘다»는 컨센서스와 달리 가격이 계속 흘러내릴 가능성.</li>
+<li><strong>주방 비유 (연사·자료):</strong> AI 연구소 = 요리사, 데이터센터 = 주방, 반도체 = 조리도구·재료. 앤트로픽은 연산의 75%를 새 모델 학습, 25%를 고객 서비스(추론)에 쓴다(자료 6쪽). 메모는 «학습 75~80%, 서빙 20~25%».</li>
+<li><strong>앤트로픽 (연사·자료):</strong> 분기 매출 4Q26F 200억 달러(자료). 성장률은 3Q 전분기 대비 47% → 4Q 14%로 둔화(자료 문구). 연사는 «앤트로픽이 무너지면 삼성·하이닉스 주가도 못 간다»고 했다.</li>
+<li><strong>엔비디아 사면초가 (연사):</strong> 커스텀 칩 확대, 중국 밀수 의혹, CUDA·NVLink 해자 약화 → 누가 이기든 다 만드는 TSMC, 싸고 성능 비슷한 TPU의 알파벳을 더 좋게 봤다. TSMC 파운드리 점유율 2026F 73.8% → 2027F 76.9%, 삼성 5.8% → 5.0%(자료 39쪽).</li>
+<li><strong>메모리 현물가 (연사):</strong> 현물 시장은 D램 약 1%, 낸드 약 3%라 «서사»일 뿐이고 삼성·하이닉스 실적은 잘 나온다는 입장. HBM 시장 2026F 607억 → 2027F 2,014억 달러(자료 52쪽).</li>
+<li><strong>장비 (연사):</strong> 사이클에서 가장 마지막에 꺾일 업종. 영업이익률 30% 넘는 곳이 독보적 회사라는 판별법을 제시.</li>
+<li><strong>삼성·하이닉스 (자료):</strong> 연사 추정 2027F 영업이익 삼성전자 569.4조 원, SK하이닉스 437.4조 원(자료 70·73쪽). 삼성은 27년 BPS 약 18만 원 기준 PBR 1배 수준이라는 설명(연사).</li>
+<li><strong>주의:</strong> 노션 메모의 «SK하이닉스 27년 영업이익 약 43조로 들림»은 발표 자료 437.4조 원과 한 자릿수 차이다. 받아쓰기 오류로 보고 자료 값을 쓴다(검증실 참고).</li>
+<li><strong>주의:</strong> 같은 날 최근 지표는 연사 쪽 반대 방향을 가리킨다. DDR5 16Gb 현물 평균 12/18 51.33달러(하루 −1.28%), DDR5 서버 모듈 32GB 주간 평균 −12.78%(뉴스, DRAMeXchange).</li>
+</ul>
+<div class="kpi"><div class="kt">반도체·AI 연말 시황 세미나 핵심 숫자</div><div class="ks">2026-12-19 세미나 · 노션 메모 + 연사 발표 자료 74쪽</div><div class="g"><div class="c"><div class="l">학습에 쓰는 연산</div><div class="v">75%</div><div class="d">앤트로픽 연산 자원 중 새 모델 학습 몫, 나머지 25%가 고객 서비스 (자료 6쪽)</div></div><div class="c"><div class="l">메모리 현물 시장 비중</div><div class="v">D램 약 1%</div><div class="d">낸드는 약 3%, 대만·중국 트레이딩 시장 (연사)</div></div><div class="c"><div class="l">2027F HBM 시장</div><div class="v">2,014억 달러</div><div class="d">2026F 607억 달러에서 약 3.3배 (자료 52쪽, TrendForce)</div></div><div class="c"><div class="l">2027F TSMC 점유율</div><div class="v">76.9%</div><div class="d">파운드리 매출 기준, 삼성 파운드리 5.0% (자료 39쪽)</div></div></div></div>
+</section><section class="box mint"><h2>시장의 시각 vs 연사 설명</h2>
+<table>
+<thead>
+<tr>
+<th>시장이 보는 것</th>
+<th>연사 설명</th>
+<th>남는 확인 사항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AI 연구소 매출 성장이 꺾였으니 데이터센터 발주도 줄어든다</td>
+<td>연산의 75~80%는 새 모델 학습. 손님이 잠깐 줄어도 다음 메뉴를 만들려면 주방 확장은 계속된다(연사)</td>
+<td>새 모델 출시 뒤 시장 반응(연사가 꼽은 «꺾이는 신호»)</td>
+</tr>
+<tr>
+<td>메모리 현물가가 빠지니 사이클이 꺾인다</td>
+<td>현물은 D램 약 1%·낸드 약 3% 시장. 스마트폰·PC 메모리도 90% 이상 고정가 계약(연사)</td>
+<td>1Q27 고정가 방향, 춘절 전후 현물 반등 여부</td>
+</tr>
+<tr>
+<td>엔비디아가 AI 반도체의 승자</td>
+<td>고객이 자체 칩으로 이동, 앤트로픽 칩 구성은 29년 구글이 더 많아짐(연사)</td>
+<td>1월 빅테크 실적에서 자체 칩 비중 언급</td>
+</tr>
+<tr>
+<td>중국 클라우드의 LTA 재협상 = 수요 붕괴</td>
+<td>재협상 요구는 사실이나 초과수요라 영향 미미(연사)</td>
+<td>하이닉스·삼성 4Q 실적 발표의 중국 언급</td>
+</tr>
+<tr>
+<td>네오클라우드 부진 = AI 투자 축소</td>
+<td>네오클라우드는 이자비용이 영업이익의 약 2배라 구조조정 예상, 수혜는 오라클·메타(연사)</td>
+<td>코어위브 등 차입 조건</td>
+</tr>
+<tr>
+<td>빅테크 CAPEX는 계속 는다</td>
+<td>호스트는 «꺾는다»는 말이 나올 확률이 높다고 봄(호스트). 연사는 아마존 등이 28년 가동분까지 예약했다고 봄(연사)</td>
+<td>1월 말 빅테크 실적의 2027 CAPEX 가이던스</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box info"><h2>자료 안내</h2>
+<ul>
+<li><strong>원자료:</strong> 같은 노션 페이지 «261219»(https://dapper-timbale-1a8.notion.site/261219-43b9d9ec0de08095be42fae1aa11c353)를 두 방이 보관했다.</li>
+<li>원문: 2026-12-19 반도체·AI 산업 연말 시황 세미나 — 팀 이너프 자료방, 재만 게시(2026-12-19 21:45, 메시지 24783), 19,393자</li>
+<li>원문2: 2026-12-19 반도체·AI 투자 세미나 연말 시황 코멘트 — 팀 이너프 방, enough 게시(2026-12-19 15:50, 메시지 25342), 19,362자</li>
+<li>두 원문의 본문(노션 링크 본문)은 글자 하나까지 같다. 차이는 머리말·게시 정보뿐(검증실 숫자 대조 참고).</li>
+<li><strong>작성자:</strong> 노션 메모는 세미나 참석자가 녹음을 듣고 정리한 노트다(작성자 이름 표기 없음). «연사 개인 의견·전망 위주, 회사 측 발언(삼성 사업계획 등)도 연사가 전해 들은 내용»이라는 메모 자체의 단서가 붙어 있다.</li>
+<li><strong>이 정리의 범위:</strong> 노션 페이지에는 토글 4개가 있다 — 김용태 상무(호스트 코멘트), 노근창 대표(반도체·AI 강연), 배기연(메리츠, 조선·방산), 양승수(메리츠, 전자기기). 이 노트는 앞의 둘만 다룬다. 조선·방산과 전자기기 부분은 원문에 그대로 있다.</li>
+<li><strong>노션 보강:</strong> 노션 API(<code>loadPageChunk</code>·<code>syncRecordValues</code>)로 토글 안 코드 블록 두 개를 받아 원문과 대조했고, 원문에 잘린 곳은 없었다. 첨부 <code>노근창(12월19일).pdf</code>(74쪽, 7.8MiB)는 서명 URL로 받아 글자를 뽑았다. 첨부 음성 <code>김용태_상무님.m4a</code>, <code>노근창_위원님.m4a</code>는 받아쓰지 않았다. 원문 노트는 고치지 않았다.</li>
+<li><strong>연사:</strong> 노근창 대표(㈜세미콘리서치랩 대표이사 애널리스트). 메모 기준 여의도 리서치센터장 10년 이상 출신, 최근 독립.</li>
+<li><strong>표시 규칙:</strong> (호스트) / (연사) / (자료) / (백과) / (뉴스) / (계산). DART 대조 없음(산업 세미나). 음성 인식 정정 목록은 해당 없음(메모만 받음). 다만 메모와 발표 자료가 다른 숫자는 검증실에 모았다.</li>
+<li><strong>외부 자료:</strong> <a href="https://www.dramexchange.com/">DRAMeXchange 현물가(2026-12-18)</a> · <a href="https://www.trendforce.com/price/dram/dram_spot">TrendForce DRAM 현물가</a> · <a href="https://memoryindex.io/dram-prices">memoryindex — DDR5 현물 4주 추이(2026-12-16 기준)</a> · <a href="https://in.investing.com/news/stock-market-news/goldman-says-consensus-2027-hyperscaler-capex-estimates-are-too-conservative-5450726">Investing.com — 골드만삭스, 2027 하이퍼스케일러 CAPEX 컨센서스(2026-06-11)</a>. 섹터 백과 <code>02_메모리_DRAM_HBM</code>, <code>03_메모리_NAND</code>, <code>05_반도체파운드리</code>, <code>07_반도체장비</code>.</li>
+</ul>
+</section><h2>1. 연사 주장 흐름</h2>
+<pre class="mermaid">flowchart LR
+  A[&quot;반도체 주가 하락&lt;br/&gt;실적 아닌 전방 의심&quot;] --&gt; B[&quot;AI 연구소&lt;br/&gt;앤트로픽 매출 둔화&quot;]
+  B --&gt; C[&quot;그래도 연산 75~80%는&lt;br/&gt;새 모델 학습&quot;]
+  C --&gt; D[&quot;데이터센터 발주 지속&lt;br/&gt;28년 가동분까지 예약&quot;]
+  D --&gt; E[&quot;TSMC·알파벳&lt;br/&gt;누가 이기든 만드는 쪽&quot;]
+  D --&gt; F[&quot;메모리&lt;br/&gt;서버 D램·HBM&quot;]
+  D --&gt; G[&quot;전공정 장비&lt;br/&gt;가장 늦게 꺾임&quot;]
+  F --&gt; H[&quot;현물가 하락은&lt;br/&gt;1~3% 시장의 서사&quot;]
+  B -.-&gt;|&quot;꺾이는 신호&quot;| I[&quot;새 모델이&lt;br/&gt;시장을 실망시킬 때&quot;]
+</pre>
+<ul>
+<li>연사의 출발점: 반도체 주가는 실적이 아니라 «전방(AI 연구소) 의심» 때문에 빠졌다 → 실적·밸류에이션보다 전방 검증이 먼저(연사).</li>
+<li>탑픽(연사): 앤트로픽 · 알파벳 · TSMC · 삼성전자 + 글로벌 전공정 장비(ASML·AMAT·램리서치·KLA·TEL).</li>
+<li>매도 신호(연사): 새 모델이 시장을 실망시키는 신호가 나올 때. 아직은 새 모델이 나올 때마다 놀라는 단계라고 봤다.</li>
+</ul>
+<h2>2. 호스트 연말 코멘트 (김용태 상무)</h2>
+<h3>2-1. 가장 두려운 시나리오 2가지 (호스트)</h3>
+<ul>
+<li><strong>빅테크 CAPEX 둔화 발언:</strong> 아직 «CAPEX 꺾는다»는 말은 안 나왔지만 나올 확률이 높다고 봤다. 1월 말 빅테크 실적 발표에서 누구 하나라도 뉘앙스가 살짝만 달라져도 추가 충격이 남아 있을 수 있다. 이미 상당 부분 가격에 반영됐더라도 «마지막 원투는 남았다»는 시각.</li>
+<li><strong>반도체 가격 하락 지속:</strong> 지금은 현물가 얘기지만, «D램 좋고 낸드 나쁘다»는 컨센서스와 달리 반도체 가격이 계속 흘러내릴 가능성.</li>
+</ul>
+<h3>2-2. 27년에 좋게 보는 쪽 (호스트 의견)</h3>
+<ul>
+<li>반도체 가격이 빠지면 유리한 쪽 = 빅테크 7. 반도체를 싸게 사서 쓰는 입장이기 때문.</li>
+<li>메타(좋게 봄), 스페이스X(길게 보고 살 종목), 앤트로픽(나스닥100 편입, 상승 중), 모더나(바이오 중 좋게 봄).</li>
+</ul>
+<h3>2-3. 한국 시장 — «모르겠다» (호스트)</h3>
+<ul>
+<li>전기전자·SDS·MCNS·로봇 중 무엇이 오를지 판단하기 매우 어렵다고 했다.</li>
+<li>대응은 박스권 트레이딩: 지수 5,000 하단 / 5,500 상단으로 잡고 하단 근처에서 사고 상단 근처에서 파는 식. 종목 고르기 싫으면 인덱스로.</li>
+<li>시황마다 «반도체 가격 하락은 이제 시작»이라고 하니 스스로 많이 보고 판단하라는 조언.</li>
+<li>호스트의 «가격 하락 지속» 우려는 다음 절 연사의 «현물가는 서사» 주장과 방향이 반대다. 같은 세미나 안의 이견으로 그대로 옮긴다.</li>
+</ul>
+<h2>3. AI 산업 구조 — 식당 비유</h2>
+<h3>3-1. 누가 무엇을 맡나 (연사·자료 5쪽)</h3>
+<table>
+<thead>
+<tr>
+<th>식당</th>
+<th>AI 산업</th>
+<th>예</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>주인·요리사</td>
+<td>AI 연구소</td>
+<td>앤트로픽, 오픈AI</td>
+</tr>
+<tr>
+<td>손님</td>
+<td>기업·개인(토큰 소비), 요즘은 AI 에이전트</td>
+<td>B2B, B2C</td>
+</tr>
+<tr>
+<td>주방</td>
+<td>데이터센터</td>
+<td>하이퍼스케일러, 네오클라우드</td>
+</tr>
+<tr>
+<td>조리도구·재료</td>
+<td>연산 칩·메모리·패키징·장비</td>
+<td>가속기·CPU, 메모리, CoWoS, 장비</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>주방이 모자라니 앞 단계가 다 병목(공급 부족)이다(연사).</li>
+<li>발표 자료 5쪽 제목은 «시장의 관심은 공급 병목에서 토큰 수요로 변화». 최종 소비자의 생산성·만족도가 오르면 토큰 사용이 늘고 → AI 연구소는 더 많은 주방이 필요하다는 논리(자료).</li>
+</ul>
+<h3>3-2. 주방은 어디에 쓰이나 (연사·자료 6쪽)</h3>
+<div class="chart"><div class="ct">앤트로픽 연산 자원 배분 — 학습이 4분의 3</div><div class="cs">자료 6쪽(세미콘리서치랩, Anthropic). 메모는 학습 75~80%, 서빙 20~25%</div><svg viewBox="0 0 760 88" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">새 모델 학습</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">75%</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">고객 추론 서비스</text><rect x="170" y="48" width="146.7" height="22" rx="3" fill="#2f6fbf"/><text x="324.7" y="64" font-size="13" fill="#222">25%</text></svg></div>
+<ul>
+<li>AI 연구소는 연산 용량의 75% 이상을 자체 모델 학습에, 25%를 고객 추론 서비스에 쓴다(자료).</li>
+<li>그래서 «매출 둔화 → 데이터센터 발주 취소»라는 시장 걱정은 산업을 잘 몰라서 하는 걱정이라는 시각(연사).</li>
+<li>아마존 등은 28년 가동분 데이터센터까지 예약이 끝났다(연사).</li>
+<li>꺾이는 신호: 새 모델(신메뉴)을 냈는데 시장 반응이 별로일 때(연사).</li>
+</ul>
+<h2>4. AI 연구소 — 앤트로픽이 핵심</h2>
+<h3>4-1. 매출과 성장률 (자료 3쪽)</h3>
+<div class="chart"><div class="ct">앤트로픽 분기 매출과 전분기 대비 증가율</div><div class="cs">매출은 자료 3쪽 그림 값(4Q26은 연사 전망 F). 증가율은 그림 값으로 계산. 자료 본문은 4Q 증가율을 14%로 적음</div><svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><line x1="60" x2="700" y1="290.0" y2="290.0" stroke="#e3e6ea"/><text x="52" y="294.0" font-size="12" text-anchor="end" fill="#555">0</text><line x1="60" x2="700" y1="222.5" y2="222.5" stroke="#e3e6ea"/><text x="52" y="226.5" font-size="12" text-anchor="end" fill="#555">6.2</text><line x1="60" x2="700" y1="155.0" y2="155.0" stroke="#e3e6ea"/><text x="52" y="159.0" font-size="12" text-anchor="end" fill="#555">12.5</text><line x1="60" x2="700" y1="87.5" y2="87.5" stroke="#e3e6ea"/><text x="52" y="91.5" font-size="12" text-anchor="end" fill="#555">18.8</text><line x1="60" x2="700" y1="20.0" y2="20.0" stroke="#e3e6ea"/><text x="52" y="24.0" font-size="12" text-anchor="end" fill="#555">25</text><text x="708" y="294.0" font-size="12" fill="#c2185b">0%</text><text x="708" y="226.5" font-size="12" fill="#c2185b">50%</text><text x="708" y="159.0" font-size="12" fill="#c2185b">100%</text><text x="708" y="91.5" font-size="12" fill="#c2185b">150%</text><text x="708" y="24.0" font-size="12" fill="#c2185b">200%</text><rect x="80.1" y="281.4" width="51.2" height="8.6" rx="3" fill="#2f6fbf"/><text x="105.7" y="275.4" font-size="12" text-anchor="middle" fill="#222">0.8</text><text x="105.7" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q25</text><rect x="171.5" y="274.9" width="51.2" height="15.1" rx="3" fill="#2f6fbf"/><text x="197.1" y="268.9" font-size="12" text-anchor="middle" fill="#222">1.4</text><text x="197.1" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q25</text><rect x="263.0" y="268.4" width="51.2" height="21.6" rx="3" fill="#2f6fbf"/><text x="288.6" y="262.4" font-size="12" text-anchor="middle" fill="#222">2</text><text x="288.6" y="308" font-size="12.5" text-anchor="middle" fill="#222">4Q25</text><rect x="354.4" y="239.2" width="51.2" height="50.8" rx="3" fill="#2f6fbf"/><text x="380.0" y="233.2" font-size="12" text-anchor="middle" fill="#222">4.7</text><text x="380.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">1Q26</text><rect x="445.8" y="164.7" width="51.2" height="125.3" rx="3" fill="#2f6fbf"/><text x="471.4" y="158.7" font-size="12" text-anchor="middle" fill="#222">11.6</text><text x="471.4" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q26</text><rect x="537.3" y="106.4" width="51.2" height="183.6" rx="3" fill="#2f6fbf"/><text x="562.9" y="100.4" font-size="12" text-anchor="middle" fill="#222">17</text><text x="562.9" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q26</text><rect x="628.7" y="74.0" width="51.2" height="216.0" rx="3" fill="#a9c6ec"/><text x="654.3" y="68.0" font-size="12" text-anchor="middle" fill="#222">20</text><text x="654.3" y="308" font-size="12.5" text-anchor="middle" fill="#222">4Q26E</text><polyline fill="none" stroke="#c2185b" stroke-width="2.5" points="105.7,155.0 197.1,188.8 288.6,231.9 380.0,107.8 471.4,91.6 562.9,226.6 654.3,265.7"/><circle cx="105.7" cy="155.0" r="4" fill="#c2185b"/><text x="105.7" y="146.0" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">100%</text><circle cx="197.1" cy="188.8" r="4" fill="#c2185b"/><text x="197.1" y="179.8" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">75%</text><circle cx="288.6" cy="231.9" r="4" fill="#c2185b"/><text x="288.6" y="222.9" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">43%</text><circle cx="380.0" cy="107.8" r="4" fill="#c2185b"/><text x="380.0" y="98.8" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">135%</text><circle cx="471.4" cy="91.6" r="4" fill="#c2185b"/><text x="471.4" y="82.6" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">147%</text><circle cx="562.9" cy="226.6" r="4" fill="#c2185b"/><text x="562.9" y="217.6" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">47%</text><circle cx="654.3" cy="265.7" r="4" fill="#c2185b"/><text x="654.3" y="256.7" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">18%</text><rect x="60" y="318" width="12" height="12" fill="#2f6fbf"/><text x="78" y="328" font-size="12.5">매출(십억 달러)</text><line x1="250" x2="270" y1="324" y2="324" stroke="#c2185b" stroke-width="2.5"/><text x="276" y="328" font-size="12.5">전분기 대비(%, 계산)</text></svg></div>
+<table>
+<thead>
+<tr>
+<th>분기</th>
+<th style="text-align: right;">앤트로픽</th>
+<th style="text-align: right;">오픈AI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1Q25</td>
+<td style="text-align: right;">0.4</td>
+<td style="text-align: right;">2.2</td>
+</tr>
+<tr>
+<td>4Q25</td>
+<td style="text-align: right;">2.0</td>
+<td style="text-align: right;">4.9</td>
+</tr>
+<tr>
+<td>1Q26</td>
+<td style="text-align: right;">4.7</td>
+<td style="text-align: right;">5.7</td>
+</tr>
+<tr>
+<td>2Q26</td>
+<td style="text-align: right;">11.6</td>
+<td style="text-align: right;">6.7</td>
+</tr>
+<tr>
+<td>3Q26</td>
+<td style="text-align: right;">17.0</td>
+<td style="text-align: right;">10.0</td>
+</tr>
+<tr>
+<td>4Q26F</td>
+<td style="text-align: right;">20.0</td>
+<td style="text-align: right;">12.5</td>
+</tr>
+</tbody>
+</table>
+<p>단위: 십억 달러, 자료 3쪽(세미콘리서치랩).</p>
+<ul>
+<li>4Q 매출 증가율 둔화: 앤트로픽 3Q 47% → 4Q 14%(자료 문구). 메모는 «분기 140% → 20%대». 오픈AI는 GPT-6.2 출시 부진으로 11월부터 매출 정체(자료).</li>
+<li>다만 양사 모두 중국 기업의 «증류(남의 모델 답을 베껴 학습)»를 막는 조치가 있었으니 둔화를 비관할 단계는 아니라는 해석(자료).</li>
+<li>2025년까지는 오픈AI 매출이 많았지만 Claude Code 확대로 앤트로픽이 역전(자료). 동력은 AI 코딩, 기업 시장 우선 공략(연사).</li>
+<li>연환산 매출(ARR): 자료는 앤트로픽 800억 달러, 오픈AI 500억 달러. 메모는 «12월 기준 연환산 1천억불 돌파»(검증실 참고).</li>
+<li>보유 현금: 앤트로픽 약 2,300억 달러, 오픈AI 약 1,300억 달러(자료 10쪽). 메모는 앤트로픽 2,400억 달러.</li>
+<li>2030년까지 연산 수요: 앤트로픽 9,000억 달러, 오픈AI 7,500억 달러(자료 10쪽). 두 회사는 상장 뒤 자체 AI 데이터센터를 지을 것으로 예상(자료).</li>
+<li>앤트로픽 26년 11월 상장 → 공개 정보가 늘어 전방 검증이 쉬워졌다. 오픈AI는 27년 상반기 상장 추진 예상(연사).</li>
+<li>«앤트로픽이 무너지면 삼성·하이닉스 주가도 못 간다»(연사).</li>
+</ul>
+<h3>4-2. 다음 메뉴 후보 (연사·자료 7쪽)</h3>
+<ul>
+<li>이미 성공한 메뉴: AI 코딩, 챗봇, 예약(에이전트형). 피지컬 AI 중에선 자율주행(자료).</li>
+<li>준비 중: 사이버보안(26년 시장 약 2,440억 달러, AI 에이전트도 보안 필요), 신약 개발, 로보틱스(앤트로픽-Arm 피지컬 AI 협력 언급), 사무 자동화(가장 쉬움)(연사).</li>
+<li>휴머노이드는 아직 테마 수준(손·발·배터리 문제). 다만 사람이 원격조종으로 모으던 학습 데이터를 AI 에이전트가 대신 만들면 데이터 허들이 크게 낮아질 수 있다(연사).</li>
+<li>토큰 사용량 순위: 앤트로픽 1위, 오픈AI 2위, 구글·스페이스X(xAI) 추격. 특정 연구소에 묶이지 않는 구조(자료 4쪽, Ramp AI Index). 매출 순위는 앤트로픽 &gt; 오픈AI &gt; 제미나이 &gt; 그록, 2·3위 격차가 크다(연사).</li>
+<li>미국엔 빅테크 내부·스타트업·비영리 등 AI 연구소가 계속 생긴다(연사·자료 8쪽).</li>
+</ul>
+<h2>5. 엔비디아 사면초가 → 알파벳·TSMC</h2>
+<h3>5-1. 엔비디아의 약점 (연사)</h3>
+<ul>
+<li>고객들이 커스텀 칩(ASIC, 특정 용도 맞춤 칩)을 늘린다. 자료 15쪽: 구글·AWS는 자체 가속기를 외부에도 팔고, 마이크로소프트는 2027년부터 Maia 300을 자체 데이터센터에 장착, 메타도 구글 TPU·AMD 가속기 확대 예정. 하이퍼스케일러 중 엔비디아에 의존하는 곳은 스페이스X와 오라클뿐(자료).</li>
+<li>중국 밀수 의혹(동남아 경유)에 대한 젠슨 황의 답변이 모호했다.</li>
+<li>해자 두 개가 약해졌다: CUDA(AI가 코딩을 대신하니 다른 칩으로 옮기기 쉬워짐), NVLink(GPU 연결, 브로드컴 등이 대안 제공).</li>
+<li>데이터센터 매출 비중 94%, 데이터센터 영업이익률 약 70% → 영업이익률 35~39%인 클라우드 입장에선 너무 비싸다.</li>
+<li>순환금융은 고객 달래기: 오픈AI 데이터센터 지급보증(약 150억 달러), 아마존에 1년짜리 매출채권, 앤트로픽에 대출 → 탈엔비디아를 늦추려는 것.</li>
+<li>앤트로픽 상장 신고서 기준 칩 구성: 27년 엔비디아 절반 미만 → 28년 엔비디아와 구글 비슷 → 29년 구글이 더 많음.</li>
+<li>27년 HBM 수요: 엔비디아 한 곳 &lt; 구글+아마존+AMD 합계.</li>
+</ul>
+<h3>5-2. 알파벳 (연사·자료 19쪽)</h3>
+<ul>
+<li>TPU는 칩 사이 연결을 하드웨어(엔비디아 NVSwitch) 대신 소프트웨어(3D Torus 구조)로 처리 → 최소 30% 저렴하고 성능은 비슷(연사).</li>
+<li>엔비디아는 반대로 하드웨어 고사양(CPO 등)으로 차별화 → CPO(광 연결을 칩 옆에 붙이는 패키징) 최대 수혜는 TSMC, 다음은 루멘텀(연사).</li>
+<li>TSMC CPO 생산능력: 현재 월 300장 → 2027년 하반기 월 15,000장 예상(자료 24쪽).</li>
+</ul>
+<h3>5-3. TSMC (연사·자료 37·39쪽)</h3>
+<table>
+<thead>
+<tr>
+<th>파운드리 점유율</th>
+<th style="text-align: right;">2024</th>
+<th style="text-align: right;">2025</th>
+<th style="text-align: right;">2026F</th>
+<th style="text-align: right;">2027F</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TSMC</td>
+<td style="text-align: right;">64.4%</td>
+<td style="text-align: right;">69.9%</td>
+<td style="text-align: right;">73.8%</td>
+<td style="text-align: right;">76.9%</td>
+</tr>
+<tr>
+<td>삼성 파운드리</td>
+<td style="text-align: right;">9.4%</td>
+<td style="text-align: right;">7.2%</td>
+<td style="text-align: right;">5.8%</td>
+<td style="text-align: right;">5.0%</td>
+</tr>
+<tr>
+<td>전체 시장(억 달러)</td>
+<td style="text-align: right;">1,399</td>
+<td style="text-align: right;">1,753</td>
+<td style="text-align: right;">2,400</td>
+<td style="text-align: right;">3,225</td>
+</tr>
+</tbody>
+</table>
+<p>자료 39쪽(TrendForce, 세미콘리서치랩). 전체 시장은 백만 달러 값을 억 달러로 환산(계산).</p>
+<ul>
+<li>누가 이기든 데이터센터 칩은 전부 TSMC가 생산한다(연사).</li>
+<li>TSMC 2026년 매출 1,771억 달러(+44.7%) 예상, 2027년 매출 +40.0%, 2027년 CAPEX 790억 달러 예상(자료 37·39쪽).</li>
+<li>TSMC HPC(고성능 컴퓨팅) 분기 매출 1Q22 70억 → 3Q26 320억 달러(자료 37쪽 그림). 메모의 «데이터센터 매출 약 70억불 → 320억불»은 이 그림을 옮긴 것으로 보인다.</li>
+<li>영업이익률 57%, «남한테 테이블 안 내준다»는 공식 입장(연사).</li>
+<li>삼성의 리벨리온 3천억 투자도 결국 삼성 파운드리로 돌아오는 돈(연사).</li>
+<li><strong>주의 (연사 의견):</strong> 삼성 파운드리 디자인하우스(코아시아 등)는 사지 말라. 국내 AI칩(리벨리온 등)은 공모주는 괜찮지만 상장 후 장기투자는 비추천 — 단일 칩으로는 경쟁이 안 되고 글로벌은 랙·팟 단위로 판다.</li>
+</ul>
+<h2>6. 데이터센터와 네오클라우드 (연사)</h2>
+<ul>
+<li>하이퍼스케일러: 본업 영업이익률 35~39%, 돈이 보이니 차입까지 해서 투자 → 잉여현금흐름 마이너스는 그만큼 고객 요청이 급하다는 신호.</li>
+<li>네오클라우드(코어위브·네비우스 등, GPU 임대 전문 클라우드): 이자비용이 영업이익의 약 2배 → 엔비디아 지원이 줄면 단계적 구조조정 예상, 수혜는 오라클·메타(데이터센터 임대 시작). 자료는 네오클라우드가 전체 AI 데이터센터 수요의 10% 수준으로 성장했다고 적었다(자료 10쪽).</li>
+<li>미국 하이퍼스케일러 4곳 → 6곳(+오라클·스페이스X)으로 늘었는데 메모리 공급사는 여전히 3곳 → 장기계약(LTA) 체결 이유.</li>
+<li>AI 연구소도 직접 데이터센터 투자(빌린 GPU 여러 곳을 연결하는 건 비효율).</li>
+<li>데이터센터 투자의 약 60%가 미국(전력·물·돈), 중국 비중 감소. AI 데이터센터는 일반 클라우드보다 전력 10배.</li>
+<li>건설 속도: 텍사스 애빌린 9개월, 122일 만에 지은 사례(자료 12쪽) → 인허가만 나면 1년 안에 짓는다 → 반도체 공급(3년 이상)과 수급 불균형이 생길 가능성은 낮다는 시각.</li>
+<li>중간선거 리스크: 주지사들이 인허가를 오히려 유연하게 해 줄 것.</li>
+<li>기타: 해상(강 부유식) 데이터센터 — HD현대, 100MW급. 우주 데이터센터 — 26년 11월 26일 FCC 승인, 27년 하반기 1기, 2035년 10만 기 조건.</li>
+</ul>
+<h2>7. 메모리 — «현물가는 서사»</h2>
+<h3>7-1. 현물가 하락을 어떻게 봤나 (연사)</h3>
+<ul>
+<li>메모리도 데이터센터만 좋다: 마이크론 매출의 66%(전분기 64%), 삼성·하이닉스 약 70%가 데이터센터.</li>
+<li>스마트폰·PC 메모리도 90% 이상 고정가 계약.</li>
+<li>현물 시장은 D램 약 1%, 낸드 약 3%(대만·중국 트레이딩) → 국내 기업이 거래하지 않는 시장인데 하락 서사로 쓰인다.</li>
+<li>현물가가 빠진 품목은 DDR5 4800·5600(일반 데이터센터용). AI 데이터센터는 7200을 쓰고, 속도가 빠를수록 훨씬 비싸다.</li>
+<li>마이크론: 낸드 가격 20% 상승, 1Q 가이던스 전분기 대비 +7%(4Q +17% 대비 약하다는 반응) → 시장 반응이 과하다는 시각.</li>
+<li>자료 53쪽: 2018년 D램 출하 중 서버 비중 약 30.5% → 2026년 서버 42% + HBM 9.1%로 약 절반이 데이터센터. 소비자 제품 위축의 영향이 크게 줄었다는 근거(자료).</li>
+</ul>
+<h3>7-2. 수요 구조 (연사·자료 33쪽)</h3>
+<ul>
+<li>학습: GPU·가속기 + HBM 필수. 추론(서빙): CPU가 더 필요.</li>
+<li>에이전트형 AI에서 GW당 CPU 수요는 생성형 AI 3,000만 개 → 1억 2,000만 개(자료 33쪽, 약 4배) → 서버 D램 급등.</li>
+<li>에이전트형 AI 시대엔 서버 D램이 HBM보다 큰 시장이 되고, 서버 D램 강자인 삼성이 D램 1위를 되찾는다(연사).</li>
+<li>하이닉스: 소비자 낸드를 거의 정리, 낸드 매출의 85%가 데이터센터(연사).</li>
+</ul>
+<h3>7-3. HBM (자료 52쪽)</h3>
+<div class="chart"><div class="ct">HBM 시장 — 2027년에 한 번 더 크게 뛴다는 전망</div><div class="cs">자료 52쪽(TrendForce). 백만 달러 값을 억 달러로 환산(계산). E = 전망</div><svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><line x1="60" x2="700" y1="290.0" y2="290.0" stroke="#e3e6ea"/><text x="52" y="294.0" font-size="12" text-anchor="end" fill="#555">0</text><line x1="60" x2="700" y1="222.5" y2="222.5" stroke="#e3e6ea"/><text x="52" y="226.5" font-size="12" text-anchor="end" fill="#555">1,250</text><line x1="60" x2="700" y1="155.0" y2="155.0" stroke="#e3e6ea"/><text x="52" y="159.0" font-size="12" text-anchor="end" fill="#555">2,500</text><line x1="60" x2="700" y1="87.5" y2="87.5" stroke="#e3e6ea"/><text x="52" y="91.5" font-size="12" text-anchor="end" fill="#555">3,750</text><line x1="60" x2="700" y1="20.0" y2="20.0" stroke="#e3e6ea"/><text x="52" y="24.0" font-size="12" text-anchor="end" fill="#555">5,000</text><text x="708" y="294.0" font-size="12" fill="#c2185b">0%</text><text x="708" y="226.5" font-size="12" fill="#c2185b">125%</text><text x="708" y="159.0" font-size="12" fill="#c2185b">250%</text><text x="708" y="91.5" font-size="12" fill="#c2185b">375%</text><text x="708" y="24.0" font-size="12" fill="#c2185b">500%</text><rect x="88.2" y="280.1" width="71.7" height="9.9" rx="3" fill="#2f6fbf"/><text x="124.0" y="274.1" font-size="12" text-anchor="middle" fill="#222">184</text><text x="124.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">2024</text><rect x="216.2" y="270.6" width="71.7" height="19.4" rx="3" fill="#2f6fbf"/><text x="252.0" y="264.6" font-size="12" text-anchor="middle" fill="#222">360</text><text x="252.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">2025</text><rect x="344.2" y="257.2" width="71.7" height="32.8" rx="3" fill="#a9c6ec"/><text x="380.0" y="251.2" font-size="12" text-anchor="middle" fill="#222">607</text><text x="380.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">2026E</text><rect x="472.2" y="181.2" width="71.7" height="108.8" rx="3" fill="#a9c6ec"/><text x="508.0" y="175.2" font-size="12" text-anchor="middle" fill="#222">2,014</text><text x="508.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">2027E</text><rect x="600.2" y="121.1" width="71.7" height="168.9" rx="3" fill="#a9c6ec"/><text x="636.0" y="115.1" font-size="12" text-anchor="middle" fill="#222">3,127</text><text x="636.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">2028E</text><polyline fill="none" stroke="#c2185b" stroke-width="2.5" points="124.0,115.3 252.0,238.5 380.0,253.0 508.0,164.7 636.0,260.2"/><circle cx="124.0" cy="115.3" r="4" fill="#c2185b"/><text x="124.0" y="106.3" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">324%</text><circle cx="252.0" cy="238.5" r="4" fill="#c2185b"/><text x="252.0" y="229.5" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">95.4%</text><circle cx="380.0" cy="253.0" r="4" fill="#c2185b"/><text x="380.0" y="244.0" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">68.5%</text><circle cx="508.0" cy="164.7" r="4" fill="#c2185b"/><text x="508.0" y="155.7" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">232%</text><circle cx="636.0" cy="260.2" r="4" fill="#c2185b"/><text x="636.0" y="251.2" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">55.2%</text><rect x="60" y="318" width="12" height="12" fill="#2f6fbf"/><text x="78" y="328" font-size="12.5">HBM 매출(억 달러)</text><line x1="250" x2="270" y1="324" y2="324" stroke="#c2185b" stroke-width="2.5"/><text x="276" y="328" font-size="12.5">전년 대비 증가율(%)</text></svg></div>
+<ul>
+<li>HBM 시장 2026F 607억 → 2027F 2,014억 달러. 메모는 «610억불 → 약 2천억불, 마이크론도 같은 전망».</li>
+<li>HBM 평균 단가(Gb당) 2026F 1.67달러 → 2027F 3.70달러(+121.7%)(자료). 메모는 «HBM3E 2불 중반 → HBM4 4.3불 → 27년 하반기 5.5불». 자료 표에서 HBM4 평균은 2026F 4.30달러, 2027F 5.50달러.</li>
+<li>27년은 HBM4가 1년 내내 팔려 평균가가 오른다(연사). HBM은 맞춤 제품이라 현물 시장과 무관(자료 52쪽 제목).</li>
+<li>2026년 메모리 시장(자료 49쪽): D램 6,656억 달러(+333.3%), 낸드 2,919억 달러(+319.5%). 2027년·2028년 메모리 시장은 +45.8%·+22.2%로 성장 둔화 예상.</li>
+<li>낸드는 데이터센터 비중이 40%라 2027년 2분기부터 소폭 가격 하락 예상(자료 52쪽).</li>
+</ul>
+<h3>7-4. 중국 이슈 (연사)</h3>
+<ul>
+<li><strong>LTA 재협상:</strong> 중국 클라우드가 메모리 장기계약 재협상을 요구한 건 사실. 하이닉스 시각 = 매출 10~15% 수준, 선수금 챙기고 나머지는 미국 고객에 공급하면 됨. 삼성 시각 = 중국이 학습용 AI 데이터센터를 접으려는 신호. 연사 결론 = 초과수요 상황이라 영향 미미.</li>
+<li><strong>CXMT:</strong> 점유율 오히려 하락(9.65% → 9.6%). 미국이 EUV·HBM을 중국에 막았으니 화웨이 학습칩용 HBM을 CXMT가 만들어야 하고 → 범용 D램 생산능력이 줄어 → 현물가 재반등 가능. 장비 반입이 어려워 최소 5년간 생산능력 2배 확장은 힘들다.</li>
+</ul>
+<h2>8. 반도체 장비 — 사이클 가장 마지막에 꺾일 업종 (연사)</h2>
+<ul>
+<li>장비 시장: 26년 1,800억 → 27년 2,000억 달러 이상(연사).</li>
+<li>메모리 업체는 영업이익률 80%인데 설비투자를 줄일 이유가 없고, 스마트폰·PC 고객사 칩 부족에 대한 책임감도 있다.</li>
+<li>독점 장비: 램리서치 HBM TSV(칩을 위아래로 잇는 구멍) 식각 100%, ASML EUV 100%, TEL 디벨로퍼 92%.</li>
+<li>판별법: 장비주는 영업이익률이 높은 곳이 좋은 회사. 10%대 = 경쟁자가 많고 중국도 가능, 30% 이상 = 독보적.</li>
+<li>영업이익률: ASML 44%, KLA 45%, 램리서치 40%+, AMAT 곧 40%, TEL 32%. 자료 45·46쪽은 AMAT 3Q 39%, 램리서치 3Q 40%.</li>
+<li>출하량은 약 20% 증가지만 가격이 20% 올라 매출이 더 는다(EUV 1대에 부품 4만 개 → 증설 병목). 자료 43쪽은 일본 부품업체 인력 노후화로 증설 대응이 부진하다고 적었다.</li>
+<li>향후 몇 년간 매년 매출 30~35% 성장 전망. 중국 매출 비중은 줄고 한국·대만이 는다. 중국 EUV 자체 개발은 15년 이상.</li>
+<li>파운드리 상위 10사 CAPEX 2026F 871억 → 2027F 1,059억 달러(+21.7%)(자료 41쪽).</li>
+<li>기판: FC-BGA(고성능 칩용 기판)는 층수·크기가 커져 생산능력을 잠식 → 공급 부족, 이비덴은 고객 돈으로만 증설. 업황은 좋지만 주가가 이미 많이 오른 편.</li>
+</ul>
+<h2>9. 삼성전자·SK하이닉스</h2>
+<h3>9-1. 연사 추정 (자료 70~74쪽)</h3>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th style="text-align: right;">2025</th>
+<th style="text-align: right;">2026F</th>
+<th style="text-align: right;">2027F</th>
+<th style="text-align: right;">2028F</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>삼성전자 영업이익(조 원)</td>
+<td style="text-align: right;">43.6</td>
+<td style="text-align: right;">383.5</td>
+<td style="text-align: right;">569.4</td>
+<td style="text-align: right;">582.9</td>
+</tr>
+<tr>
+<td>삼성전자 BPS(원)</td>
+<td style="text-align: right;">62,995</td>
+<td style="text-align: right;">108,179</td>
+<td style="text-align: right;">177,522</td>
+<td style="text-align: right;">250,550</td>
+</tr>
+<tr>
+<td>SK하이닉스 영업이익(조 원)</td>
+<td style="text-align: right;">47.2</td>
+<td style="text-align: right;">287.9</td>
+<td style="text-align: right;">437.4</td>
+<td style="text-align: right;">469.9</td>
+</tr>
+<tr>
+<td>SK하이닉스 영업이익률</td>
+<td style="text-align: right;">48.6%</td>
+<td style="text-align: right;">76.1%</td>
+<td style="text-align: right;">70.3%</td>
+<td style="text-align: right;">55.6%</td>
+</tr>
+</tbody>
+</table>
+<p>자료 70·72·73·74쪽(세미콘리서치랩). 십억 원 값을 조 원으로 환산(계산).</p>
+<div class="chart"><div class="ct">연사 추정 2027F 영업이익 — 삼성전자와 SK하이닉스</div><div class="cs">자료 70·73쪽(세미콘리서치랩). 메모의 하이닉스 «약 43조»는 437.4조의 받아쓰기 오류로 판단</div><svg viewBox="0 0 760 88" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">삼성전자</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">569조 원</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">SK하이닉스</text><rect x="170" y="48" width="338.0" height="22" rx="3" fill="#2f6fbf"/><text x="516.0" y="64" font-size="13" fill="#222">437조 원</text></svg></div>
+<h3>9-2. 삼성전자 (연사)</h3>
+<ul>
+<li>26년 영업이익 약 370조(작년 말 목표 250조 대비 초과). 자료의 2026F는 383.5조 원.</li>
+<li>27년 사업계획 영업이익 580조로 들음, 연사 추정 569조.</li>
+<li>27년 BPS 약 18만 원 → 지금 17~18만 원이면 PBR 1배 수준. 금융위기·코로나 때도 잘 안 깨진 레벨이라 «인내할 수 있는 밸류».</li>
+<li>연말 배당 1만 원 이상(약 5~6%), 1월 새 주주환원책·자사주 소각 기대. 자료는 «잉여현금흐름의 50% 주주환원»을 근거로 매년 하반기 배당 매력이 높아진다고 적었다.</li>
+<li>메모리 가격 가정: 낸드 27년 하반기 하락(연간 +26%), 28년 −10%. D램 27년 상승(HBM4·DDR5 7200 비중 확대).</li>
+<li>28년은 성장률 둔화로 주가 재미가 적겠지만, 지금 미리 빠졌으니 반전 서사가 나오면 반등 가능.</li>
+</ul>
+<h3>9-3. SK하이닉스 (연사·자료)</h3>
+<ul>
+<li>자사주 소각 등 주주환원은 할 만큼 하는 중(연사). 자료는 «잉여현금흐름의 50% 이상 환원» 예상.</li>
+<li>27년 D램 상승·낸드 하반기 하락 가정. 자료 74쪽: 2027F D램 평균가 +44.5%, 낸드 +36.3%. 2028F 낸드 −9.3%.</li>
+<li>JP모건·골드만 NDR(기관 대상 기업 설명회)에서 «27년 D램·낸드 가격 안 빠진다»고 언급 → 최소 28년까지 가시성은 분명(연사).</li>
+<li>삼성·하이닉스 둘 다 들 거면 ETF, 개별이면 하나만 고르라(연사).</li>
+</ul>
+<h2>10. 투자 포인트 (연사 의견 그대로)</h2>
+<ul>
+<li>주인공(앤트로픽·알파벳·TSMC)을 들어라. 조연은 주인공이 흔들리면 더 빠지고 반등도 늦다.</li>
+<li>데이터센터 투자의 80%가 미래 모델용 → 단기 매출 둔화에 흔들리지 말 것.</li>
+<li>삼성전자: PBR 1배 근처 + 배당 + 서버 D램 1위 탈환.</li>
+<li>글로벌 전공정 장비: 몇 년간 연 30%대 성장, 변동성 적음.</li>
+<li><strong>주의:</strong> 신모델이 시장을 실망시키는 신호가 나오면 그때가 매도 시점. 메모리는 가격 변동이 커서 시장이 이익을 할인하는 구조. 네오클라우드 구조조정, 엔비디아 순환금융 리스크. 삼성 파운드리 밸류체인·국내 AI칩 유통주는 비추천.</li>
+</ul>
+<h2>11. 최근 뉴스·지표와 섹터 백과 대조</h2>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th>연사·호스트</th>
+<th>섹터 백과·최근 지표</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>같은 시각</td>
+<td>현물은 D램 약 1%·낸드 약 3% 시장, 실적은 고정가가 정함(연사)</td>
+<td>계약가(고정가)가 실거래의 97% 이상, 현물은 신호일 뿐(백과 02, 대신증권 2026-11-10)</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>HBM 시장 2027년 약 2천억 달러, 마이크론도 같은 전망(연사·자료)</td>
+<td>마이크론 제시 CY2027 HBM 시장 약 2,000억 달러, iM 3사 HBM 매출 2027E 2,094억 달러(백과 02, 한화투자증권 2026-12-18)</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>중국 LTA 재협상 영향 미미, 나머지는 미국 고객에 공급(연사)</td>
+<td>중국이 줄인 건 LTA 밖 추가 주문분, 북미 CSP가 흡수(백과 02, DS투자증권 2026-12-07)</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>장비 시장 27년 2,000억 달러 이상(연사)</td>
+<td>WFE 전망 2027년 1,800억 → 2,000억 달러로 상향(백과 07)</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>장비 시장 26년 1,800억 달러(연사)</td>
+<td>2026년 WFE 1,500억 달러대(백과 07). 기준(WFE만 vs 전체 장비) 차이일 수 있음</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>낸드 27년 하반기 하락(연사 메모) / 2027년 2분기부터 소폭 하락(자료 52쪽)</td>
+<td>11월 낸드 계약가 전 제품군 하락 전환, 낸드 웨이퍼 현물 하락폭 확대(백과 03, DS투자증권 2026-12-07). 1Q27·2Q27 −0~5%(백과 03, 교보증권 2026-11-23) — 하락 시작이 더 이름</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>D램 27년 상승, «27년 가격 안 빠진다»(연사)</td>
+<td>TrendForce 11-27: 2027년 D램 계약가 상승 폭 축소, 하반기 보합 가능(백과 02, 신한투자증권 2026-12-10)</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>데이터센터 발주는 안 멈춘다(연사) vs CAPEX 둔화 발언 확률 높다(호스트)</td>
+<td>2027년 하이퍼스케일러 CAPEX 컨센서스 약 9,200억 달러, 증가율 84%(2026) → 22%(2027)로 둔화(뉴스, 골드만삭스 2026-06-11 인용). TrendForce 12-04 2027년 AI 서버 출하 증가율 36% → 30% 하향(백과 02)</td>
+</tr>
+<tr>
+<td>새 정보</td>
+<td>앤트로픽 연산 75% 학습 / 25% 추론(자료 6쪽)</td>
+<td>백과엔 없던 배분 숫자</td>
+</tr>
+<tr>
+<td>새 정보</td>
+<td>앤트로픽 상장 신고서 칩 구성: 29년 구글 &gt; 엔비디아(연사)</td>
+<td>백과엔 없던 고객 쪽 칩 구성 전망</td>
+</tr>
+<tr>
+<td>새 정보</td>
+<td>에이전트형 AI의 GW당 CPU 3,000만 → 1억 2,000만 개(자료 33쪽)</td>
+<td>서버 D램 수요의 새 근거</td>
+</tr>
+<tr>
+<td>새 정보</td>
+<td>현물가 하락은 서사(연사)</td>
+<td>DDR5 16Gb 현물 12/18 평균 51.33달러(하루 −1.28%), DDR5 서버 모듈 32GB 주간 평균 1,365달러(−12.78%)(뉴스, DRAMeXchange). 4주 평균 −11.6%(뉴스, memoryindex의 TrendForce 인용)</td>
+</tr>
+</tbody>
+</table>
+<h2>12. 리스크</h2>
+<ul>
+<li><strong>빅테크 CAPEX 발언:</strong> 호스트가 꼽은 1순위. 1월 말 실적에서 한 곳이라도 2027 CAPEX 톤을 낮추면 연사의 «발주 지속» 논리가 바로 시험대에 오른다.</li>
+<li><strong>새 모델 실망:</strong> 연사가 스스로 꼽은 매도 신호. 오픈AI는 GPT-6.2 부진 뒤 11월부터 매출이 정체됐다(자료).</li>
+<li><strong>현물 → 고정가 전이:</strong> 연사는 현물을 1~3% 시장으로 봤지만, 백과의 TrendForce 하향(2027년 D램 계약가 상승 폭 축소)과 낸드 계약가 하락 전환이 이미 쌓이고 있다.</li>
+<li><strong>엔비디아 순환금융·네오클라우드:</strong> 지급보증·대출로 묶인 수요가 풀리면 GPU 수요가 한 번에 조정될 수 있다(연사).</li>
+<li><strong>중국 HBM 자급:</strong> CXMT가 HBM으로 생산을 돌린다는 연사 논리는 «범용 공급 감소 → 현물 반등»으로 이어지지만, 반대로 중국 수요 이탈이 커지면 한국 메모리의 중국 매출(하이닉스 기준 10~15%)이 줄어든다.</li>
+</ul>
+<section class="box warn"><h2>검증실</h2>
+<h3>이 해석이 틀릴 수 있는 곳</h3>
+<ul>
+<li>첫째, «연산 75% 학습» 논리는 앤트로픽 한 회사 자료다. 다른 연구소·클라우드의 배분이 다르거나, 학습 예산 자체가 매출 둔화에 맞춰 줄면 «매출이 꺾여도 발주는 계속»이라는 연결이 약해진다.</li>
+<li>둘째, 이 정리는 메모와 발표 자료만 봤고 음성은 받아쓰지 않았다. 메모의 «하이닉스 43조», «현금 2,400억», «연환산 1천억» 같은 숫자는 연사가 발표 중 자료와 다른 최신 값을 말했을 수도, 받아쓰기 오류일 수도 있다.</li>
+<li>셋째, 장비 시장 1,800억(2026)·장비사 영업이익률 등 메모 숫자 일부는 발표 자료 그림에 값이 찍혀 있지 않아 대조하지 못했다.</li>
+</ul>
+<h3>숫자 대조</h3>
+<ul>
+<li><strong>원문 두 개 diff:</strong> 본문(노션 링크 본문 「261219」)은 완전히 같다. 다른 곳은 머리말·게시 정보뿐이다.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>원문(대표)</th>
+<th>원문2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>출처방</td>
+<td>팀 이너프 자료방</td>
+<td>팀 이너프</td>
+</tr>
+<tr>
+<td>게시자</td>
+<td>재만</td>
+<td>enough</td>
+</tr>
+<tr>
+<td>메시지번호</td>
+<td>24783</td>
+<td>25342</td>
+</tr>
+<tr>
+<td>게시 시각</td>
+<td>2026-12-19 21:45</td>
+<td>2026-12-19 15:50</td>
+</tr>
+<tr>
+<td>OCR 이미지</td>
+<td>24784.jpg</td>
+<td>25342.jpg</td>
+</tr>
+<tr>
+<td>원문분량</td>
+<td>19,393자</td>
+<td>19,362자</td>
+</tr>
+<tr>
+<td>제목 줄</td>
+<td>반도체·AI 산업 연말 시황 세미나</td>
+<td>반도체·AI 투자 세미나 연말 시황 코멘트</td>
+</tr>
+<tr>
+<td>기타</td>
+<td>게시글 줄에 «#산업세미나» 해시태그와 게시 줄이 한 번 더 있음</td>
+<td>없음</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>31자 차이는 제목 줄과 해시태그·게시 줄 차이에서 나온다. 숫자·발언 차이는 없다.</li>
+<li><strong>노션 메모와 발표 자료(PDF) 비교:</strong></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>노션 메모</th>
+<th>발표 자료</th>
+<th>판단</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SK하이닉스 27년 영업이익</td>
+<td>약 43조 원 «으로 들림»</td>
+<td>437.4조 원(73·74쪽)</td>
+<td>받아쓰기 오류로 판단, 자료 값 사용</td>
+</tr>
+<tr>
+<td>삼성전자 26년 영업이익</td>
+<td>약 370조 원</td>
+<td>2026F 383.5조 원(70쪽)</td>
+<td>다름, 둘 다 표기</td>
+</tr>
+<tr>
+<td>삼성전자 27년 영업이익</td>
+<td>연사 추정 569조 원</td>
+<td>569.4조 원</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>삼성전자 27년 BPS</td>
+<td>약 18만 원</td>
+<td>177,522원</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>앤트로픽 보유 현금</td>
+<td>2,400억 달러</td>
+<td>약 2,300억 달러(10쪽)</td>
+<td>다름</td>
+</tr>
+<tr>
+<td>오픈AI 보유 현금</td>
+<td>1,300억 달러</td>
+<td>약 1,300억 달러</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>앤트로픽 연환산 매출</td>
+<td>12월 기준 1천억 달러 돌파</td>
+<td>ARR 800억 달러(3쪽)</td>
+<td>다름(발표 시점 갱신 가능)</td>
+</tr>
+<tr>
+<td>앤트로픽 분기 매출</td>
+<td>약 200억 달러</td>
+<td>4Q26F 20.0십억 달러</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>앤트로픽 성장률</td>
+<td>분기 140% → 20%대</td>
+<td>3Q 47% → 4Q 14%(문구) / 그림 값 계산 2Q26 +147%, 4Q26F +18%</td>
+<td>4Q 문구 14%와 그림 계산 18%가 다름</td>
+</tr>
+<tr>
+<td>학습·추론 배분</td>
+<td>75~80% / 20~25%</td>
+<td>75% / 25%(6쪽)</td>
+<td>범위 안</td>
+</tr>
+<tr>
+<td>HBM 시장</td>
+<td>26년 610억 → 27년 약 2천억 달러</td>
+<td>607억 → 2,014억 달러(52쪽)</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>HBM4 단가</td>
+<td>4.3달러 → 27년 하반기 5.5달러</td>
+<td>HBM4 평균 2026F 4.30, 2027F 5.50달러</td>
+<td>일치(자료는 연간 평균)</td>
+</tr>
+<tr>
+<td>TSMC 점유율</td>
+<td>74% → 27년 77%</td>
+<td>73.8% → 76.9%(39쪽)</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>삼성 파운드리 점유율</td>
+<td>14% → 5%</td>
+<td>2024 9.4%, 2026F 5.8%, 2027F 5.0%</td>
+<td>«14%»는 자료에 없음, 확인 필요</td>
+</tr>
+<tr>
+<td>TSMC «데이터센터 매출»</td>
+<td>약 70억 → 320억 달러</td>
+<td>HPC 분기 매출 1Q22 70억 → 3Q26 320억 달러(37쪽)</td>
+<td>기준이 «HPC 분기 매출»</td>
+</tr>
+<tr>
+<td>TSMC 27년 성장</td>
+<td>약 40%</td>
+<td>2027F 매출 +40.0%(39쪽)</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>CPU 수요</td>
+<td>약 4배</td>
+<td>GW당 3,000만 → 1억 2,000만 개(33쪽)</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>건설 기간</td>
+<td>120일 사례</td>
+<td>122일(12쪽)</td>
+<td>근사</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>외부 대조:</strong> 현물가는 DRAMeXchange 12/18 화면 값과 memoryindex(12/16, TrendForce 인용)로 확인했다. 연사가 말한 «현물 하락 품목 = DDR5 4800·5600»은 DRAMeXchange 대표 품목명(DDR5 16Gb 4800/5600)과 맞다. CAPEX 컨센서스는 6월 보도라 1월 실적 직전 값과 다를 수 있다.</li>
+<li><strong>그래프 숫자:</strong> 본문 그래프 값은 모두 발표 자료 그림·표 값이고, 증가율 선(앤트로픽)과 단위 환산(억 달러·조 원)만 계산이다.</li>
+</ul>
+</section><section class="box mint"><h2>핵심 결론</h2>
+<ul>
+<li>연사의 중심 논리는 «주가 하락 = 전방 의심, 그러나 연산의 4분의 3은 학습이라 발주는 계속»이다. 이 논리의 시험대는 1월 말 빅테크 실적과 앤트로픽 4Q 실적이다(연사·호스트).</li>
+<li>같은 세미나 안에서도 방향이 갈렸다. 호스트는 CAPEX 둔화 발언과 가격 하락 지속을 가장 두려워했고, 연사는 현물가를 «서사»로 봤다.</li>
+<li>연사가 꼽은 쪽은 주인공(앤트로픽·알파벳·TSMC), 삼성전자(PBR 1배 근처 + 서버 D램), 글로벌 전공정 장비였다(연사 의견).</li>
+<li>숫자 면에선 HBM 2027F 2,014억 달러, TSMC 점유율 76.9%, 연사 추정 2027F 영업이익 삼성 569.4조·SK하이닉스 437.4조 원이 핵심이다(자료).</li>
+<li>섹터 백과·최근 지표와 견주면 현물·HBM·LTA 시각은 같고, 낸드·2027 D램 계약가 방향은 백과 쪽이 더 보수적이다.</li>
+<li><strong>한 줄:</strong><mark> 연사는 «현물가보다 AI 연구소를 보라»고 했고, 그 판단은 1월 말 빅테크 CAPEX와 앤트로픽 실적에서 처음 확인된다.</mark></li>
+</ul>
+<p><em>본 노트는 세미나 메모와 연사 발표 자료를 옮긴 개인 기록이며 투자 권유가 아님. 연사·호스트의 종목 의견은 그들의 의견이다.</em></p>
+</section><h2>부록 A. 용어 설명집</h2>
+<table>
+<thead>
+<tr>
+<th>약어·용어</th>
+<th>원어</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CAPEX</td>
+<td>Capital Expenditure</td>
+<td>설비투자. 여기선 빅테크의 데이터센터 투자</td>
+</tr>
+<tr>
+<td>AI 연구소(AI Lab)</td>
+<td>-</td>
+<td>최첨단 AI 모델을 직접 만드는 회사(앤트로픽·오픈AI 등)</td>
+</tr>
+<tr>
+<td>학습</td>
+<td>Training</td>
+<td>새 AI 모델을 만드는 계산</td>
+</tr>
+<tr>
+<td>추론(서빙)</td>
+<td>Inference</td>
+<td>만들어 둔 모델로 고객 질문에 답하는 계산, 매출이 나는 쪽</td>
+</tr>
+<tr>
+<td>토큰</td>
+<td>Token</td>
+<td>AI가 읽고 쓰는 글자 조각, 사용량·과금 단위</td>
+</tr>
+<tr>
+<td>ARR</td>
+<td>Annual Recurring Revenue</td>
+<td>연환산 반복 매출</td>
+</tr>
+<tr>
+<td>에이전트형 AI</td>
+<td>Agentic AI</td>
+<td>사람 대신 여러 단계 일을 스스로 처리하는 AI</td>
+</tr>
+<tr>
+<td>하이퍼스케일러</td>
+<td>Hyperscaler</td>
+<td>초대형 클라우드 회사(아마존·MS·구글 등)</td>
+</tr>
+<tr>
+<td>네오클라우드</td>
+<td>Neo Cloud</td>
+<td>GPU 임대 전문 신생 클라우드(코어위브·네비우스 등)</td>
+</tr>
+<tr>
+<td>ASIC</td>
+<td>Application-Specific Integrated Circuit</td>
+<td>특정 용도 맞춤 칩(구글 TPU, 아마존 트레이니엄 등)</td>
+</tr>
+<tr>
+<td>TPU</td>
+<td>Tensor Processing Unit</td>
+<td>구글 자체 AI 칩</td>
+</tr>
+<tr>
+<td>CUDA</td>
+<td>Compute Unified Device Architecture</td>
+<td>엔비디아 GPU용 소프트웨어 개발 환경</td>
+</tr>
+<tr>
+<td>NVLink</td>
+<td>-</td>
+<td>엔비디아 GPU끼리 연결하는 기술</td>
+</tr>
+<tr>
+<td>CPO</td>
+<td>Co-Packaged Optics</td>
+<td>광 연결 부품을 칩과 한 패키지에 넣는 기술</td>
+</tr>
+<tr>
+<td>HPC</td>
+<td>High-Performance Computing</td>
+<td>고성능 컴퓨팅(TSMC의 AI·서버 칩 매출 부문)</td>
+</tr>
+<tr>
+<td>HBM</td>
+<td>High Bandwidth Memory</td>
+<td>여러 층으로 쌓은 고성능 메모리, AI 가속기용</td>
+</tr>
+<tr>
+<td>서버 D램</td>
+<td>Server DRAM</td>
+<td>서버 CPU 옆에 꽂는 일반 D램</td>
+</tr>
+<tr>
+<td>현물가</td>
+<td>Spot price</td>
+<td>유통 시장에서 그때그때 거래되는 값</td>
+</tr>
+<tr>
+<td>고정가(계약가)</td>
+<td>Contract price</td>
+<td>제조사와 대형 고객이 정한 값, 실거래 대부분</td>
+</tr>
+<tr>
+<td>LTA</td>
+<td>Long-Term Agreement</td>
+<td>장기공급계약</td>
+</tr>
+<tr>
+<td>CXMT</td>
+<td>ChangXin Memory Technologies</td>
+<td>중국 D램 회사</td>
+</tr>
+<tr>
+<td>EUV</td>
+<td>Extreme Ultraviolet</td>
+<td>극자외선 노광 장비, ASML 독점</td>
+</tr>
+<tr>
+<td>TSV</td>
+<td>Through-Silicon Via</td>
+<td>칩을 위아래로 뚫어 잇는 구멍, HBM 적층에 필수</td>
+</tr>
+<tr>
+<td>WFE</td>
+<td>Wafer Fabrication Equipment</td>
+<td>웨이퍼 전공정 장비</td>
+</tr>
+<tr>
+<td>FC-BGA</td>
+<td>Flip Chip Ball Grid Array</td>
+<td>고성능 칩용 기판</td>
+</tr>
+<tr>
+<td>NDR</td>
+<td>Non-Deal Roadshow</td>
+<td>기관투자자 대상 기업 설명회</td>
+</tr>
+<tr>
+<td>BPS</td>
+<td>Book-value Per Share</td>
+<td>주당순자산</td>
+</tr>
+<tr>
+<td>PBR</td>
+<td>Price to Book-value Ratio</td>
+<td>주가순자산비율</td>
+</tr>
+<tr>
+<td>DDR5 4800·5600·7200</td>
+<td>-</td>
+<td>D램 규격과 속도(숫자가 클수록 빠르고 비쌈)</td>
+</tr>
+</tbody>
+</table>
+<h2>부록 B. 출처</h2>
+<ul>
+<li>원문: 2026-12-19 반도체·AI 산업 연말 시황 세미나 (팀 이너프 자료방, 재만, 메시지 24783)</li>
+<li>원문2: 2026-12-19 반도체·AI 투자 세미나 연말 시황 코멘트 (팀 이너프, enough, 메시지 25342)</li>
+<li>노션 페이지 «261219»: https://dapper-timbale-1a8.notion.site/261219-43b9d9ec0de08095be42fae1aa11c353</li>
+<li>연사 발표 자료: «2027년 반도체 산업 전망», ㈜세미콘리서치랩 노근창, 2026.12 (노션 첨부 <code>노근창(12월19일).pdf</code>, 74쪽)</li>
+<li>섹터 백과: <code>산업의 이해/반도체/02_메모리_DRAM_HBM</code>, <code>03_메모리_NAND</code>, <code>05_반도체파운드리</code>, <code>07_반도체장비</code></li>
+<li>외부: <a href="https://www.dramexchange.com/">DRAMeXchange</a> · <a href="https://www.trendforce.com/price/dram/dram_spot">TrendForce DRAM 현물가</a> · <a href="https://memoryindex.io/dram-prices">memoryindex</a> · <a href="https://in.investing.com/news/stock-market-news/goldman-says-consensus-2027-hyperscaler-capex-estimates-are-too-conservative-5450726">Investing.com 골드만삭스 CAPEX</a></li>
+</ul><script type="module">import m from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";m.initialize({startOnLoad:true,theme:"base",themeVariables:{primaryColor:"#eaf2fd",primaryBorderColor:"#2f6fbf",lineColor:"#555",fontFamily:"-apple-system,Apple SD Gothic Neo,sans-serif"}});</script></body></html>
