@@ -1,0 +1,790 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>[반도체] 세미나 · 전력보다 기판이 먼저 막히는 AI 증설 병목 순위</title><style>
+:root{--ink:#222;--mut:#555;--line:#e3e6ea;--blue:#2f6fbf;--pink:#c2185b;--mint:#e9f7f2;--mintb:#3aa57a;
+--info:#eaf2fd;--infob:#3b7dd8;--warn:#fff4e5;--warnb:#e08a00;--mark:#fff3a3}
+*{box-sizing:border-box}
+body{font-family:-apple-system,"Pretendard","Apple SD Gothic Neo",sans-serif;background:#fff;color:var(--ink);
+max-width:860px;margin:0 auto;padding:36px 20px 80px;line-height:1.75;font-size:16px}
+h1{font-size:28px;line-height:1.35;margin:0 0 20px;letter-spacing:-.3px}
+h2{font-size:22px;color:var(--ink);margin:44px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:18px;color:var(--blue);margin:28px 0 10px}
+p{margin:8px 0}ul,ol{padding-left:22px;margin:8px 0}li{margin:5px 0}li>ul{margin:3px 0}
+strong{font-weight:700}
+li>strong:first-child,p>strong:first-child{color:var(--pink)}
+.src{color:var(--pink);font-weight:600;font-size:.92em}
+mark{background:var(--mark);padding:0 2px;border-radius:2px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#f4f6f8;font-weight:700}tr:nth-child(even) td{background:#fafbfc}
+blockquote{border-left:4px solid var(--infob);background:var(--info);margin:12px 0;padding:8px 14px;border-radius:0 6px 6px 0}
+code{background:#f2f3f5;padding:1px 5px;border-radius:4px;font-size:.9em}
+a{color:var(--blue)}
+.box{border-radius:10px;padding:6px 20px 12px;margin:22px 0;border:1px solid}
+.box>h2{border:0;margin:12px 0 6px;font-size:19px;padding:0}
+.box.mint{background:var(--mint);border-color:#bfe6d6}.box.mint>h2{color:var(--mintb)}
+.box.info{background:var(--info);border-color:#c9dcf7}.box.info>h2{color:var(--infob)}
+.box.warn{background:var(--warn);border-color:#f3d8a8}.box.warn>h2{color:var(--warnb)}
+.box table td{background:#fff}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:22px 0;background:#fbfcfd}
+.kpi .kt{font-weight:700;font-size:17px}.kpi .ks{color:var(--mut);font-size:13.5px;margin-bottom:12px}
+.kpi .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi .c{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .l{font-size:13px;color:var(--mut)}.kpi .v{font-size:26px;font-weight:800;color:var(--blue);line-height:1.3}
+.kpi .d{font-size:12.5px;color:var(--mut)}
+.chart{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:20px 0;background:#fff}
+.chart .ct{font-weight:700}.chart .cs{color:var(--mut);font-size:13px}
+.chart svg{width:100%;height:auto;display:block;margin-top:6px}
+pre.mermaid{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+</style></head><body><h1>반도체 산업 전망 패널 정리 — 2026-11-03</h1>
+<blockquote>
+<p>원자료는 CASPA CEO 서밋 «반도체 산업 전망» 패널 영상을 Valley AI가 한국어로 요약한 글(2026-11-03)을 팀 이너프 자료방에 옮긴 게시글이다. 연사는 딜런 파텔(SemiAnalysis), 스테이시 라스곤(Bernstein), 진행은 오스틴 라이언스(Chipstrat). 표시: (파텔) · (라스곤) · (라이언스) = 패널 발언 요약 / (요약글) = Valley AI 작성자의 해석·덧붙인 숫자 / (기사 공개분) = Valley AI 원문 기사의 무료 공개 구간 / (백과) = 섹터 백과에 쌓인 증권사 리포트 값 / (뉴스) = 외부 보도 / (계산) = 내 계산 / <span class="src">(내 판단)</span>. 연사 의견은 그들의 의견이고, 이 정리는 의견을 더하지 않는다.</p>
+</blockquote>
+<section class="box mint"><h2>핵심 요약</h2>
+<ul>
+<li><strong>한 줄:</strong><mark> 파텔은 향후 2년 AI 증설의 병목을 <mark>전력이 아니라 기판 → 메모리 → 광부품 순</mark>으로 꼽았다. 전력은 현장 발전으로 우회할 수 있지만, 기판 소재와 메모리 생산시설은 돈을 더 준다고 단기간에 늘지 않는다는 이유다(파텔).</mark></li>
+<li><strong>왜 기판인가 (파텔):</strong> 기판·PCB 소재 공급망은 일본 비중이 크고 그 업체들이 증설에 보수적이다. GPU·CPU 주문이 쌓여도 칩을 얹을 기판이 없으면 완제품을 출하할 수 없다.</li>
+<li><strong>데이터센터 규모 (파텔 추산):</strong> 건설 중 약 50GW, 미국 약 35GW, 중국 7~8GW. 미국 비중 약 70%(계산).</li>
+<li><strong>메모리 PER 수수께끼 (라스곤):</strong> AI 랙 실리콘 면적의 70~80%가 메모리, 같은 1GB에 HBM은 DDR5보다 웨이퍼를 3~4배 쓴다. 그래도 시장은 2028년 전후 신규 공급을 걱정해 선행 PER 2~4배만 준다. 반론은 «클린룸부터 부족» — 2027년 일부, 2028~2029년 본격 유입.</li>
+<li><strong>자체 칩 유인 (파텔):</strong> 1GW 구축비 약 600억 달러에서 칩 설계사 마진을 빼면 약 200억 달러라는 가정. 실제 달성한 절감액은 아니다. 엔비디아 점유율이 HBM·CoWoS 지출 기준으로 내려가도 시장이 더 빨리 크면 2027년 이익은 2배 이상 늘 수 있다는 전망.</li>
+<li><strong>자금이 착공 속도를 정함 (파텔·기사 공개분):</strong> 증설의 거의 절반을 맡는 네오클라우드는 우량 장기계약이 있어도 조달금리 13~15%. 엔비디아는 일부 업체에 GPU당 시간당 3.5달러 임대료를 보장하고 그 이상은 매출을 나눈다(샤론 AI·페르미 50%, 람다 10%).</li>
+<li><strong>투자 회수 (라스곤·파텔):</strong> 첫 기업용 성공 사례는 코딩(1주일짜리 재무모델을 1시간 20분에). 일반 기업은 GPU 대신 토큰을 사서 사내 데이터와 결합할 것 → 결국 유료 AI 사용량이 늘어야 회수된다.</li>
+<li><strong>주의:</strong> 원문은 영상 자체가 아니라 한국어 요약글이다. 질문 문구·발언 맥락 일부는 요약 과정에서 빠졌고, 진행일(11-03)은 요약글 게시일이다. 패널 자체는 10월 하순으로 보인다(검증실).</li>
+<li><strong>주의:</strong> 섹터 백과의 유안타증권(2026-11-11)은 2027년 병목을 «메모리 → 첨단패키징 → CPO» 순으로 봐 파텔과 1순위가 다르다(백과).</li>
+</ul>
+<div class="kpi"><div class="kt">반도체 산업 전망 패널 핵심 숫자</div><div class="ks">2026-11-03 세미나 · Valley AI 요약글(CASPA CEO 서밋 패널)</div><div class="g"><div class="c"><div class="l">건설 중 데이터센터</div><div class="v">약 50GW</div><div class="d">미국 약 35GW, 중국 7~8GW (파텔 추산)</div></div><div class="c"><div class="l">메모리 선행 PER</div><div class="v">2~4배</div><div class="d">호황 이익에도 2028년 전후 신규 공급 우려 (라스곤)</div></div><div class="c"><div class="l">HBM 웨이퍼 소모</div><div class="v">DDR5의 3~4배</div><div class="d">같은 1GB를 만들 때 기준 (라스곤)</div></div><div class="c"><div class="l">네오클라우드 조달금리</div><div class="v">13~15%</div><div class="d">우량 고객 장기계약이 있어도 (파텔)</div></div></div></div>
+</section><section class="box mint"><h2>시장의 시각 vs 연사 설명</h2>
+<table>
+<thead>
+<tr>
+<th>시장이 보는 것</th>
+<th>연사 설명</th>
+<th>남는 확인 사항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AI 증설의 병목은 전력</td>
+<td>전력은 터빈·엔진·연료전지 같은 현장 발전으로 일부 우회 가능. 기판 소재는 일본 업체가 증설에 보수적이라 우회가 어렵다(파텔)</td>
+<td>일본 유리섬유·ABF 업체의 증설 가동 시점</td>
+</tr>
+<tr>
+<td>메모리 호황은 2028년 신규 공급에서 꺾인다 → PER 2~4배</td>
+<td>장비를 넣을 클린룸부터 부족. 신규 공간은 2027년 일부, 2028~2029년 본격(라스곤)</td>
+<td>신규 클린룸 가동 뒤 일반 D램 가격과 마진</td>
+</tr>
+<tr>
+<td>메모리도 TSMC처럼 고마진 업종이 됐다</td>
+<td>TSMC 매출총이익률은 10년간 약 45% → 60%, 메모리는 24개월 전 마이너스(요약글)</td>
+<td>다음 공급 증가기의 마진 하단</td>
+</tr>
+<tr>
+<td>엔비디아 점유율 하락 = 엔비디아 약세</td>
+<td>점유율 기준은 출하 대수가 아니라 HBM·CoWoS 지출. 시장이 더 빨리 크면 2027년 이익 2배 이상 가능(파텔)</td>
+<td>구글·아마존·AMD의 HBM·CoWoS 확보 몫</td>
+</tr>
+<tr>
+<td>비싼 GPU 가격은 고객 부담</td>
+<td>세대마다 성능이 가격보다 빨리 올라 같은 전력당 연산이 늘었다(파텔)</td>
+<td>다음 세대(루빈)의 가격 대비 성능</td>
+</tr>
+<tr>
+<td>자금 조달이 증설을 멈춘다</td>
+<td>자금 제약은 과잉 투자를 막아 사이클을 «더 강하게, 더 오래» 만들 수도 있다(라스곤, 기사 공개분)</td>
+<td>네오클라우드 채권 금리, 엔비디아 보증 규모</td>
+</tr>
+<tr>
+<td>AI 투자 효과 = 신규 매출</td>
+<td>첫 효과는 업무시간 절감(코딩)으로 먼저 나타남(라스곤)</td>
+<td>기업 유료 AI 사용량 증가 속도</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box info"><h2>자료 안내</h2>
+<ul>
+<li><strong>원자료:</strong> 2026-11-03 반도체 산업 전망 패널 — 팀 이너프 자료방, enough 게시(2026-11-04 02:51, 메시지 22140), 2,759자, 사진 1장 첨부(OCR은 «Dylan Patel CEO SemiAnalysis -24, 2026 S» 한 줄).</li>
+<li><strong>원자료 성격:</strong> 영상 녹취가 아니라 Valley AI(밸리타운 «데일리 인사이트»)가 패널 영상을 한국어로 요약한 글을 다시 옮긴 것이다. 게시글 끝 «국내 소부장에 대입하면»과 «비교할 숫자(TSMC 매출총이익률)»는 요약글 작성자의 해석·보충으로 보고 (요약글)로 표시했다.</li>
+<li><strong>원문 링크 보강:</strong> 원문 노트에는 «링크 본문 확보 실패»로 적혀 있었으나, 이번에 같은 링크의 무료 공개 구간(서두·핵심 요약·«자금, 또 하나의 병목이 되다» 절)을 받아 숫자를 대조했다. 그 뒤 «병목의 진짜 순위» 절부터는 유료 구간이라 읽지 못했다. 원문 노트는 고치지 않았다.</li>
+<li><strong>영상 원본:</strong> 패널 영상은 YouTube(YE6IVKcpb9c)로 공개돼 있고, 영어 요약(Podcast Alpha, 2026-10-26)으로 핵심 주장만 대조했다. 영상 자체는 받아쓰지 않았다.</li>
+<li><strong>연사:</strong> 딜런 파텔 — SemiAnalysis 창업자, 소재·메모리·패키징 공급망으로 가속기 생산 가능량을 추적. 스테이시 라스곤 — Bernstein 반도체 애널리스트. 오스틴 라이언스 — Chipstrat 진행자, 자금·병목·자체 칩·기업 AI 도입 순으로 질문.</li>
+<li><strong>표시 규칙:</strong> (파텔) / (라스곤) / (라이언스) / (요약글) / (기사 공개분) / (백과) / (뉴스) / (계산) / <span class="src">(내 판단)</span>. 산업 세미나라 DART 대조 없음. 음성 인식 정정 목록은 해당 없음(글로 받은 자료).</li>
+<li><strong>외부 자료:</strong> <a href="https://www.valley.town/premium/wsaj-column/daily-insight/6ae9d627a009581e1be69ead">Valley AI 원문(무료 공개분)</a> · <a href="https://podcastalpha.substack.com/p/bernstein-and-semianalysis-say-the">Podcast Alpha 2026-10-26</a> · <a href="https://www.mk.co.kr/en/business/12172443">매일경제 2026-10-09 기판 소재 가격</a> · <a href="https://www.digitimes.com/news/a20251130PD200/demand-ai-applications-nan-ya-plastics-production-market.html">DigiTimes 2025-11-30 니토보·난야</a> · <a href="https://www.digitimes.com/news/a20251219PD241/bt-substrate-fiberglass-cloth-demand-ic-substrate-kinsus.html">DigiTimes 2025-12-19 T-glass와 BT 기판</a>. 섹터 백과 <code>02_메모리_DRAM_HBM</code>, <code>09_반도체부품소재</code>, <code>10_반도체후공정</code>, <code>밸류/반도체_밸류</code>.</li>
+</ul>
+</section><h2>1. 연사 주장 흐름</h2>
+<pre class="mermaid">flowchart LR
+  A[&quot;AI 데이터센터 증설&lt;br/&gt;건설 중 약 50GW&quot;] --&gt; B[&quot;전력 부족&lt;br/&gt;현장 발전으로 우회&quot;]
+  A --&gt; C[&quot;기판 소재&lt;br/&gt;일본 업체 증설 보수적&quot;]
+  A --&gt; D[&quot;메모리&lt;br/&gt;HBM이 웨이퍼 잠식&quot;]
+  A --&gt; E[&quot;광부품&lt;br/&gt;CPO 도입 시 레이저 부족&quot;]
+  C --&gt; F[&quot;병목 1순위 기판&quot;]
+  D --&gt; G[&quot;클린룸 부족&lt;br/&gt;2027 일부·2028~29 본격&quot;]
+  G --&gt; H[&quot;쟁점: 신규 공급 뒤&lt;br/&gt;가격·마진 유지 여부&quot;]
+  A --&gt; I[&quot;자금&lt;br/&gt;네오클라우드 13~15%&quot;]
+  I --&gt; J[&quot;엔비디아 임대료 보장&lt;br/&gt;시간당 3.5달러&quot;]
+  A -.-&gt;|&quot;투자 회수&quot;| K[&quot;기업 유료 AI 사용량&quot;]
+</pre>
+<ul>
+<li>출발점: 시장은 «AI 병목 = 전력»에 익숙하지만, 공급망을 추적하는 파텔의 답은 기판이었다(요약글 서두).</li>
+<li>증설의 «삼위일체»: 부지·전력·건물, 칩, 그리고 자금(파텔, 기사 공개분).</li>
+<li>투자자 관점의 시점: 2028~2029년. 그때 신규 공급이 들어와도 지금의 가격과 마진을 지킬 수 있느냐가 쟁점(요약글).</li>
+</ul>
+<h2>2. 병목 순위 — 기판, 메모리, 광부품</h2>
+<h3>2-1. 전력은 우회할 수 있다 (파텔)</h3>
+<div class="chart"><div class="ct">건설 중인 AI 데이터센터 규모 (파텔 추산)</div><div class="cs">파텔 추산. 중국은 7~8GW라 막대에서 뺌. 미국 비중 약 70%(계산)</div><svg viewBox="0 0 760 88" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">전 세계</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">50GW</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">미국</text><rect x="170" y="48" width="308.0" height="22" rx="3" fill="#2f6fbf"/><text x="486.0" y="64" font-size="13" fill="#222">35GW</text></svg></div>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th style="text-align: right;">규모</th>
+<th>비고</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>전 세계 건설 중</td>
+<td style="text-align: right;">약 50GW</td>
+<td>파텔 추산</td>
+</tr>
+<tr>
+<td>미국</td>
+<td style="text-align: right;">약 35GW</td>
+<td>전 세계의 약 70%(계산)</td>
+</tr>
+<tr>
+<td>중국</td>
+<td style="text-align: right;">7~8GW</td>
+<td>전 세계의 14~16%(계산)</td>
+</tr>
+<tr>
+<td>그 밖</td>
+<td style="text-align: right;">약 7~8GW</td>
+<td>50 − 35 − (7~8)(계산)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>전력이 부족한 현장에는 터빈·엔진·연료전지라는 선택지가 있다(파텔).</li>
+<li>그래서 «전력 확보 소식»만으로 실제 AI 설비를 얼마나 늘릴 수 있을지 판단하기 어렵다(요약글).</li>
+</ul>
+<h3>2-2. 기판 — 1순위 (파텔)</h3>
+<ul>
+<li>기판·PCB 소재 공급망은 일본 비중이 크고, 해당 업체들이 증설에 보수적이다.</li>
+<li>GPU와 CPU 주문이 쌓여도 칩을 얹을 기판이 없으면 완제품을 출하할 수 없다.</li>
+<li>영어 요약(Podcast Alpha)은 같은 주장을 «2027~2028년의 진짜 병목은 전력이 아니라 기판, 일본 공급사가 투자를 덜 했고 전력 우회책은 칩 공급망보다 빨리 깔린다»로 정리했다(뉴스).</li>
+<li>백과에 쌓인 숫자로 보면 병목은 기판사보다 그 원재료에 있다: T-glass(저열팽창 유리섬유)는 니토방적 약 90%, 신규 공급은 빨라도 2027년 중반 / ABF 필름은 아지노모토 95%, 신규 공장 2032년 가동 / FC-BGA 리드타임 2~3년(백과 09, KB증권 2026-09-07·교보증권 2026-08-24).</li>
+</ul>
+<h3>2-3. 메모리 — 2순위 (라스곤·파텔)</h3>
+<ul>
+<li>AI 랙 실리콘 면적의 70~80%가 메모리다(라스곤).</li>
+<li>같은 1GB를 만드는 데 HBM은 일반 DDR5보다 웨이퍼를 3~4배 쓴다 → HBM을 더 만들수록 일반 D램에 쓸 생산 여력이 줄어든다(라스곤).</li>
+<li>장비를 넣을 클린룸부터 부족하다. 신규 공간은 2027년에 일부, 2028~2029년에 더 본격적으로 들어온다(라스곤).</li>
+<li>기사 요약은 «HBM 수요와 클린룸 부족으로 2028년까지 공급 부족», 영어 요약은 «라스곤은 메모리가 2028년까지 빠듯하다고 본다»(기사 공개분·뉴스).</li>
+</ul>
+<h3>2-4. 광부품 — 3순위 (파텔)</h3>
+<ul>
+<li>광부품도 빠듯하다. 2028년 대형사 한 곳만 CPO(광 연결 부품을 칩 옆에 묶는 기술)를 본격 도입해도 레이저와 광섬유 연결 부품이 부족할 수 있다.</li>
+<li>영어 요약에 따르면 파텔은 엔비디아가 메모리·기판·광부품 원가 상승을 흡수하면서도 마진을 평평하게 유지하고 그 인상분을 고객에게 넘기고 있다고 봤다(뉴스).</li>
+</ul>
+<h2>3. 메모리 — 호황인데 왜 PER 2~4배인가</h2>
+<h3>3-1. 시장이 할인하는 이유 (라스곤)</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>내용</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>현재 이익</td>
+<td>높음(HBM 매진, 일반 D램까지 조임)</td>
+<td>라스곤</td>
+</tr>
+<tr>
+<td>시장 걱정</td>
+<td>2028년 전후 신규 공급 → 가격·이익 하락</td>
+<td>라스곤</td>
+</tr>
+<tr>
+<td>결과</td>
+<td>선행 PER 2~4배</td>
+<td>라스곤</td>
+</tr>
+<tr>
+<td>반론</td>
+<td>클린룸부터 부족, 신규 공간 2027년 일부·2028~2029년 본격</td>
+<td>라스곤</td>
+</tr>
+</tbody>
+</table>
+<h3>3-2. 비교할 숫자 (요약글)</h3>
+<table>
+<thead>
+<tr>
+<th>업종</th>
+<th>매출총이익률 흐름</th>
+<th>의미</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TSMC</td>
+<td>지난 10년 약 45% → 60%</td>
+<td>꾸준히 올라온 고마진</td>
+</tr>
+<tr>
+<td>메모리</td>
+<td>불과 24개월 전 마이너스</td>
+<td>호황기 이익을 시장이 일시적으로 봄</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>요약글 작성자의 결론: 시장이 두 업종의 호황기 이익에 다른 값을 매기는 이유다.</li>
+<li>영어 요약은 라스곤이 «샌디스크의 분기 EPS 가이던스가 24개월 전 자사 주가보다 크다»는 예를 들었다고 적었다(뉴스). 이익 급증 속도를 보여 주는 사례로 같은 논지다.</li>
+</ul>
+<h2>4. 비싼 GPU를 사는 이유, 자체 칩을 만드는 이유</h2>
+<h3>4-1. 세대마다 성능이 가격보다 빨리 올랐다 (파텔)</h3>
+<div class="chart"><div class="ct">엔비디아 세대 교체 때 가격과 성능 배수 (파텔)</div><div class="cs">원문 값. 호퍼→블랙웰 가격은 약 50% 상승을 1.5배로 적음, 성능은 작업에 따라 3~30배</div><svg viewBox="0 0 760 196" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">암페어→호퍼 가격</text><rect x="170" y="12" width="29.3" height="22" rx="3" fill="#2f6fbf"/><text x="207.3" y="28" font-size="13" fill="#222">2배</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">암페어→호퍼 성능</text><rect x="170" y="48" width="146.7" height="22" rx="3" fill="#2f6fbf"/><text x="324.7" y="64" font-size="13" fill="#222">10배</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">호퍼→블랙웰 가격</text><rect x="170" y="84" width="22.0" height="22" rx="3" fill="#2f6fbf"/><text x="200.0" y="100" font-size="13" fill="#222">1.5배</text><text x="160" y="136" font-size="13.5" text-anchor="end" fill="#222">호퍼→블랙웰 성능 하단</text><rect x="170" y="120" width="44.0" height="22" rx="3" fill="#2f6fbf"/><text x="222.0" y="136" font-size="13" fill="#222">3배</text><text x="160" y="172" font-size="13.5" text-anchor="end" fill="#222">호퍼→블랙웰 성능 상단</text><rect x="170" y="156" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="172" font-size="13" fill="#222">30배</text></svg></div>
+<table>
+<thead>
+<tr>
+<th>세대 교체</th>
+<th style="text-align: right;">GPU 가격</th>
+<th style="text-align: right;">성능</th>
+<th style="text-align: right;">가격당 성능(계산)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>암페어 → 호퍼</td>
+<td style="text-align: right;">약 2배</td>
+<td style="text-align: right;">약 10배</td>
+<td style="text-align: right;">약 5배</td>
+</tr>
+<tr>
+<td>호퍼 → 블랙웰</td>
+<td style="text-align: right;">약 1.5배(+50%)</td>
+<td style="text-align: right;">3~30배(작업별)</td>
+<td style="text-align: right;">약 2~20배</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>같은 전력으로 처리할 수 있는 연산량이 늘었기 때문에 고객이 가격 인상을 받아들였다(파텔).</li>
+</ul>
+<h3>4-2. 그래도 자체 칩을 만드는 이유 (파텔)</h3>
+<ul>
+<li>1GW 데이터센터 구축비 약 600억 달러에서 칩 설계사 마진을 제외하면 약 200억 달러라는 가정을 제시했다. 실제로 자체 칩으로 달성한 절감액은 아니다(파텔, 원문 단서).</li>
+<li>AI로 칩 설계가 쉬워지며 자체 칩 유인이 커진다(기사 공개분 핵심 요약).</li>
+<li>칩 경쟁이 치열해져 설계 마진이 줄수록 메모리·웨이퍼·기판 같은 부품사의 가격 인상 여지는 커진다(기사 공개분 핵심 요약).</li>
+</ul>
+<h3>4-3. «엔비디아 점유율 하락»의 기준 (파텔)</h3>
+<ul>
+<li>기준은 GPU 출하 대수가 아니라 HBM·CoWoS(첨단 패키징)에 쓰는 금액.</li>
+<li>구글·아마존·AMD 몫이 커져도 전체 시장이 더 빨리 크면 엔비디아의 2027년 이익은 2배 이상 늘 수 있다.</li>
+</ul>
+<h2>5. 자금 — 착공은 돈이, 회수는 사용량이 결정</h2>
+<h3>5-1. 자금 조달 구조 (파텔·라스곤, 기사 공개분)</h3>
+<table>
+<thead>
+<tr>
+<th>주체</th>
+<th>내용</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>하이퍼스케일러</td>
+<td>잉여현금흐름이 마이너스로 향함, 주식 조달 가능성. 메타는 컴퓨팅·데이터센터에 1.4조 달러 약정</td>
+<td>라이언스·라스곤·파텔</td>
+</tr>
+<tr>
+<td>네오클라우드</td>
+<td>증설의 거의 절반. 앤트로픽·오픈AI 장기계약이 있어도 금리 13~15%</td>
+<td>파텔</td>
+</tr>
+<tr>
+<td>볼타(앤트로픽용 클러스터)</td>
+<td>표면금리 12% 채권을 액면 95%에 발행 → 조달금리 약 15%</td>
+<td>파텔</td>
+</tr>
+<tr>
+<td>엔비디아</td>
+<td>샤론 AI·페르미 등에 GPU 시간당 3.5달러 임대 보장, 그 이상은 매출 공유(50%)</td>
+<td>파텔</td>
+</tr>
+<tr>
+<td>람다</td>
+<td>앤트로픽용 클러스터, 엔비디아와 매출 공유 10%</td>
+<td>파텔</td>
+</tr>
+<tr>
+<td>브로드컴</td>
+<td>앤트로픽에 사실상 칩 임대(대금을 몇 년에 나눠 받는 임대 후 소유)</td>
+<td>파텔</td>
+</tr>
+<tr>
+<td>시장 금리</td>
+<td>미국 10년물 5% 초과, 코어위브 무담보 채권 유통수익률 15% 언급</td>
+<td>라이언스·라스곤</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>파텔: 과거 증설 사이클마다 업계는 이중·삼중 주문으로 과잉 설비를 지었다. 지금은 자금 쪽에서 자체 조절이 일어나 우량 장기계약이 없으면 못 짓는다.</li>
+<li>라스곤: 자금이 걱정 목록의 거의 맨 위지만 적어도 1~2년은 괜찮을 것. 제약은 «미쳐 돌아가는 걸 막아» 수요·공급을 더 잘 맞추고 사이클을 «더 강하게, 더 오래» 가게 할 수도 있다(닷컴 버블의 다크 파이버 비유).</li>
+</ul>
+<h3>5-2. 투자 회수 (라스곤·파텔)</h3>
+<ul>
+<li>첫 기업용 성공 사례는 코딩. 라스곤 팀은 통상 1주일 걸릴 재무모델을 클로드로 1시간 20분 만에 만들었다 → AI 투자 효과가 신규 매출보다 업무시간 절감으로 먼저 나타남(라스곤).</li>
+<li>일반 기업 대부분은 GPU를 직접 사기보다 토큰을 사서 사내 데이터와 결합할 것(파텔).</li>
+<li>결국 데이터센터 투자금을 회수하려면 기업의 유료 AI 사용량이 늘어야 한다(요약글).</li>
+</ul>
+<h2>6. 국내 소부장에 대입 (요약글 작성자 해석)</h2>
+<table>
+<thead>
+<tr>
+<th>영역</th>
+<th>작성자가 제시한 확인 순서</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>기판</td>
+<td>소재 부족이 기판사 출하 제약이 될 수 있음. 수주 증가 → 소재 확보 → 출하량 증가 → 매출총이익률 개선을 차례로 확인</td>
+</tr>
+<tr>
+<td>메모리</td>
+<td>HBM 매진은 주문 가시성. 이익 지속성은 신규 클린룸 가동 뒤 일반 D램 가격·마진이 가름</td>
+</tr>
+<tr>
+<td>공통 부품</td>
+<td>엔비디아든 자체 칩이든 HBM·기판·광부품을 씀. 어느 설계사 점유율이 오르는지와 여러 설계사에 납품하는 부품사의 가격 협상력은 따로 봐야 함</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>이 절은 연사 발언이 아니라 Valley AI 요약글 작성자의 해석이다.</li>
+</ul>
+<h2>7. 주요 질의응답</h2>
+<p>진행자 질문 문구는 첫 질문만 기사 공개분에 있고, 나머지는 요약글의 절 순서(자금 → 병목 → 자체 칩 → 기업 도입)로 재구성했다.</p>
+<table>
+<thead>
+<tr>
+<th>질문(라이언스)</th>
+<th>답</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>하이퍼스케일러 잉여현금흐름이 마이너스로 가고 10년물 금리는 5% 초과, 코어위브 채권 수익률 15% — 걱정해야 하나</td>
+<td>라스곤: 전력·공급·장비에 이어 자금도 제약, 시장 걱정의 맨 위. 1~2년은 괜찮을 것, 매출이 커져 걱정을 덜어 줘야 함. 파텔: 장기계약 없으면 못 짓는 «자체 조절», 네오클라우드 13~15%</td>
+</tr>
+<tr>
+<td>ASML은 2028년 물량 매진, 전력도 병목이라는데 순위를 매기면</td>
+<td>파텔: 기판 → 메모리 → 광부품. 전력은 현장 발전으로 우회 가능</td>
+</tr>
+<tr>
+<td>메모리는 호황인데 왜 PER이 낮은가(재구성)</td>
+<td>라스곤: 2028년 전후 신규 공급 우려로 선행 PER 2~4배. 다만 클린룸부터 부족</td>
+</tr>
+<tr>
+<td>자체 칩이 엔비디아를 위협하나(재구성)</td>
+<td>파텔: 1GW 600억 달러 중 설계 마진 가정, 자체 칩 유인 큼. 그래도 시장 확대로 엔비디아 2027년 이익 2배 이상 가능</td>
+</tr>
+<tr>
+<td>기업의 AI 도입은 어디까지 왔나(재구성)</td>
+<td>라스곤: 코딩이 첫 성공, 1주일 → 1시간 20분. 파텔: 기업은 토큰을 사서 사내 데이터와 결합</td>
+</tr>
+</tbody>
+</table>
+<h2>8. 밸류에이션 (연사 언급과 백과 값)</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>값</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>메모리 선행 PER</td>
+<td>2~4배</td>
+<td>라스곤(패널, 10월 하순 추정)</td>
+</tr>
+<tr>
+<td>삼성전자 / SK하이닉스 12MF P/E</td>
+<td>3.3배 / 2.9배</td>
+<td>백과, SK증권 2026-11-12</td>
+</tr>
+<tr>
+<td>삼성전자 / SK하이닉스 12MF P/B</td>
+<td>1.21배 / 1.23배</td>
+<td>백과, 하나증권 2026-11-06</td>
+</tr>
+<tr>
+<td>SK하이닉스 vs 마이크론 12MF P/E</td>
+<td>6.6배 vs 10배 이상</td>
+<td>백과, 한화투자증권 2026-06-22</td>
+</tr>
+<tr>
+<td>TSMC 매출총이익률</td>
+<td>10년간 약 45% → 60%</td>
+<td>요약글</td>
+</tr>
+<tr>
+<td>엔비디아 2027년 이익</td>
+<td>2배 이상 증가 가능</td>
+<td>파텔</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>라스곤의 «PER 2~4배»는 11월 국내 메모리 2사 12MF P/E(2.9~3.3배)와 같은 범위다(백과 대조). 6월(6.6배)보다 배수가 절반 아래로 내려온 뒤의 발언이다.</li>
+<li>백과에 쌓인 하우스 해석도 같은 방향이다: «이익이 정점에 가까울수록 시장이 다음 하락을 먼저 반영해 높은 이익에도 낮은 멀티플»(SK증권 2026-11-23), LTA로 이익이 «정점 → 고원»이 되면 멀티플이 함께 오를 여지(같은 자료).</li>
+<li>목표가·적정 배수는 패널에서 나오지 않았다.</li>
+</ul>
+<h2>9. 최근 뉴스·지표와 섹터 백과 대조</h2>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th>패널</th>
+<th>섹터 백과·최근 뉴스</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>같은 시각</td>
+<td>기판 소재는 일본 업체 증설이 보수적이라 병목(파텔)</td>
+<td>진짜 병목은 기판사가 아니라 원재료(ABF·T-glass·저손실 CCL)와 장비 리드타임. T-glass 니토방적 약 90%, 신규 공급 빨라도 2027년 중반(백과 09, KB증권 2026-09-07)</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>기판 소재 부족(파텔)</td>
+<td>레조낙 CCL·프리프레그 3월부터 30% 넘게 인상, 미쓰비시가스화학 4월부터 30% 인상, 니토방적 가격 결정력 강화(뉴스, 매일경제 2026-10-09). 니토방적 T-glass 판가 2026-05 인상 시행(백과 09)</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>메모리 선행 PER 2~4배(라스곤)</td>
+<td>11월 12MF P/E 삼성전자 3.3배·SK하이닉스 2.9배(백과 밸류, SK증권 2026-11-12)</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>클린룸 신규 공간 2027년 일부, 2028~2029년 본격(라스곤)</td>
+<td>의미 있는 비트 기여는 빨라야 2028년부터(iM증권 2026-11-04), 2029년 이후 집중(유안타증권 2026-11-06)(백과 02)</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>2027년 전후 병목 1순위 = 기판(파텔)</td>
+<td>2027년 병목 순위 메모리 → 첨단패키징 → CPO(백과 10, 유안타증권 2026-11-11)</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>HBM은 같은 1GB에 DDR5보다 웨이퍼 3~4배(라스곤)</td>
+<td>HBM은 2027E D램 비트의 13%인데 웨이퍼는 35% → 비트 대비 약 2.6~2.7배(백과 02, iM증권 2026-11-04)</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>메모리는 2028년까지 빠듯(라스곤)</td>
+<td>SemiAnalysis 2028년 HBM 비트 수요 전망 종전 대비 약 −30%(백과 02, 교보증권 2026-11-23 인용). 파텔 회사의 하향이라 패널 뒤 수정됐을 수 있음</td>
+</tr>
+<tr>
+<td>새 정보</td>
+<td>네오클라우드 조달금리 13~15%, 엔비디아 시간당 3.5달러 임대 보장과 매출 공유(파텔)</td>
+<td>백과엔 없던 자금 구조 숫자</td>
+</tr>
+<tr>
+<td>새 정보</td>
+<td>1GW 구축비 약 600억 달러, 설계 마진 제외 약 200억 달러 가정(파텔)</td>
+<td>백과엔 없던 자체 칩 유인 계산</td>
+</tr>
+<tr>
+<td>새 정보</td>
+<td>기판 병목(파텔)</td>
+<td>이비덴 FY2026~2028 AI 서버 기판 증설 5,000억 엔, 두산 태국 CCL 공장 약 1,800억 원(2H28 양산 목표), 엔비디아 공급 약정 1월 말 952억 → 7월 말 2,790억 달러(뉴스, 매일경제 2026-10-09)</td>
+</tr>
+</tbody>
+</table>
+<h2>10. 리스크</h2>
+<ul>
+<li><strong>한 사람의 순위:</strong> «기판 1순위»는 파텔의 견해다(원문 단서). 유안타증권은 메모리를 1순위로 봤다. 니토방적 후쿠시마 신공장동이 예정(2026-12 준공, 신규 공급 2027년 중반)보다 빨리 돌면 기판 병목이 먼저 풀릴 수 있다(백과 09).</li>
+<li><strong>자금 경색:</strong> 네오클라우드가 증설의 거의 절반이고 조달금리가 13~15%다. 금리가 더 오르거나 엔비디아·브로드컴의 보증이 줄면 착공 속도가 바로 영향을 받는다(파텔).</li>
+<li><strong>메모리 2028~2029년:</strong> 신규 클린룸이 들어오는 시점에 가격·마진을 지키지 못하면 시장의 PER 2~4배 할인이 맞는 셈이 된다(라스곤·요약글). SemiAnalysis의 2028년 HBM 수요 하향(백과)도 같은 방향의 신호다.</li>
+<li><strong>설계 마진 축소:</strong> 자체 칩 확산은 엔비디아 쪽 마진을 누르는 대신 부품사 협상력을 키운다는 논리다. 부품사 협상력이 실제 판가로 이어지는지는 별개다(요약글).</li>
+<li><strong>회수 지연:</strong> 기업 효과가 매출보다 시간 절감으로 먼저 나타나면, 유료 사용량 증가가 투자 속도를 따라가지 못할 수 있다(라스곤·요약글).</li>
+</ul>
+<section class="box warn"><h2>검증실</h2>
+<h3>이 해석이 틀릴 수 있는 곳</h3>
+<ul>
+<li>첫째, 원자료는 영상이 아니라 Valley AI의 한국어 요약을 옮긴 글이다. «선행 PER 2~4배»가 어느 회사·어느 이익 연도 기준인지, «2027년 이익 2배»가 순이익인지 영업이익인지 요약글만으로는 알 수 없다.</li>
+<li>둘째, «1GW 600억 달러에서 설계사 마진을 빼면 약 200억 달러»는 «칩 구매비가 200억 달러로 준다»로도, «마진 몫이 200억 달러»로도 읽힌다. 기사 공개분 요약도 «600억 달러 중 설계 마진 제외 시 200억 달러»로 같은 표현이라 해소하지 못했다. 그래서 그래프로 그리지 않았다.</li>
+<li>셋째, 진행일. 원문 머리말의 2026-11-03은 요약글 게시일(«Valley AI · 2026.11.03»)이다. 첨부 사진 OCR «-24, 2026»과 영어 요약 게시일(2026-10-26)을 보면 패널 자체는 10월 하순(24일 무렵)으로 보인다(추정, 확인 필요). 패널 이후 나온 SemiAnalysis의 2028년 HBM 수요 하향(교보증권 11-23 인용)은 파텔의 패널 발언과 시점이 다를 수 있다.</li>
+</ul>
+<h3>숫자 대조</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>원문 게시글</th>
+<th>Valley AI 기사 공개분 / 영어 요약</th>
+<th>판단</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>병목 순위</td>
+<td>기판 → 메모리 → 광부품(향후 2년)</td>
+<td>기판 &gt; 메모리 &gt; 광부품 / «2027~2028년 진짜 병목은 기판»</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>네오클라우드 금리</td>
+<td>13~15%</td>
+<td>13~15%, 볼타 12% 쿠폰·액면 95% 발행 → 약 15%</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>볼타 약 15%</td>
+<td>—</td>
+<td>12% 쿠폰 ÷ 95 = 경상수익률 약 12.6%(계산). 할인분 5를 만기까지 나누면 만기 약 2년일 때 15% 안팎(계산, 만기는 기사에 없음)</td>
+<td>만기가 길면 15%보다 낮음, 확인 필요</td>
+</tr>
+<tr>
+<td>엔비디아 임대 보장</td>
+<td>«일부 업체»에 GPU 시간당 3.5달러</td>
+<td>샤론 AI·페르미 등, 그 이상 매출 50% 공유 / 람다 10%</td>
+<td>일치, 기사가 더 구체적</td>
+</tr>
+<tr>
+<td>증설 중 네오클라우드 몫</td>
+<td>거의 절반</td>
+<td>거의 절반</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>메모리 공급 부족 기간</td>
+<td>신규 공간 2027 일부, 2028~2029 본격</td>
+<td>«2028년까지 공급 부족» / «라스곤은 2028년까지 빠듯»</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>메모리 PER</td>
+<td>선행 2~4배</td>
+<td>PER 2~4배</td>
+<td>일치(기준 연도 불명)</td>
+</tr>
+<tr>
+<td>엔비디아 이익</td>
+<td>2027년 2배 이상</td>
+<td>«내년 이익 두 배 이상»</td>
+<td>패널 시점(2026년 10월) 기준 내년 = 2027년, 일치</td>
+</tr>
+<tr>
+<td>데이터센터 규모</td>
+<td>50GW = 미국 35 + 중국 7~8 + 그 밖</td>
+<td>—</td>
+<td>그 밖 지역 약 7~8GW(계산), 공개분에 없어 대조 못 함</td>
+</tr>
+<tr>
+<td>블랙웰 가격당 성능</td>
+<td>가격 +50%, 성능 3~30배</td>
+<td>—</td>
+<td>가격당 성능 약 2~20배(계산)</td>
+</tr>
+<tr>
+<td>기판 원재료 점유</td>
+<td>«일본 비중이 크다»</td>
+<td>—</td>
+<td>백과: T-glass 니토방적 약 90%, ABF 아지노모토 95% — 방향 일치</td>
+</tr>
+<tr>
+<td>HBM 웨이퍼 배수</td>
+<td>3~4배</td>
+<td>—</td>
+<td>백과 iM 계산 약 2.6~2.7배 — 다름(기준이 «같은 1GB» vs «비트 비중 대비 웨이퍼 비중»으로 다를 수 있음)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>그래프 숫자:</strong> 두 그래프 값은 모두 원문 숫자이고, 표의 비중·배수만 계산이다. 중국 7~8GW는 범위라 막대에서 뺐다.</li>
+</ul>
+</section><section class="box mint"><h2>핵심 결론</h2>
+<ul>
+<li>패널의 중심 주장은 «전력은 우회할 수 있지만 기판 소재와 메모리 생산시설은 돈으로 당장 늘릴 수 없다»였다. 그래서 병목 순위를 기판 → 메모리 → 광부품으로 매겼다(파텔).</li>
+<li>메모리는 이익이 높아도 2028년 전후 신규 공급 우려로 선행 PER 2~4배에 머물고, 라스곤은 클린룸 부족을 반론으로 들었다. 이 배수는 11월 국내 메모리 2사 12MF P/E(2.9~3.3배)와 같은 범위다(라스곤·백과).</li>
+<li>자체 칩 확산은 엔비디아 점유율을 낮춰도 시장이 커지면 이익은 늘 수 있고, 설계 마진 경쟁은 HBM·기판·광부품 같은 공통 부품 쪽 협상력을 키운다는 논리였다(파텔·요약글).</li>
+<li>착공 속도는 자금이 정한다. 네오클라우드 13~15% 조달금리와 엔비디아의 시간당 3.5달러 임대 보장이 그 구조를 보여 준다(파텔·기사 공개분).</li>
+<li>섹터 백과와 견주면 «기판 원재료 독과점»과 «클린룸 공백» 시각은 같고, 병목 1순위(유안타는 메모리)와 HBM 웨이퍼 배수(iM 약 2.6~2.7배)는 다르다.</li>
+<li><strong>한 줄:</strong><mark> 파텔은 AI 증설의 첫 병목을 기판 소재로, 라스곤은 메모리 할인의 열쇠를 2028~2029년 클린룸 유입 뒤 마진으로 봤다.</mark></li>
+</ul>
+<p><em>본 노트는 패널 영상의 한국어 요약글을 옮긴 개인 기록이며 투자 권유가 아님. 연사의 견해는 그들의 견해다.</em></p>
+</section><h2>부록 A. 용어 설명집</h2>
+<table>
+<thead>
+<tr>
+<th>약어·용어</th>
+<th>원어</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CASPA</td>
+<td>Chinese American Semiconductor Professional Association</td>
+<td>미국 실리콘밸리의 반도체 전문가 단체, CEO 서밋 주최</td>
+</tr>
+<tr>
+<td>SemiAnalysis</td>
+<td>-</td>
+<td>딜런 파텔이 세운 반도체·AI 인프라 리서치 회사</td>
+</tr>
+<tr>
+<td>패키지 기판</td>
+<td>Package Substrate</td>
+<td>칩을 얹어 메인보드와 연결하는 받침 기판</td>
+</tr>
+<tr>
+<td>PCB</td>
+<td>Printed Circuit Board</td>
+<td>인쇄회로기판</td>
+</tr>
+<tr>
+<td>FC-BGA</td>
+<td>Flip Chip Ball Grid Array</td>
+<td>GPU·CPU 같은 고성능 칩용 기판</td>
+</tr>
+<tr>
+<td>ABF</td>
+<td>Ajinomoto Build-up Film</td>
+<td>FC-BGA 절연층 필름, 아지노모토 독과점</td>
+</tr>
+<tr>
+<td>T-glass</td>
+<td>-</td>
+<td>열에 잘 늘지 않는 특수 유리섬유, 대형 기판 휨 억제용</td>
+</tr>
+<tr>
+<td>CCL</td>
+<td>Copper Clad Laminate</td>
+<td>동박적층판, 기판의 기본 재료</td>
+</tr>
+<tr>
+<td>프리프레그</td>
+<td>Prepreg</td>
+<td>수지를 먹인 유리섬유 시트, 기판 층 사이 절연재</td>
+</tr>
+<tr>
+<td>HBM</td>
+<td>High Bandwidth Memory</td>
+<td>여러 층으로 쌓은 고성능 메모리, AI 가속기용</td>
+</tr>
+<tr>
+<td>DDR5</td>
+<td>Double Data Rate 5</td>
+<td>현 세대 일반 D램 규격</td>
+</tr>
+<tr>
+<td>클린룸</td>
+<td>Cleanroom</td>
+<td>반도체 장비를 넣는 먼지 없는 생산 공간</td>
+</tr>
+<tr>
+<td>CoWoS</td>
+<td>Chip on Wafer on Substrate</td>
+<td>TSMC의 첨단 패키징, GPU와 HBM을 한 패키지로 묶음</td>
+</tr>
+<tr>
+<td>CPO</td>
+<td>Co-Packaged Optics</td>
+<td>광 연결 부품을 칩과 한 패키지에 넣는 기술</td>
+</tr>
+<tr>
+<td>현장 발전</td>
+<td>On-site Generation</td>
+<td>전력망 대신 데이터센터 옆 터빈·엔진·연료전지로 직접 발전</td>
+</tr>
+<tr>
+<td>GW</td>
+<td>Gigawatt</td>
+<td>데이터센터 규모를 전력으로 잰 단위</td>
+</tr>
+<tr>
+<td>선행 PER</td>
+<td>Forward Price to Earnings Ratio</td>
+<td>예상 이익 기준 주가수익비율</td>
+</tr>
+<tr>
+<td>12MF</td>
+<td>12 Months Forward</td>
+<td>앞으로 12개월 예상치 기준</td>
+</tr>
+<tr>
+<td>P/B</td>
+<td>Price to Book-value Ratio</td>
+<td>주가순자산비율</td>
+</tr>
+<tr>
+<td>매출총이익률</td>
+<td>Gross Margin</td>
+<td>매출에서 원가를 뺀 이익의 비율</td>
+</tr>
+<tr>
+<td>하이퍼스케일러</td>
+<td>Hyperscaler</td>
+<td>초대형 클라우드 회사(아마존·MS·구글·메타 등)</td>
+</tr>
+<tr>
+<td>네오클라우드</td>
+<td>Neo Cloud</td>
+<td>GPU 임대 전문 신생 클라우드(코어위브·람다 등)</td>
+</tr>
+<tr>
+<td>잉여현금흐름</td>
+<td>Free Cash Flow</td>
+<td>영업현금흐름에서 설비투자를 뺀 돈</td>
+</tr>
+<tr>
+<td>표면금리</td>
+<td>Coupon Rate</td>
+<td>채권 액면에 붙은 이자율</td>
+</tr>
+<tr>
+<td>무담보 채권</td>
+<td>Unsecured Bond</td>
+<td>담보 없이 발행한 채권</td>
+</tr>
+<tr>
+<td>다크 파이버</td>
+<td>Dark Fiber</td>
+<td>깔아 두고 쓰지 않는 광섬유망, 닷컴 버블 과잉 투자의 예</td>
+</tr>
+<tr>
+<td>토큰</td>
+<td>Token</td>
+<td>AI가 읽고 쓰는 글자 조각, 사용량·과금 단위</td>
+</tr>
+<tr>
+<td>자체 칩</td>
+<td>Custom Silicon(ASIC)</td>
+<td>빅테크가 직접 설계한 AI 칩(구글 TPU 등)</td>
+</tr>
+<tr>
+<td>LTA</td>
+<td>Long-Term Agreement</td>
+<td>장기공급계약</td>
+</tr>
+</tbody>
+</table>
+<h2>부록 B. 출처</h2>
+<ul>
+<li>원문: 2026-11-03 반도체 산업 전망 패널 (팀 이너프 자료방, enough, 메시지 22140)</li>
+<li>Valley AI «전력이 아니라 '기판'? 파텔이 꼽는 진짜 병목»(2026-11-03, 무료 공개 구간만): https://www.valley.town/premium/wsaj-column/daily-insight/6ae9d627a009581e1be69ead</li>
+<li>패널 영상: CASPA CEO 서밋 «반도체 산업 전망»(YouTube YE6IVKcpb9c, 받아쓰지 않음)</li>
+<li>Podcast Alpha, «Bernstein and SemiAnalysis Say the AI Buildout's Real Bottleneck Isn't Power»(2026-10-26, 무료 요약 구간): https://podcastalpha.substack.com/p/bernstein-and-semianalysis-say-the</li>
+<li>매일경제(영문), «Substrate prices jump 20%, copper-clad laminates 30%»(2026-10-09): https://www.mk.co.kr/en/business/12172443</li>
+<li>DigiTimes, 니토보·난야플라스틱 유리섬유 협력(2025-11-30), T-glass 제약과 BT 기판(2025-12-19) — 제목·요지만 확인</li>
+<li>섹터 백과: <code>산업의 이해/반도체/02_메모리_DRAM_HBM</code>, <code>09_반도체부품소재</code>, <code>10_반도체후공정</code>, <code>밸류/반도체_밸류</code></li>
+</ul><script type="module">import m from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";m.initialize({startOnLoad:true,theme:"base",themeVariables:{primaryColor:"#eaf2fd",primaryBorderColor:"#2f6fbf",lineColor:"#555",fontFamily:"-apple-system,Apple SD Gothic Neo,sans-serif"}});</script></body></html>
