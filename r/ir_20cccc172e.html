@@ -1,0 +1,1109 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>[반도체] 세미나 · LTA 재산정과 PBR 바닥론으로 본 메모리 2사</title><style>
+:root{--ink:#222;--mut:#555;--line:#e3e6ea;--blue:#2f6fbf;--pink:#c2185b;--mint:#e9f7f2;--mintb:#3aa57a;
+--info:#eaf2fd;--infob:#3b7dd8;--warn:#fff4e5;--warnb:#e08a00;--mark:#fff3a3}
+*{box-sizing:border-box}
+body{font-family:-apple-system,"Pretendard","Apple SD Gothic Neo",sans-serif;background:#fff;color:var(--ink);
+max-width:860px;margin:0 auto;padding:36px 20px 80px;line-height:1.75;font-size:16px}
+h1{font-size:28px;line-height:1.35;margin:0 0 20px;letter-spacing:-.3px}
+h2{font-size:22px;color:var(--ink);margin:44px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:18px;color:var(--blue);margin:28px 0 10px}
+p{margin:8px 0}ul,ol{padding-left:22px;margin:8px 0}li{margin:5px 0}li>ul{margin:3px 0}
+strong{font-weight:700}
+li>strong:first-child,p>strong:first-child{color:var(--pink)}
+.src{color:var(--pink);font-weight:600;font-size:.92em}
+mark{background:var(--mark);padding:0 2px;border-radius:2px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#f4f6f8;font-weight:700}tr:nth-child(even) td{background:#fafbfc}
+blockquote{border-left:4px solid var(--infob);background:var(--info);margin:12px 0;padding:8px 14px;border-radius:0 6px 6px 0}
+code{background:#f2f3f5;padding:1px 5px;border-radius:4px;font-size:.9em}
+a{color:var(--blue)}
+.box{border-radius:10px;padding:6px 20px 12px;margin:22px 0;border:1px solid}
+.box>h2{border:0;margin:12px 0 6px;font-size:19px;padding:0}
+.box.mint{background:var(--mint);border-color:#bfe6d6}.box.mint>h2{color:var(--mintb)}
+.box.info{background:var(--info);border-color:#c9dcf7}.box.info>h2{color:var(--infob)}
+.box.warn{background:var(--warn);border-color:#f3d8a8}.box.warn>h2{color:var(--warnb)}
+.box table td{background:#fff}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:22px 0;background:#fbfcfd}
+.kpi .kt{font-weight:700;font-size:17px}.kpi .ks{color:var(--mut);font-size:13.5px;margin-bottom:12px}
+.kpi .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi .c{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .l{font-size:13px;color:var(--mut)}.kpi .v{font-size:26px;font-weight:800;color:var(--blue);line-height:1.3}
+.kpi .d{font-size:12.5px;color:var(--mut)}
+.chart{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:20px 0;background:#fff}
+.chart .ct{font-weight:700}.chart .cs{color:var(--mut);font-size:13px}
+.chart svg{width:100%;height:auto;display:block;margin-top:6px}
+pre.mermaid{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+</style></head><body><h1>반도체 월간 세미나(메리츠증권 김선우) 정리 — 2026-11-01</h1>
+<blockquote>
+<p>원자료는 메리츠증권 리서치센터 김선우 기업분석1팀장의 10월 반도체 월간 세미나를 듣고 누군가 받아쓰기(STT)를 교정해 노션 공개 페이지에 정리한 글이다. 녹취 전문이 아니라 정리자가 항목별로 줄인 메모다. 표시: (연사) = 김선우 위원 발언으로 정리된 내용 / (정리자) = 노션 정리자가 붙인 묶음·요약 / (백과) = 섹터 백과에 쌓인 증권사 리포트 값 / (뉴스) = 외부 보도·공시 / (계산) = 내 계산 / <span class="src">(내 판단)</span>. 연사 의견은 연사의 의견이고, 이 정리는 의견을 더하지 않는다.</p>
+</blockquote>
+<section class="box mint"><h2>핵심 요약</h2>
+<ul>
+<li><strong>한 줄:</strong><mark> 연사는 메모리 업황(펀더멘털)은 그대로인데 «AI 투자 지속가능성» 의심만으로 주가가 빠졌다고 보고, <mark>흠집(실망스러운 주주환원·capex 과잉 우려·환율)은 이미 밸류에 반영됐다</mark>는 결론을 냈다(연사).</mark></li>
+<li><strong>하이닉스 호실적의 핵심 (연사):</strong> 싸게 묶였던 LTA(장기공급계약)를 MS와 다시 산정했다. 1분기 가격 인상률 하이닉스 +64%·삼성 +90%, 2분기 +30%·+45%. LTA를 맺고 나니 시가의 1/4 수준이 돼 버려 재산정했다는 설명이다.</li>
+<li><strong>HBM 가격 (연사):</strong> HBM 1개는 일반 D램 4.5개를 만들 웨이퍼를 쓴다. 일반 D램이 3달러 안팎이니 HBM은 최소 12달러는 받아야 하는데 삼성 실수령은 4달러대 → 삼성은 HBM을 «하기 싫어한다». 하이닉스는 원가 +40%에 판가 +50%로 만족했으나 «5배를 불러도 됐을 판»이었다는 평.</li>
+<li><strong>솔리다임 상장 취소 (연사·뉴스):</strong> 연사는 «오너 리스크를 깔끔히 정리»로 봤다. SK하이닉스는 10월 23일 프리IPO·IPO 검토 중단을 공시했다(뉴스). 연사는 솔리다임 영업이익이 올해 약 120억 달러 → 내년 약 250억 달러로 늘어 상장 없이도 투자 재원이 된다고 설명.</li>
+<li><strong>주주환원 (연사·뉴스):</strong> 하이닉스 «완승»(올해 약 100조원), 삼성 «실망»(주가가 크게 빠졌는데 3분기엔 배당 30조원만, 자사주 매입 없음). 연사는 이재용 회장 증여세 산정 기간(증여일 11월 12일 전후 2개월)과의 이해상충 소지를 지적했다.</li>
+<li><strong>밸류 잣대 (연사):</strong> 메모리는 EPS(주당순이익)가 아니라 PBR(주가순자산비율)로 본다. 삼성전자 역사적 평균 PBR 1.6배, 1.1배가 «절대 바닥», 현재 약 1.2배. 내년 이익이 컨센서스보다 삼성 +17%·하이닉스 +19% 높을 여력.</li>
+<li><strong>애플 계약 (연사):</strong> 애플이 올해 2·3·4분기 모바일 D램을 1.5달러로 묶어 뒀고, 3사가 내년 1분기 2.4/2.5/2.6달러를 불렀다. 계약은 11월 예정.</li>
+<li><strong>후공정 (연사):</strong> HBM 8단→12단→16단으로 후공정·베이스다이·기판이 모두 부족. 다만 후공정사는 3분기 실적(11월 중순)이 자재난·환차손으로 약할 것 → 연사는 그때를 매수 기회로 봤다.</li>
+<li><strong>주의:</strong> 원문은 녹취 전문이 아니라 정리자 메모다. 연사 스스로 «수치는 구두 언급분(참고용)»이라 했고, 단위가 섞인 숫자(HBM «억개»와 «억 Gb», 애플 가격의 단위)가 있다(검증실).</li>
+<li><strong>주의:</strong> 연사의 홍라희 «1.92조 수증»은 보도와 다르다. 1.92조원은 10월 12일 장외 매도(이 회장이 매수)이고, 증여는 1,115만8천 주 약 2.6조원(10월 13일 공시)이다(뉴스).</li>
+</ul>
+<div class="kpi"><div class="kt">반도체 월간 세미나 핵심 숫자</div><div class="ks">2026-11-01 세미나 · 메리츠증권 김선우 월간 세미나(노션 정리본)</div><div class="g"><div class="c"><div class="l">하이닉스 LTA 인상률</div><div class="v">1Q +64% / 2Q +30%</div><div class="d">삼성은 1Q +90% / 2Q +45% (연사)</div></div><div class="c"><div class="l">삼성전자 PBR 바닥</div><div class="v">1.1배</div><div class="d">현재 약 1.2배, 역사적 평균 1.6배 (연사)</div></div><div class="c"><div class="l">내년 컨센 초과 여력</div><div class="v">삼성 +17% / 하이닉스 +19%</div><div class="d">이익기대치 재상향이 주가 트리거 (연사)</div></div><div class="c"><div class="l">HBM 주문(연사 표기)</div><div class="v">330억 → 550억 → 1,000억</div><div class="d">올해·내년·내후년, 내후년분은 이미 확보 (연사)</div></div></div></div>
+</section><section class="box mint"><h2>시장의 시각 vs 연사 설명</h2>
+<table>
+<thead>
+<tr>
+<th>시장이 보는 것</th>
+<th>연사 설명</th>
+<th>남는 확인 사항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>빅테크 내년 capex 1.2~1.3조 달러는 영업현금흐름의 두 배 → 지속 불가</td>
+<td>AI는 1등이 다른 사업을 흡수하는 «R이 무제한인 ROIC» 게임이라 모두 투하자본에 사활. 쓰고 죽으나 안 쓰고 죽으나 마찬가지인 살얼음판(연사)</td>
+<td>빅테크 영업현금흐름 미스(이번 분기 아마존 소폭, 구글 크게)가 이어지는지</td>
+</tr>
+<tr>
+<td>하이닉스는 LTA로 이익을 덜 남긴다</td>
+<td>싸게 묶인 MS LTA를 재산정했다. 반도체는 언젠가 꺾이는데 AI 데이터센터 계약은 5~7년 → 꺾일 때 «덜 꺾이게» 만든 합리적 판단(연사)</td>
+<td>재산정 LTA 가격이 4분기·내년 1분기 실적에 어떻게 찍히는지</td>
+</tr>
+<tr>
+<td>이익기대치 증가율이 꺾였다 → 피크아웃</td>
+<td>기대치 증가율이 처음으로 평탄·마이너스 구간에 들어온 게 조정 트리거인 건 맞다. 그래도 내년 컨센서스 대비 삼성 +17%·하이닉스 +19% 초과 여력(연사)</td>
+<td>내년 영업이익 컨센서스가 다시 오르는 시점</td>
+</tr>
+<tr>
+<td>이익이 많으니 PER로 싸다</td>
+<td>메모리는 적자가 수시로 나고, 꺾일 때 PER는 «더 싸졌다»는 역신호를 준다 → PBR로 봐야 함(연사)</td>
+<td>ROE 50%대에서 맞는 PBR 배수</td>
+</tr>
+<tr>
+<td>삼성 주주환원 실망 → 악재</td>
+<td>실망은 맞지만 이미 가격에 반영(«상처 난 복숭아»). 올해분 선발표·자사주 매입·소각(우선주 우선)이 나오면 반전 여지(연사)</td>
+<td>내년 1월 말 이사회의 2027년 이후 환원 정책</td>
+</tr>
+<tr>
+<td>중국 4F² D램 발표 → 추격</td>
+<td>핑계에 가깝다. 부속 회로를 다른 웨이퍼에 만들어 붙이는 방식은 원가 절감에 역행, 삼성이 2023년 검토 후 접은 기술의 재탕(연사)</td>
+<td>CXMT 4F² 제품의 실제 양산·원가</td>
+</tr>
+<tr>
+<td>솔리다임 상장 → 수급 분산</td>
+<td>상장 취소로 «불량설·상장 시 폭락» 소문이 통할 여지가 사라짐(연사)</td>
+<td>미국 신규 팹 재원(직접투자) 발표</td>
+</tr>
+<tr>
+<td>후공정사 3분기 실적 부진 → 매도</td>
+<td>물량 2배를 받으며 자재난·환율 하락 재공품 평가손이 겹친 일시 요인, 매수 기회(연사)</td>
+<td>4분기 이후 자재 조달 정상화</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box info"><h2>자료 안내</h2>
+<ul>
+<li><strong>원자료:</strong> 2026-11-01 반도체 월간 세미나 — 팀 이너프 자료방, enough 게시(2026-11-01 00:24, 메시지 21885), 노션 공개 페이지 링크 + 표지 사진 1장(OCR «반도체 (메리츠 김선우) Notion으로 제작»). 링크 본문 9,525자.</li>
+<li><strong>노션 원본 확인:</strong> 같은 페이지를 노션 API로 다시 받아 대조했다. 페이지 안 토글 이름은 «261031», 본문 코드 블록 생성 시각은 2026-10-31 23:56(KST)이고 내용은 원문 노트와 같다. 같은 페이지 아래에 별도 «한국의 피터린치 세미나» 하위 페이지가 있으나 이번 대상이 아니다.</li>
+<li><strong>연사:</strong> 김선우 — 메리츠증권 리서치센터 기업분석1팀장(반도체). 노션 머리말에 «발표자 요청 톤: 안 좋은 얘기 다 해도 그게 다 반영된 게 밸류»라고 적혀 있다.</li>
+<li><strong>원자료 성격:</strong> 녹취 전문이 아니라 정리자가 STT를 교정해 절별로 줄인 메모다. 정리자 머리말 «수치는 구두 언급분(참고용)». 맨 끝 «모멘텀 &amp; 트리거 포인트(한눈 정리)»와 «결론»은 정리자가 연사 발언을 묶은 것으로 보고 (정리자)로 표시했다.</li>
+<li><strong>표시 규칙:</strong> (연사) / (정리자) / (백과) / (뉴스) / (계산) / <span class="src">(내 판단)</span>. 산업 세미나라 DART 대조는 하지 않았고, 연사가 언급한 회사 발표는 보도로 확인했다. 음성 인식 정정 목록은 해당 없음(정리자가 이미 교정한 글). «토니 체이 = 최태원 회장 영문 이름»은 정리자 주석.</li>
+<li><strong>목표가:</strong> 연사가 SK하이닉스의 내후년 기준 주가 수준을 한 차례 언급했으나 목표가 성격이라 이 노트에 옮기지 않았다.</li>
+<li><strong>외부 자료:</strong> <a href="https://yna.co.kr/view/AKR20261023018252003">연합뉴스 2026-10-23 솔리다임 상장 중단</a> · <a href="https://m.sedaily.com/article/20105137">서울경제 2026-10-23</a> · <a href="https://donga.com/news/Economy/article/all/20261023/134899954/2">동아일보 2026-10-24</a> · <a href="https://mobile.newsis.com/view_amp.html?ar_id=NISX20261028_0003844101">뉴시스 2026-10-28 SK하이닉스 3분기</a> · <a href="https://news.kbs.co.kr/news/view.do?ncd=8697198">KBS 2026-10-28</a> · <a href="https://m.news.nate.com/view/20261029n12178">뉴스핌 2026-10-29 삼성전자 컨콜</a> · <a href="https://news.einfomax.co.kr/news/articleView.html?idxno=4441826">연합인포맥스 2026-10-29</a> · <a href="https://yna.co.kr/view/AKR20261013162952003">연합뉴스 2026-10-13 홍라희 증여</a> · <a href="https://etnews.com/20261013000433">전자신문 2026-10-13</a> · <a href="https://ajunews.com/view/20260915172151663">아주경제 2026-09-15 애플 1Q27 가격</a> · <a href="https://mk.co.kr/news/business/12211500">매일경제 2026-11-17 애플-삼성 LTA</a> · <a href="https://biz.heraldcorp.com/article/10971984">헤럴드경제 2026-12-17 애플-마이크론</a>. 섹터 백과 <code>02_메모리_DRAM_HBM</code>, <code>밸류/반도체_밸류</code>, <code>설명서/반도체_설명서</code>.</li>
+</ul>
+</section><h2>1. 연사 주장 흐름</h2>
+<pre class="mermaid">flowchart LR
+  A[&quot;시장 우려&lt;br/&gt;AI 투자 지속가능성&quot;] --&gt; B[&quot;빅테크 capex 1.2~1.3조 달러&lt;br/&gt;영업현금흐름은 절반&quot;]
+  B --&gt; C[&quot;주가 급락&lt;br/&gt;펀더는 그대로&quot;]
+  D[&quot;LTA 재산정&lt;br/&gt;MS와 다시 계약&quot;] --&gt; E[&quot;하이닉스 내년 이익 상향 폭 최대&quot;]
+  F[&quot;솔리다임 상장 취소&quot;] --&gt; E
+  G[&quot;주주환원&lt;br/&gt;하이닉스 약 100조원&quot;] --&gt; E
+  H[&quot;삼성 환원 실망&lt;br/&gt;배당만, 자사주 없음&quot;] --&gt; I[&quot;이미 가격에 반영&quot;]
+  C --&gt; J[&quot;밸류 잣대 = PBR&lt;br/&gt;삼성 1.1배 바닥, 현재 약 1.2배&quot;]
+  E --&gt; K[&quot;결론: 흠집은 반영,&lt;br/&gt;이익기대치 재상향 대기&quot;]
+  I --&gt; K
+  J --&gt; K
+  L[&quot;애플 계약 11월&lt;br/&gt;1Q 2.4~2.6달러&quot;] --&gt; K
+  M[&quot;HBM 단수 증가&lt;br/&gt;후공정·기판·MLCC 부족&quot;] --&gt; N[&quot;후공정·모듈주 수혜&lt;br/&gt;3Q 부진은 매수 기회&quot;]
+</pre>
+<ul>
+<li>출발점: 매니저 대부분은 버티는 중이고 일부만 리스크 관리로 줄였다. «여기서 더 팔 사람 있다»는 본능적 매도가 섞였다(연사).</li>
+<li>프레임: 보통 사업은 ROIC(투하자본수익률)를 계산할 수 있지만 AI는 1등이 구글·MS·메타·아마존 사업 대부분을 흡수할 수 있어 «R이 무제한». 그래서 모두가 IC(투하자본)에 사활을 건다(연사).</li>
+<li>국면: 연간전망 제목으로 «IC»를 고민 중. 지금은 전쟁발 물가 우려 국면이고 곧 «I(이익)» 국면으로 넘어간다고 봤다. 중간선거 결과·이란 폭격설 같은 노이즈가 지금 주가를 흔든다(연사).</li>
+<li>결론 정리: AI 투자 사이클은 «망한» 게 아니라 금리 인상기에 지속가능성을 의심받는 구간. IT 40년 수요를 10년 이하로 압축해 «인당 10~20대씩» 사는 사이클(정리자, 연사 발언 묶음).</li>
+</ul>
+<h2>2. 빅테크 capex와 주가가 빠진 이유</h2>
+<h3>2-1. 시장 우려 (연사)</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>연사 발언</th>
+<th>계산·비고</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>빅테크 내년 capex 필요액</td>
+<td>1.2~1.3조 달러</td>
+<td>—</td>
+</tr>
+<tr>
+<td>영업현금흐름</td>
+<td>capex의 절반</td>
+<td>약 0.6~0.65조 달러(계산)</td>
+</tr>
+<tr>
+<td>이번 분기 영업현금흐름 미스</td>
+<td>아마존 소폭, 구글 크게</td>
+<td>아마존 주가는 «투자 줄이면 살아남는다»가 반영돼 덜 빠짐</td>
+</tr>
+<tr>
+<td>하드웨어 주가</td>
+<td>AMD·엔비디아 실적 발표를 앞두고 선제적 리스크 축소</td>
+<td>세미나 시점은 두 회사 실적 전</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>백과의 사건 순서도 같다: 10월에 «OpenAI 매출 하회·CXMT 4F²·FCF 악화»로 메모리 대형 2사가 급락, 6월 고점 대비 10월 저점 −43%·−57%(백과 설명서, iM증권).</li>
+</ul>
+<h3>2-2. 하이닉스 3분기 실적 (뉴스, 세미나가 «이번 실적 발표»로 언급)</h3>
+<div class="chart"><div class="ct">SK하이닉스 분기 매출과 영업이익률 (연결, 잠정)</div><div class="cs">회사 잠정실적 보도값(뉴시스·비즈니스포스트 2026-10-28). 2Q26 영업이익률은 60.5조/79.3조로 계산</div><svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><line x1="60" x2="700" y1="290.0" y2="290.0" stroke="#e3e6ea"/><text x="52" y="294.0" font-size="12" text-anchor="end" fill="#555">0</text><line x1="60" x2="700" y1="222.5" y2="222.5" stroke="#e3e6ea"/><text x="52" y="226.5" font-size="12" text-anchor="end" fill="#555">50</text><line x1="60" x2="700" y1="155.0" y2="155.0" stroke="#e3e6ea"/><text x="52" y="159.0" font-size="12" text-anchor="end" fill="#555">100</text><line x1="60" x2="700" y1="87.5" y2="87.5" stroke="#e3e6ea"/><text x="52" y="91.5" font-size="12" text-anchor="end" fill="#555">150</text><line x1="60" x2="700" y1="20.0" y2="20.0" stroke="#e3e6ea"/><text x="52" y="24.0" font-size="12" text-anchor="end" fill="#555">200</text><text x="708" y="294.0" font-size="12" fill="#c2185b">0%</text><text x="708" y="226.5" font-size="12" fill="#c2185b">25%</text><text x="708" y="159.0" font-size="12" fill="#c2185b">50%</text><text x="708" y="91.5" font-size="12" fill="#c2185b">75%</text><text x="708" y="24.0" font-size="12" fill="#c2185b">100%</text><rect x="130.4" y="182.9" width="179.2" height="107.1" rx="3" fill="#2f6fbf"/><text x="220.0" y="176.9" font-size="12" text-anchor="middle" fill="#222">79.3</text><text x="220.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q26</text><rect x="450.4" y="148.8" width="179.2" height="141.2" rx="3" fill="#2f6fbf"/><text x="540.0" y="142.8" font-size="12" text-anchor="middle" fill="#222">105</text><text x="540.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q26</text><polyline fill="none" stroke="#c2185b" stroke-width="2.5" points="220.0,84.0 540.0,74.8"/><circle cx="220.0" cy="84.0" r="4" fill="#c2185b"/><text x="220.0" y="75.0" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">76.3%</text><circle cx="540.0" cy="74.8" r="4" fill="#c2185b"/><text x="540.0" y="65.8" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">79.7%</text><rect x="60" y="318" width="12" height="12" fill="#2f6fbf"/><text x="78" y="328" font-size="12.5">매출(조원)</text><line x1="250" x2="270" y1="324" y2="324" stroke="#c2185b" stroke-width="2.5"/><text x="276" y="328" font-size="12.5">영업이익률(%)</text></svg></div>
+<table>
+<thead>
+<tr>
+<th>분기</th>
+<th style="text-align: right;">매출</th>
+<th style="text-align: right;">영업이익</th>
+<th style="text-align: right;">영업이익률</th>
+<th style="text-align: right;">순이익</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2Q26</td>
+<td style="text-align: right;">79.3조원</td>
+<td style="text-align: right;">60.5조원</td>
+<td style="text-align: right;">76.3%(계산)</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>3Q26</td>
+<td style="text-align: right;">104.6조원</td>
+<td style="text-align: right;">83.3조원</td>
+<td style="text-align: right;">79.7%</td>
+<td style="text-align: right;">39.8조원</td>
+</tr>
+<tr>
+<td>QoQ</td>
+<td style="text-align: right;">+32%</td>
+<td style="text-align: right;">+38%</td>
+<td style="text-align: right;">+3.4%p(계산)</td>
+<td style="text-align: right;">—</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>3분기 말 순현금 98.7조원(뉴스). 연사가 말한 «LTA 재산정이 호실적의 핵심»이 회사 설명과 같은지는 보도로 확인하지 못했다. 회사는 HBM4·서버용 DDR5 판매 확대와 메모리 가격 상승을 들었다(뉴스).</li>
+<li>삼성전자 3분기 영업이익 107.4조원(백과, 유안타증권 2026-11-02 인용).</li>
+</ul>
+<h2>3. HBM 가격과 LTA 재산정</h2>
+<h3>3-1. HBM 가격 메커니즘 (연사)</h3>
+<ul>
+<li>HBM4 규격은 원래 8Gbps 지원. 엔비디아가 루빈용으로 «9Gbps로 맞춰 달라»고 했고 하이닉스가 수용.</li>
+<li>루빈은 원래 올해 4월 출시 예정이었으나 11월로 밀렸고, 엔비디아가 «시간이 생겼으니 스펙을 더 올려 줄 수 있느냐»고 하자 그 틈에 삼성이 끼어들었다.</li>
+<li>삼성이 HBM을 «하기 싫어하는» 이유:</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th style="text-align: right;">값</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HBM 1개의 D램 면적</td>
+<td style="text-align: right;">일반 D램의 4배</td>
+<td>연사</td>
+</tr>
+<tr>
+<td>수요까지 감안한 교환비</td>
+<td style="text-align: right;">일반 D램 4.5개</td>
+<td>연사</td>
+</tr>
+<tr>
+<td>일반 D램 가격</td>
+<td style="text-align: right;">거의 3달러</td>
+<td>연사</td>
+</tr>
+<tr>
+<td>HBM이 받아야 할 값</td>
+<td style="text-align: right;">최소 12달러(4배)</td>
+<td>연사</td>
+</tr>
+<tr>
+<td>4.5개 기준</td>
+<td style="text-align: right;">약 13.5달러</td>
+<td>계산</td>
+</tr>
+<tr>
+<td>삼성 실수령</td>
+<td style="text-align: right;">4달러대</td>
+<td>연사</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>하이닉스의 «오판»: 상반기 HBM 원가가 HBM3 대비 +40%여서 판가 +50%로 만족했는데, 돌아보니 «5배 올려 달라 해도 용납됐을» 상황이었다. 다만 최태원 회장은 «AI 구루»를 자처하며 긴 호흡의 AI 얼라이언스 전략을 택했다(연사).</li>
+<li>단위 주의: «개»의 기준(칩·Gb 환산)은 원문에 없다. 숫자의 크기로 보면 Gb당 가격으로 읽히나 확인되지 않는다<span class="src">(내 판단)</span>.</li>
+</ul>
+<h3>3-2. LTA의 역사와 재산정 (연사)</h3>
+<ul>
+<li>LTA가 없던 시절엔 고객이 삼성·하이닉스·마이크론에 동시에 10개씩 발주하는 더블·트리플 부킹 → 착시 → 급락. LTA라는 말은 2018년 처음 등장.</li>
+<li>하이닉스의 최측근 빅테크는 MS, 1분기에 LTA 체결. 그런데 맺고 나니 시가의 1/4 가격이 돼 버려 이번에 재산정.</li>
+<li>삼성 사례: «1.9불» 구두 합의 → 다음 날 계약서엔 2.19불, «싫으면 가라» → 1분기 평균가 +94%.</li>
+</ul>
+<div class="chart"><div class="ct">메모리 가격 인상률 (연사 구두 언급)</div><div class="cs">연사 발언. 하이닉스 폭이 작은 이유는 HBM이 매출의 1/3이라서(연사). 무엇의 평균가인지는 원문에 없음</div><svg viewBox="0 0 760 160" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">하이닉스 1Q</text><rect x="170" y="12" width="312.9" height="22" rx="3" fill="#2f6fbf"/><text x="490.9" y="28" font-size="13" fill="#222">64%</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">하이닉스 2Q</text><rect x="170" y="48" width="146.7" height="22" rx="3" fill="#2f6fbf"/><text x="324.7" y="64" font-size="13" fill="#222">30%</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">삼성 1Q</text><rect x="170" y="84" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="100" font-size="13" fill="#222">90%</text><text x="160" y="136" font-size="13.5" text-anchor="end" fill="#222">삼성 2Q</text><rect x="170" y="120" width="220.0" height="22" rx="3" fill="#2f6fbf"/><text x="398.0" y="136" font-size="13" fill="#222">45%</text></svg></div>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th style="text-align: right;">1Q</th>
+<th style="text-align: right;">2Q</th>
+<th style="text-align: right;">두 분기 누적(계산)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>하이닉스</td>
+<td style="text-align: right;">+64%</td>
+<td style="text-align: right;">+30%</td>
+<td style="text-align: right;">약 2.13배</td>
+</tr>
+<tr>
+<td>삼성</td>
+<td style="text-align: right;">+90%</td>
+<td style="text-align: right;">+45%</td>
+<td style="text-align: right;">약 2.76배</td>
+</tr>
+<tr>
+<td>삼성 구두 합의 → 계약서</td>
+<td style="text-align: right;">1.9불 → 2.19불</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">+15.3%(계산)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>백과의 하우스 숫자도 같은 방향이다: LTA 가격을 기존보다 20~30% 이상 높게 협상 중, D램 출하 중 LTA 비중 40% → 60%(백과 02, 유안타증권 2026-11-06).</li>
+</ul>
+<h3>3-3. 최태원 «지능 제조업» 전략과 시장의 꼬투리 (연사)</h3>
+<ul>
+<li>위상 변화: SKT 시절 메타 방문 땐 본부장만 나왔으나 최근 3년 급반전(젠슨 황과의 만남, MS 미팅에 최 회장이 직접 가자 불참 예정이던 나델라가 다른 미팅을 취소하고 참석).</li>
+<li>시대관: 정보기술 40년(PC·폰 = 인당 1개, 가격 탄력성 있음) → «지능기술» 시대(스케일링 법칙: 하드웨어를 많이 넣을수록 AI 성능이 오름) → 빅테크 전원이 쏟아붓는 투자.</li>
+<li>시장의 꼬투리 2개: (1) 최 회장이 하고 싶은 일을 하느라 하이닉스가 충분한 이익을 못 냄 — 예: SK이노베이션이 구글 AI 데이터센터 ESS(LFP) 수주 임박, «3등인데 하이닉스 덕에 끼워 준 것 아니냐»는 의심. (2) 우호적 LTA를 계속 맺어 이익이 덜 남음.</li>
+<li>연사 반론: 반도체는 언젠가 꺾이지만 AI 데이터센터 계약은 5~7년 → 꺾일 때 «덜 꺾이게» 만든 합리적 판단.</li>
+</ul>
+<h2>4. 솔리다임 상장 취소</h2>
+<h3>4-1. 연사 설명</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>연사 발언</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>구조</td>
+<td>하이닉스 → AI Company → 솔리다임</td>
+</tr>
+<tr>
+<td>상장 목적 1</td>
+<td>투자자금. 솔리다임은 중국 대련 공장만 보유, 미국 제재로 장비 일부가 못 들어감(이것만 들어가면 쇼티지 국면에서 급개선). 5개월 로비: 미국 동부 뉴욕(시라큐스 유력)에 약 450억 달러를 투자하면 대련 장비 반입도 허용</td>
+</tr>
+<tr>
+<td>상장 목적 2</td>
+<td>AI Company가 상장 자금으로 AI 회사들과 얼라이언스(엔비디아 지분 교환 등)</td>
+</tr>
+<tr>
+<td>법적 문제</td>
+<td>순이익 5% 미만이라 쪼개기 상장 저촉 없음, 미국 상장이라 정부가 문제 삼기 어려움</td>
+</tr>
+<tr>
+<td>취소 이유</td>
+<td>솔리다임 현금 창출 급증: 영업이익 올해 약 120억 달러 → 내년 약 250억 달러, 상장 없이도 자체 투자 가능. 국감 시즌 «쪼개기 상장» 여론 부담</td>
+</tr>
+<tr>
+<td>결정</td>
+<td>최태원 회장이 «포기하자, 기업·주주 가치 제고로 빨리 공시 내자» → 오너 리스크를 깔끔히 정리</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>ADR(미국 예탁증서) 논리: 하이닉스는 마이크론과 같은 상품인데 한국이라는 «시골 시장»에서 저평가 → «백화점(미국)»에서 같은 상품을 파는 게 ADR. ADR 투자자는 결과적으로 이겼지만(ADR이 본주보다 40~50% 비싸게 거래) 본주를 끌어올리지도, 마이크론과의 갭을 좁히지도 못했다. 솔리다임까지 상장하면 수급이 분산돼 «불량설 + 상장 시 폭락» 소문이 통했을 상황(연사).</li>
+<li>참고로 언급: 키옥시아는 실적은 좋았으나 4분기 가이던스가 평탄(소폭 미스), 엔화 약세로 엔화 표시 실적이 눌렸는데도 주가 +3~5%(연사).</li>
+</ul>
+<h3>4-2. 보도로 확인한 것 (뉴스)</h3>
+<ul>
+<li>SK하이닉스는 2026-10-23 공시로 솔리다임의 프리IPO·IPO 검토 중단을 밝혔다(상장 준비가 알려진 8월 5일 이후 79일). 사유는 «자본시장 여건과 주가 흐름».</li>
+<li>프리IPO 약 50억 달러 + 나스닥 상장 100억~150억 달러, 최대 약 200억 달러(약 26조원) 조달안이 무산됐다(동아일보).</li>
+<li>금융위원장은 10월 22일 국감에서 해외 상장도 중복상장 가이드라인(주주보호 5대 의무) 적용 대상이라고 밝혔다(서울경제 등). 연사의 «미국 상장이라 정부가 문제 삼기 어렵다»는 이 발언과 다르다.</li>
+<li>회사는 미국 신규 팹은 직접투자 등으로 계속 추진한다고 했다(서울경제).</li>
+</ul>
+<h2>5. 주주환원 — 하이닉스 «완승», 삼성 «실망»</h2>
+<h3>5-1. 하이닉스 (연사·뉴스)</h3>
+<ul>
+<li>연사: 이번 실적 발표에서 약 100조원(90~110조원) 환원. RSU(임직원 보상용) 자사주를 빼고 100조원 → 덩치는 삼성보다 작은데 더 진심. «전혀 SK답지 않게 이번엔 굉장히 잘했다».</li>
+<li>연사: 엔비디아향 가격이 삼성보다 30% 낮아도 수율이 30% 높아 하이닉스가 더 번다 → 내년 이익 상향 폭은 하이닉스가 크다.</li>
+<li>보도: 2026 회계연도 현금배당 30조원 이상 + 자사주 매입·소각 60조원 이상(8월 발표 40조원 포함) = 약 100조원. 3분기 배당 주당 2만원(실적 배당 1만원 + 키옥시아 지분 매각 차익 특별배당 1만원), 3분기 자사주 매입 20조원 중 10조원은 소각, 약 10조원은 임직원 보상용(KBS·연합뉴스).</li>
+</ul>
+<h3>5-2. 삼성 (연사·뉴스)</h3>
+<ul>
+<li>연사: 이재용 회장의 주주환원은 «너무 실망». 현행 정책은 FCF(잉여현금흐름) 50%를 3개년 환원(2015년 엘리엇 공격 이후 2017년 도입). «반도체는 자전거 타기, 페달을 안 밟으면 넘어진다». 올해 FCF 84조원 → 내년 100조원 이상(따로 «올해 FCF 113조원·배당 9.8조원 + 특별배당 30조원»도 언급).</li>
+<li>연사 비판: 주가가 −40%인데 자사주 매입은 0, 배당으로만 돌렸다. 증여세 주가 산정 기간(~11/12 전후)이 지난 뒤 자사주를 발표하면 «다분히 의도적». 주가가 10% 빠지면 세금이 1천억원 넘게 준다 → 이해상충 소지.</li>
+<li>연사 해석: 배당도 종합과세 최고 50%라 밸류업 «분리과세»(순이익 25% 이상 배당 시 분리과세)를 활용하는 구도.</li>
+<li>보도: 삼성전자는 10월 29일 3분기 배당 주당 4,601원(보통·우선 동일), 총 30조원을 결정. 올해 환원 90~110조원 중 35조원이 집행·확정됐고 남은 55~75조원은 «상당 규모 자사주 매입·소각», 우선주 매입 비중 확대 검토. 2027년 이후 정책과 잔여 재원 실행안은 내년 1월 말 이사회에서 발표(뉴스핌·연합인포맥스).</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>연사</th>
+<th>보도</th>
+<th>판단</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>하이닉스 올해 환원</td>
+<td>약 100조원(90~110조원)</td>
+<td>약 100조원(배당 30조+, 자사주 60조+)</td>
+<td>일치. 90~110조원은 삼성 범위와 같은 숫자라 섞였을 수 있음<span class="src">(내 판단)</span></td>
+</tr>
+<tr>
+<td>삼성 3분기 특별배당</td>
+<td>30조원</td>
+<td>총 배당 30조원(정규 포함)</td>
+<td>대체로 일치</td>
+</tr>
+<tr>
+<td>삼성 자사주</td>
+<td>매입 0</td>
+<td>3분기엔 배당만, 잔여분에 «상당 규모» 매입·소각 예고</td>
+<td>세미나 시점엔 일치, 연사가 기대한 방향과 같음</td>
+</tr>
+<tr>
+<td>삼성 차기 정책 시점</td>
+<td>내년 1/28 4분기 실적일</td>
+<td>내년 1월 말 이사회</td>
+<td>일치(날짜는 연사 표현)</td>
+</tr>
+</tbody>
+</table>
+<h3>5-3. 증여세 계산 (연사 발언과 보도 대조, 참고, 회사 수치 아님)</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>연사</th>
+<th>보도</th>
+<th>계산</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>증여 금액</td>
+<td>1.92조원 수증</td>
+<td>1,115만8천 주, 10/13 종가 기준 약 2.6조원. 1.92조원은 10/12 장외 매도(766만7천 주)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>일정</td>
+<td>결정 10/12, 실행 11/12</td>
+<td>계약 10/12, 공시 10/13, 증여 예정일 11/12</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>산정 방식</td>
+<td>전후 2개월 평균 주가</td>
+<td>증여일 전후 2개월 평균, 내년 초 산정</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>세율</td>
+<td>50% + 최대주주 할증 30%</td>
+<td>—</td>
+<td>연사 숫자 그대로면 1.92 × 1.3 × 50% ≈ 1.25조원(«1.2조+»와 맞음)</td>
+</tr>
+<tr>
+<td>보도 금액 기준</td>
+<td>—</td>
+<td>—</td>
+<td>2.6조 × 1.3 × 50% ≈ 1.69조원, 할증 20%면 약 1.56조원(공제 무시, 계산)</td>
+</tr>
+<tr>
+<td>주가 10% 하락 효과</td>
+<td>세금 1천억원+ 절감</td>
+<td>—</td>
+<td>2.6조 × 10% × 0.6~0.65 ≈ 1,560~1,690억원(계산)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>최대주주 할증률은 현행 20%로 알고 있으나(내 판단, 확인 필요) 연사는 30%로 말했다. 어느 쪽이든 «1천억원 이상»이라는 결론은 같다.</li>
+</ul>
+<h2>6. 밸류에이션 프레임 — «메모리는 EPS 말고 PBR»</h2>
+<h3>6-1. 왜 PBR인가 (연사)</h3>
+<ul>
+<li>EPS로 보면 안 되는 이유: (1) 적자가 수시로 나서 주가 설명력이 일정하지 않음, (2) 꺾이는 신호에서 PER를 쓰면 «더 싸졌다»고 읽다가 다 같이 손실을 보는 역신호.</li>
+<li>미분(델타) 관점: 영업이익 기대치 증감률이 계속 플러스였다가 처음으로 평탄·마이너스 구간에 들어선 것이 조정 트리거. 삼성이 더 심하다 — 재작년 HBM 적자 해소로 급반등한 기저, 임직원 성과급(영업이익의 10% 초반), 환율 하락 반영으로 추정치 하향.</li>
+<li>컨센서스 흐름: 올해 삼성 영업이익 눈높이는 작년 10월 45조원에서 쭉 올랐다가 최근 밋밋. 주가는 오버슈팅 → 제자리 찾기 → 이제 «내년 이익»을 볼 국면.</li>
+</ul>
+<h3>6-2. PBR 밴드 (연사)</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th style="text-align: right;">값</th>
+<th>비고</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>삼성 역사적 평균 PBR</td>
+<td style="text-align: right;">1.6배</td>
+<td>동학개미 때 돌파 = 매도 구간</td>
+</tr>
+<tr>
+<td>삼성 ROE</td>
+<td style="text-align: right;">올해 50% / 내년 54%</td>
+<td>과거 8~13% → 몇 배가 맞는지 난제</td>
+</tr>
+<tr>
+<td>삼성 BPS</td>
+<td style="text-align: right;">작년 5.85만원 → 올해 2배 → 내후년 3배</td>
+<td>현재 주가 = 내년 BPS의 1.2~1.3배</td>
+</tr>
+<tr>
+<td>삼성 바닥</td>
+<td style="text-align: right;">PBR 1.1배</td>
+<td>깨지면 «사 놓고 기다리면 됨»</td>
+</tr>
+<tr>
+<td>PBR 1배 붕괴 사례</td>
+<td style="text-align: right;">재작년(HBM 부진·반도체 적자·5만원 붕괴)</td>
+<td>지금(약 1.2배 + 업황 개선) = «재작년 5만원 때 느낌»</td>
+</tr>
+<tr>
+<td>SK하이닉스</td>
+<td style="text-align: right;">내년 기준 약 1.1배 거래</td>
+<td>연사가 말한 주가 116만원 기준</td>
+</tr>
+<tr>
+<td>내년 컨센 대비 초과 이익</td>
+<td style="text-align: right;">삼성 +17% / 하이닉스 +19%</td>
+<td>이익기대치 재상승 = 주가 상승</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>1.2배 → 1.1배는 약 −8%(계산). 두 달이 지나면 잣대가 «올해 값»에서 «내년 값»으로 넘어간다(연사).</li>
+<li>백과 대조: 11월 하우스 다수(한화·하나·iM·메리츠·삼성)가 12MF·27E P/B 1.0~1.2배를 «2028년 큰 폭 감익을 반영한 하단»으로 봤다. 한화는 18만원 기준 삼성전자 12MF P/B 1.04배, 과거 세 저점 평균 0.94배(백과 밸류). 연사의 «1.1배 바닥»은 이 범위 안이다.</li>
+</ul>
+<h2>7. 애플 메모리 계약과 새로운 돈의 출처</h2>
+<h3>7-1. 애플 (연사)</h3>
+<ul>
+<li>애플 구매 계약가 조항: 최근 6개월 최저가, 향후 6개월 시장 최저가, 용도별 판매 최저가 등 «1~5번 중 최저가»로 계약하고, 유출 시 책임을 개인에게 지우는 NDA. 2억 개 이상 단일 고객 지위를 앞세운 «미친 회사».</li>
+<li>지금은 역전: 모바일 D램은 작년 3분기 0.4달러에서 상승, 서버 D램은 폭등 → 애플은 올해 2·3·4분기를 1.5달러로 묶어 둠.</li>
+<li>삼성·하이닉스·마이크론이 내년 1분기 가격을 2.4/2.5/2.6달러로 부름(«싫으면 사지 마, 옛날 애플 아니야»). 계약은 11월 예정 → 내년 이익추정치 상향 재료 + «메모리 질주» 서사.</li>
+<li>1.5달러 → 2.4~2.6달러는 +60~73%(계산, 단위는 원문에 없음).</li>
+<li>애플의 선택지: 메모리 업체 투자, 공동 JV, 또는 AI에 올라타기. AI 하드웨어가 약하면 애플이 강한 역상관 관계.</li>
+</ul>
+<h3>7-2. 새로운 돈의 출처 (연사)</h3>
+<ul>
+<li>소버린 자금: 오픈AI에 아랍에미리트가 1.25~1.35조 달러 밸류로 자금.</li>
+<li>금융기관·이종 산업: 애플·삼성전자·도요타·유럽 국가 등이 «AGI 경쟁 중 삐끗해 돈이 급한 회사»에 들어와 «무한 ROIC의 R»을 나눠 가짐.</li>
+</ul>
+<h2>8. 공급망 — HBM 수량, 전력, 중국</h2>
+<h3>8-1. HBM 수량과 자금 부담 (연사)</h3>
+<div class="chart"><div class="ct">HBM 주문 수량 (연사 구두 언급)</div><div class="cs">연사 표기가 &#x27;억개&#x27;와 &#x27;억 Gb&#x27;로 섞여 있음. 내후년 1,000억은 이미 주문 확보, 2,000억은 &#x27;금방&#x27;이라는 전망</div><svg viewBox="0 0 760 160" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">올해</text><rect x="170" y="12" width="72.6" height="22" rx="3" fill="#2f6fbf"/><text x="250.6" y="28" font-size="13" fill="#222">330억</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">내년</text><rect x="170" y="48" width="121.0" height="22" rx="3" fill="#2f6fbf"/><text x="299.0" y="64" font-size="13" fill="#222">550억</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">내후년(확보)</text><rect x="170" y="84" width="220.0" height="22" rx="3" fill="#2f6fbf"/><text x="398.0" y="100" font-size="13" fill="#222">1,000억</text><text x="160" y="136" font-size="13.5" text-anchor="end" fill="#222">다다음해(전망)</text><rect x="170" y="120" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="136" font-size="13" fill="#222">2,000억</text></svg></div>
+<table>
+<thead>
+<tr>
+<th>연도</th>
+<th style="text-align: right;">주문</th>
+<th style="text-align: right;">증가율(계산)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>올해</td>
+<td style="text-align: right;">330억</td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>내년</td>
+<td style="text-align: right;">550억</td>
+<td style="text-align: right;">+67%</td>
+</tr>
+<tr>
+<td>내후년</td>
+<td style="text-align: right;">1,000억(확보)</td>
+<td style="text-align: right;">+82%</td>
+</tr>
+<tr>
+<td>다다음해</td>
+<td style="text-align: right;">2,000억(전망)</td>
+<td style="text-align: right;">+100%</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>내년 양사 합산 매출 «1,000조원». 내후년 HBM만 1,000억 Gb 주문, Gb당 현재 4~5달러(원래 10달러는 받아야) → 너무 많은 돈이 HBM으로 쏠린다(연사).</li>
+<li>우려: 빅테크 내년 투자 1조 달러, 내후년엔 HBM에만 40~50%를 써야 하는데 지탱 가능한가. «HBM을 뺀 시스템은 못 만든다»(맥도날드 양상추 비유)(연사).</li>
+<li>1,000억 Gb × 4~5달러 = 4,000~5,000억 달러 → 1조 달러의 40~50%(계산, 연사 숫자끼리 맞음).</li>
+<li>스페이스X(xAI) 사례: 내년 10GW 컴퓨팅 추가. GW당 100조원(약 700억 달러)이지만 터빈 자체 제작으로 GW당 500억 달러로 잡음 → 내년 5,000억 달러 필요 → «그 돈은 어디서?». 머스크의 «이디엇 인덱스»(완제품 가격 ÷ 원재료 가격)가 3배를 넘으면 직접 제조한다는 철학 → 반도체가 작년 4분기부터 넘어서 테라팹(자체 AI 칩) 추진, 다만 범용 D램 진입은 회의적(연사). 10GW × 500억 달러 = 5,000억 달러(계산, 일치).</li>
+</ul>
+<h3>8-2. 한국 메가 프로젝트와 병목 (연사)</h3>
+<ul>
+<li>한국 3대 메가 프로젝트 1,500조원 → GDP의 20% 이상을 재투자하면 «기술 제조업 → 지능 제조업» 국가로 체질 변화(경공업 → 중공업 → 반도체 전환 전례).</li>
+<li>지금은 주가 하락 요인: 미국 중간선거 포퓰리즘(전기요금 6개월 +50%, 영등포 1GW 데이터센터 반대 등). 내년 90GW 계획 중 전력기기·메모리 부족과 정치권 반대로 지연되는 프로젝트가 속출.</li>
+<li>3대 병목: (1) 전력기기·반도체 등 시설·인프라, (2) 법제화, (3) 돈.</li>
+<li>미국은 «Made in USA 전자제품이 없어» 안 될 것 → 동아시아, 특히 한국으로 회귀.</li>
+</ul>
+<h3>8-3. 중국 추격론은 과장 (연사)</h3>
+<ul>
+<li>10년 전부터 «10년 걱정 없다» → 올해도 다시 «10년 더».</li>
+<li>단위 원가 축소에 실패한 산업의 전철: 디스플레이 8세대 고집 → 샤프 10세대 실패 뒤 못 따라감 → 광저우 팹 매각으로 LCD 생산 중단.</li>
+<li>4F²: 중국 발표로 주가가 빠졌으나 핑계. 부속 회로를 다른 웨이퍼에 만들어 붙이는 방식은 원가 절감에 역행, 삼성이 2023년 내부 검토 후 접은 기술의 재탕 → «역전 가능으로 보면 안 된다».</li>
+</ul>
+<h2>9. Capex 집행 — 광주·용인·평택 (연사)</h2>
+<ul>
+<li>기본안: 용인을 가득 채우고, 삼성도 평택이 끝나면 용인 + 광주 동시 증설.</li>
+<li>광주: 수요만 보면 더 늘려도 될 정도. 다만 메모리 가격이 내리면 정권이 투자를 독려하기 어렵다(«이익추정치가 내려가는데 더 망하라고?»).</li>
+<li>연사 예상: 광주는 2028년부터 본격 집중 투자(금액의 99% 이상이 그때 투입), 그때까지는 «하는 척», 내년까지는 진행 보도가 나올 것. 멈추려면 멈출 수 있는 프로젝트라 부정적으로 볼 필요 없음.</li>
+</ul>
+<h2>10. 후공정·부품·모듈 (연사)</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>연사 발언</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>단수 증가 효과</td>
+<td>HBM 8단 → 12단 → 16단 = «300ml를 200ml 병에 나눠 팔면 뚜껑이 50% 더 필요» → 후공정·베이스다이·기판 모두 쇼티지, 삼성전기(MLCC) 수요 지속, 내년 특히 «후년» 큰 실적</td>
+</tr>
+<tr>
+<td>삼성 HBM 후공정</td>
+<td>캐파를 많이 올려도 부족</td>
+</tr>
+<tr>
+<td>미국 후공정 투자(중간선거 이후 발표)</td>
+<td>하이닉스: 솔리다임 통한 미 동부(뉴욕·시라큐스) 투자. 삼성: 텍사스 테일러 팹에 하이닉스보다 큰 베이스다이 투자</td>
+</tr>
+<tr>
+<td>비메모리 후공정 수혜</td>
+<td>네패스·네패스아크, 장비주. 테일러 팹엔 GST·코미코 이미 진입</td>
+</tr>
+<tr>
+<td>온양 TP센터</td>
+<td>후공정을 전부 HBM용으로 전환 중. 일반 D램 모듈·SSD 조립은 외주화(국내 후공정 팹 자가 운영 비효율)</td>
+</tr>
+<tr>
+<td>외주 배분</td>
+<td>한양디지텍 : 드림텍 = 2 : 1. 드림텍만 IR에서 «경쟁사 물량을 뺏어 온다»고 하지만 실은 3개 중 1개를 받는 구조</td>
+</tr>
+<tr>
+<td>SFA반도체</td>
+<td>패키징·테스트 위주 → 매출보다 이익 증가에 기여</td>
+</tr>
+<tr>
+<td>하이닉스 외주</td>
+<td>하나마이크론 계약은 내년까지, 추가분은 에이팩트로 확대 → 메모리 모듈사 내년 긍정적</td>
+</tr>
+<tr>
+<td>단기 함정</td>
+<td>내년 물량 2배를 받으며 MLCC 등 자재난(주문가 상승, 10개 넣어도 5개, 납기 6개월 → 하반기 사재기) + 환율 하락에 재공품 평가손 → 3분기 실적(11월 중순) 약함 = 매수 기회</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>원문의 «일반직원 내년 초 7억 수령 80/10/10 → 연봉 10억짜리 생산직 비효율»은 성과급 지급 구조로 보이나 문장이 끊겨 뜻이 불분명하다(원문 그대로, 해석 보류).</li>
+</ul>
+<h2>11. 삼성 승계 구조 (연사, 참고)</h2>
+<ul>
+<li>이재용 회장의 두 약속: 선대 회장 외 더 이상 회장 없음, 자녀에게 경영권을 물려주지 않음 → 그러나 올해부터 삼성 프로젝트는 사실상 «4세 경영»(사업지원실, 정현호 부회장의 회장 보좌역 복귀).</li>
+<li>2012년 최태원 회장은 SKT를 통해 하이닉스를 인수(3.3조원 납입) → IT 시절 대비 «뉴 IT» 시절 이익 레벨업.</li>
+<li>동양식 자본주의 비판: 오너 → 거수기 이사회 → 오너를 위한 결정 구조(미국은 CEO와 주주가 한편이 돼 회사와 다툼).</li>
+</ul>
+<h2>12. 트리거 정리 (정리자 묶음)</h2>
+<table>
+<thead>
+<tr>
+<th>방향</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>상방</td>
+<td>내년 이익 컨센서스 재상향(삼성 +17%·하이닉스 +19% 여력)</td>
+</tr>
+<tr>
+<td>상방</td>
+<td>애플 메모리 신규 계약(11월), 내년 1분기 2.4~2.6달러 관철</td>
+</tr>
+<tr>
+<td>상방</td>
+<td>하이닉스 미 동부(시라큐스) 투자·삼성 테일러 베이스다이 투자 발표(중간선거 이후)</td>
+</tr>
+<tr>
+<td>상방</td>
+<td>삼성 주주환원: 올해분 선발표 + 자사주 매입·소각(우선주 우선), 내년 1월 4분기 실적일에 FCF 50% 환원 유지</td>
+</tr>
+<tr>
+<td>상방</td>
+<td>LTA 재산정 효과 본격 반영, 솔리다임 상장 취소로 수급 분산 리스크 제거</td>
+</tr>
+<tr>
+<td>상방</td>
+<td>HBM 수량 레벨업 → 후공정·기판·MLCC 쇼티지 → 삼성전기·후공정·모듈주</td>
+</tr>
+<tr>
+<td>하방</td>
+<td>구글발 HBM «오더 컷»(현재는 전혀 없음, 나오면 사이클 종료 신호)</td>
+</tr>
+<tr>
+<td>하방</td>
+<td>빅테크 1조 달러 capex의 자금 조달 의구심 + 트럼프 전쟁</td>
+</tr>
+<tr>
+<td>하방</td>
+<td>이익기대치 증감률 첫 마이너스 구간(이미 진행) + 환율 하락에 따른 추정치 하향</td>
+</tr>
+<tr>
+<td>하방</td>
+<td>후공정사 3분기 실적 부진(11월 중순), 국내 정치·전력·법제 병목으로 투자 지연</td>
+</tr>
+</tbody>
+</table>
+<h2>13. 최근 뉴스·지표와 섹터 백과 대조</h2>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th>세미나</th>
+<th>섹터 백과·최근 뉴스</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>같은 시각</td>
+<td>LTA 재산정으로 가격 상향(연사)</td>
+<td>LTA 가격을 기존보다 20~30% 이상 높게 협상 중, D램 출하 중 LTA 비중 40% → 60%(백과 02, 유안타증권 2026-11-06)</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>삼성 PBR 1.1배 바닥, 현재 약 1.2배(연사)</td>
+<td>11월 하우스 다수 12MF·27E P/B 1.0~1.2배를 하단으로 봄, 한화는 18만원 기준 1.04배(백과 밸류)</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>주가는 펀더가 아니라 지속가능성 의심으로 빠짐(연사)</td>
+<td>10월 «OpenAI 매출 하회·CXMT 4F²·FCF 악화»로 대형 2사 급락, 6월 고점 대비 −43%·−57%(백과 설명서, iM증권)</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>삼성 환원 실망은 반영, 자사주 매입·소각 기대(연사)</td>
+<td>삼성은 남은 55~75조원에 «상당 규모» 자사주 매입·소각, 우선주 비중 확대 검토, 1월 말 차기 정책(뉴스 2026-10-29). 백과도 «27년 1월 삼성 정책 대기»를 하방 지지 요인으로 둠(백과 밸류)</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>애플 모바일 D램 1.5달러 → 내년 1분기 큰 폭 인상(연사)</td>
+<td>1Q27 모바일 D램 견적가 2.25달러/Gb, +48% QoQ(백과 02, 메리츠증권 2026-11-11). 역산하면 직전 약 1.52달러(계산) — 연사의 1.5달러와 맞음</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>내년 1분기 2.4/2.5/2.6달러(연사)</td>
+<td>같은 하우스 11-11 리포트 견적가 2.25달러/Gb, 중국 매체는 삼성 제시가 «Gb당 2달러에 가까움»(아주경제 2026-09-15 인용). 연사 숫자가 더 높음</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>애플 계약 11월(분기 가격 협상 구도)(연사)</td>
+<td>이후 보도는 애플-삼성이 2027년 상반기부터 4년 LTA(물량 하한, 가격은 시장 따라 확정) 막바지, 하이닉스와도 체결(매일경제 2026-11-17). 애플은 12월 마이크론과 85억 달러 LPDDR5X 미국 생산 계약(헤럴드경제 2026-12-17) — 연사가 말한 «애플의 선택지(투자·JV)» 중 하나가 마이크론 쪽으로 나옴</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>4F²는 삼성이 2023년에 접은 기술의 재탕(연사)</td>
+<td>삼성도 4F²(10a)를 셀·주변회로 웨이퍼 단위 하이브리드 본딩으로 2028년 양산 목표(백과 02, 유안타증권 2026-11-06), CXMT는 4F² 서버용 DDR5 RDIMM 2026년 말 목표(교보증권 2026-11-02)</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>미국 상장이라 정부가 문제 삼기 어려움(연사)</td>
+<td>금융위원장은 10/22 국감에서 해외 상장도 중복상장 가이드라인 적용 대상이라고 밝힘(뉴스)</td>
+</tr>
+<tr>
+<td>새 정보</td>
+<td>솔리다임 로비(미 동부 약 450억 달러 투자 ↔ 대련 장비 반입), 영업이익 120억 → 250억 달러(연사)</td>
+<td>백과엔 솔리다임 캐파(대련 95 → 115~120K)만 있음(백과 04). 보도는 미국 팹 직접투자 검토까지만</td>
+</tr>
+<tr>
+<td>새 정보</td>
+<td>온양 외주 한양디지텍 : 드림텍 = 2 : 1, 하이닉스 추가 외주 에이팩트(연사)</td>
+<td>백과에 없던 모듈·후공정 외주 배분</td>
+</tr>
+<tr>
+<td>새 정보</td>
+<td>애플 계약 조항(«1~5번 중 최저가» + 개인 책임 NDA)(연사)</td>
+<td>백과에 없던 구매 관행 설명</td>
+</tr>
+</tbody>
+</table>
+<h2>14. 리스크</h2>
+<ul>
+<li><strong>자금 지속성:</strong> 연사 스스로 빅테크 1조 달러 capex 중 내후년 HBM에만 40~50%가 들어가야 한다는 계산을 제시했다. 조달이 막히면 «이익기대치 재상향» 전제가 흔들린다(연사·계산).</li>
+<li><strong>오더 컷:</strong> 연사는 구글발 HBM 오더 컷이 나오면 사이클 자체가 끝난다고 봤다. 세미나 시점엔 «전혀 없음»(연사).</li>
+<li><strong>추정치 하향:</strong> 이익기대치 증감률이 이미 첫 마이너스 구간이고, 성과급·환율 하락이 삼성 추정치를 더 누른다(연사).</li>
+<li><strong>애플 계약 형태:</strong> 연사는 분기 가격 인상(2.4~2.6달러)을 재료로 봤으나 이후 보도는 «가격은 시장 따라 확정»하는 4년 LTA와 마이크론 미국 생산 계약이다. 가격 인상 폭이 연사 숫자보다 낮게 확정될 수 있다(뉴스·내 판단).</li>
+<li><strong>정책·전력 병목:</strong> 미국 전기요금 급등·데이터센터 반대, 국내 법제화 지연으로 데이터센터·팹 투자가 밀릴 수 있다(연사).</li>
+</ul>
+<section class="box warn"><h2>검증실</h2>
+<h3>이 해석이 틀릴 수 있는 곳</h3>
+<ul>
+<li>첫째, 원자료는 녹취 전문이 아니라 정리자가 STT를 교정해 줄인 메모다. 정리자 스스로 «수치는 구두 언급분(참고용)»이라 적었다. «하이닉스 1Q +64%»가 무엇(D램 평균가·LTA 계약가·특정 고객)의 인상률인지, «HBM 4달러대·일반 D램 3달러»의 단위가 칩인지 Gb인지 원문만으로는 알 수 없다. 그래서 그래프에는 원문 숫자만 넣고 단위 해석을 붙이지 않았다.</li>
+<li>둘째, 숫자의 단위가 섞여 있다. HBM 주문은 «330억개 → 550억개 → 1,000억개»로 적혔다가 바로 아래 «내후년 HBM만 1,000억 Gb»로 나온다. 1,000억 Gb × 4~5달러가 빅테크 1조 달러의 40~50%와 맞으므로 Gb로 읽는 편이 연사 계산과 일관된다(계산·내 판단).</li>
+<li>셋째, 진행일. 원문 머리말의 2026-11-01은 게시일이다. 노션 토글 이름 «261031»과 본문 생성 시각(10-31 23:56)을 보면 정리는 10월 31일이고, 세미나는 하이닉스(10/28)·삼성(10/29) 실적 발표 이후, AMD·엔비디아 실적 이전이다. 그래서 10월 29~31일 무렵으로 보인다(추정, 확인 필요). 연사가 말한 솔리다임 결정 «지지난주 목요일 이사회»는 공시일 10/23(금)과 하루 어긋나는데, 이사회가 하루 전(10/22, 목)이었는지는 확인하지 못했다.</li>
+<li>넷째, «하이닉스 엔비디아향 가격이 삼성보다 30% 낮아도 수율이 30% 높아 더 번다»는 연사 주장으로, 회사 공시나 보도로 확인되는 숫자가 아니다. 가격 −30%에 수율 +30%면 단위 매출 원가 효과가 엇비슷해 «더 번다»는 결론은 수율 기준(절대 %p인지 상대 %인지)에 따라 달라진다<span class="src">(내 판단)</span>.</li>
+</ul>
+<h3>숫자 대조</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>연사(원문)</th>
+<th>외부·백과</th>
+<th>판단</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>솔리다임 상장</td>
+<td>취소, 이사회 결정</td>
+<td>10/23 프리IPO·IPO 검토 중단 공시</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>솔리다임 상장 규모</td>
+<td>—</td>
+<td>프리IPO 약 50억 + 나스닥 100억~150억 달러</td>
+<td>연사 언급 없음</td>
+</tr>
+<tr>
+<td>솔리다임 영업이익</td>
+<td>올해 약 120억 → 내년 약 250억 달러</td>
+<td>—</td>
+<td>확인 못 함</td>
+</tr>
+<tr>
+<td>하이닉스 주주환원</td>
+<td>약 100조원(90~110조원), RSU 제외</td>
+<td>약 100조원(배당 30조+, 자사주 60조+). 3분기 자사주 20조원 중 약 10조원은 임직원 보상용</td>
+<td>총액 일치. 100조원 안에 임직원 보상용 10조원이 들어가는지는 보도만으로 불명확 — «RSU 제외» 주장과 어긋날 수 있음</td>
+</tr>
+<tr>
+<td>삼성 배당</td>
+<td>특별배당 30조원</td>
+<td>3분기 총 배당 30조원(주당 4,601원, 정규 376원 포함)</td>
+<td>대체로 일치</td>
+</tr>
+<tr>
+<td>삼성 환원 범위</td>
+<td>—</td>
+<td>올해 90~110조원, 집행·확정 35조원, 잔여 55~75조원</td>
+<td>연사의 «하이닉스 90~110조»는 삼성 범위와 같은 숫자</td>
+</tr>
+<tr>
+<td>홍라희 증여</td>
+<td>1.92조원 수증</td>
+<td>증여 약 2.6조원(1,115만8천 주). 1.92조원은 10/12 장외 매도</td>
+<td>다름 — 매도와 증여가 섞임</td>
+</tr>
+<tr>
+<td>증여세</td>
+<td>1.2조원+(50% + 할증 30%)</td>
+<td>할증률 현행 20%로 알려짐(확인 필요)</td>
+<td>보도 금액 기준이면 약 1.56~1.69조원(계산)</td>
+</tr>
+<tr>
+<td>모바일 D램 직전 가격</td>
+<td>1.5달러</td>
+<td>1Q27 견적가 2.25달러/Gb, +48% → 직전 약 1.52달러(계산, 메리츠 11-11)</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>1Q27 모바일 D램</td>
+<td>2.4/2.5/2.6달러</td>
+<td>2.25달러/Gb(메리츠 11-11), 삼성 제시 «Gb당 2달러 근접»(아주경제 09-15)</td>
+<td>연사 숫자가 높음</td>
+</tr>
+<tr>
+<td>삼성 PBR</td>
+<td>바닥 1.1배, 현재 약 1.2배</td>
+<td>18만원 기준 12MF P/B 1.04배, 하우스 하단 1.0~1.2배</td>
+<td>범위 일치(BPS 연도가 달라 배수 차이)</td>
+</tr>
+<tr>
+<td>주가 낙폭</td>
+<td>삼성 −40%</td>
+<td>6월 고점 → 10월 저점 −43%·−57%(iM, 백과)</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>하이닉스 3분기</td>
+<td>«이번 실적 발표»</td>
+<td>매출 104.6조원, 영업이익 83.3조원, 영업이익률 79.7%</td>
+<td>연사 숫자 없음, 보도값</td>
+</tr>
+<tr>
+<td>HBM 자금 비중</td>
+<td>내후년 1조 달러의 40~50%</td>
+<td>1,000억 Gb × 4~5달러 = 4,000~5,000억 달러(계산)</td>
+<td>연사 숫자끼리 일치</td>
+</tr>
+<tr>
+<td>xAI 투자</td>
+<td>내년 5,000억 달러</td>
+<td>10GW × 500억 달러(계산)</td>
+<td>연사 숫자끼리 일치</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>그래프 숫자:</strong> 가격 인상률·HBM 주문 그래프는 원문 숫자 그대로, 하이닉스 막대+선 그래프는 잠정실적 보도값이다. 2Q26 영업이익률(76.3%)만 계산값이다.</li>
+</ul>
+</section><section class="box mint"><h2>핵심 결론</h2>
+<ul>
+<li>연사의 중심 주장은 «메모리 업황은 그대로인데 AI 투자 지속가능성 의심만으로 주가가 빠졌고, 흠집은 이미 밸류에 반영됐다»였다(연사).</li>
+<li>하이닉스 쪽 근거는 세 가지다: 싸게 묶였던 MS LTA 재산정, 약 100조원 주주환원(보도로 확인), 솔리다임 상장 취소(10/23 공시로 확인)(연사·뉴스).</li>
+<li>삼성 쪽은 «실망스러운 환원»이 이미 가격에 들어갔고, 내년 1월 말 차기 환원 정책과 자사주 매입·소각이 반전 여지다. 회사도 10/29 컨콜에서 잔여 55~75조원의 «상당 규모» 자사주 매입·소각을 예고했다(연사·뉴스).</li>
+<li>밸류 잣대는 PBR이며 삼성 1.1배를 바닥으로 제시했다. 섹터 백과의 11월 하우스 하단(1.0~1.2배)과 같은 범위다(연사·백과).</li>
+<li>숫자 가운데 홍라희 «1.92조 수증»(실제 증여는 약 2.6조원), 애플 1분기 가격(같은 하우스 리포트는 2.25달러/Gb)은 외부 자료와 어긋난다(검증실).</li>
+<li><strong>한 줄:</strong><mark> 김선우 위원은 메모리 2사의 흠집이 이미 밸류에 반영됐다고 보고, 이익기대치가 다시 오르는 시점을 기다리는 국면으로 정리했다.</mark></li>
+</ul>
+<p><em>본 노트는 세미나 정리 메모를 옮긴 개인 기록이며 투자 권유가 아님. 연사의 견해는 연사의 견해다.</em></p>
+</section><h2>부록 A. 용어 설명집</h2>
+<table>
+<thead>
+<tr>
+<th>약어·용어</th>
+<th>원어</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LTA</td>
+<td>Long-Term Agreement</td>
+<td>장기공급계약. 물량·가격 하한을 몇 년 단위로 묶는 계약</td>
+</tr>
+<tr>
+<td>HBM</td>
+<td>High Bandwidth Memory</td>
+<td>D램을 여러 층 쌓은 AI 가속기용 고대역폭 메모리</td>
+</tr>
+<tr>
+<td>HBM4</td>
+<td>-</td>
+<td>HBM 6세대. 엔비디아 루빈에 탑재</td>
+</tr>
+<tr>
+<td>루빈</td>
+<td>Rubin</td>
+<td>엔비디아 블랙웰 다음 세대 AI 가속기</td>
+</tr>
+<tr>
+<td>Gbps</td>
+<td>Gigabits per second</td>
+<td>핀당 데이터 전송 속도</td>
+</tr>
+<tr>
+<td>Gb</td>
+<td>Gigabit</td>
+<td>메모리 용량 단위, 가격을 Gb당 달러로 매김</td>
+</tr>
+<tr>
+<td>ROIC</td>
+<td>Return on Invested Capital</td>
+<td>투하자본수익률. R(이익) ÷ IC(투하자본)</td>
+</tr>
+<tr>
+<td>capex</td>
+<td>Capital Expenditure</td>
+<td>설비투자</td>
+</tr>
+<tr>
+<td>FCF</td>
+<td>Free Cash Flow</td>
+<td>잉여현금흐름. 영업현금흐름 − 설비투자</td>
+</tr>
+<tr>
+<td>EPS</td>
+<td>Earnings Per Share</td>
+<td>주당순이익</td>
+</tr>
+<tr>
+<td>PER</td>
+<td>Price to Earnings Ratio</td>
+<td>주가수익비율</td>
+</tr>
+<tr>
+<td>PBR</td>
+<td>Price to Book-value Ratio</td>
+<td>주가순자산비율</td>
+</tr>
+<tr>
+<td>BPS</td>
+<td>Book-value Per Share</td>
+<td>주당순자산</td>
+</tr>
+<tr>
+<td>ROE</td>
+<td>Return on Equity</td>
+<td>자기자본이익률</td>
+</tr>
+<tr>
+<td>12MF</td>
+<td>12 Months Forward</td>
+<td>앞으로 12개월 예상치 기준</td>
+</tr>
+<tr>
+<td>컨센서스</td>
+<td>Consensus</td>
+<td>증권사 추정치 평균</td>
+</tr>
+<tr>
+<td>ADR</td>
+<td>American Depositary Receipt</td>
+<td>미국 예탁증서. 해외 주식을 미국 시장에서 거래하는 수단</td>
+</tr>
+<tr>
+<td>프리IPO</td>
+<td>Pre-IPO</td>
+<td>상장 전 지분 투자 유치</td>
+</tr>
+<tr>
+<td>중복상장</td>
+<td>-</td>
+<td>모회사와 자회사가 함께 상장하는 것(쪼개기 상장)</td>
+</tr>
+<tr>
+<td>RSU</td>
+<td>Restricted Stock Unit</td>
+<td>임직원에게 일정 조건 뒤 주식을 주는 보상</td>
+</tr>
+<tr>
+<td>분리과세</td>
+<td>-</td>
+<td>배당소득을 다른 소득과 합치지 않고 따로 낮은 세율로 과세</td>
+</tr>
+<tr>
+<td>최대주주 할증</td>
+<td>-</td>
+<td>최대주주 주식을 상속·증여할 때 시가에 경영권 프리미엄을 더해 평가</td>
+</tr>
+<tr>
+<td>4F²</td>
+<td>-</td>
+<td>D램 셀 하나의 면적을 최소 선폭(F)의 4제곱 배로 줄인 구조(현행 6F²)</td>
+</tr>
+<tr>
+<td>베이스다이</td>
+<td>Base Die</td>
+<td>HBM 맨 아래에서 신호를 제어하는 로직 다이</td>
+</tr>
+<tr>
+<td>MLCC</td>
+<td>Multi-Layer Ceramic Capacitor</td>
+<td>적층 세라믹 콘덴서</td>
+</tr>
+<tr>
+<td>후공정</td>
+<td>Back-end / OSAT</td>
+<td>웨이퍼를 잘라 패키징·테스트하는 공정</td>
+</tr>
+<tr>
+<td>재공품 평가손</td>
+<td>-</td>
+<td>생산 중인 제품의 장부가치를 환율·가격 변화로 낮춰 잡은 손실</td>
+</tr>
+<tr>
+<td>TP센터</td>
+<td>Test &amp; Package Center</td>
+<td>삼성전자 온양 후공정 거점</td>
+</tr>
+<tr>
+<td>ESS</td>
+<td>Energy Storage System</td>
+<td>에너지 저장 장치</td>
+</tr>
+<tr>
+<td>LFP</td>
+<td>Lithium Iron Phosphate</td>
+<td>리튬인산철 배터리</td>
+</tr>
+<tr>
+<td>JV</td>
+<td>Joint Venture</td>
+<td>합작 법인</td>
+</tr>
+<tr>
+<td>AGI</td>
+<td>Artificial General Intelligence</td>
+<td>범용 인공지능</td>
+</tr>
+<tr>
+<td>이디엇 인덱스</td>
+<td>Idiot Index</td>
+<td>완제품 가격 ÷ 원재료 가격(일론 머스크가 쓰는 지표)</td>
+</tr>
+<tr>
+<td>NDA</td>
+<td>Non-Disclosure Agreement</td>
+<td>비밀유지계약</td>
+</tr>
+<tr>
+<td>STT</td>
+<td>Speech to Text</td>
+<td>음성 받아쓰기</td>
+</tr>
+</tbody>
+</table>
+<h2>부록 B. 출처</h2>
+<ul>
+<li>원문: 2026-11-01 반도체 월간 세미나 (팀 이너프 자료방, enough, 메시지 21885)</li>
+<li>노션 공개 페이지 «반도체 (메리츠 김선우)»: https://dapper-timbale-1a8.notion.site/40a9d9ec0de0802b9ab0dcd7f82ca41b (노션 API로 본문·생성 시각 재확인)</li>
+<li>연합뉴스, «SK하이닉스, 솔리다임 상장 전격중단»(2026-10-23): https://yna.co.kr/view/AKR20261023018252003</li>
+<li>서울경제, «SK하이닉스, 솔리다임 美상장 결국 철회»(2026-10-23): https://m.sedaily.com/article/20105137</li>
+<li>동아일보, «SK하이닉스, 손자회사 솔리다임 美 상장 접어»(2026-10-24): https://donga.com/news/Economy/article/all/20261023/134899954/2</li>
+<li>뉴시스, «SK하이닉스, 3Q 영업익 83.3조»(2026-10-28): https://mobile.newsis.com/view_amp.html?ar_id=NISX20261028_0003844101</li>
+<li>KBS, «SK하이닉스 3분기 영업이익 83조 3천억»(2026-10-28): https://news.kbs.co.kr/news/view.do?ncd=8697198</li>
+<li>비즈니스포스트, SK하이닉스 3분기(2026-10-28): https://m.businesspost.co.kr/BP?command=mobile_view&amp;num=450468</li>
+<li>뉴스핌(네이트), «[컨콜] 30조 배당한 삼성전자, 남은 환원 55조~75조»(2026-10-29): https://m.news.nate.com/view/20261029n12178</li>
+<li>연합인포맥스, 삼성전자 3분기 30조원 현금배당(2026-10-29): https://news.einfomax.co.kr/news/articleView.html?idxno=4441826</li>
+<li>연합뉴스, «이재용, 홍라희 주식 1천116만주 증여받아»(2026-10-13): https://yna.co.kr/view/AKR20261013162952003</li>
+<li>전자신문, 홍라희 2.6조 증여·1.92조 장외매도(2026-10-13): https://etnews.com/20261013000433</li>
+<li>아주경제, «삼성전자, 내년 1분기 메모리 가격 30~40% 인상»(2026-09-15): https://ajunews.com/view/20260915172151663</li>
+<li>매일경제, «D램 다급한 애플, 삼성과 장기계약»(2026-11-17): https://mk.co.kr/news/business/12211500</li>
+<li>헤럴드경제, «애플, 마이크론과 11.5조원 美반도체 동맹»(2026-12-17): https://biz.heraldcorp.com/article/10971984</li>
+<li>섹터 백과: <code>산업의 이해/반도체/02_메모리_DRAM_HBM</code>(LTA·4F²·모바일 D램 견적가), <code>04_메모리_증설로드맵</code>(솔리다임 캐파), <code>밸류/반도체_밸류</code>(P/B 밴드), <code>설명서/반도체_설명서</code>(주가 사건 순서)</li>
+</ul><script type="module">import m from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";m.initialize({startOnLoad:true,theme:"base",themeVariables:{primaryColor:"#eaf2fd",primaryBorderColor:"#2f6fbf",lineColor:"#555",fontFamily:"-apple-system,Apple SD Gothic Neo,sans-serif"}});</script></body></html>
