@@ -1,0 +1,681 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>[파이오링크(IT)] 261102 IR통화 · 해킹 사고 뒤 보안스위치·관제 수요 증가와 «역대급» 한 해 기대</title><style>
+:root{--ink:#222;--mut:#555;--line:#e3e6ea;--blue:#2f6fbf;--pink:#c2185b;--mint:#e9f7f2;--mintb:#3aa57a;
+--info:#eaf2fd;--infob:#3b7dd8;--warn:#fff4e5;--warnb:#e08a00;--mark:#fff3a3}
+*{box-sizing:border-box}
+body{font-family:-apple-system,"Pretendard","Apple SD Gothic Neo",sans-serif;background:#fff;color:var(--ink);
+max-width:860px;margin:0 auto;padding:36px 20px 80px;line-height:1.75;font-size:16px}
+h1{font-size:28px;line-height:1.35;margin:0 0 20px;letter-spacing:-.3px}
+h2{font-size:22px;color:var(--ink);margin:44px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:18px;color:var(--blue);margin:28px 0 10px}
+p{margin:8px 0}ul,ol{padding-left:22px;margin:8px 0}li{margin:5px 0}li>ul{margin:3px 0}
+strong{font-weight:700}
+li>strong:first-child,p>strong:first-child{color:var(--pink)}
+.src{color:var(--pink);font-weight:600;font-size:.92em}
+mark{background:var(--mark);padding:0 2px;border-radius:2px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#f4f6f8;font-weight:700}tr:nth-child(even) td{background:#fafbfc}
+blockquote{border-left:4px solid var(--infob);background:var(--info);margin:12px 0;padding:8px 14px;border-radius:0 6px 6px 0}
+code{background:#f2f3f5;padding:1px 5px;border-radius:4px;font-size:.9em}
+a{color:var(--blue)}
+.box{border-radius:10px;padding:6px 20px 12px;margin:22px 0;border:1px solid}
+.box>h2{border:0;margin:12px 0 6px;font-size:19px;padding:0}
+.box.mint{background:var(--mint);border-color:#bfe6d6}.box.mint>h2{color:var(--mintb)}
+.box.info{background:var(--info);border-color:#c9dcf7}.box.info>h2{color:var(--infob)}
+.box.warn{background:var(--warn);border-color:#f3d8a8}.box.warn>h2{color:var(--warnb)}
+.box table td{background:#fff}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:22px 0;background:#fbfcfd}
+.kpi .kt{font-weight:700;font-size:17px}.kpi .ks{color:var(--mut);font-size:13.5px;margin-bottom:12px}
+.kpi .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi .c{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .l{font-size:13px;color:var(--mut)}.kpi .v{font-size:26px;font-weight:800;color:var(--blue);line-height:1.3}
+.kpi .d{font-size:12.5px;color:var(--mut)}
+.chart{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:20px 0;background:#fff}
+.chart .ct{font-weight:700}.chart .cs{color:var(--mut);font-size:13px}
+.chart svg{width:100%;height:auto;display:block;margin-top:6px}
+pre.mermaid{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+</style></head><body><h1>파이오링크(170790) IR통화 정리 — 2026-11-02</h1>
+<section class="box mint"><h2>핵심 요약</h2>
+<ul>
+<li><strong>한 줄:</strong><mark> 3분기 실적 발표(11/11) 9일 전, 회사 IR 담당이 <mark>«해킹 사고가 잇따르며 기업들이 보안 투자를 보험처럼 여기기 시작했고, 올해 분위기는 역대급»</mark>이라고 전한 짧은 통화 메모. 숫자 가이던스는 없음</mark></li>
+<li><strong>성장 분야 <span class="src">(회사)</span>:</strong> 보안관제·AI 관제(서비스)와 사용자 단말 쪽 보안스위치(TiFRONT)가 잘되고 성장률도 양호. 데이터센터용 ADC와는 별도 제품군</li>
+<li><strong>수요 <span class="src">(회사)</span>:</strong> 보안 업무가 몰려 «상당히 바쁘다», 제품 보안 기능이 주목받아 고객·발주가 늘고 있다. AI 여부와 관계없이 공격 증가가 매출에 긍정적</li>
+<li><strong>경쟁 <span class="src">(회사)</span>:</strong> 제로트러스트 스위치 분야를 처음 개척했고 국내 경쟁자는 없다는 입장. 소프트웨어 보안 분야에서는 국내 보안업체들과 경쟁</li>
+<li><strong>통화 시점의 최신 공시 <span class="src">(DART)</span>:</strong> 상반기 연결 매출 286.7억(+7.3%), 영업손실 16.1억. 1분기는 늘 적자이고 4분기에 이익이 몰리는 구조</li>
+<li><strong>9일 뒤 3Q26 <span class="src">(DART)</span>:</strong> 매출 187.5억(YoY +27.7%), 영업이익 26.0억(영업이익률 13.9%)으로 9개월 누적 흑자 전환(9.9억). «분위기 좋다»는 말은 3분기 숫자로 먼저 확인됨</li>
+<li><strong>주의:</strong> 회사가 «바쁘다»고 한 보안서비스(용역) 매출은 9개월 +3.7%에 그쳤다(DART 수익 분해). 9개월 증가분 60.2억 가운데 43.5억이 제품(장비)에서 나왔다<span class="src">(내 계산)</span></li>
+<li><strong>«역대급»의 문턱 (DART·내 계산):</strong> 매출은 2025년 656.3억이 이미 최대. 영업이익 최고는 2022년 114.1억(별도 기준)이므로 이익까지 «역대급»이려면 4Q26에 104억 넘게 벌어야 한다</li>
+<li><strong>경쟁 주장 (외부):</strong> 한드림넷도 보안스위치 «서브게이트»를 «세계 최초로 개척»했다고 홍보하고 일본에서 파이오링크와 비슷한 규모로 판다(IT조선·보안뉴스). «국내 경쟁자 없음»은 회사 시각으로만 읽어야 함</li>
+<li><strong>주가 (네이버):</strong> 통화일 종가 8,920원(시가총액 약 571억, 내 계산) → 12/18 21,800원(+144%). 12월 AI발 해킹 우려로 보안주가 함께 급등</li>
+</ul>
+<div class="kpi"><div class="kt">파이오링크 IR통화 핵심 숫자</div><div class="ks">2026-11-02 IR통화 · DART 반기·3분기보고서, 회사 발언</div><div class="g"><div class="c"><div class="l">1H26 영업이익</div><div class="v">-16.1억</div><div class="d">통화 시점 최신 공시, 매출 286.7억 (DART)</div></div><div class="c"><div class="l">3Q26 영업이익</div><div class="v">26.0억</div><div class="d">통화 9일 뒤 공시, 영업이익률 13.9% (DART)</div></div><div class="c"><div class="l">용역 매출 9M26</div><div class="v">+3.7%</div><div class="d">«바쁘다»는 보안서비스, 증가는 장비가 끌었음 (DART)</div></div><div class="c"><div class="l">올해 분위기</div><div class="v">역대급</div><div class="d">공식 가이던스는 없음 (회사)</div></div></div></div>
+</section><section class="box mint"><h2>시장의 시각 vs 회사 설명</h2>
+<table>
+<thead>
+<tr>
+<th>시장이 보는 것</th>
+<th>회사 설명</th>
+<th>남는 확인 사항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>해킹 사고 = 보안주 전반 호재</td>
+<td>공격 증가가 AI 여부와 관계없이 매출에 긍정적, 기업들이 보안을 보험처럼 인식</td>
+<td>보안서비스 매출이 실제로 빨라지는지(9M26 +3.7%)</td>
+</tr>
+<tr>
+<td>파이오링크는 ADC(데이터센터 장비) 회사</td>
+<td>지금 잘되는 건 보안관제·AI 관제와 보안스위치. ADC와는 별도 제품군</td>
+<td>제품별 매출은 공시되지 않음(탐방에선 ADC +7%, 회사)</td>
+</tr>
+<tr>
+<td>보안스위치는 틈새 장비</td>
+<td>감염 단말의 내부 확산을 스위치에서 끊는 제로트러스트 구현 수단. 소프트웨어 보안이 뚫려도 피해를 줄임</td>
+<td>정부 N2SF(국가망보안체계)·제로트러스트 예산과의 연결</td>
+</tr>
+<tr>
+<td>국내 경쟁 구도</td>
+<td>제로트러스트 스위치를 처음 개척, 국내 경쟁자 없음</td>
+<td>한드림넷 서브게이트도 같은 시장을 주장(외부)</td>
+</tr>
+<tr>
+<td>상반기 적자, 실적 불확실</td>
+<td>공식 가이던스는 없지만 «매우 좋다, 역대급»</td>
+<td>영업이익 기록(2022년 114.1억) 경신 여부는 4Q26</td>
+</tr>
+<tr>
+<td>소통이 적은 소형주</td>
+<td>3분기 실적 발표 뒤 대면 미팅·컨퍼런스콜 협의</td>
+<td>실제로 11/16 탐방이 이뤄짐</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box info"><h2>자료 안내</h2>
+<ul>
+<li><strong>원자료:</strong> 2026-11-02 파이오링크 IR — 팀 이너프 자료방, 게시자 enough, 2026-11-02 09:11(메시지 21991), 829자 글. 녹음·받아쓰기가 아니라 작성자가 회사 답변을 7개 주제로 정리한 요약 글</li>
+<li><strong>종류 판단:</strong> 원문 머리말은 «IR», 진행일 표기 없음(게시일 기준). 질문자·증권사 행사 흔적이 없고 «3분기 실적 발표 이후 연락하면 대면 미팅이나 컨퍼런스콜을 협의»라는 문장으로 보아 회사 IR 담당과의 통화로 판단<span class="src">(내 판단)</span>. 통화 날짜는 게시일 이전일 수 있음</li>
+<li><strong>작성자 메모와 회사 발언의 구분:</strong> 원문 문장은 모두 «~라는 설명임», «~입장임»처럼 회사 답변을 옮긴 형태다. 작성자 자신의 해석·의견으로 보이는 문장은 없다. 따라서 이 노트에서 <span class="src">(회사)</span>는 «작성자가 전한 회사 답변»을 뜻한다. 원문 강조 표시(«매우 좋다, 역대급으로 좋다»)만 원문 그대로 인용</li>
+<li><strong>표시 규칙:</strong> <span class="src">(회사)</span> = 작성자가 전한 회사 답변, <span class="src">(DART)</span> = 공시 확인, <span class="src">(내 계산)</span> = 공시 숫자로 계산, <span class="src">(내 판단)</span> = 해석, (외부) = 보도·시세</li>
+<li><strong>재무 숫자:</strong> DART 연결. 2026년 3분기보고서(20261111000063), 반기보고서(20260814000405), 1분기보고서(20260513000130), 2025년 사업보고서(20260320000730), 2025년 1분기·반기·3분기보고서. 분기값은 누적 차감<span class="src">(내 계산)</span>. 2020~2023 연간은 연결 재무제표가 없어 별도 기준(연결은 2024년부터 API 제공)</li>
+<li><strong>제품·용역·지역 매출:</strong> DART 3분기보고서 수익 분해 값. 같은 폴더 2026-11-16 파이오링크 탐방 정리에서 대조한 값을 그대로 씀</li>
+<li><strong>녹취 품질·음성 인식 정정:</strong> 해당 없음(글 자료)</li>
+<li><strong>외부 대조:</strong> 데일리시큐(2026-09, KCSCON TiFRONT ZT), 지디넷(2026-06-15, 한·미·일 특허), 뉴시스(2026-12-10, NEP 지정), IT조선(일본 보안스위치), 보안뉴스·아이티데일리(한드림넷), 뉴시스·이데일리·지디넷(2026-11-11, 3분기 실적), 머니투데이(2026-11-24, 보안 투자), 조선비즈(2026-12-11, 과징금), 뉴시스(2026-12-07, 보안주 급등), 네이버 증권 일별 시세</li>
+</ul>
+</section><h2>1. 회사 개요</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>내용</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>사업</td>
+<td>네트워크 장비(ADC·보안스위치·웹방화벽·HCI)와 보안서비스(관제·컨설팅)</td>
+<td>DART·회사</td>
+</tr>
+<tr>
+<td>사업부 매출(9M26)</td>
+<td>장비 제조 299.4억(63%) / 보안서비스 174.8억(37%)</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>지역(9M26)</td>
+<td>한국 383.0억 / 일본 87.6억(+40.6%) / 기타 3.6억</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>보안스위치</td>
+<td>TiFRONT. 사용자 PC가 붙는 맨 끝 스위치에서 감염 단말을 차단·격리. 2026-06 «스위치 기반 마이크로 세그멘테이션» 한·미·일 특허, 2026-12 TiFRONT ZT 신제품(NEP) 지정</td>
+<td>회사·외부</td>
+</tr>
+<tr>
+<td>보안서비스</td>
+<td>24시간 보안관제·AI 관제, 인증 컨설팅</td>
+<td>회사·DART</td>
+</tr>
+<tr>
+<td>지배구조</td>
+<td>최대주주 이글루코퍼레이션(보안관제 회사) 31.04%</td>
+<td>DART</td>
+</tr>
+<tr>
+<td>재무</td>
+<td>현금 320.2억(2Q26 말) → 349.5억(3Q26 말), 지배주주 자본 827.0억 → 850.4억</td>
+<td>DART</td>
+</tr>
+</tbody>
+</table>
+<pre class="mermaid">flowchart LR
+  A[해킹 사고 증가&lt;br/&gt;과징금 강화] --&gt; B[기업 보안 투자&lt;br/&gt;보험처럼 인식]
+  B --&gt; C[보안스위치 TiFRONT&lt;br/&gt;단말 격리 · 제로트러스트]
+  B --&gt; D[보안관제 · AI 관제&lt;br/&gt;사람이 원가]
+  C --&gt; E[공공 · 교육 · 기업&lt;br/&gt;일본 수출]
+  D --&gt; E
+  F[ADC · HCI&lt;br/&gt;데이터센터 장비, 별도 제품군] --&gt; E
+</pre>
+<h3>1-1. 보안스위치가 하는 일 <span class="src">(회사)</span></h3>
+<p>회사 설명을 풀면 이렇다. 백신·EDR 같은 소프트웨어 보안은 PC 안에서 공격을 막는다. 이게 뚫려 PC 한 대가 감염되면 공격자는 같은 내부망의 다른 PC·서버로 옮겨 다닌다. 보안스위치는 PC가 꽂히는 스위치에서 «이 단말이 인증됐는지, 어디까지 통신해도 되는지»를 검사하고 네트워크를 잘게 나눠, 감염 단말이 옆으로 퍼지지 못하게 끊는다. 피해를 «없애는» 장비가 아니라 «번지는 범위를 줄이는» 장비라는 게 회사 설명의 요지다.</p>
+<h2>2. 실적 흐름과 가이던스</h2>
+<div class="chart"><div class="ct">분기 매출과 영업이익률 (연결, DART)</div><div class="cs">통화(11/02) 시점 공시는 2Q26까지. 3Q26은 11/11 공시. 회사 가이던스 없음</div><svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><line x1="60" x2="700" y1="290.0" y2="290.0" stroke="#e3e6ea"/><text x="52" y="294.0" font-size="12" text-anchor="end" fill="#555">0</text><line x1="60" x2="700" y1="222.5" y2="222.5" stroke="#e3e6ea"/><text x="52" y="226.5" font-size="12" text-anchor="end" fill="#555">125</text><line x1="60" x2="700" y1="155.0" y2="155.0" stroke="#e3e6ea"/><text x="52" y="159.0" font-size="12" text-anchor="end" fill="#555">250</text><line x1="60" x2="700" y1="87.5" y2="87.5" stroke="#e3e6ea"/><text x="52" y="91.5" font-size="12" text-anchor="end" fill="#555">375</text><line x1="60" x2="700" y1="20.0" y2="20.0" stroke="#e3e6ea"/><text x="52" y="24.0" font-size="12" text-anchor="end" fill="#555">500</text><text x="708" y="294.0" font-size="12" fill="#c2185b">-12.4%</text><text x="708" y="226.5" font-size="12" fill="#c2185b">3.2%</text><text x="708" y="159.0" font-size="12" fill="#c2185b">18.8%</text><text x="708" y="91.5" font-size="12" fill="#c2185b">34.4%</text><text x="708" y="24.0" font-size="12" fill="#c2185b">50%</text><rect x="80.1" y="225.3" width="51.2" height="64.7" rx="3" fill="#2f6fbf"/><text x="105.7" y="219.3" font-size="12" text-anchor="middle" fill="#222">120</text><text x="105.7" y="308" font-size="12.5" text-anchor="middle" fill="#222">1Q25</text><rect x="171.5" y="210.5" width="51.2" height="79.5" rx="3" fill="#2f6fbf"/><text x="197.1" y="204.5" font-size="12" text-anchor="middle" fill="#222">147</text><text x="197.1" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q25</text><rect x="263.0" y="210.7" width="51.2" height="79.3" rx="3" fill="#2f6fbf"/><text x="288.6" y="204.7" font-size="12" text-anchor="middle" fill="#222">147</text><text x="288.6" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q25</text><rect x="354.4" y="159.2" width="51.2" height="130.8" rx="3" fill="#2f6fbf"/><text x="380.0" y="153.2" font-size="12" text-anchor="middle" fill="#222">242</text><text x="380.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">4Q25</text><rect x="445.8" y="220.7" width="51.2" height="69.3" rx="3" fill="#2f6fbf"/><text x="471.4" y="214.7" font-size="12" text-anchor="middle" fill="#222">128</text><text x="471.4" y="308" font-size="12.5" text-anchor="middle" fill="#222">1Q26</text><rect x="537.3" y="204.4" width="51.2" height="85.6" rx="3" fill="#2f6fbf"/><text x="562.9" y="198.4" font-size="12" text-anchor="middle" fill="#222">158</text><text x="562.9" y="308" font-size="12.5" text-anchor="middle" fill="#222">2Q26</text><rect x="628.7" y="188.8" width="51.2" height="101.2" rx="3" fill="#2f6fbf"/><text x="654.3" y="182.8" font-size="12" text-anchor="middle" fill="#222">188</text><text x="654.3" y="308" font-size="12.5" text-anchor="middle" fill="#222">3Q26</text><polyline fill="none" stroke="#c2185b" stroke-width="2.5" points="105.7,290.0 197.1,238.5 288.6,221.2 380.0,121.2 471.4,286.1 562.9,239.8 654.3,176.2"/><circle cx="105.7" cy="290.0" r="4" fill="#c2185b"/><text x="105.7" y="281.0" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">-12.4%</text><circle cx="197.1" cy="238.5" r="4" fill="#c2185b"/><text x="197.1" y="229.5" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">-0.5%</text><circle cx="288.6" cy="221.2" r="4" fill="#c2185b"/><text x="288.6" y="212.2" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">3.5%</text><circle cx="380.0" cy="121.2" r="4" fill="#c2185b"/><text x="380.0" y="112.2" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">26.6%</text><circle cx="471.4" cy="286.1" r="4" fill="#c2185b"/><text x="471.4" y="277.1" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">-11.5%</text><circle cx="562.9" cy="239.8" r="4" fill="#c2185b"/><text x="562.9" y="230.8" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">-0.8%</text><circle cx="654.3" cy="176.2" r="4" fill="#c2185b"/><text x="654.3" y="167.2" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">13.9%</text><rect x="60" y="318" width="12" height="12" fill="#2f6fbf"/><text x="78" y="328" font-size="12.5">매출(억원)</text><line x1="250" x2="270" y1="324" y2="324" stroke="#c2185b" stroke-width="2.5"/><text x="276" y="328" font-size="12.5">영업이익률(%)</text></svg></div>
+<h3>2-1. 분기 실적 (연결, DART)</h3>
+<table>
+<thead>
+<tr>
+<th>분기</th>
+<th style="text-align: right;">매출</th>
+<th style="text-align: right;">QoQ</th>
+<th style="text-align: right;">YoY</th>
+<th style="text-align: right;">매출총이익률</th>
+<th style="text-align: right;">영업이익</th>
+<th style="text-align: right;">영업이익률</th>
+<th style="text-align: right;">순이익</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1Q25</td>
+<td style="text-align: right;">119.9</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">33.6%</td>
+<td style="text-align: right;">-14.9</td>
+<td style="text-align: right;">-12.4%</td>
+<td style="text-align: right;">-6.5</td>
+</tr>
+<tr>
+<td>2Q25</td>
+<td style="text-align: right;">147.2</td>
+<td style="text-align: right;">+22.8%</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">37.4%</td>
+<td style="text-align: right;">-0.7</td>
+<td style="text-align: right;">-0.5%</td>
+<td style="text-align: right;">13.5</td>
+</tr>
+<tr>
+<td>3Q25</td>
+<td style="text-align: right;">146.9</td>
+<td style="text-align: right;">-0.2%</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">41.9%</td>
+<td style="text-align: right;">5.2</td>
+<td style="text-align: right;">3.5%</td>
+<td style="text-align: right;">8.4</td>
+</tr>
+<tr>
+<td>4Q25</td>
+<td style="text-align: right;">242.3</td>
+<td style="text-align: right;">+64.9%</td>
+<td style="text-align: right;">+8.9%</td>
+<td style="text-align: right;">52.3%</td>
+<td style="text-align: right;">64.4</td>
+<td style="text-align: right;">26.6%</td>
+<td style="text-align: right;">59.7</td>
+</tr>
+<tr>
+<td>1Q26</td>
+<td style="text-align: right;">128.3</td>
+<td style="text-align: right;">-47.1%</td>
+<td style="text-align: right;">+7.0%</td>
+<td style="text-align: right;">37.0%</td>
+<td style="text-align: right;">-14.8</td>
+<td style="text-align: right;">-11.5%</td>
+<td style="text-align: right;">-12.6</td>
+</tr>
+<tr>
+<td>2Q26</td>
+<td style="text-align: right;">158.5</td>
+<td style="text-align: right;">+23.6%</td>
+<td style="text-align: right;">+7.7%</td>
+<td style="text-align: right;">43.1%</td>
+<td style="text-align: right;">-1.3</td>
+<td style="text-align: right;">-0.8%</td>
+<td style="text-align: right;">11.9</td>
+</tr>
+<tr>
+<td>3Q26</td>
+<td style="text-align: right;">187.5</td>
+<td style="text-align: right;">+18.3%</td>
+<td style="text-align: right;">+27.7%</td>
+<td style="text-align: right;">47.0%</td>
+<td style="text-align: right;">26.0</td>
+<td style="text-align: right;">13.9%</td>
+<td style="text-align: right;">15.9</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>단위 억원. 4Q25 YoY는 4Q24(222.5억, 2024 연간 583.0억 − 3Q24 누적 360.5억, 내 계산) 기준. 2024년 1~2분기는 연결 분기값이 API에 없어 YoY 생략</li>
+<li>읽는 법: 1분기는 매년 적자, 4분기에 연 매출의 37%(2025년)와 연간 이익보다 큰 이익(64.4억 대 54.0억)이 몰린다. 그래서 통화 시점(상반기 영업손실 16.1억)만 보면 «역대급»이라는 말과 숫자가 맞지 않아 보였지만, 공공 발주가 연말에 몰리는 구조를 감안하면 상반기 숫자로 연간을 판단하기 어렵다<span class="src">(내 판단)</span></li>
+<li>3Q26은 매출 +29억(QoQ)에 판관비가 69.6억 → 62.1억으로 줄며 영업이익이 크게 뛰었다<span class="src">(DART)</span></li>
+</ul>
+<h3>2-2. «역대급»은 무엇과 비교한 말인가 (DART·내 계산)</h3>
+<div class="chart"><div class="ct">연간 매출과 영업이익률 (2020~2023 별도, 2024~ 연결, DART)</div><div class="cs">2020~2023은 별도 재무제표, 2024~2025는 연결. 회사는 2026 숫자를 제시하지 않음</div><svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><line x1="60" x2="700" y1="290.0" y2="290.0" stroke="#e3e6ea"/><text x="52" y="294.0" font-size="12" text-anchor="end" fill="#555">0</text><line x1="60" x2="700" y1="222.5" y2="222.5" stroke="#e3e6ea"/><text x="52" y="226.5" font-size="12" text-anchor="end" fill="#555">250</text><line x1="60" x2="700" y1="155.0" y2="155.0" stroke="#e3e6ea"/><text x="52" y="159.0" font-size="12" text-anchor="end" fill="#555">500</text><line x1="60" x2="700" y1="87.5" y2="87.5" stroke="#e3e6ea"/><text x="52" y="91.5" font-size="12" text-anchor="end" fill="#555">750</text><line x1="60" x2="700" y1="20.0" y2="20.0" stroke="#e3e6ea"/><text x="52" y="24.0" font-size="12" text-anchor="end" fill="#555">1,000</text><text x="708" y="294.0" font-size="12" fill="#c2185b">0%</text><text x="708" y="226.5" font-size="12" fill="#c2185b">12.5%</text><text x="708" y="159.0" font-size="12" fill="#c2185b">25%</text><text x="708" y="91.5" font-size="12" fill="#c2185b">37.5%</text><text x="708" y="24.0" font-size="12" fill="#c2185b">50%</text><rect x="83.5" y="182.4" width="59.7" height="107.6" rx="3" fill="#2f6fbf"/><text x="113.3" y="176.4" font-size="12" text-anchor="middle" fill="#222">398</text><text x="113.3" y="308" font-size="12.5" text-anchor="middle" fill="#222">2020</text><rect x="190.1" y="143.3" width="59.7" height="146.7" rx="3" fill="#2f6fbf"/><text x="220.0" y="137.3" font-size="12" text-anchor="middle" fill="#222">543</text><text x="220.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">2021</text><rect x="296.8" y="123.6" width="59.7" height="166.4" rx="3" fill="#2f6fbf"/><text x="326.7" y="117.6" font-size="12" text-anchor="middle" fill="#222">616</text><text x="326.7" y="308" font-size="12.5" text-anchor="middle" fill="#222">2022</text><rect x="403.5" y="130.6" width="59.7" height="159.4" rx="3" fill="#2f6fbf"/><text x="433.3" y="124.6" font-size="12" text-anchor="middle" fill="#222">590</text><text x="433.3" y="308" font-size="12.5" text-anchor="middle" fill="#222">2023</text><rect x="510.1" y="132.6" width="59.7" height="157.4" rx="3" fill="#2f6fbf"/><text x="540.0" y="126.6" font-size="12" text-anchor="middle" fill="#222">583</text><text x="540.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">2024</text><rect x="616.8" y="112.8" width="59.7" height="177.2" rx="3" fill="#2f6fbf"/><text x="646.7" y="106.8" font-size="12" text-anchor="middle" fill="#222">656</text><text x="646.7" y="308" font-size="12.5" text-anchor="middle" fill="#222">2025</text><polyline fill="none" stroke="#c2185b" stroke-width="2.5" points="113.3,201.4 220.0,181.5 326.7,190.1 433.3,207.4 540.0,266.2 646.7,245.7"/><circle cx="113.3" cy="201.4" r="4" fill="#c2185b"/><text x="113.3" y="192.4" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">16.4%</text><circle cx="220.0" cy="181.5" r="4" fill="#c2185b"/><text x="220.0" y="172.5" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">20.1%</text><circle cx="326.7" cy="190.1" r="4" fill="#c2185b"/><text x="326.7" y="181.1" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">18.5%</text><circle cx="433.3" cy="207.4" r="4" fill="#c2185b"/><text x="433.3" y="198.4" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">15.3%</text><circle cx="540.0" cy="266.2" r="4" fill="#c2185b"/><text x="540.0" y="257.2" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">4.4%</text><circle cx="646.7" cy="245.7" r="4" fill="#c2185b"/><text x="646.7" y="236.7" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">8.2%</text><rect x="60" y="318" width="12" height="12" fill="#2f6fbf"/><text x="78" y="328" font-size="12.5">매출(억원)</text><line x1="250" x2="270" y1="324" y2="324" stroke="#c2185b" stroke-width="2.5"/><text x="276" y="328" font-size="12.5">영업이익률(%)</text></svg></div>
+<table>
+<thead>
+<tr>
+<th>연도</th>
+<th style="text-align: right;">매출</th>
+<th style="text-align: right;">영업이익</th>
+<th style="text-align: right;">영업이익률</th>
+<th>기준</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2020</td>
+<td style="text-align: right;">398.4</td>
+<td style="text-align: right;">65.2</td>
+<td style="text-align: right;">16.4%</td>
+<td>별도</td>
+</tr>
+<tr>
+<td>2021</td>
+<td style="text-align: right;">543.3</td>
+<td style="text-align: right;">109.4</td>
+<td style="text-align: right;">20.1%</td>
+<td>별도</td>
+</tr>
+<tr>
+<td>2022</td>
+<td style="text-align: right;">616.4</td>
+<td style="text-align: right;">114.1</td>
+<td style="text-align: right;">18.5%</td>
+<td>별도</td>
+</tr>
+<tr>
+<td>2023</td>
+<td style="text-align: right;">590.2</td>
+<td style="text-align: right;">90.0</td>
+<td style="text-align: right;">15.3%</td>
+<td>별도</td>
+</tr>
+<tr>
+<td>2024</td>
+<td style="text-align: right;">583.0</td>
+<td style="text-align: right;">25.9</td>
+<td style="text-align: right;">4.4%</td>
+<td>연결</td>
+</tr>
+<tr>
+<td>2025</td>
+<td style="text-align: right;">656.3</td>
+<td style="text-align: right;">54.0</td>
+<td style="text-align: right;">8.2%</td>
+<td>연결</td>
+</tr>
+<tr>
+<td>9M26</td>
+<td style="text-align: right;">474.3</td>
+<td style="text-align: right;">9.9</td>
+<td style="text-align: right;">2.1%</td>
+<td>연결</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>매출은 2025년에 이미 최대였으므로 2026년 매출이 늘기만 하면 «역대 최대 매출»이 된다</li>
+<li>영업이익 최고는 2022년 114.1억(별도). 2026년에 이를 넘으려면 4Q26 영업이익이 104.2억 이상이어야 한다(114.1 − 9.9, 내 계산). 4Q25는 64.4억이었다</li>
+<li>회사는 이 통화에서 숫자를 말하지 않았다. 2주 뒤 탐방에서는 «매출 +100억, 영업이익률 10~15%»를 말했다(관련 노트). 그 범위로 계산한 영업이익 76~113억은 2022년 기록 근처까지다(2026-11-16 파이오링크 탐방 정리, 내 계산)</li>
+</ul>
+<h2>3. 보안 수요가 숫자로 어디에 찍혔나</h2>
+<h3>3-1. 9개월 매출 증가의 출처 <span class="src">(DART)</span></h3>
+<div class="chart"><div class="ct">9M26 전년 대비 매출 증가액 (DART 수익 분해, 억원)</div><svg viewBox="0 0 760 124" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">제품(장비)</text><rect x="170" y="12" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="28" font-size="13" fill="#222">43.5억 (72%)</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">상품</text><rect x="170" y="48" width="105.2" height="22" rx="3" fill="#2f6fbf"/><text x="283.2" y="64" font-size="13" fill="#222">10.4억 (17%)</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">용역(보안서비스)</text><rect x="170" y="84" width="63.7" height="22" rx="3" fill="#2f6fbf"/><text x="241.7" y="100" font-size="13" fill="#222">6.3억 (10%)</text></svg></div>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th style="text-align: right;">9M25</th>
+<th style="text-align: right;">9M26</th>
+<th style="text-align: right;">증감</th>
+<th style="text-align: right;">3Q25</th>
+<th style="text-align: right;">3Q26</th>
+<th style="text-align: right;">증감</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>제품</td>
+<td style="text-align: right;">227.6</td>
+<td style="text-align: right;">271.1</td>
+<td style="text-align: right;">+19.1%</td>
+<td style="text-align: right;">85.5</td>
+<td style="text-align: right;">118.1</td>
+<td style="text-align: right;">+38.1%</td>
+</tr>
+<tr>
+<td>상품</td>
+<td style="text-align: right;">17.9</td>
+<td style="text-align: right;">28.3</td>
+<td style="text-align: right;">+58.4%</td>
+<td style="text-align: right;">3.8</td>
+<td style="text-align: right;">5.3</td>
+<td style="text-align: right;">+37.6%</td>
+</tr>
+<tr>
+<td>용역(보안서비스)</td>
+<td style="text-align: right;">168.6</td>
+<td style="text-align: right;">174.8</td>
+<td style="text-align: right;">+3.7%</td>
+<td style="text-align: right;">57.6</td>
+<td style="text-align: right;">64.1</td>
+<td style="text-align: right;">+11.5%</td>
+</tr>
+<tr>
+<td>합계</td>
+<td style="text-align: right;">414.1</td>
+<td style="text-align: right;">474.3</td>
+<td style="text-align: right;">+14.5%</td>
+<td style="text-align: right;">146.9</td>
+<td style="text-align: right;">187.5</td>
+<td style="text-align: right;">+27.7%</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>회사가 «바쁘다», «성장률 양호»라고 한 두 분야 가운데 <strong>보안스위치는 제품 매출에 들어가고 보안관제는 용역에 들어간다</strong>. 9개월 기준으로 제품은 +19.1%, 용역은 +3.7%다</li>
+<li>3분기만 보면 용역도 +11.5%로 빨라졌다. 통화 시점의 «업무가 몰린다»는 말이 3분기부터 매출에 일부 찍히기 시작한 것으로 읽을 수 있다<span class="src">(내 판단)</span></li>
+<li>일본 매출이 9개월 87.6억(+40.6%, DART)으로 늘었는데, 탐방에서 회사는 일본 성장 동력을 보안스위치로 설명했다. 이 통화의 «보안스위치가 잘된다»는 말 중 상당 부분은 일본일 수 있다(내 판단, 제품별·지역별 교차 공시 없음)</li>
+</ul>
+<h3>3-2. 해킹 사고와 규제 — 회사 말의 배경 (외부)</h3>
+<ul>
+<li>개정 개인정보보호법(유출 시 매출 최대 10% 과징금)이 2026-09-11 시행. 9/30~11/3 금융회사 37곳에서 침해 사고 40건 신고(조선비즈 2026-12-11)</li>
+<li>«해킹에 화들짝, 기업들 보안 투자 늘렸다» — 주요 보안업체 3분기 매출·영업이익 동반 성장, 계약부채 증가(머니투데이 2026-11-24)</li>
+<li>12월 들어 은행·증권·NHN 클라우드 등 해킹 사고가 이어지며 보안주가 한 달 만에 크게 올랐고, 업계에서는 «모든 보안 기업이 같은 수혜를 받지는 않는다»는 지적이 나옴(뉴시스 2026-12-07)</li>
+<li>회사의 «보험처럼 인식»이라는 표현은 이런 사고·과징금 흐름과 시점이 맞는다. 다만 통화는 12월 급등 이전(11/02)이다</li>
+</ul>
+<h3>3-3. 제로트러스트 스위치 — 회사 주장과 공개 자료 (회사·외부)</h3>
+<ul>
+<li>회사: 사용자·단말 인증 여부와 접근 권한을 검증하고 네트워크를 세분화해 통신 범위를 제한. 국내에서 처음 개척, 국내 경쟁자 없음</li>
+<li>공개 자료로 확인되는 것: 2026-06 «네트워크 스위치 기반 제로 트러스트 역할 기반 마이크로 세그멘테이션» 한·미·일 특허 등록(지디넷), 2026-09 KCSCON에서 에이전트 없이 기존 스위치를 센서로 쓰는 TiFRONT ZT 공개(데일리시큐), 2026-12-10 TiFRONT ZT 국가기술표준원 신제품(NEP) 지정, 기존 스위치를 바꾸지 않는 «센서형» 제품 출시 예정(뉴시스)</li>
+<li>다른 시각: 한드림넷(비상장, 대교CNS 관계사)이 보안스위치 «서브게이트»를 «세계 최초로 개척·상용화»했다고 소개하고, 일본에서 두 회사가 각각 연 100억 원가량 판다는 보도가 있다(IT조선, 보안뉴스). «보안스위치» 전체로는 경쟁자가 있고, 회사의 «경쟁자 없음»은 «스위치 기반 제로트러스트(역할 기반 세분화)»라는 좁은 범주에 대한 주장으로 읽는 게 안전하다<span class="src">(내 판단)</span></li>
+<li>NAC·ZTNA 같은 다른 방식의 내부망 접근통제는 지니언스 등이 공급한다(이데일리 2026-12-07). 회사가 말한 «소프트웨어 보안 분야에서 국내 보안업체들과 경쟁»이 이 영역으로 보인다<span class="src">(내 판단)</span></li>
+</ul>
+<h2>4. 주요 질의응답</h2>
+<p>원문은 질문 없이 주제별 답변만 적혀 있다. 주제를 질문 형태로 바꿔 정리했다.</p>
+<table>
+<thead>
+<tr>
+<th>질문(주제)</th>
+<th>회사 답</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>보안 수요는 어떤가</td>
+<td>해킹 사고가 잇따르며 기업들이 보안 투자를 보험처럼 인식. 보안 업무가 몰려 상당히 바쁘고, 이 흐름이 이어질 것으로 봄</td>
+</tr>
+<tr>
+<td>어디가 성장하나</td>
+<td>보안관제·AI 관제와 사용자 단말 쪽 보안스위치. 성장률 양호</td>
+</tr>
+<tr>
+<td>고객·발주는</td>
+<td>잘 알려지지 않았던 제품 보안 기능이 주목받아 사용 고객이 늘고 최근 발주도 많음. AI 여부와 관계없이 공격 증가가 매출에 긍정적</td>
+</tr>
+<tr>
+<td>보안스위치는 무엇인가</td>
+<td>PC 등이 감염돼도 다른 단말·내부 시스템으로 확산되지 않게 스위치에서 차단·격리. ADC와는 별도 제품군</td>
+</tr>
+<tr>
+<td>제로트러스트는 어떻게 구현하나</td>
+<td>사용자·단말 인증과 접근 권한 검증, 네트워크 세분화로 통신 범위 제한. 소프트웨어 보안이 뚫려도 내부 확산을 막아 피해 범위를 줄임</td>
+</tr>
+<tr>
+<td>경쟁은</td>
+<td>제로트러스트 스위치를 처음 개척, 국내 경쟁자 없음. 다른 업체도 기능을 내세우지만 자사가 가장 앞섬. 소프트웨어 등 다른 분야는 국내 보안업체들과 경쟁</td>
+</tr>
+<tr>
+<td>올해 전망은</td>
+<td>공식 가이던스 없음. «매우 좋다, 역대급으로 좋다»</td>
+</tr>
+<tr>
+<td>미팅 가능한가</td>
+<td>3분기 실적 발표 뒤 연락하면 대면 미팅·컨퍼런스콜 일정 협의</td>
+</tr>
+</tbody>
+</table>
+<h2>5. 밸류에이션</h2>
+<table>
+<thead>
+<tr>
+<th>기준</th>
+<th style="text-align: right;">통화일 (11/02 종가)</th>
+<th style="text-align: right;">현재 (12/18 종가)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>주가</td>
+<td style="text-align: right;">8,920원</td>
+<td style="text-align: right;">21,800원</td>
+</tr>
+<tr>
+<td>시가총액 (발행 6,397,335주)</td>
+<td style="text-align: right;">약 571억</td>
+<td style="text-align: right;">약 1,395억</td>
+</tr>
+<tr>
+<td>PER (최근 4개 분기 연결 순이익)</td>
+<td style="text-align: right;">약 8.5배 (67.4억, 3Q25~2Q26)</td>
+<td style="text-align: right;">약 18.6배 (74.9억, 4Q25~3Q26)</td>
+</tr>
+<tr>
+<td>PBR (지배주주 자본)</td>
+<td style="text-align: right;">약 0.69배 (827.0억, 2Q26 말)</td>
+<td style="text-align: right;">약 1.64배 (850.4억, 3Q26 말)</td>
+</tr>
+<tr>
+<td>현금 / 시가총액</td>
+<td style="text-align: right;">320.2억 / 56%</td>
+<td style="text-align: right;">349.5억 / 25%</td>
+</tr>
+<tr>
+<td>2025 DPS 360원 기준 배당수익률</td>
+<td style="text-align: right;">4.0%</td>
+<td style="text-align: right;">1.7%</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>모두 내 계산(시세 네이버, 재무 DART). 시가총액은 자기주식 포함 발행주식 기준</li>
+<li>컨센서스 PER: 네이버 추정치 없음(정식 커버리지 없음, 탐방 정리 노트 참고)</li>
+<li>흐름(네이버): 11/02 8,920원 → 11/11(3분기 실적) 9,420원 → 11/16(탐방) 9,350원 → 12/7 상한가 16,640원 → 12/15 장중 52주 최고 26,300원 → 12/18 21,800원</li>
+<li>회사가 주가에 대해 한 말: 이 통화에는 없음</li>
+</ul>
+<h2>6. 리스크</h2>
+<ol>
+<li><strong>«바쁨»이 매출로 이어지는 속도:</strong> 보안서비스는 사람이 원가라 업무가 몰려도 인력이 늘어야 매출이 는다. 9개월 용역 +3.7%는 그 속도가 느리다는 뜻이다</li>
+<li><strong>4분기 쏠림:</strong> 상반기 적자 구조라 «역대급» 여부가 4분기 공공 발주·검수와 연말 감사 처리에 달려 있다</li>
+<li><strong>경쟁 주장의 범위:</strong> 보안스위치 시장에는 한드림넷 등 경쟁자가 있다. «국내 경쟁자 없음»이 가격 결정력을 뜻한다고 보기 어렵다</li>
+<li><strong>테마 주가:</strong> 통화 뒤 주가가 약 2.4배가 됐고 상당 부분이 12월 보안주 동반 급등 구간이다. 실적 공시 없이 오른 부분은 되돌림 위험이 크다</li>
+</ol>
+<section class="box warn"><h2>검증실</h2>
+<h3>이 해석이 틀릴 수 있는 곳</h3>
+<ul>
+<li><strong>2차 전달 자료라는 한계:</strong> 원문은 녹음이 아니라 작성자가 회사 답변을 요약한 829자 글이다. «역대급»이 매출을 말한 건지 이익을 말한 건지, 성장률 «양호»가 몇 %인지 원문으로는 알 수 없다. 이 노트의 «역대급 문턱» 계산(4Q26 영업이익 104.2억)은 «영업이익 기록 경신»으로 읽었을 때의 가정이다</li>
+<li><strong>보안스위치 성장의 위치:</strong> 회사는 보안스위치를 «보안 수요» 맥락에서 말했지만 공시로는 제품별·지역별 교차 매출이 없다. 제품 매출 +19.1%와 일본 +40.6%를 보면 보안스위치 성장이 국내 해킹 사고보다 일본 수출과 스쿨넷(교육망 교체, 탐방 발언)에서 더 많이 나왔을 수 있다</li>
+<li><strong>«경쟁자 없음»:</strong> 외부 보도상 한드림넷도 같은 보안스위치 시장에서 «최초»를 주장한다. 기술 방식(역할 기반 마이크로 세그멘테이션)의 차이를 근거로 한 회사 주장일 수 있으나, 원문에는 그 구분이 없다</li>
+</ul>
+<h3>숫자 대조 — 회사 발언 ↔ DART·외부</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>회사 발언 (원문)</th>
+<th>DART·외부</th>
+<th>판정</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>올해 분위기</td>
+<td>«매우 좋다, 역대급»</td>
+<td>통화 시점 1H26 영업손실 16.1억 → 9일 뒤 3Q26 영업이익 26.0억, 누적 흑자 9.9억</td>
+<td>3분기는 방향 일치. 연간 기록 여부는 4Q26</td>
+</tr>
+<tr>
+<td>보안관제 «상당히 바쁨», 성장 양호</td>
+<td>정성 표현</td>
+<td>용역 매출 9M26 +3.7%, 3Q26 +11.5%</td>
+<td>9개월은 미달, 3분기부터 가속</td>
+</tr>
+<tr>
+<td>보안스위치 성장 양호</td>
+<td>정성 표현</td>
+<td>제품 매출 9M26 +19.1%, 3Q26 +38.1%. 일본 9M26 +40.6%</td>
+<td>방향 일치(제품 전체 기준)</td>
+</tr>
+<tr>
+<td>고객·발주 증가</td>
+<td>최근 발주 많음</td>
+<td>계약부채 31.4억(25년 말 23.2억), 순재고 141.0억(84.7억) — 탐방 정리 노트의 DART 값</td>
+<td>수주·출하 준비 증가와 방향 일치</td>
+</tr>
+<tr>
+<td>제로트러스트 스위치 개척</td>
+<td>처음 개척</td>
+<td>2026-06 한·미·일 특허, 2026-12 NEP 지정</td>
+<td>기술 인증은 확인</td>
+</tr>
+<tr>
+<td>국내 경쟁자 없음</td>
+<td>없음</td>
+<td>한드림넷 서브게이트 «세계 최초 보안스위치» 주장, 일본에서 비슷한 매출 규모(IT조선)</td>
+<td>범위를 좁혀야 성립</td>
+</tr>
+<tr>
+<td>공식 가이던스</td>
+<td>없음</td>
+<td>11/16 탐방에서 «매출 +100억, 이익률 10~15%» 제시</td>
+<td>2주 뒤 정량화</td>
+</tr>
+</tbody>
+</table>
+<h3>2026-11-16 탐방과 비교</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>11/02 IR통화</th>
+<th>11/16 탐방</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>올해 전망</td>
+<td>가이던스 없음, «역대급»</td>
+<td>매출 «보수적으로 +100억»(756억 이상), 이익률 10~15%</td>
+</tr>
+<tr>
+<td>성장 분야</td>
+<td>보안관제·AI 관제, 보안스위치</td>
+<td>ADC(재해복구)·HCI(VMware 대체)·보안스위치(스쿨넷·일본)·보안서비스</td>
+</tr>
+<tr>
+<td>보안서비스</td>
+<td>업무가 몰려 바쁨, 흐름 지속</td>
+<td>영업이익률 약 10%라 인력을 일부러 덜 늘림, AI 관제로 대체</td>
+</tr>
+<tr>
+<td>보안스위치 경쟁</td>
+<td>국내 경쟁자 없음</td>
+<td>경쟁 언급 없음, 매출 동력은 스쿨넷·일본</td>
+</tr>
+<tr>
+<td>소통</td>
+<td>3분기 발표 뒤 미팅 협의</td>
+<td>탐방 실시, 매주 탐방 진행</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box mint"><h2>핵심 결론</h2>
+<ul>
+<li>해킹 사고와 과징금 강화가 이어지던 11월 초, 회사는 보안관제와 보안스위치 수요 증가를 근거로 «역대급» 한 해를 말했다. 숫자는 주지 않았다</li>
+<li>9일 뒤 3Q26 영업이익 26.0억으로 누적 흑자 전환이 확인돼 방향은 맞았다</li>
+<li>다만 9개월 증가분의 대부분은 장비(제품)에서 나왔고, 회사가 «바쁘다»고 한 보안서비스 매출은 +3.7%에 그쳤다</li>
+<li>«국내 경쟁자 없음»은 한드림넷 같은 보안스위치 경쟁사를 감안하면 «스위치 기반 제로트러스트»라는 좁은 범주의 주장이다</li>
+<li><strong>한 줄:</strong><mark> 통화의 낙관은 3분기 숫자로 먼저 확인됐지만, 보안 수요가 실제로 매출을 끈 곳은 관제보다 장비와 일본이었다</mark></li>
+</ul>
+</section><h2>부록 A. 용어 설명집</h2>
+<table>
+<thead>
+<tr>
+<th>약어·용어</th>
+<th>원어</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>보안스위치</td>
+<td>Security Switch (TiFRONT)</td>
+<td>PC가 꽂히는 네트워크 스위치에 보안 기능을 넣어 감염 단말을 차단·격리하는 장비</td>
+</tr>
+<tr>
+<td>제로트러스트</td>
+<td>Zero Trust</td>
+<td>내부 접속도 믿지 않고 매번 인증·권한을 확인하는 보안 방식</td>
+</tr>
+<tr>
+<td>마이크로 세그멘테이션</td>
+<td>Micro-segmentation</td>
+<td>네트워크를 잘게 나눠 필요한 통신만 허용하는 것</td>
+</tr>
+<tr>
+<td>보안관제</td>
+<td>Security Monitoring</td>
+<td>고객 시스템을 24시간 지켜보며 공격을 탐지·대응하는 서비스</td>
+</tr>
+<tr>
+<td>ADC</td>
+<td>Application Delivery Controller</td>
+<td>요청을 가장 빨리 처리할 서버로 보내는 데이터센터 장비</td>
+</tr>
+<tr>
+<td>HCI</td>
+<td>Hyper-Converged Infrastructure</td>
+<td>서버·스토리지를 한 장비로 합친 데이터센터 장비</td>
+</tr>
+<tr>
+<td>N2SF</td>
+<td>National Network Security Framework</td>
+<td>국가망보안체계. 망분리를 완화하고 등급별 보안을 적용하는 정부 체계</td>
+</tr>
+<tr>
+<td>NEP</td>
+<td>New Excellent Product</td>
+<td>국가기술표준원 신제품 인증</td>
+</tr>
+<tr>
+<td>NAC / ZTNA</td>
+<td>Network Access Control / Zero Trust Network Access</td>
+<td>단말 접속 통제 / 제로트러스트 원격 접근</td>
+</tr>
+<tr>
+<td>EDR</td>
+<td>Endpoint Detection and Response</td>
+<td>PC 등 단말에서 위협을 탐지·대응하는 소프트웨어</td>
+</tr>
+<tr>
+<td>PER / PBR</td>
+<td>Price to Earnings / Book-value Ratio</td>
+<td>주가÷주당순이익 / 주가÷주당순자산</td>
+</tr>
+</tbody>
+</table>
+<h2>부록 B. 출처</h2>
+<ul>
+<li>원문: 2026-11-02 파이오링크 IR (팀 이너프 자료방, 메시지 21991, 829자)</li>
+<li>관련: 2026-11-16 파이오링크 탐방 정리</li>
+<li>DART: 2026년 3분기보고서 20261111000063, 반기보고서 20260814000405, 1분기보고서 20260513000130, 2025년 사업보고서 20260320000730, 2025년 3분기보고서 20251112000072, 반기보고서 20250813000260, 1분기보고서 20250513000262, 2024년 사업보고서 20250317000451, 2024년 3분기보고서 20241112000015, 2020~2023년 사업보고서(별도)</li>
+<li>시세: 네이버 증권 170790 일별 시세(2026-10-26~12-18)</li>
+<li>회사·제품: 지디넷 «파이오링크, '스위치 기반 마이크로 세그멘테이션' 기술 한·미·일 특허 등록»(2026-06-15), 데일리시큐 «파이오링크, KCSCON 2026서 '티프론트 ZT' 선보여»(2026-09), 뉴시스 «"내부망 침해 확산 차단"…파이오링크, 솔루션 '혁신 기술' 지정»(2026-12-10)</li>
+<li>실적 보도: 뉴시스 «파이오링크, 3분기 영업익 26억…전년 대비 399% 증가»(2026-11-11), 이데일리·지디넷(2026-11-11)</li>
+<li>경쟁: IT조선 «DX·제로트러스트 확산… 일본서 통하는 K-보안 스위치», 보안뉴스 «[Global Security Top 100] 이령 한드림넷 대표», 아이티데일리 한드림넷 인터뷰</li>
+<li>업황: 머니투데이 «'해킹에 화들짝' 기업들 보안투자 늘렸다»(2026-11-24), 조선비즈 «'매출 10%' 과징금에도 해킹 사고 잇따라»(2026-12-11), 뉴시스 «해킹 터지자 한 달 만에 3배 올랐다»(2026-12-07), 이데일리 «AI 해킹에 보안시장 판 바뀐다»(2026-12-07)</li>
+</ul><script type="module">import m from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";m.initialize({startOnLoad:true,theme:"base",themeVariables:{primaryColor:"#eaf2fd",primaryBorderColor:"#2f6fbf",lineColor:"#555",fontFamily:"-apple-system,Apple SD Gothic Neo,sans-serif"}});</script></body></html>
