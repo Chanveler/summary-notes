@@ -1,0 +1,555 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>[반도체] 세미나 · 2027 소재·장비, 장비는 알려진 호황이고 소재·후공정은 물량 증가 초입</title><style>
+:root{--ink:#222;--mut:#555;--line:#e3e6ea;--blue:#2f6fbf;--pink:#c2185b;--mint:#e9f7f2;--mintb:#3aa57a;
+--info:#eaf2fd;--infob:#3b7dd8;--warn:#fff4e5;--warnb:#e08a00;--mark:#fff3a3}
+*{box-sizing:border-box}
+body{font-family:-apple-system,"Pretendard","Apple SD Gothic Neo",sans-serif;background:#fff;color:var(--ink);
+max-width:860px;margin:0 auto;padding:36px 20px 80px;line-height:1.75;font-size:16px}
+h1{font-size:28px;line-height:1.35;margin:0 0 20px;letter-spacing:-.3px}
+h2{font-size:22px;color:var(--ink);margin:44px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:18px;color:var(--blue);margin:28px 0 10px}
+p{margin:8px 0}ul,ol{padding-left:22px;margin:8px 0}li{margin:5px 0}li>ul{margin:3px 0}
+strong{font-weight:700}
+li>strong:first-child,p>strong:first-child{color:var(--pink)}
+.src{color:var(--pink);font-weight:600;font-size:.92em}
+mark{background:var(--mark);padding:0 2px;border-radius:2px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#f4f6f8;font-weight:700}tr:nth-child(even) td{background:#fafbfc}
+blockquote{border-left:4px solid var(--infob);background:var(--info);margin:12px 0;padding:8px 14px;border-radius:0 6px 6px 0}
+code{background:#f2f3f5;padding:1px 5px;border-radius:4px;font-size:.9em}
+a{color:var(--blue)}
+.box{border-radius:10px;padding:6px 20px 12px;margin:22px 0;border:1px solid}
+.box>h2{border:0;margin:12px 0 6px;font-size:19px;padding:0}
+.box.mint{background:var(--mint);border-color:#bfe6d6}.box.mint>h2{color:var(--mintb)}
+.box.info{background:var(--info);border-color:#c9dcf7}.box.info>h2{color:var(--infob)}
+.box.warn{background:var(--warn);border-color:#f3d8a8}.box.warn>h2{color:var(--warnb)}
+.box table td{background:#fff}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:22px 0;background:#fbfcfd}
+.kpi .kt{font-weight:700;font-size:17px}.kpi .ks{color:var(--mut);font-size:13.5px;margin-bottom:12px}
+.kpi .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi .c{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .l{font-size:13px;color:var(--mut)}.kpi .v{font-size:26px;font-weight:800;color:var(--blue);line-height:1.3}
+.kpi .d{font-size:12.5px;color:var(--mut)}
+.chart{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:20px 0;background:#fff}
+.chart .ct{font-weight:700}.chart .cs{color:var(--mut);font-size:13px}
+.chart svg{width:100%;height:auto;display:block;margin-top:6px}
+pre.mermaid{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+</style></head><body><h1>IT소재장비 2027 증시전망 정리 — 2026-12-24</h1>
+<blockquote>
+<p>메리츠증권 김동관 연구원의 유튜브 영상(27분 29초)을 옮긴 노트다. 원문에는 텔레그램 게시자의 요약 글만 있어, 영상 자막 전문을 따로 받아 요약과 대조하고 빠진 내용을 채웠다. 표시: (연사) = 영상 자막 / (요약) = 게시자 요약에만 있는 내용 / (백과) = 섹터 백과에 쌓인 증권사 리포트 값 / (뉴스) = 외부 보도·발표 / (계산) = 내 계산. 연사 의견은 연사의 의견이고, 이 정리는 의견을 더하지 않는다.</p>
+</blockquote>
+<section class="box mint"><h2>핵심 요약</h2>
+<ul>
+<li><strong>한 줄:</strong><mark> 장비는 업황이 좋지만 <mark>이미 알려진 호황</mark>이라 새 소식이 있어야 하고, 소재·부품·후공정은 올해 투자가 웨이퍼 생산량으로 바뀌는 «Q사이클» 초입이라 2027년에 주목할 업종이라는 전망(연사).</mark></li>
+<li><strong>장비 시장 (연사):</strong> 글로벌 장비사들이 말하는 2027년 규모는 2,000억~2,100억 달러, 올해보다 30% 내외 증가. 램리서치·어플라이드 머티어리얼즈·KLA가 비슷한 숫자를 말한다.</li>
+<li><strong>국내 투자 (연사):</strong> 삼성전자·SK하이닉스 합산 투자의 시장 전망은 올해 134조 원 → 내년 약 170조 원.</li>
+<li><strong>장비의 고민 (연사):</strong> 새 공장 일정이 5~6월에 알려진 것과 크게 다르지 않다. «굉장히 좋은 업황이긴 하지만 새롭지는 않다».</li>
+<li><strong>깜짝 요인 ① 부품난 완화 (연사):</strong> 부품 부족이 풀리면 장비사들이 시장 전망을 올릴 수 있다. 1월은 이르고 4월 실적 발표회쯤으로 봤다.</li>
+<li><strong>깜짝 요인 ② 테라팹 (연사):</strong> 2032년 월 100만 장 목표. 전부 실현되기는 어렵지만 «반의 반만 하더라도» 의미 있는 수요라고 했다.</li>
+<li><strong>Q사이클 (연사):</strong> 장비가 들어가 생산량이 되기까지 2~3개 분기. 기준점은 글로벌 장비사 메모리 매출이 뛰기 시작한 2026년 2분기. 좋은 시기는 이번 4분기와 내년 상반기에 이어진다고 봤다.</li>
+<li><strong>후공정 (연사):</strong> 메모리사는 첨단 패키징을 직접 하고 범용 메모리 후공정은 외주를 늘린다. 비메모리에선 인텔 EMIB가 TSMC CoWoS의 대안으로 거론된다.</li>
+<li><strong>주의:</strong> 영상은 12월 2일에 촬영됐다(영상 설명란). 그 뒤 나온 SEMI 연말 전망(12/9)과 마이크론 실적(12/17)은 반영되지 않았다.</li>
+</ul>
+<div class="kpi"><div class="kt">IT소재장비 2027 증시전망 핵심 숫자</div><div class="ks">2026-12-24 세미나 · 메리츠증권 영상 자막 + 게시자 요약</div><div class="g"><div class="c"><div class="l">2027년 장비 시장</div><div class="v">2,000억~2,100억 달러</div><div class="d">글로벌 장비사 전망, 올해보다 30% 내외 증가 (연사)</div></div><div class="c"><div class="l">삼성·SK 합산 투자</div><div class="v">134조 → 약 170조 원</div><div class="d">2026년 → 2027년 시장 전망 (연사)</div></div><div class="c"><div class="l">장비 → 생산량 시차</div><div class="v">2~3개 분기</div><div class="d">과거 새 공장 데이터 기준 (연사)</div></div><div class="c"><div class="l">테라팹 목표</div><div class="v">월 100만 장</div><div class="d">2032년, 메모리 70만·로직 30만 장 (연사)</div></div></div></div>
+</section><section class="box mint"><h2>시장의 시각 vs 연사 설명</h2>
+<table>
+<thead>
+<tr>
+<th>시장이 보는 것</th>
+<th>연사 설명</th>
+<th>남는 확인 사항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>장비는 투자 확대의 최대 수혜</td>
+<td>업황은 맞지만 일정이 알려져 새로움이 부족하다</td>
+<td>장비사의 2027년 시장 전망 상향 여부</td>
+</tr>
+<tr>
+<td>부품 부족은 장비사의 악재</td>
+<td>가장 심한 시점이라 갈수록 풀리고, 풀리면 전망 상향으로 이어진다</td>
+<td>부품사 증설 물량이 나오는 때</td>
+</tr>
+<tr>
+<td>테라팹은 실현이 어렵다</td>
+<td>전량 달성은 어렵다. 일부만 돼도 수요는 의미가 크다</td>
+<td>오스틴 연구 라인 가동, 국내 협력사 계약</td>
+</tr>
+<tr>
+<td>소재·부품은 장비보다 늦다</td>
+<td>그 시차가 이제 끝나는 때라 물량 증가의 초입이다</td>
+<td>소재·부품사의 출하 물량</td>
+</tr>
+<tr>
+<td>메모리 가격이 정점을 지났다</td>
+<td>상반기는 좋은 흐름, 하반기도 큰 하락 가능성은 별로 없다</td>
+<td>2027년 D램·낸드 고정가</td>
+</tr>
+<tr>
+<td>AI 칩 패키징은 TSMC</td>
+<td>내년까지 주류지만 빠듯하고 비싸 대안을 찾는다</td>
+<td>EMIB 수율</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box info"><h2>자료 안내</h2>
+<ul>
+<li><strong>원자료:</strong> 2026-12-24 IT소재장비 2027 증시전망 — 팀 이너프, enough 게시(2026-12-24 08:26, 메시지 25765). 게시자 요약 글과 영상 링크.</li>
+<li><strong>영상:</strong> 「IT소재장비, 새 팹이 장비를 부른다ㅣ2027 증시전망ㅣ김동관 연구원」, 채널 메리츠증권(meritz On), 27분 29초, https://www.youtube.com/watch?v=7rAHBNSmzg8</li>
+<li><strong>날짜 세 가지:</strong> 촬영 2026-12-02(영상 설명란) → 업로드 2026-12-23 17:17 한국시간(유튜브 메타데이터) → 텔레그램 게시 2026-12-24. 머리말과 파일명의 진행일은 원문에 맞춰 게시일 2026-12-24를 쓴다.</li>
+<li><strong>형식:</strong> 연사 단독 발표, 질의응답 없음. 메리츠증권 조사분석자료에 기반한 영상이다(영상 설명란).</li>
+<li><strong>자막:</strong> 채널이 직접 올린 한국어 자막(자동 생성 아님)을 전문 확보했다. 영상 화면의 그래프는 보지 않았고 말로 나온 내용만 옮겼다.</li>
+<li><strong>확보하지 못한 원문:</strong> 연사가 화면에 띄운 메리츠증권 연간 전망 보고서.</li>
+<li><strong>자막 정정 목록:</strong> 랜드 → 낸드 / 캡엑스·캡펙스 → CAPEX / 증서 → 증설 / 코어스 → CoWoS / 테라펙·테라팩 → 테라팹 / 커뮤니티 메모리 → 커머디티(범용) 메모리 / 과정 → 과점(한미반도체 대목). 테라팹 메모리 70만 장은 첫 문장에서 숫자가 빠졌으나 바로 뒤 «700, 300의 규모», «700k»로 확인된다.</li>
+<li><strong>표시 규칙:</strong> (연사) / (요약) / (백과) / (뉴스) / (계산). DART 대조 없음(산업 세미나).</li>
+</ul>
+</section><h2>1. 연사 주장 흐름</h2>
+<pre class="mermaid">flowchart LR
+  A[&quot;AI 수요&lt;br/&gt;반도체 공급 부족&quot;] --&gt; B[&quot;메모리·파운드리&lt;br/&gt;투자 확대&quot;]
+  B --&gt; C[&quot;장비&lt;br/&gt;업황 호황, 이미 알려짐&quot;]
+  C --&gt; D[&quot;깜짝 요인 ①&lt;br/&gt;부품난 완화 → 전망 상향&quot;]
+  C --&gt; E[&quot;깜짝 요인 ②&lt;br/&gt;테라팹&quot;]
+  C --&gt;|&quot;설치·연결·시험&lt;br/&gt;2~3개 분기&quot;| F[&quot;웨이퍼 생산량 증가&lt;br/&gt;Q사이클&quot;]
+  F --&gt; G[&quot;소재·공정 소모품&lt;br/&gt;물량 증가&quot;]
+  F --&gt; H[&quot;후공정&lt;br/&gt;범용 메모리 외주 확대&quot;]
+</pre>
+<ul>
+<li>소부장은 업종마다 실적이 나는 원리와 주가가 움직이는 원리가 달라 «장비»와 «소재·부품·후공정»으로 나눠 봐야 한다(연사).</li>
+</ul>
+<h2>2. 장비 — 좋은 업황, 부족한 새로움</h2>
+<h3>2-1. 시장 규모와 투자 (연사)</h3>
+<ul>
+<li>2027년 장비 시장 2,000억 달러, 조금 더 좋게 보면 2,100억 달러. 올해보다 30% 내외 증가.</li>
+<li>근거는 고객사 투자. 내년 투자가 30% 언저리로 늘 전망이고, D램이 가장 많이 늘고 낸드·파운드리도 모두 20% 이상 증가.</li>
+<li>삼성전자·SK하이닉스는 10월 말 실적 발표에서 내년 설비 투자와 함께 2028~2029년 설비를 채울 인프라 투자에도 돈을 많이 써야 한다고 했다.</li>
+<li>마이크론은 지난 회계연도(9월 결산)에 약 300억 달러를 썼고, 새 회계연도는 앞 6개월에만 250억 달러를 쓰겠다고 했다. 이 숫자는 촬영 뒤 바뀌었다(검증실).</li>
+<li>메모리 3사 투자는 2026년보다 2027년, 2028년, 2029년으로 갈수록 커진다는 그림.</li>
+</ul>
+<p>SEMI 전공정 장비 전망과 나란히 놓으면 연사의 범위가 어디에 있는지 보인다.</p>
+<div class="chart"><div class="ct">SEMI 전공정 장비(WFE) 전망 — 2027년 값이 연사 범위 안</div><div class="cs">SEMI 2026-12-09 발표. 2027E 금액은 2026E에 +32.0%를 곱한 값(계산). 2025년 증가율은 백과의 2024년 1,043억 달러로 계산</div><svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><line x1="60" x2="700" y1="290.0" y2="290.0" stroke="#e3e6ea"/><text x="52" y="294.0" font-size="12" text-anchor="end" fill="#555">0</text><line x1="60" x2="700" y1="222.5" y2="222.5" stroke="#e3e6ea"/><text x="52" y="226.5" font-size="12" text-anchor="end" fill="#555">1,250</text><line x1="60" x2="700" y1="155.0" y2="155.0" stroke="#e3e6ea"/><text x="52" y="159.0" font-size="12" text-anchor="end" fill="#555">2,500</text><line x1="60" x2="700" y1="87.5" y2="87.5" stroke="#e3e6ea"/><text x="52" y="91.5" font-size="12" text-anchor="end" fill="#555">3,750</text><line x1="60" x2="700" y1="20.0" y2="20.0" stroke="#e3e6ea"/><text x="52" y="24.0" font-size="12" text-anchor="end" fill="#555">5,000</text><text x="708" y="294.0" font-size="12" fill="#c2185b">0%</text><text x="708" y="226.5" font-size="12" fill="#c2185b">12.5%</text><text x="708" y="159.0" font-size="12" fill="#c2185b">25%</text><text x="708" y="91.5" font-size="12" fill="#c2185b">37.5%</text><text x="708" y="24.0" font-size="12" fill="#c2185b">50%</text><rect x="95.2" y="226.9" width="89.6" height="63.1" rx="3" fill="#2f6fbf"/><text x="140.0" y="220.9" font-size="12" text-anchor="middle" fill="#222">1,169</text><text x="140.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">2025</text><rect x="255.2" y="205.4" width="89.6" height="84.6" rx="3" fill="#a9c6ec"/><text x="300.0" y="199.4" font-size="12" text-anchor="middle" fill="#222">1,567</text><text x="300.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">2026E</text><rect x="415.2" y="178.3" width="89.6" height="111.7" rx="3" fill="#a9c6ec"/><text x="460.0" y="172.3" font-size="12" text-anchor="middle" fill="#222">2,068</text><text x="460.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">2027E</text><rect x="575.2" y="160.6" width="89.6" height="129.4" rx="3" fill="#a9c6ec"/><text x="620.0" y="154.6" font-size="12" text-anchor="middle" fill="#222">2,396</text><text x="620.0" y="308" font-size="12.5" text-anchor="middle" fill="#222">2028E</text><polyline fill="none" stroke="#c2185b" stroke-width="2.5" points="140.0,224.7 300.0,105.9 460.0,117.2 620.0,204.7"/><circle cx="140.0" cy="224.7" r="4" fill="#c2185b"/><text x="140.0" y="215.7" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">12.1%</text><circle cx="300.0" cy="105.9" r="4" fill="#c2185b"/><text x="300.0" y="96.9" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">34.1%</text><circle cx="460.0" cy="117.2" r="4" fill="#c2185b"/><text x="460.0" y="108.2" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">32%</text><circle cx="620.0" cy="204.7" r="4" fill="#c2185b"/><text x="620.0" y="195.7" font-size="12" text-anchor="middle" fill="#c2185b" font-weight="700">15.8%</text><rect x="60" y="318" width="12" height="12" fill="#2f6fbf"/><text x="78" y="328" font-size="12.5">전공정 장비(억 달러)</text><line x1="250" x2="270" y1="324" y2="324" stroke="#c2185b" stroke-width="2.5"/><text x="276" y="328" font-size="12.5">전년 대비(%)</text></svg></div>
+<h3>2-2. 주가의 고민 — 새롭지 않다 (연사)</h3>
+<ul>
+<li>5~6월에 알려진 투자 일정과 지금 일정이 크게 다르지 않다.</li>
+<li>주가에는 시장이 몰랐던 새 투자가 드러나는 게 중요한데 그 점이 아쉽다고 했다.</li>
+</ul>
+<h3>2-3. 깜짝 요인 ① 부품 부족 완화 (연사)</h3>
+<ul>
+<li>상위 장비사들은 수요는 좋은데 부품을 구하기 어려워 다 대응하지 못한다고 입을 모은다.</li>
+<li>어떤 부품인지는 밝히지 않지만, 조사해 보면 진공 시스템, 가스 공급, 플라즈마 공급, 밸브 등이다.</li>
+<li>상장 부품사들의 발언을 모으면 10~11월 기준으로 부족을 인지하고 투자를 늘리는 중. 증설은 3분기쯤 진행된 것으로 확인.</li>
+<li>부품난이 풀리면 → 장비사 생산 계획 상향 → 시장 전망 상향 → 국내 장비주 심리 개선으로 이어질 수 있다는 논리.</li>
+<li>시점은 1월 실적 발표회는 이르고 4월쯤.</li>
+</ul>
+<h2>3. 테라팹 (연사)</h2>
+<h3>3-1. 규모와 일정</h3>
+<ul>
+<li>3월 일론 머스크가 반도체 자체 생산을 발표, 4월 인텔이 공식 X 계정으로 협력을 공식화.</li>
+<li>목표는 2032년까지 월 100만 장. 메모리 70만 장, 로직 파운드리 30만 장.</li>
+<li>오스틴 연구용 공장: 월 수천 장(1만 장 미만), 목표 2027년 5월~6월 중순.</li>
+<li>텍사스 그라임스 카운티 양산 공장: 2028년 하반기 목표, 건설 중.</li>
+</ul>
+<div class="chart"><div class="ct">테라팹 목표와 기존 회사 생산능력 (월 천 장)</div><div class="cs">모두 연사가 영상에서 말한 값(웨이퍼 기준)</div><svg viewBox="0 0 760 196" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif"><text x="160" y="28" font-size="13.5" text-anchor="end" fill="#222">테라팹 메모리(2032 목표)</text><rect x="170" y="12" width="410.7" height="22" rx="3" fill="#2f6fbf"/><text x="588.7" y="28" font-size="13" fill="#222">700천 장</text><text x="160" y="64" font-size="13.5" text-anchor="end" fill="#222">삼성전자 D램</text><rect x="170" y="48" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="64" font-size="13" fill="#222">750천 장</text><text x="160" y="100" font-size="13.5" text-anchor="end" fill="#222">SK하이닉스 D램+낸드</text><rect x="170" y="84" width="440.0" height="22" rx="3" fill="#2f6fbf"/><text x="618.0" y="100" font-size="13" fill="#222">750천 장</text><text x="160" y="136" font-size="13.5" text-anchor="end" fill="#222">테라팹 로직(2032 목표)</text><rect x="170" y="120" width="176.0" height="22" rx="3" fill="#2f6fbf"/><text x="354.0" y="136" font-size="13" fill="#222">300천 장</text><text x="160" y="172" font-size="13.5" text-anchor="end" fill="#222">SMIC 파운드리</text><rect x="170" y="156" width="193.6" height="22" rx="3" fill="#2f6fbf"/><text x="371.6" y="172" font-size="13" fill="#222">330천 장</text></svg></div>
+<ul>
+<li>메모리만 20년 해 온 회사들이 가진 규모를 6년 만에 따라잡겠다는 계획이라 «규모도 시기도 굉장히 도전적»이라고 했다.</li>
+</ul>
+<h3>3-2. 실현 가능성</h3>
+<ul>
+<li>돈: 못해도 수백조 원, 500조~1,000조 원 사이의 투자가 필요하다고 봤다.</li>
+<li>장비: 노광기·식각기·증착기가 지금 투자만으로도 빠듯해 맞춰 줄 수 있을지 의문.</li>
+<li>그래도 계획의 «반의 반»만 돼도 의미 있는 수요라 주목해야 한다는 결론.</li>
+</ul>
+<h3>3-3. 협력 후보를 보는 세 가지 기준</h3>
+<table>
+<thead>
+<tr>
+<th>기준</th>
+<th>이유</th>
+<th>연사가 든 예</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>인텔 공장 공급 경험</td>
+<td>테라팹이 인텔과 협력을 공식화</td>
+<td>따로 들지 않음</td>
+</tr>
+<tr>
+<td>과점·독점 장비</td>
+<td>대안이 없음</td>
+<td>한미반도체(독점은 아니고 과점)</td>
+</tr>
+<tr>
+<td>텍사스 등 현지 생산 거점</td>
+<td>공장이 모두 텍사스에 있음</td>
+<td>ENF테크놀로지, 동진쎄미켐</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>보고서의 국내 기업 목록은 언론이 «테라팹과 만나 협의했다»고 보도한 회사들이다. 계약이 확인된 목록이 아니다.</li>
+</ul>
+<h2>4. 소재·부품 — Q사이클의 시작 (연사)</h2>
+<h3>4-1. 장비를 팔아도 생산량은 나중에 는다</h3>
+<ul>
+<li>SK하이닉스 청주 M15X: 장비업체들은 월 7만~8만 장 분량의 장비를 팔았다고 하는데, 생산능력에는 4만 장만 반영돼 있다.</li>
+<li>8만 장이 다 반영되는 때는 내년 2분기~3분기 사이로 봤다.</li>
+<li>과거 새 공장은 클린룸 완공 뒤 2~3개 분기가 지나야 의미 있는 생산(월 1만 5천 장 가동 기준)에 들어갔다.</li>
+</ul>
+<h3>4-2. 기준점은 2026년 2분기</h3>
+<ul>
+<li>램리서치·도쿄일렉트론의 메모리 장비 매출 증가율이 2분기부터 뚜렷하게 커졌고 3분기에 더 커졌다.</li>
+<li>여기에 2~3개 분기를 더하면 소재·소모품 물량이 늘어나는 시점이 나온다. 날짜로는 2026년 4분기~2027년 1분기(계산).</li>
+<li>국내 장비사 수주잔고도 2분기까지 급증했고, 3~4분기에 팔려 내년 생산량에 기여한다.</li>
+</ul>
+<h3>4-3. Q사이클의 두 조건</h3>
+<ul>
+<li>메모리 가격이 적어도 크게 떨어지지 않을 것.</li>
+<li>같은 기간 삼성전자·SK하이닉스 등의 웨이퍼 생산능력이 늘 것.</li>
+<li>과거 사례는 2017년, 2018년 상반기, 2021년 상반기. 식각 부품사 하나머티리얼즈·티씨케이의 실적과 주가가 함께 좋았던 구간.</li>
+<li>가격이 크게 떨어지면 고객사가 생산을 줄여 소재·소모품 실적도 다시 둔화됐다.</li>
+<li>2027년은 두 조건이 맞는 해라는 것이 연사의 결론.</li>
+<li>언급 회사: 솔브레인, 한솔케미칼, 하나머티리얼즈, 티씨케이(메리츠증권 커버리지).</li>
+</ul>
+<h2>5. 후공정 — 직접 할 것과 맡길 것 (연사)</h2>
+<h3>5-1. 메모리</h3>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th>방식</th>
+<th>삼성전자</th>
+<th>SK하이닉스</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>첨단 패키징(HBM)</td>
+<td>직접 투자</td>
+<td>아산 온양캠퍼스</td>
+<td>청주 P&amp;T7(건설 중), 미국 인디애나(2029년 하반기 가동 계획)</td>
+</tr>
+<tr>
+<td>범용 메모리</td>
+<td>외주 확대</td>
+<td>외주 확대 + 베트남 테스트는 직접</td>
+<td>협력사 물량 확대</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>외주를 늘려 생긴 공간과 재원을 외주가 안 되는 첨단 패키징에 쓰는 구조.</li>
+<li>언급 회사: 하나마이크론, 에이팩트. 올해도 내년도 업황을 긍정적으로 봤다.</li>
+</ul>
+<h3>5-2. 비메모리</h3>
+<ul>
+<li>내년까지 첨단 패키징의 주류는 TSMC CoWoS. 다만 생산능력이 빠듯하고 가격도 올라 고객들이 대안을 찾는다.</li>
+<li>인텔 EMIB의 채택 가능성이 올라가고 있고, 구글·아마존이 시도 중이라는 보도가 있다.</li>
+<li>EMIB 수율은 올해까지 50%를 밑돌 것으로 예상, 내년에 60% 이상으로 올리는 계획.</li>
+<li>수율을 맞추는 과정에서 협력사들이 참여해 내년엔 «생각보다 좋은 소식»이 나올 확률이 높다고 봤다.</li>
+</ul>
+<h2>6. 최근 뉴스·지표와 섹터 백과 대조</h2>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th>연사</th>
+<th>섹터 백과·직전 세미나·최근 뉴스</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>같은 시각</td>
+<td>2027년 장비 시장 2,000억~2,100억 달러, +30% 내외</td>
+<td>SEMI 전공정 장비 2027년 +32.0%, 약 2,068억 달러(뉴스 12/9, 금액은 계산). 램리서치 2,000억 달러 이상(백과 07). 12/19 세미나 연사도 2,000억 달러 이상</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>D램 투자가 가장 많이 늘고 낸드·파운드리도 20% 이상</td>
+<td>SEMI 2027년 D램 +43.2%, 파운드리·로직 +29.0%, 낸드 +20.2%(뉴스 12/9)</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>올해는 장비, 내년은 소재·부품</td>
+<td>2H26 장비 → 2027 소재·부품(백과 트리거, SK증권 11-23). 업종 내 최선호 메모리 소재·부품(유안타증권 11-24)</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>HBM은 직접, 범용은 외주</td>
+<td>이원화가 하우스 공통 시각(백과 10)</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>M15X 8만 장 반영은 내년 2~3분기</td>
+<td>8만 장 도달 2027년 2분기(백과 04, 하나증권 11-11)</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>부품난은 풀리는 중, 이르면 4월 전망 상향</td>
+<td>부품·클린룸 제약이 2027년까지 이어진다는 보도(뉴스 10/23, CNBC 인용). 못 채운 수요가 2028년으로 넘어간다는 시각(유진투자증권, 뉴스 11/19). 반대로 SK증권은 2027년부터 해소로 봄(백과 07)</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>하반기에도 메모리 가격 큰 하락 가능성은 별로 없다</td>
+<td>TrendForce: 2027년 D램 계약가 상승 폭 축소, 하반기 보합 가능(백과 02). 낸드 계약가는 11월 전 제품군 하락 전환(백과 03)</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>메모리 가격이 버텨야 소재·부품도 좋다</td>
+<td>소재주는 가격보다 웨이퍼 투입에 연동, 2015·2021년 가격 하락기에도 시장보다 좋았음(백과 09, BNK투자증권 08-18)</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>내년 웨이퍼 물량 증가가 본격화</td>
+<td>이번 사이클 메모리 웨이퍼 분기 평균 증가율 1.3%로 2017년 2.0%보다 낮음(백과 09, 삼성증권 08-05, 1Q25~1Q26 기준)</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>EMIB 수율 올해 50% 미만</td>
+<td>기판 수율 3분기 약 35%(뉴스, TrendForce 10/22). 백과 10에는 약 90%(KB증권 07-07). 재는 대상이 다르다(검증실)</td>
+</tr>
+<tr>
+<td>새 정보</td>
+<td>테라팹 월 100만 장, 메모리 70만·로직 30만 장</td>
+<td>백과 05에는 초기 목표 10만 장과 수천 장만 있음. 11/9 닛케이 보도와 일치(뉴스)</td>
+</tr>
+<tr>
+<td>새 정보</td>
+<td>테라팹 협력 후보를 가르는 세 기준</td>
+<td>백과에 없음</td>
+</tr>
+<tr>
+<td>새 정보</td>
+<td>M15X 장비 판매 7만~8만 장 vs 반영 4만 장</td>
+<td>백과에 없던 «판매와 반영의 차이» 숫자</td>
+</tr>
+</tbody>
+</table>
+<h2>7. 리스크</h2>
+<ul>
+<li><strong>메모리 가격:</strong> 연사가 스스로 건 조건이다. 가격이 크게 떨어지면 Q사이클이라 부르기 어렵고 주가도 안 좋아진다(연사).</li>
+<li><strong>부품난 장기화:</strong> 부족이 2027년 내내 이어지면 4월 전망 상향이라는 시나리오가 늦어진다(뉴스 대조).</li>
+<li><strong>테라팹 지연:</strong> 자금과 장비 확보 모두 어렵다고 연사도 인정했다. 테슬라가 지연에 대비해 인텔 공장 생산을 논의했다는 보도도 있다(뉴스 12/2).</li>
+<li><strong>EMIB 수율:</strong> 아직 TSMC에 못 미친다(연사). 구글 칩 일정이 밀릴 수 있다는 보도가 있다(뉴스 10/22).</li>
+</ul>
+<section class="box warn"><h2>검증실</h2>
+<h3>이 해석이 틀릴 수 있는 곳</h3>
+<ul>
+<li>첫째, Q사이클 결론은 «메모리 가격이 버틴다»는 가정 하나에 걸려 있다. 백과에는 D램 상승 폭 축소와 낸드 하락 전환이 이미 쌓여 있다.</li>
+<li>둘째, «2~3개 분기»는 과거 공장의 클린룸 완공 시점부터 잰 값인데, 연사는 이를 장비사 매출이 늘어난 시점에 적용했다. 출발점이 달라 실제 시차는 다를 수 있다.</li>
+<li>셋째, 이 노트는 자막만 봤다. 화면 그래프와 보고서 원문의 숫자·기준은 확인하지 못했다.</li>
+</ul>
+<h3>숫자 대조</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>원문·영상</th>
+<th>대조</th>
+<th>판단</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2027년 장비 시장</td>
+<td>2,000억~2,100억 달러</td>
+<td>SEMI 전체 장비 2,400억, 전공정 약 2,068억 달러(계산)</td>
+<td>연사 값은 전공정(WFE) 기준. 영상 설명란도 «전공정 장비(WFE)»로 적음</td>
+</tr>
+<tr>
+<td>장비 증가율</td>
+<td>30% 내외</td>
+<td>SEMI 전공정 +32.0%, 전체 +31.9%(계산)</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>원화 환산</td>
+<td>약 268조~281조 원</td>
+<td>역산 환율 1,338~1,340원(계산). 12/24 종가 1,335.4원이면 약 267조~280조 원</td>
+<td>거의 일치. 원화 값은 영상에 없고 요약에만 있음</td>
+</tr>
+<tr>
+<td>삼성·SK 합산 투자 증가율</td>
+<td>«약 30%»</td>
+<td>134조 → 170조 원은 +26.9%(계산)</td>
+<td>반올림 차이</td>
+</tr>
+<tr>
+<td>2026년 합산 투자</td>
+<td>134조 원</td>
+<td>회사 계획 합 120조 원대(뉴스 12/21)</td>
+<td>범위 차이로 보임. 삼성 반도체만이면 76.8조, 전사면 84.4조 원. 전사에 SK 40조 원대 후반을 더하면 130조 원 안팎(계산)</td>
+</tr>
+<tr>
+<td>2027년 합산 투자</td>
+<td>약 170조 원</td>
+<td>162조 원(뉴스, 파이낸셜포스트), 185조 원(유진투자증권 11/19, 114조+71조 계산)</td>
+<td>기관마다 다름. 연사 값은 그 사이</td>
+</tr>
+<tr>
+<td>마이크론 투자</td>
+<td>앞 6개월 250억 달러</td>
+<td>약 240억 달러로 하향, 뒤 6개월은 기존 예상 수준(뉴스 12/17)</td>
+<td>촬영 뒤 바뀜</td>
+</tr>
+<tr>
+<td>테라팹 투자비</td>
+<td>500조~1,000조 원</td>
+<td>1단계 168억 달러, 전체 최대 1,190억 달러 보도(약 159조 원, 계산)</td>
+<td>대상이 다름. 연사 값은 100만 장 전체 추산</td>
+</tr>
+<tr>
+<td>삼성전자 D램 생산능력</td>
+<td>월 75만 장</td>
+<td>2026년 말 73만 장(백과 04)</td>
+<td>근사</td>
+</tr>
+<tr>
+<td>SK하이닉스 D램+낸드</td>
+<td>월 75만 장</td>
+<td>60만 + 13.5만 = 73.5만 장, 솔리다임 제외(백과 04, 합은 계산)</td>
+<td>근사</td>
+</tr>
+<tr>
+<td>SMIC 생산능력</td>
+<td>월 33만 장</td>
+<td>2027년 4분기 33.5만 장 전망(백과 05)</td>
+<td>근사</td>
+</tr>
+<tr>
+<td>EMIB 수율</td>
+<td>올해 50% 미만, 내년 60% 이상</td>
+<td>기판 수율 9월 45% → 10월 보도 35%, 공급망 목표 2027년 1분기 60%. 조립·검증 수율은 90%대 보도</td>
+<td>기판 수율이면 맞는 범위. 연사는 어느 수율인지 말하지 않음</td>
+</tr>
+<tr>
+<td>인디애나 가동</td>
+<td>2029년 하반기</td>
+<td>2029년 3분기 HBM4E 양산(뉴스 8/28), 백과 10도 같음</td>
+<td>일치</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>요약과 영상이 다른 곳:</strong></li>
+<li>요약은 SK하이닉스의 첨단 패키징 직접 투자 예로 «청주 M15X»를 들었지만 영상은 «청주 P&amp;T7»이다. M15X는 D램 공장으로 나온다. 이 노트는 영상을 따랐다.</li>
+<li>요약은 «2~3개 분기»의 근거를 M15X 사례로 적었지만, 영상에서는 과거 새 공장 데이터에서 나온 값이다. M15X는 판매와 반영의 차이를 보여 주는 예다.</li>
+<li>요약에 없는 내용: 마이크론 투자, 테라팹과 기존 회사의 규모 비교, 과거 Q사이클 시기, 청주 P&amp;T7, 인디애나 가동 시점.</li>
+<li><strong>외부 대조 한계:</strong> EMIB 조립 수율, 테라팹 보도, 부품난 장기화 보도는 검색 결과의 기사 요약으로 확인했다. SEMI 발표문, 한국일보·파이낸셜포스트·TrendForce(10/22) 기사는 본문을 확인했다.</li>
+</ul>
+</section><section class="box mint"><h2>핵심 결론</h2>
+<ul>
+<li>장비는 2027년 이후까지 수요가 늘지만 알려진 이야기라, 4월 전후 전망 상향과 테라팹이 새 소식 후보다(연사).</li>
+<li>소재·부품은 올해 들어간 장비가 생산량으로 바뀌는 때라 물량이 늘고, 조건은 메모리 가격 방어다(연사).</li>
+<li>후공정은 범용 메모리 외주 확대가 실적의 축이고, 인텔 EMIB는 수율이 과제인 대안이다(연사).</li>
+<li>장비 시장 숫자는 SEMI 전공정 전망과 맞는다. 메모리 가격과 부품난 해소 시점은 백과·뉴스에 더 조심스러운 시각이 있다.</li>
+<li><strong>한 줄:</strong><mark> 연사는 «장비는 놀라게 할 새 소식, 소재·부품·후공정은 물량»으로 2027년을 나눠 봤다.</mark></li>
+</ul>
+<p><em>본 노트는 공개 영상과 게시자 요약을 옮긴 개인 기록이며 투자 권유가 아님. 언급된 회사는 연사가 든 예다.</em></p>
+</section><h2>부록 A. 용어 설명집</h2>
+<table>
+<thead>
+<tr>
+<th>약어·용어</th>
+<th>원어</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>소부장</td>
+<td>소재·부품·장비</td>
+<td>반도체 생산에 들어가는 재료·부품·장비 업종</td>
+</tr>
+<tr>
+<td>WFE</td>
+<td>Wafer Fab Equipment</td>
+<td>웨이퍼에 회로를 만드는 전공정 장비</td>
+</tr>
+<tr>
+<td>CAPEX</td>
+<td>Capital Expenditure</td>
+<td>설비투자</td>
+</tr>
+<tr>
+<td>Q사이클</td>
+<td>Quantity cycle</td>
+<td>가격이 아니라 생산 물량이 늘어 실적이 좋아지는 시기</td>
+</tr>
+<tr>
+<td>캐파</td>
+<td>Capacity</td>
+<td>생산능력. 1K = 월 웨이퍼 1,000장</td>
+</tr>
+<tr>
+<td>클린룸</td>
+<td>Clean room</td>
+<td>먼지를 없앤 반도체 생산 공간. 완공돼야 장비를 넣는다</td>
+</tr>
+<tr>
+<td>후공정</td>
+<td>Back-end</td>
+<td>웨이퍼를 잘라 포장하고 시험하는 공정</td>
+</tr>
+<tr>
+<td>첨단 패키징</td>
+<td>Advanced packaging</td>
+<td>여러 칩을 촘촘히 묶는 고성능 포장 기술</td>
+</tr>
+<tr>
+<td>커머디티 메모리</td>
+<td>Commodity memory</td>
+<td>PC·스마트폰 등에 쓰는 범용 메모리</td>
+</tr>
+<tr>
+<td>HBM</td>
+<td>High Bandwidth Memory</td>
+<td>여러 층으로 쌓은 고성능 메모리</td>
+</tr>
+<tr>
+<td>CoWoS</td>
+<td>Chip on Wafer on Substrate</td>
+<td>TSMC의 2.5D 첨단 패키징</td>
+</tr>
+<tr>
+<td>EMIB</td>
+<td>Embedded Multi-die Interconnect Bridge</td>
+<td>기판 속 작은 실리콘 다리로 칩을 잇는 인텔 기술</td>
+</tr>
+<tr>
+<td>수율</td>
+<td>Yield</td>
+<td>만든 것 중 정상품 비율</td>
+</tr>
+<tr>
+<td>테라팹</td>
+<td>TeraFab</td>
+<td>테슬라·스페이스X의 반도체 자체 생산 프로젝트</td>
+</tr>
+<tr>
+<td>P&amp;T7</td>
+<td>Package &amp; Test 7</td>
+<td>SK하이닉스 청주 첨단 패키징 공장</td>
+</tr>
+<tr>
+<td>M15X</td>
+<td>-</td>
+<td>SK하이닉스 청주 D램 공장</td>
+</tr>
+</tbody>
+</table>
+<h2>부록 B. 출처</h2>
+<ul>
+<li>원문: 2026-12-24 IT소재장비 2027 증시전망 (팀 이너프, enough, 메시지 25765)</li>
+<li>영상: https://www.youtube.com/watch?v=7rAHBNSmzg8 (메리츠증권, 2026-12-23 업로드)</li>
+<li>섹터 백과: <code>산업의 이해/반도체/02_메모리_DRAM_HBM</code>, <code>03_메모리_NAND</code>, <code>04_메모리_증설로드맵</code>, <code>05_반도체파운드리</code>, <code>07_반도체장비</code>, <code>09_반도체부품소재</code>, <code>10_반도체후공정</code>, <code>반도체_트리거</code></li>
+<li>직전 세미나: 2026-12-19 반도체·AI 산업 연말 시황 세미나 정리</li>
+<li>장비 시장: <a href="https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-dollars-in-2028-semi-reports">SEMI 연말 전망 2026-12-09</a></li>
+<li>국내 투자: <a href="https://www.hankookilbo.com/news/article/A2026122115030002731">한국일보 2026-12-21</a> · <a href="https://kr.investing.com/news/stock-market-news/article-2192524">파이낸셜포스트(Investing.com)</a> · <a href="https://file.alphasquare.co.kr/media/pdfs/market-report/%EB%B0%98%EB%8F%84%EC%B2%B4%ED%88%AC%EC%9E%90%EB%8A%9420261119%EC%9C%A0%EC%A7%84%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf">유진투자증권 2026-11-19 PDF</a></li>
+<li>마이크론: <a href="https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027?sourcecheck=20261218">실적 발표 2026-12-17</a> · <a href="https://finance.yahoo.com/markets/stocks/articles/micron-trimmed-first-half-capex-005019537.html">상반기 투자 하향</a></li>
+<li>부품난: <a href="https://finance.yahoo.com/markets/stocks/articles/applied-materials-lam-research-kla-001353953.html">Yahoo Finance 2026-10-23, CNBC 인용</a> · <a href="https://biz.chosun.com/en/en-finance/2026/11/19/TT6GAYOH2NDBNKLVLURRICEUQU">조선비즈 2026-11-19, 유진투자증권</a></li>
+<li>테라팹: <a href="https://teslant.com/en/rumors/terafab-japan-equipment-orders-700000-memory-wafers-2032-2026-11">닛케이 보도 정리 2026-11-09</a> · <a href="https://chipdispatch.com/articles/musk-s-terafab-aims-for-1-million-wafers-monthly">투자비 정리 2026-11-10</a></li>
+<li>EMIB: <a href="https://trendforce.com/news/2026/09/23/breaking-intel-emib-substrate-yields-reportedly-hit-45-suppliers-eye-60-by-1q27">TrendForce 2026-09-23</a> · <a href="https://www.trendforce.com/news/2026/10/22/breaking-google-reportedly-sticks-with-intel-emib-t-despite-35-substrate-yields-as-humufish-schedule-tightens">TrendForce 2026-10-22</a> · <a href="https://finance.biggo.com/news/03f6f05f-928f-44ea-a48e-4414bad68127">KeyBanc 조립 수율 인용 2026-10-15</a></li>
+<li>인디애나: <a href="https://newspim.com/news/view/20260828000646">뉴스핌 2026-08-28</a></li>
+<li>환율: <a href="https://mobile.newsis.com/view/NISX20261224_0003923369">뉴시스 2026-12-24</a></li>
+</ul><script type="module">import m from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";m.initialize({startOnLoad:true,theme:"base",themeVariables:{primaryColor:"#eaf2fd",primaryBorderColor:"#2f6fbf",lineColor:"#555",fontFamily:"-apple-system,Apple SD Gothic Neo,sans-serif"}});</script></body></html>
