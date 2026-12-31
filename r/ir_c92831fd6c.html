@@ -1,0 +1,771 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>[반도체] 세미나 · 메모리 장기계약이 지분 투자형 공동생산으로 넓어지는 2027년 업사이클 연장론</title><style>
+:root{--ink:#222;--mut:#555;--line:#e3e6ea;--blue:#2f6fbf;--pink:#c2185b;--mint:#e9f7f2;--mintb:#3aa57a;
+--info:#eaf2fd;--infob:#3b7dd8;--warn:#fff4e5;--warnb:#e08a00;--mark:#fff3a3}
+*{box-sizing:border-box}
+body{font-family:-apple-system,"Pretendard","Apple SD Gothic Neo",sans-serif;background:#fff;color:var(--ink);
+max-width:860px;margin:0 auto;padding:36px 20px 80px;line-height:1.75;font-size:16px}
+h1{font-size:28px;line-height:1.35;margin:0 0 20px;letter-spacing:-.3px}
+h2{font-size:22px;color:var(--ink);margin:44px 0 14px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:18px;color:var(--blue);margin:28px 0 10px}
+p{margin:8px 0}ul,ol{padding-left:22px;margin:8px 0}li{margin:5px 0}li>ul{margin:3px 0}
+strong{font-weight:700}
+li>strong:first-child,p>strong:first-child{color:var(--pink)}
+.src{color:var(--pink);font-weight:600;font-size:.92em}
+mark{background:var(--mark);padding:0 2px;border-radius:2px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#f4f6f8;font-weight:700}tr:nth-child(even) td{background:#fafbfc}
+blockquote{border-left:4px solid var(--infob);background:var(--info);margin:12px 0;padding:8px 14px;border-radius:0 6px 6px 0}
+code{background:#f2f3f5;padding:1px 5px;border-radius:4px;font-size:.9em}
+a{color:var(--blue)}
+.box{border-radius:10px;padding:6px 20px 12px;margin:22px 0;border:1px solid}
+.box>h2{border:0;margin:12px 0 6px;font-size:19px;padding:0}
+.box.mint{background:var(--mint);border-color:#bfe6d6}.box.mint>h2{color:var(--mintb)}
+.box.info{background:var(--info);border-color:#c9dcf7}.box.info>h2{color:var(--infob)}
+.box.warn{background:var(--warn);border-color:#f3d8a8}.box.warn>h2{color:var(--warnb)}
+.box table td{background:#fff}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:22px 0;background:#fbfcfd}
+.kpi .kt{font-weight:700;font-size:17px}.kpi .ks{color:var(--mut);font-size:13.5px;margin-bottom:12px}
+.kpi .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi .c{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .l{font-size:13px;color:var(--mut)}.kpi .v{font-size:26px;font-weight:800;color:var(--blue);line-height:1.3}
+.kpi .d{font-size:12.5px;color:var(--mut)}
+.chart{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:20px 0;background:#fff}
+.chart .ct{font-weight:700}.chart .cs{color:var(--mut);font-size:13px}
+.chart svg{width:100%;height:auto;display:block;margin-top:6px}
+pre.mermaid{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+</style></head><body><h1>메리츠증권 김선우 «2027년 반도체 전망» 정리 — 2026-12-22</h1>
+<blockquote>
+<p>메리츠증권 김선우 기업분석1팀장의 2027년 전망 영상(약 43분, 단독 발표, 질의응답 없음)이다. 공개일은 12월 22일이지만 <strong>촬영일은 12월 2일</strong>이라 그 뒤의 금리 결정과 12월 메모리 가격은 담겨 있지 않다. 연사가 말한 것은 «(연사)», 메리츠 보고서는 «(보고서)», 보도와 조사기관 자료는 «(뉴스)», 섹터 백과는 «(백과)», 내 계산은 «(계산)», 내 해석은 «<span class="src">(내 판단)</span>»으로 가른다.</p>
+</blockquote>
+<section class="box mint"><h2>핵심 요약</h2>
+<ul>
+<li><strong>한 줄:</strong><mark> <mark>AI 투자는 비싸질수록 더 사는 생존 경쟁이라 2027년에도 업사이클이 이어지고, 메모리 장기계약은 구매자가 돈을 대는 공동생산으로 넓어질 수 있다</mark>는 전망이다(연사).</mark></li>
+<li><strong>수요 (연사):</strong> 스마트폰은 비싸지면 덜 사지만 AI 반도체는 경쟁사를 따돌리려고 더 산다. 연사는 이를 «수요의 가격 역탄력성»이라고 불렀다.</li>
+<li><strong>투자 규모 (연사):</strong> 큰 기업들의 AI 설비투자를 올해 약 8,600억 달러, 내년 1.2조~1.3조 달러, 2028년 1.6조~1.7조 달러로 전했다.</li>
+<li><strong>자금 (연사):</strong> 빅테크가 무담보 회사채에 이어 전환사채까지 발행하기 시작한 것을 나쁜 신호가 아니라 «승부 시기가 당겨지는 신호»로 읽었다.</li>
+<li><strong>수급 (연사):</strong> 2028년만 봐도 주문 100개에 공급 가능한 물량이 70개가 안 된다. 3년 계약은 5년으로 늘고 10년, 15년 계약도 논의 중이다.</li>
+<li><strong>현물가 (연사):</strong> 중저가폰과 PC 생산 중단으로 남은 물량이 현물시장에 나온 «마찰적» 하락이며, 12월이 지나면 수급이 맞을 것으로 봤다.</li>
+<li><strong>주주환원 (연사):</strong> SK하이닉스의 2027년 주주환원을 150조 원 이상으로 추정했고, 삼성전자도 1월부터 더 적극적인 방안을 낼 것으로 예상했다.</li>
+<li><strong>밸류에이션 (연사):</strong> 2027년 말 장부가로는 PBR 1배를 갓 넘는 수준이라 «웬만한 악재가 다 들어간 주가»라고 했다.</li>
+<li><strong>주의:</strong> 촬영 뒤 나온 사실 가운데 셋이 연사 전망과 어긋난다. 12월 DDR5 고정가가 9.8% 내렸고, 연준은 2027년에 두 번 더 올리는 쪽을 시사했으며, 트렌드포스는 낸드를 공급 과잉으로 바꿔 봤다(뉴스).</li>
+</ul>
+<div class="kpi"><div class="kt">김선우 2027년 반도체 전망 핵심 숫자</div><div class="ks">촬영 2026-12-02 · 공개 2026-12-22 · 메리츠증권</div><div class="g"><div class="c"><div class="l">AI 설비투자 2027</div><div class="v">1.2조~1.3조 달러</div><div class="d">올해 약 8,600억 달러 (연사)</div></div><div class="c"><div class="l">2028년 공급 충족률</div><div class="v">70% 미만</div><div class="d">주문 100개 중 공급 가능한 물량 (연사)</div></div><div class="c"><div class="l">SK하이닉스 2027 주주환원</div><div class="v">150조 원 이상</div><div class="d">올해 회사 계획은 약 100조 원 (연사·뉴스)</div></div><div class="c"><div class="l">스마트폰 출하</div><div class="v">2026 -16% · 2027 -7%</div><div class="d">내년 10% 이상 감소 가능성도 언급 (연사)</div></div></div></div>
+</section><section class="box mint"><h2>시장의 시각 vs 연사 설명</h2>
+<table>
+<thead>
+<tr>
+<th>시장이 보는 것</th>
+<th>연사 설명</th>
+<th>남는 확인 사항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>금리가 올라 AI 투자 돈줄이 마른다</td>
+<td>돈을 더 끌어모아 승부를 앞당기는 과정이다. 국부펀드, 다른 산업, 애플이 마지막 자금원이 될 수 있다</td>
+<td>1월 빅테크 실적 발표의 2027년 투자 계획</td>
+</tr>
+<tr>
+<td>독립 조사기관이 투자 전망을 낮췄다</td>
+<td>혼자 높던 추정을 현실화했을 뿐이다. 내년 투자는 50% 가까이 는다</td>
+<td>세미애널리시스가 든 이유는 자금 조달과 연구소 성장 둔화(뉴스)</td>
+</tr>
+<tr>
+<td>네오클라우드는 무너질 수 있다</td>
+<td>하위 업체 일부는 이탈해도 전체는 버틴다. 조달금리 10% 이상, 임대료 25% 이상 하락이 적자 조건</td>
+<td>조달금리와 블랙웰 임대료</td>
+</tr>
+<tr>
+<td>현물가 하락은 정점 신호다</td>
+<td>현물은 아주 작은 시장이고 비수기 재고가 잠깐 나온 것이다</td>
+<td>12월 고정가는 이미 하락(뉴스)</td>
+</tr>
+<tr>
+<td>낸드가 빠지면 D램도 빠진다</td>
+<td>«현상을 전망으로 착각한 것»이며 시간이 지나면 반대로 돌아간다</td>
+<td>트렌드포스의 낸드 과잉 전망(뉴스)</td>
+</tr>
+<tr>
+<td>장기계약도 결국 깨진다</td>
+<td>판매 계약은 깨질 수 있다고 인정. 그래서 지분을 묶는 공동생산이 답이 될 수 있다</td>
+<td>실제 체결 사례</td>
+</tr>
+<tr>
+<td>삼성전자는 금산분리 탓에 자사주를 못 산다</td>
+<td>10%를 넘는 지분은 여러 차례 블록딜로 팔아 왔으므로 틀린 말이다</td>
+<td>1월 실적 발표의 환원 방식</td>
+</tr>
+<tr>
+<td>지금 PBR도 싸지 않다</td>
+<td>지금 장부가로 보면 1배 중후반이라 비싸 보이는 «착시»다. 내년 장부가로 봐야 한다</td>
+<td>2027년 이익이 실제로 쌓이는지</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box info"><h2>자료 안내</h2>
+<ul>
+<li><strong>원자료:</strong> 2026-12-22 2027년 반도체 전망. 탐방 컨콜 공유방(노돌), SJ 게시(2026-12-31, 메시지 3551), 첨부 음성 <code>김선우_2027년 반도체 전망_261222.mp3</code> 43분 7초의 기계 받아쓰기 27,342자다.</li>
+<li><strong>영상 원본:</strong> 같은 발표가 메리츠증권 유튜브에 «반도체, 업사이클은 계속된다»로 올라 있다(43분 54초). 한국어 자막 전문을 받아 처음부터 끝까지 대조했다. 녹음은 앞의 하이라이트가 빠져 시각이 약 20초 이르다. 아래 시각은 모두 <strong>영상 기준</strong>이다.</li>
+<li><strong>진행일과 촬영일:</strong> 원문 머리말의 진행일 근거는 «자료 본문»이지만 실제 근거는 파일 이름의 261222다. 이 날짜는 영상 공개일이고, 영상 설명란에 적힌 촬영일은 <strong>2026-12-02</strong>다.</li>
+<li><strong>촬영일이 맞는지 발언으로 확인:</strong></li>
+<li>«지금 녹화하는 현재» SK하이닉스가 하루 자사주 주문을 35만 주에서 70만 주로 올렸다고 했다. 시행일은 11월 30일이다(뉴스).</li>
+<li>«이번 주에» 빅테크 전환사채가 나왔다고 했다. 아마존 발행 발표가 12월 1일이다(뉴스). 연사가 회사 이름을 말하지는 않았다.</li>
+<li>«이번 12월에 금리를 한번 올리고 나면»이라고 했다. 연준 인상일은 12월 9일이다(뉴스).</li>
+<li>젠슨 황이 이번 GTC DC에 «참여를 못하는 것 같다»고 했다. 그러나 그는 미국 시각 12월 2일 행사에서 발언했다(뉴스). 촬영이 그 전이었다는 뜻으로 읽힌다<span class="src">(내 판단)</span>.</li>
+<li><strong>보고서:</strong> 메리츠증권 «2027 Outlook #15-1(해설판) Prolonged Upcycle»(2026-12-08, 10쪽) 본문을 대조에 썼다. 원본 보고서(2026-11-11)는 보지 못했다.</li>
+<li><strong>음성 인식 정정 목록:</strong> 메리치·메리시즌권·메리지니권 → <strong>메리츠증권</strong> / 2017·2018·2019년(전망 문맥) → <strong>2027·2028·2029년</strong> / 프로롱드·디서플린드 → <strong>Prolonged·Disciplined</strong> / 회사체 → <strong>회사채</strong> / 엔트로픽 → <strong>앤트로픽</strong> / AR랄 → <strong>ARR</strong>(12:56), <strong>IRR</strong>(13:34) / 레오폴 더 샘브레너·어셈브레너 → <strong>레오폴드 아셴브레너</strong> / 젠슨왕 → <strong>젠슨 황</strong> / 코어 위브 → <strong>코어위브</strong> / 포퍼리스 센터 → <strong>코퍼레이트 센터</strong> / 악유 → <strong>argue(논쟁)</strong> / 손정희 → <strong>손정의</strong> / 랜드·랜드플래시 → <strong>낸드</strong> / 더블 디즈니 → <strong>더블 디짓(두 자릿수)</strong> / GPA 마진 → <strong>GP 마진(매출총이익률)</strong> / SK스크 → <strong>SK스퀘어</strong> / 내구제화 → <strong>내구재화</strong>.</li>
+<li><strong>자막으로 풀린 구간:</strong> «순자산 즉 자본 규모만큼 내년에 법률»은 «자본 규모만큼 내년에 <strong>법니다</strong>»이다. 낸드 가격 «기가비트당 0.3불»은 자막에서 «<strong>기가바이트당</strong> 0.3불»이다.</li>
+<li><strong>끝까지 불명확한 것:</strong> 연사가 비판한 해외 증권사는 «비모사»로만 들려 이름을 적지 않는다.</li>
+</ul>
+</section><h2>1. 연사 주장 흐름</h2>
+<pre class="mermaid">flowchart TD
+  A[&quot;AGI를 향한 생존 경쟁&quot;] --&gt; B[&quot;비싸도 더 산다&lt;br/&gt;가격 역탄력성&quot;]
+  B --&gt; C[&quot;AI 설비투자 2027년&lt;br/&gt;1.2조~1.3조 달러&quot;]
+  D[&quot;회사채, 전환사채&lt;br/&gt;외부 자금&quot;] --&gt; C
+  C --&gt; E[&quot;메모리 부족&lt;br/&gt;2028년 충족률 70% 미만&quot;]
+  E --&gt; F[&quot;3년 계약이 5년으로&lt;br/&gt;10~15년 공동생산 논의&quot;]
+  G[&quot;스마트폰, PC 감산&quot;] --&gt; H[&quot;현물가 조정&lt;br/&gt;연사는 일시적으로 봄&quot;]
+  E --&gt; I[&quot;2027년 말까지&lt;br/&gt;매출총이익률 상승&quot;]
+  I --&gt; J[&quot;장부가 급증과&lt;br/&gt;주주환원 확대&quot;]
+  F --&gt; K[&quot;업종 재평가 가능성&quot;]
+  J --&gt; L[&quot;주가의 탄력적 복원&quot;]
+  K --&gt; L
+</pre>
+<ul>
+<li>메리츠의 연간 전망 제목은 Disciplined(투자를 줄인 절제) → Accelerating(가속) → <strong>Prolonged(연장)</strong> 업사이클로 이어진다(연사).</li>
+<li>하반기 급락은 레버리지와 상품 설계 문제가 겹친 결과이고, 공포가 11월에 극단으로 쏠렸다고 봤다(연사).</li>
+<li>연사는 장기계약 취소설, 중국의 대규모 주문 취소설, AMD 리사 수 퇴임설을 <strong>시장이 만들어 낸 «루머»의 예</strong>로 들었다. 사실로 확인해 준 것이 아니다.</li>
+</ul>
+<h2>2. 왜 이번 수요는 다르다고 보나 (연사, 04:01~12:40)</h2>
+<ul>
+<li><strong>옛 IT와 새 IT:</strong> PC와 스마트폰은 고장 나거나 더 좋은 것이 나와야 바꿨다. 새 IT인 지능기술은 오래 나뉘어 나올 수요가 한꺼번에 나온다.</li>
+<li><strong>가격 역탄력성:</strong> 값이 오르면 경쟁사가 투자를 못 하니 «나는 할 수 있다»는 쪽이 더 산다.</li>
+<li><strong>투자를 멈추지 못하는 이유:</strong> 투하자본이익률에서 얻을 수 있는 이익이 너무 커서 중복 투자가 생겨도 모두 투자한다. 승자나 탈락자가 나올 때까지 사이클이 이어진다고 했다.</li>
+<li><strong>다음 단계:</strong> 내년부터 에이전트가 사람의 작업이 아니라 부서를 대신하는 «고관여 에이전트 그룹»으로 바뀐다고 봤다. 그다음은 제조 AI다.</li>
+<li><strong>재귀적 자기개선(RSI):</strong> AI가 스스로 성능을 재고 고쳐 가며 재훈련하는 단계다. 이 단계에 가까워질수록 하드웨어를 먼저 쌓으려는 경쟁이 세진다는 논리다.</li>
+</ul>
+<h3>2-1. 메모리 수요 배수는 무엇의 배수인가</h3>
+<table>
+<thead>
+<tr>
+<th>단계</th>
+<th style="text-align: right;">연사 발언</th>
+<th>보고서 그림 12의 실제 기준</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>훈련</td>
+<td style="text-align: right;">3.6배</td>
+<td>GPU당 HBM 용량, H100에서 B300으로</td>
+</tr>
+<tr>
+<td>추론</td>
+<td style="text-align: right;">2배</td>
+<td>서버당 메모리, 3년 동안</td>
+</tr>
+<tr>
+<td>에이전틱 AI</td>
+<td style="text-align: right;">30배</td>
+<td>AI가 한 번에 다루는 <strong>문맥 길이</strong>의 연간 증가</td>
+</tr>
+<tr>
+<td>물리 AI</td>
+<td style="text-align: right;">(이번 영상에서는 숫자 없음)</td>
+<td>자율주행 L4 이상 로보택시의 D램, 현재 L2+ 차량 대비 10배 초과</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>연사는 에이전트 구간에서 메모리 수요가 «30배가 늘어난다»고 했지만, 보고서가 인용한 마이크론 자료의 30배는 <strong>문맥 길이</strong>다. 메모리 구매량이 30배가 된다는 뜻으로 읽으면 안 된다<span class="src">(내 판단)</span>.</li>
+</ul>
+<h2>3. AI 투자 자금과 금리</h2>
+<h3>3-1. 투자 규모 (연사, 19:11~21:00)</h3>
+<pre class="mermaid">xychart-beta
+  title &quot;연사가 전한 AI 설비투자 (조 달러)&quot;
+  x-axis [&quot;2026&quot;, &quot;2027&quot;, &quot;2028&quot;]
+  y-axis &quot;조 달러&quot; 0.6 --&gt; 1.9
+  line [0.86, 1.2, 1.6]
+  line [0.86, 1.3, 1.7]
+</pre>
+<p><small>아래 선 = 하단, 위 선 = 상단. 2027~2028년은 연사가 전한 시장 추정이며 대상 기업 범위는 말하지 않음</small></p>
+<ul>
+<li>연사는 내년 투자가 올해보다 «50% 가까이», 내후년은 30~40% 는다고 했다. 말한 금액으로 계산하면 내년은 40~51%, 내후년은 23~42%다(계산).</li>
+<li>보고서 집계는 2026년 8,610억 달러, 2027년 1조 2,390억 달러로 44% 증가다(보고서, 증가율은 계산).</li>
+<li>세미애널리시스의 하향은 «2조 달러, 2.7조 달러로 혼자 높게 잡았던 것을 현실화»한 것이라고 했다. 이 기관이 구독으로 돈을 번다는 점도 언급했다.</li>
+</ul>
+<h3>3-2. 돈을 어디서 구하나</h3>
+<ul>
+<li>무담보 회사채에 이어 전환사채가 나왔다. 연사는 돈 구하기가 어려워지는 것을 시장은 나쁘게 보지만, 그렇게라도 모아 승부를 앞당기는 것으로 읽었다.</li>
+<li>잉여현금흐름이 마이너스로 가도 부채, 증자, 외부 자본으로 돈이 들어올 곳은 계속 있다고 했다.</li>
+<li>1월 빅테크 실적 발표에서 2027년 대규모 투자를 발표할 것으로 예상했다.</li>
+<li><strong>금리:</strong> 메리츠 전망은 12월에 한 번 올린 뒤 2027년에 한두 번 내리는 것이다. 연준은 12월 9일 4~4.25%로 올리면서 2027년에 두 번 더 올리는 중간값을 냈다(뉴스). 방향이 반대다.</li>
+</ul>
+<h3>3-3. AI 모델이 돈이 되나</h3>
+<ul>
+<li>앤트로픽의 연환산 매출은 올해 약 900억 달러, 내년 시장 시각은 1,200억~2,000억 달러라고 전했다(연사).</li>
+<li>아셴브레너의 펀드 시추에이셔널 어웨어니스는 투자자 서한에서 내년에 최소 4,000억 달러, 많으면 1조 달러 이상이라고 <strong>주장</strong>했다. 연사도 «1년 지나 보면 안다», «아직 검증은 안 됐다»고 했다.</li>
+<li>서한(11월 24일)을 읽고 쓴 해설에 따르면 2027년 말 전망은 개발 속도 조절 정도에 따라 4,200억, 7,800억, 1조 2,000억 달러다(뉴스). 이 펀드는 앤트로픽과 메모리 회사에 투자한 당사자다(뉴스).</li>
+</ul>
+<h2>4. 네오클라우드 손익 조건 (연사, 14:00~19:10)</h2>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th style="text-align: right;">지금 조달금리</th>
+<th>연사가 본 상태</th>
+<th>적자로 돌아서는 조건</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>대형 클라우드(CSP)</td>
+<td style="text-align: right;">6%대</td>
+<td>지금 임대료로 충분히 번다</td>
+<td>따로 말하지 않음</td>
+</tr>
+<tr>
+<td>네오클라우드</td>
+<td style="text-align: right;">7%대</td>
+<td>하위 업체 일부는 이탈할 수 있음</td>
+<td>금리 10% 이상, <strong>또는</strong> 블랙웰 임대료 25% 이상 하락</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>초기에 투자한 작은 시설은 현금흐름이 흑자로 돌아섰다. 최근 크게 들어간 투자가 겹쳐 전체로는 아직 흑자가 아니라고 했다.</li>
+<li><strong>영상과 보고서의 차이:</strong> 보고서(12월 8일)는 네오클라우드가 «10% 이상의 금리도 감당 가능»하다고 썼다. 같은 보고서 표에서 금리 10.5%일 때 GPU당 세전이익은 임대료가 시간당 5.5달러면 2,590달러 흑자, 4.5달러면 4,552달러 적자다. 금리와 임대료를 함께 봐야 두 말이 맞춰진다<span class="src">(내 판단)</span>.</li>
+<li><strong>인허가:</strong> 민주당 주지사가 당선된 텍사스, 오리건, 조지아, 뉴욕에서 데이터센터 허가가 늦어질 수 있다는 걱정이 있다. 연사는 자체 점검 결과 2027~2028년 수요 전망에 변화가 없다고 했다.</li>
+<li><strong>엔비디아:</strong> 다음 회계연도 매출 증가율 전망을 70%에서 75%로 올린 것을 근거로, 중국 우회 수요가 빠져도 영향은 크지 않다고 봤다. 투자한 회사가 다시 GPU를 사 주는 «벤더 파이낸싱» 걱정도 젠슨 황이 1월 CES에서 설명하면 풀릴 것으로 예상했다.</li>
+</ul>
+<h2>5. 메모리 수급, 장기계약, 공동생산 (연사, 27:20~32:58)</h2>
+<h3>5-1. 수급</h3>
+<ul>
+<li>2028년까지 공급이 모자란다는 것은 «모두가 인정하는 상황»이고, 다툼은 2029년을 어떻게 보느냐에 있다고 했다.</li>
+<li>2028년부터 삼성전자 P5, 마이크론 아이다호, SK하이닉스 용인이 공급을 늘리지만 수요가 더 빨리 는다고 봤다.</li>
+<li>내년 1기가와트 투자에 메모리가 약 100억 달러 들어간다는 예상을 소개했다. 전체 약 1,000억 달러의 10분의 1이다. 메모리가 너무 비싸지면 다른 투자를 막는다는 점도 인정했다.</li>
+</ul>
+<h3>5-2. 계약이 어떻게 바뀌나</h3>
+<table>
+<thead>
+<tr>
+<th>형태</th>
+<th>무엇을 묶나</th>
+<th>연사가 본 약점</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3년 장기계약</td>
+<td>2027~2029년 물량과 가격</td>
+<td>이미 5년으로 바뀌는 중</td>
+</tr>
+<tr>
+<td>5년 장기계약</td>
+<td>2030~2031년까지</td>
+<td>2029년 이후 조건을 두고 구매자와 판매자가 맞섬</td>
+</tr>
+<tr>
+<td>10~15년 공급계약</td>
+<td>초장기 물량</td>
+<td>그때 가격과 수요를 알 수 없음</td>
+</tr>
+<tr>
+<td>지분 투자형 공동생산</td>
+<td>구매자가 투자하고 물건을 나눠 가짐</td>
+<td>의사결정 간섭과 기술 유출 우려</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>공동생산의 본보기는 키옥시아와 샌디스크다. 함께 생산하고 지분대로 물건을 나누며, 키옥시아는 공장을 돌려 주는 수수료도 받는다.</li>
+<li>지금 메모리 회사들은 <strong>투자는 구매자가 다 하고, 기술 접근권과 의사결정권은 주지 않는</strong> 조건으로 미국 빅테크와 논의 중이라고 했다. 요청은 삼성전자보다 SK하이닉스와 마이크론에 많다고 했다.</li>
+<li>일반 판매 계약은 언젠가 깨질 수 있다. 가격이 크게 떨어지면 판매자가 먼저 깰 수도 있다. 지분으로 묶이면 «혈맹»이 돼 사이클이 완만해질 수 있다는 것이 연사 논리다.</li>
+<li>연사는 이를 기본 전망이 아니라 <strong>업사이드 리스크</strong>(예상보다 좋아질 수 있는 변수)로 분류했다.</li>
+<li><strong>소프트뱅크의 SK하이닉스 인수설:</strong> 연사는 손정의 회장이 1조 달러 조달을 알아봤다는 기사를 «~다더라»로 소개하고 «불가능하다»고 했다. 소프트뱅크도 더는 적극 검토하지 않는다고 밝혔다(뉴스).</li>
+</ul>
+<h2>6. 현물가 조정을 어떻게 해석하나</h2>
+<ul>
+<li><strong>연사 (33:00~34:20):</strong> 고정가보다 100% 넘게 비쌌던 현물가가 조금 내려온 것이다. 중저가폰과 PC 생산을 멈춘 회사들의 남는 물량이 나왔고, 11~12월은 제조 비수기다. 올해 초와 4월에도 그랬고 둘 다 주식을 사기 좋은 때였다고 했다.</li>
+</ul>
+<pre class="mermaid">xychart-beta
+  title &quot;DDR5 16Gb 현물가 (달러)&quot;
+  x-axis [&quot;10-30&quot;, &quot;11-30&quot;, &quot;12-02&quot;, &quot;12-15&quot;, &quot;12-31&quot;]
+  y-axis &quot;달러&quot; 45 --&gt; 64
+  line [61.3, 60.8, 59.4, 54.0, 48.4]
+</pre>
+<p><small>12-02가 촬영일. 백과 원자료(키움증권 일별 현물가)</small></p>
+<ul>
+<li>촬영일부터 12월 31일까지 DDR5 16Gb 현물가는 18.5% 내렸다(계산). 고정가에 붙던 웃돈은 17%에서 -5%로 뒤집혔다(백과, 11월 고정가 51달러 기준). 12월 고정가 46달러와 견주면 아직 5% 비싸다(계산).</li>
+<li>12월 고정가도 DDR5 16Gb가 51달러에서 46달러로 9.8%, 낸드 128Gb가 13.9% 내렸다(뉴스). «현물만의 문제»라는 설명은 촬영 뒤 약해졌다<span class="src">(내 판단)</span>.</li>
+<li>다만 DDR4 8Gb와 DDR5 16GB 모듈 고정가는 그대로였고(뉴스), 모바일 D램은 오르고 있다. 품목마다 방향이 다르다.</li>
+</ul>
+<h2>7. 스마트폰·PC 역성장과 애플 가격 (연사, 36:52~40:30)</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th style="text-align: right;">연사</th>
+<th>외부 대조</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3분기 스마트폰 출하</td>
+<td style="text-align: right;">-22%</td>
+<td>IDC 잠정 -22.0%, 확정 -21.2%. 카운터포인트와 옴디아 -20% (뉴스)</td>
+</tr>
+<tr>
+<td>2026년 출하</td>
+<td style="text-align: right;">-16%</td>
+<td>카운터포인트 -13.9% (뉴스)</td>
+</tr>
+<tr>
+<td>2027년 출하</td>
+<td style="text-align: right;">-7%, 10% 이상도 가능</td>
+<td>카운터포인트 -6%, IDC -12.6% (뉴스)</td>
+</tr>
+<tr>
+<td>애플 D램 단가</td>
+<td style="text-align: right;">Gb당 1.5달러 안팎에서 40~50% 인상 예상</td>
+<td>삼성전자와 약 30% 인상 합의 보도 (뉴스)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>스마트폰은 오래 쓰는 비싼 «내구재»가 되고, 중저가폰은 만들수록 적자라 중국 업체들이 생산을 멈췄다고 했다.</li>
+<li>PC와 서버용 D램은 Gb당 3달러 이상인데 애플은 1.5달러에 사고 있어 메모리 회사가 싸게 팔 이유가 없다는 논리다. 예상 인상률을 적용하면 약 2.1~2.25달러다(계산). 11월에 말한 «2달러 초중반»과 같은 수준이다.</li>
+<li>낸드는 기가바이트당 0.3달러 이상으로 오를 것으로 봤다. 애플은 256GB를 512GB로 올려 팔면 30만 원을 더 받으므로 «덜 팔고 비싸게» 갈 것이라고 했다.</li>
+<li><strong>발언 안의 차이:</strong> 07:41에는 3·4분기 판매가 «30% 이상» 줄고 있다고 했고, 37:17에는 3분기가 22% 줄었다고 했다. IDC와 맞는 것은 22%다.</li>
+</ul>
+<h2>8. 주주환원 (연사, 23:20~26:55)</h2>
+<ul>
+<li><strong>SK하이닉스:</strong> 하루 자사주 매수를 35만 주에서 70만 주로 늘렸다. 주가가 빠질 때 같은 돈으로 더 많이 사서 태우는 좋은 방식이라고 했다. 2027년 환원은 100조 원이 넘고 메리츠 추정은 150조 원 이상이다.</li>
+<li><strong>삼성전자:</strong> 내년부터 영업현금흐름과 투자의 차이가 크게 벌어지고 그 절반이 환원 재원이다. 지금까지 배당 위주였지만 자사주 소각 쪽으로 가이드라인이 나오면 따를 수 있다고 봤다.</li>
+<li><strong>제도:</strong> 민간 주도 자본시장 개혁 기구의 위원장을 메리츠금융 김용범 부회장이 맡았다. 연사는 메리츠식 주주환원이 퍼질 가능성을 말했다. 연사 소속 그룹의 경영진이라는 점은 알고 읽어야 한다<span class="src">(내 판단)</span>.</li>
+<li><strong>보고서와 견주면:</strong> 보고서의 2027년 잉여현금흐름은 삼성전자 416조 원, SK하이닉스 461조 원이다. 정책 비율 50%를 곱하면 208조 원과 약 231조 원이다(계산). 연사가 말한 150조 원 이상은 이보다 낮다.</li>
+</ul>
+<h2>9. PBR로 본 밸류에이션 논리 (연사, 34:20~36:50)</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th style="text-align: right;">SK하이닉스</th>
+<th style="text-align: right;">삼성전자</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>과거 PBR이 오간 범위</td>
+<td style="text-align: right;">1.1~3.1배</td>
+<td style="text-align: right;">1.1~2.1배</td>
+</tr>
+<tr>
+<td>2027년 자본 증가</td>
+<td style="text-align: right;">두 배</td>
+<td style="text-align: right;">50%</td>
+</tr>
+<tr>
+<td>2027년 말 장부가 기준</td>
+<td style="text-align: right;">1배를 갓 넘는 수준</td>
+<td style="text-align: right;">1배를 갓 넘는 수준</td>
+</tr>
+<tr>
+<td>지금 장부가 기준</td>
+<td style="text-align: right;">1배 중후반</td>
+<td style="text-align: right;">1배 중후반</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>논리는 이렇다. 메모리는 PBR로 보고, 평소에는 12개월 뒤 장부가를 쓴다. 금융위기 같은 때만 지금 장부가를 쓴다. 업사이클 연장을 믿으면 내년 장부가를 써야 하고, 그러면 싸다는 것이다.</li>
+<li>과거에는 매출총이익률이 60%까지 가면 사이클이 끝났다. 이번에는 영업이익률과 매출총이익률이 내년 말까지 계속 오른다고 추정했다.</li>
+<li>연사는 AI 매매가 살아날 때 더 크게 움직일 종목으로 삼성전기와 SK스퀘어를 언급했다. 여기 적은 것은 연사 발언이며 이 정리의 추천이 아니다.</li>
+</ul>
+<h2>10. 11월 18일 세미나와 달라진 말</h2>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>11월 18일</th>
+<th>이번(12월 2일 촬영)</th>
+<th>구분</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>장기계약</td>
+<td>별도 설명 없음</td>
+<td>3년이 5년으로, 10~15년 지분 투자형 공동생산 논의</td>
+<td>새로 나옴</td>
+</tr>
+<tr>
+<td>자금 조달</td>
+<td>«돈 병목»이 하반기 병목을 키움</td>
+<td>전환사채 발행을 승부가 당겨지는 신호로 해석</td>
+<td>새로 나옴</td>
+</tr>
+<tr>
+<td>가격과 이익률</td>
+<td>가격은 2027년 말쯤 상승이 멈출 수 있음</td>
+<td>매출총이익률이 2027년 말까지 계속 상승</td>
+<td>강조점 이동</td>
+</tr>
+<tr>
+<td>네오클라우드 적자 조건</td>
+<td>조달금리 10%</td>
+<td>금리 10% 또는 임대료 25% 하락</td>
+<td>조건 추가</td>
+</tr>
+<tr>
+<td>AI 매출</td>
+<td>앤트로픽 상장과 10~11월 매출</td>
+<td>연환산 900억 달러, 내년 1,200억~2,000억 달러</td>
+<td>숫자로 구체화</td>
+</tr>
+<tr>
+<td>엔비디아 매출 증가율 전망</td>
+<td>70%</td>
+<td>75%로 상향</td>
+<td>사실 갱신</td>
+</tr>
+<tr>
+<td>2028년 AI 설비투자</td>
+<td>1.5조~1.7조 달러</td>
+<td>1.6조~1.7조 달러</td>
+<td>하단 상향</td>
+</tr>
+<tr>
+<td>2027년 스마트폰</td>
+<td>-7%</td>
+<td>-7%이나 10% 이상 감소도 가능</td>
+<td>더 나빠짐</td>
+</tr>
+<tr>
+<td>SK하이닉스 PBR 범위 상단</td>
+<td>3.2배</td>
+<td>3.1배</td>
+<td>소폭 차이</td>
+</tr>
+<tr>
+<td>젠슨 황</td>
+<td>주가를 누른 악재</td>
+<td>CES 등판이 우려를 걷어낼 계기</td>
+<td>해석 바뀜</td>
+</tr>
+<tr>
+<td>HBM 시장 규모, 중국 규제 법안</td>
+<td>비중 있게 설명</td>
+<td>거의 다루지 않음</td>
+<td>빠짐</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>그대로인 말:</strong> 2027년 투자 1.2조~1.3조 달러, SK하이닉스 환원 150조 원 이상, 애플 D램 약 2달러 초중반, PBR 1배 부근, 주가의 «탄력적 복원».</li>
+<li>«구분» 열은 두 기록을 견준 것이다. 연사가 스스로 «전망을 바꿨다»고 말한 것은 아니다.</li>
+</ul>
+<h2>11. 최근 뉴스·섹터 백과 대조</h2>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th>내용</th>
+<th>출처</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>같은 시각</td>
+<td>SK하이닉스가 11월 30일부터 하루 자사주 주문을 70만 주로 확대, 올해 환원 약 100조 원</td>
+<td>연합뉴스 11/27 (뉴스)</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>장기계약 기간이 5년에서 최장 7년으로 늘고 있다는 보도. 두 회사는 확인하지 않음</td>
+<td>알투가 전한 서울경제 12/24 (뉴스)</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>2027년 D램 평균 판매가 상승률 전망을 옴디아가 31%에서 40%대로 상향, JP모건은 2027년 부족 지속</td>
+<td>피터케이 12/28 정리</td>
+</tr>
+<tr>
+<td>같은 시각</td>
+<td>마이크론은 2027~2028년 수급이 빠듯하다고 설명</td>
+<td>VLSI코리아 (뉴스)</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>트렌드포스는 2027년 D램 부족 완화, 낸드 완만한 공급 과잉으로 변경</td>
+<td>VLSI코리아, 메자 (뉴스)</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>세미애널리시스는 2028년 AI 가속기 투자를 28%, HBM 출하를 30% 하향. 연구소 성장 둔화와 자금 시장 위축이 이유</td>
+<td>야후파이낸스, itiger (뉴스)</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>12월 DDR5 고정가 -9.8%. 백과 판정의 «깨지는 조건» 첫째가 D램 고정가의 전월 대비 하락</td>
+<td>연합뉴스 12/31 (뉴스), 반도체_판정 (백과)</td>
+</tr>
+<tr>
+<td>다른 시각</td>
+<td>빅테크 채권 발행이 급감했다는 보도</td>
+<td>야후파이낸스 12/12 (뉴스)</td>
+</tr>
+<tr>
+<td>새 정보</td>
+<td>투자는 구매자가 하고 기술과 의사결정권은 막는 공동생산 조건</td>
+<td>연사</td>
+</tr>
+<tr>
+<td>새 정보</td>
+<td>네오클라우드 적자 조건에 임대료 25% 하락 추가</td>
+<td>연사</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>같은 폴더 다른 세미나와 견주면:</strong> 12월 19일 노근창 연사는 현물이 D램의 약 1%, 낸드의 약 3%인 시장이라 «서사»라고 했다. 김선우 연사와 같은 쪽이다. 다만 낸드는 2027년 2분기부터 소폭 내린다고 봐서 김선우 연사와 갈린다.</li>
+<li>12월 24일 메리츠 김동관 연사의 소재·부품 전망은 «메모리 가격이 크게 떨어지지 않아야 한다»는 조건을 달았다. 이번 연사의 가격 전망이 그 조건에 해당한다<span class="src">(내 판단)</span>.</li>
+<li>12월 28일 피터케이 정리는 계약 파기보다 <strong>납기 연기</strong>를 조심하라고 했다. 이번 연사는 납기 연기를 다루지 않았다.</li>
+</ul>
+<h2>12. 리스크</h2>
+<ul>
+<li><strong>가격:</strong> 현물 하락이 고정가로 번졌다. 1분기에도 이어지면 «내년 말까지 이익률 상승»의 출발점이 흔들린다.</li>
+<li><strong>자금:</strong> 연사 논리는 돈이 계속 들어온다는 전제 위에 있다. 금리가 더 오르거나 채권 시장이 닫히면 투자 시점이 밀린다.</li>
+<li><strong>메모리 값 자체의 부담:</strong> 연사도 메모리가 너무 비싸지면 다른 투자를 막는다고 했다.</li>
+<li><strong>공동생산:</strong> 아직 논의 단계다. 체결된 회사나 금액은 나오지 않았다.</li>
+<li><strong>소비자 수요:</strong> 스마트폰과 PC 감소가 연사 예상보다 깊으면 모바일 D램 가격 인상 폭이 줄 수 있다.</li>
+</ul>
+<section class="box warn"><h2>검증실</h2>
+<h3>이 해석이 틀릴 수 있는 곳</h3>
+<ul>
+<li><strong>첫째, 촬영일이 오래됐다.</strong> 영상은 12월 22일 공개됐지만 12월 2일 발언이다. 연준 결정, 트렌드포스 하향, 마이크론 실적, 12월 고정가가 모두 그 뒤에 나왔다. 연사가 지금도 같은 말을 할지는 알 수 없다.</li>
+<li><strong>둘째, PBR 1배 논리는 이익 전망에 달려 있다.</strong> 자본이 두 배가 된다는 말은 번 돈이 장부에 쌓인다는 뜻이다. 그런데 연사는 같은 해 150조 원 이상을 돌려준다고도 했다. 돌려준 만큼 자본은 덜 늘어나므로 두 숫자를 그대로 더하면 안 된다<span class="src">(내 판단)</span>.</li>
+<li><strong>셋째, 연사의 이해관계.</strong> 연사는 증권사 애널리스트이고 증권사는 거래가 늘면 이익을 본다. 보고서에는 언급 종목 지분을 1% 이상 갖고 있지 않으며 재산적 이해관계가 없다고 적혀 있다. 인용한 시추에이셔널 어웨어니스는 메모리 회사에 투자한 펀드다.</li>
+</ul>
+<h3>숫자 대조</h3>
+<table>
+<thead>
+<tr>
+<th>항목</th>
+<th>연사</th>
+<th>대조</th>
+<th>판정</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2028년 공급 충족률</td>
+<td>70% 미만</td>
+<td>보고서는 2027~2028년 AI 데이터센터 수요의 충족률 75~80%</td>
+<td>다름. 기준이 다를 수 있음</td>
+</tr>
+<tr>
+<td>내년 메모리 가격 방향</td>
+<td>매출총이익률 내년 말까지 상승</td>
+<td>보고서는 판가가 4Q26부터 2027년 말까지 <strong>고원(횡보)</strong></td>
+<td>어조 차이</td>
+</tr>
+<tr>
+<td>SK하이닉스 내년 이익</td>
+<td>«자본 규모만큼», «반절 가까이», «따블업»</td>
+<td>자막에도 세 표현이 함께 나옴</td>
+<td>«두 배»로 읽음, 앞말과 어긋남</td>
+</tr>
+<tr>
+<td>에이전틱 AI 30배</td>
+<td>메모리 수요</td>
+<td>보고서 그림은 문맥 길이의 연간 증가</td>
+<td>대상이 다름</td>
+</tr>
+<tr>
+<td>스마트폰 3분기</td>
+<td>-22%와 «30% 이상»</td>
+<td>IDC -22.0%(잠정), -21.2%(확정)</td>
+<td>-22% 채택</td>
+</tr>
+<tr>
+<td>내년 투자 증가율</td>
+<td>50% 가까이</td>
+<td>발언 금액 40~51%, 보고서 44%(계산)</td>
+<td>대체로 맞음</td>
+</tr>
+<tr>
+<td>세미애널리시스 추정</td>
+<td>2027년 2조, 2028년 2.7조 달러</td>
+<td>보도된 하향 전 값은 가속기만 7,700억, 1조 540억 달러</td>
+<td>대상이 달라 확인 못 함</td>
+</tr>
+<tr>
+<td>세미애널리시스 하향 이유</td>
+<td>젠슨 황 이탈 가능성을 «핑계»로</td>
+<td>보도에는 연구소 성장 둔화, 자금 조달, 전력 지연</td>
+<td>다름</td>
+</tr>
+<tr>
+<td>앤트로픽 내년 시장 시각</td>
+<td>1,200억~2,000억 달러</td>
+<td>서한 해설도 같은 범위</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>올해 앤트로픽 연환산 매출</td>
+<td>약 900억 달러</td>
+<td>10월 기준 810억 달러</td>
+<td>연말 추정으로 보임</td>
+</tr>
+<tr>
+<td>네오클라우드 금리 한계</td>
+<td>10% 이상이면 적자 가능</td>
+<td>보고서는 10% 이상도 감당 가능</td>
+<td>임대료 가정에 따라 갈림</td>
+</tr>
+<tr>
+<td>애플 D램 인상률</td>
+<td>40~50%</td>
+<td>삼성전자와 약 30% 합의 보도(12/30)</td>
+<td>연사 예상보다 낮음</td>
+</tr>
+<tr>
+<td>미국 금리</td>
+<td>2027년 한두 번 인하</td>
+<td>연준 중간값은 두 번 추가 인상</td>
+<td>반대</td>
+</tr>
+<tr>
+<td>엔비디아 매출 증가율 전망</td>
+<td>70%에서 75%</td>
+<td>회계연도 2028년 기준 같은 값</td>
+<td>일치</td>
+</tr>
+<tr>
+<td>현물 웃돈 100% 이상</td>
+<td>여러 서버·PC 제품</td>
+<td>서버 모듈 64GB 최대 200%(보고서), DDR5 16Gb 칩은 11월 말 22%(백과)</td>
+<td>품목에 따라 맞음</td>
+</tr>
+</tbody>
+</table>
+</section><section class="box mint"><h2>핵심 결론</h2>
+<ul>
+<li>연사는 AI 투자를 «멈추면 죽는 경쟁»으로 보고 2027년에도 업사이클이 이어진다고 했다.</li>
+<li>한 달 전과 가장 달라진 것은 장기계약 이야기다. 물량과 가격을 묶는 계약에서 구매자가 공장 돈을 대는 공동생산으로 관심이 옮겨 갔다.</li>
+<li>주가 논리는 내년 장부가, 주주환원, 1월 이벤트(빅테크 실적, CES, 삼성전자 환원책) 세 가지에 기대고 있다.</li>
+<li>촬영 뒤 고정가 하락, 연준의 추가 인상 시사, 트렌드포스 하향이 나왔다. 반대로 애플 단가 인상과 계약 기간 연장은 연사 말과 같은 방향이다.</li>
+<li><strong>한 줄:</strong><mark> 연사의 업사이클 연장론은 «AI 돈줄이 이어진다»와 «가격 하락은 일시적이다»라는 두 전제에 서 있고, 촬영 뒤 뉴스는 두 번째 전제를 먼저 시험하고 있다.</mark></li>
+</ul>
+</section><h2>부록 A. 용어 설명집</h2>
+<table>
+<thead>
+<tr>
+<th>용어</th>
+<th>뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>업사이클</td>
+<td>메모리 가격과 이익이 오르는 국면</td>
+</tr>
+<tr>
+<td>가격 역탄력성</td>
+<td>값이 오르는데 오히려 더 사는 현상. 연사가 AI 수요를 설명한 말</td>
+</tr>
+<tr>
+<td>AGI / RSI</td>
+<td>범용 인공지능 / AI가 스스로를 고쳐 가며 똑똑해지는 재귀적 자기개선</td>
+</tr>
+<tr>
+<td>CSP / 네오클라우드</td>
+<td>대형 클라우드 회사 / GPU 임대에 특화한 신생 클라우드 회사</td>
+</tr>
+<tr>
+<td>ARR</td>
+<td>최근 매출을 1년 치로 환산한 값</td>
+</tr>
+<tr>
+<td>IRR</td>
+<td>투자한 돈이 해마다 몇 %씩 버는지 나타낸 내부수익률</td>
+</tr>
+<tr>
+<td>전환사채</td>
+<td>나중에 주식으로 바꿀 수 있는 채권</td>
+</tr>
+<tr>
+<td>CDS 프리미엄</td>
+<td>부도에 대비한 보험료. 높을수록 위험하게 본다는 뜻</td>
+</tr>
+<tr>
+<td>벤더 파이낸싱</td>
+<td>판매자가 고객에게 투자하거나 돈을 대 자기 제품을 사게 하는 것</td>
+</tr>
+<tr>
+<td>LTA</td>
+<td>여러 해 물량과 가격을 정하는 장기공급계약</td>
+</tr>
+<tr>
+<td>공급 충족률</td>
+<td>주문량 가운데 실제로 공급할 수 있는 비율</td>
+</tr>
+<tr>
+<td>현물가 / 고정가</td>
+<td>그날그날 거래되는 값 / 대형 고객과 정한 계약 값</td>
+</tr>
+<tr>
+<td>Gb / GB</td>
+<td>기가비트 / 기가바이트. 1GB는 8Gb</td>
+</tr>
+<tr>
+<td>eSSD</td>
+<td>데이터센터용 저장장치</td>
+</tr>
+<tr>
+<td>HBM</td>
+<td>D램을 쌓아 데이터 통로를 넓힌 고대역폭 메모리</td>
+</tr>
+<tr>
+<td>PBR</td>
+<td>주가를 주당 순자산(장부가)으로 나눈 값</td>
+</tr>
+<tr>
+<td>매출총이익률</td>
+<td>매출에서 제조원가를 뺀 이익의 비율</td>
+</tr>
+<tr>
+<td>금산분리</td>
+<td>금융회사가 비금융회사 지분을 일정 수준 넘게 갖지 못하게 하는 규제</td>
+</tr>
+<tr>
+<td>블록딜</td>
+<td>큰 물량의 주식을 장외에서 한꺼번에 파는 거래</td>
+</tr>
+</tbody>
+</table>
+<h2>부록 B. 출처</h2>
+<ul>
+<li>원문: 2026-12-22 2027년 반도체 전망</li>
+<li>영상과 자막: 메리츠증권 «반도체, 업사이클은 계속된다» https://www.youtube.com/watch?v=CZoTLTbsaK0</li>
+<li>보고서: 메리츠증권 «2027 Outlook #15-1(해설판) Prolonged Upcycle» 2026-12-08</li>
+<li>비교 노트: 2026-11-18 2027년 반도체 산업전망 정리, 2026-12-19 반도체·AI 산업 연말 시황 세미나 정리, 2026-12-24 IT소재장비 2027 증시전망 정리, 2026-12-28 메모리 산업 이슈 정리</li>
+<li>섹터 백과: 반도체_판정, 지표판 01_가격, 원자료 spot_kiwoom.csv</li>
+<li>12월 고정가: https://yna.co.kr/view/AKR20261231150300003</li>
+<li>트렌드포스 2027년 전망 변경: https://vlsi.kr/ko/trendforce-2027-memory-demand-cut-ko , https://mezha.net/ko/news/mezha-cd8dc4d7e1d459037583555f_trendforce-sees-mild-nand-oversupply-and</li>
+<li>아마존 전환사채: https://morningstar.com/news/marketwatch/2026120192/amazon-turns-to-a-dot-com-era-financing-move-to-fund-its-ai-push</li>
+<li>빅테크 채권 발행 감소: https://finance.yahoo.com/technology/ai/articles/ai-boom-debt-bonanza-drying-164900853.html</li>
+<li>SK하이닉스 자사주: https://yna.co.kr/view/AKR20261127165200003 , https://diarypoint.com/news/articleView.html?idxno=7689</li>
+<li>메리츠 11월 23일 초장기 계약 보고서 보도: https://yna.co.kr/amp/view/AKR20261123024200008</li>
+<li>장기계약 최장 7년 보도: https://alt2.co.kr/news/2026-12-24-samsung-sk-hynix-memory-contracts-seven-years</li>
+<li>소프트뱅크: https://biz.chosun.com/industry/company/2026/11/21/NSICUJZQJZG47HLINIL3KW7PK4</li>
+<li>세미애널리시스 하향: https://finance.yahoo.com/technology/ai/articles/semianalysis-downgrading-accelerator-capex-forecast-150048697.html , https://itiger.com/news/1126271736</li>
+<li>투자자 서한 해설: https://zharf.ai/en/blog/aschenbrenner-situational-awareness-letter-2027</li>
+<li>젠슨 황 GTC DC: https://fortune.com/2026/12/02/jensen-huang-nvidia-gtc-dc-joke-fired-reinstated-trump-congress-testimony</li>
+<li>애플 D램 30% 인상: https://marketin.edaily.co.kr/News/ReadE?newsId=05566166645683768 , https://sedaily.com/article/20132686</li>
+<li>스마트폰 3분기: https://idc.com/resource-center/press-releases/smartphone-shipments-decline-3q26 , https://idc.com/tech-market-trends/smartphone-market-share , https://omdia.tech.informa.com/pr/2026/oct/global-smartphone-market-shrinks-20percent-in-3q26-as-memory-crisis-reshapes-competition</li>
+<li>스마트폰 2027년: https://finance.yahoo.com/technology/articles/smartphone-shipments-face-another-brutal-190016046.html , https://digitaltoday.co.kr/news/articleView.html?idxno=720873</li>
+<li>자본시장 대전환위원회: https://mk.co.kr/news/stock/12219562</li>
+</ul><script type="module">import m from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";m.initialize({startOnLoad:true,theme:"base",themeVariables:{primaryColor:"#eaf2fd",primaryBorderColor:"#2f6fbf",lineColor:"#555",fontFamily:"-apple-system,Apple SD Gothic Neo,sans-serif"}});</script></body></html>
